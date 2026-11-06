@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-250",
+ "tz": "VeriLoRA：借助零知识证明实现具备可验证安全性的大语言模型微调",
+ "az": "微调大语言模型（LLM）对于使其适配特定任务至关重要，但它在计算上仍然代价高昂，并引发了对正确性和隐私的担忧，在不可信环境中尤其如此。尽管低秩适配（LoRA）等参数高效方法显著降低了资源需求，但在零知识约束下确保微调的安全性与可验证性仍是一个尚未解决的挑战。为此，我们提出 VeriLoRA，这是首个将 LoRA 微调与零知识证明（ZKP）相结合的框架，可实现可证明的安全性与正确性。VeriLoRA 采用查找论证（lookup argument）、sumcheck 协议和多项式承诺等先进密码学技术，来验证基于 Transformer 的架构中的算术与非算术运算。该框架为 LoRA 微调中的前向传播、反向传播和参数更新提供端到端的可验证性，同时保护模型参数和训练数据的隐私。借助基于 GPU 的实现，VeriLoRA 在 LLaMA 等开源 LLM 上通过实验验证展示了其实用性与效率，规模可扩展至 130 亿参数。通过将参数高效微调与 ZKP 相结合，VeriLoRA 弥合了一个关键差距，使 LLM 能够在敏感或不可信环境中安全可信地部署。",
+ "tl": "首个结合 LoRA 微调与零知识证明的框架 VeriLoRA，对前向、反向传播与参数更新给出端到端可验证性，同时保护模型参数与训练数据；GPU 实现在 LLaMA 等开源 LLM 上可扩展到 130 亿参数。",
+ "top": "private-verifiable-ml",
+ "alt": "zero-knowledge-proofs",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "lora fine-tuning",
+  "sumcheck",
+  "lookup arguments",
+  "polynomial commitments"
+ ]
+}

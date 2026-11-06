@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-217",
+ "tz": "PANGOLIN:基于 LLM 驱动代码分析的多语言 IoT 固件模糊测试",
+ "az": "多语言 IoT 通常指使用多种语言(如 C、Python、Lua 等)实现其 Web 服务。虽然一些用户可访问的接口通过前端可视化以供交互,但在多语言 IoT 中,大量接口仍处于隐藏状态,并未暴露给前端。此外,这些接口的参数往往呈现复杂的层次结构。如何从多语言设备中有效提取接口规约以发现漏洞,是一个尚未解决的紧迫问题。本文提出 PANGOLIN,一种面向多语言 IoT 设备的新型模糊测试方案。首先,我们利用 LLM 分析 API 分发机制并识别接口。然后,我们引入一个 LLM agent 执行跨语言分析并生成输入参数规约。最后,我们利用响应驱动的反馈来修正参数规约。这些知识使得语义感知的模糊测试能够探索更深的代码路径并发现更多漏洞。PANGOLIN 成功发现了 68 个此前未知的漏洞,是最先进工具 LABRADOR 的 2.96 倍。值得注意的是,其中 45 个漏洞发现于隐藏接口,而 EAGLEYE 仅能识别 4 个此类案例。截至撰写时,所有漏洞均已上报厂商并获得确认,其中 31 个已分配漏洞编号。",
+ "tl": "PANGOLIN 面向多语言 IoT 固件，用 LLM 分析 API 分发机制并识别接口，用 LLM agent 跨语言分析并生成参数规约，再根据响应反馈修正规约，然后做语义感知的模糊测试；共发现 68 个未知漏洞，是 LABRADOR 的 2.96 倍，其中 45 个位于隐藏接口（EAGLEYE 只找到 4 个），已分配 31 个漏洞编号。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "firmware-embedded",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "iot firmware",
+  "fuzzing",
+  "hidden interfaces",
+  "llm agent",
+  "interface specification"
+ ]
+}

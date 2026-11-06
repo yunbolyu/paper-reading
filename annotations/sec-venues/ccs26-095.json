@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-095",
+ "tz": "ContractGuard：审计 MCP 工具的语义契约以发现安全违规",
+ "az": "",
+ "tl": "提出 ContractGuard，审计 MCP 工具的语义契约，检测其中的安全违规。",
+ "top": "llm-agent-security",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "model context protocol",
+  "mcp tools",
+  "semantic contracts",
+  "security auditing",
+  "llm agents"
+ ]
+}

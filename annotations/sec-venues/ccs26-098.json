@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-098",
+ "tz": "Criminology：压缩侧信道攻击的改进技术",
+ "az": "",
+ "tl": "为压缩侧信道攻击提出改进的攻击技术。",
+ "top": "crypto-implementation-security",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "compression side channel",
+  "side-channel attack",
+  "data compression"
+ ]
+}

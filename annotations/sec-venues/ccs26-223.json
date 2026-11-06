@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-223",
+ "tz": "Kairos：基于轻量级密码学的高效高门限异步分布式密钥生成",
+ "az": "",
+ "tl": "提出 Kairos，一种基于轻量级密码学构建的高门限异步分布式密钥生成方案，以高效为设计目标。",
+ "top": "threshold-distributed-keys",
+ "alt": "consensus-bft",
+ "tg": [],
+ "kw": [
+  "distributed key generation",
+  "asynchronous",
+  "high threshold",
+  "lightweight cryptography"
+ ]
+}

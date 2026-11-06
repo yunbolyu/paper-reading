@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-137",
+ "tz": "eBind：符合 eIDAS 2.0 的、增强隐私的匿名凭证与自然人绑定方案",
+ "az": "",
+ "tl": "提出 eBind，在增强隐私并符合 eIDAS 2.0 的前提下，把匿名凭证绑定到真人持有者。",
+ "top": "authentication-identity",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "anonymous credentials",
+  "eidas 2.0",
+  "digital identity wallet",
+  "credential binding"
+ ]
+}

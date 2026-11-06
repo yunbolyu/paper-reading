@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-155",
+ "tz": "探究 Passkey 撤销的复杂性",
+ "az": "",
+ "tl": "探讨 passkey 撤销的复杂性。",
+ "top": "authentication-identity",
+ "alt": "usable-security",
+ "tg": [],
+ "kw": [
+  "passkey",
+  "fido",
+  "credential revocation",
+  "authentication"
+ ]
+}

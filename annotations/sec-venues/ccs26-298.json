@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-298",
+ "tz": "同轨而行：通过磁场泄露电气轨道交通中的隐私",
+ "az": "",
+ "tl": "研究电气化轨道交通中的磁场如何造成隐私泄漏。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "magnetic field",
+  "side channel",
+  "electric rail",
+  "privacy leakage"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-481",
+ "tz": "zkAgent：基于一次性执行记录（transcript）证明的可验证 LLM agent 执行",
+ "az": "",
+ "tl": "提出 zkAgent，用一次性生成的执行记录（transcript）零知识证明，让 LLM agent 的执行过程可以被验证。",
+ "top": "llm-agent-security",
+ "alt": "zero-knowledge-proofs",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "llm agents",
+  "verifiable execution",
+  "transcript proofs"
+ ]
+}

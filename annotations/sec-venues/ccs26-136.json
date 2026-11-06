@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-136",
+ "tz": "DynOP：以动态来源 Gadget 导向编程扫清 NX 绕过中的蛛网",
+ "az": "",
+ "tl": "提出动态来源 gadget 导向编程技术 DynOP，用于绕过 NX（不可执行内存）保护，具体效果仅从标题无法得知。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "nx bypass",
+  "code-reuse attack",
+  "gadget-oriented programming",
+  "exploitation"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-137",
+ "tz": "Nebula：通过折叠方案证明机器执行",
+ "az": "",
+ "tl": "提出 Nebula，基于折叠方案（folding schemes）对机器执行过程生成证明。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "folding schemes",
+  "proof systems",
+  "machine execution",
+  "verifiable computation"
+ ]
+}

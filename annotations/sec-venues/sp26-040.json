@@ -1,0 +1,17 @@
+{
+ "id": "sp26-040",
+ "tz": "抓得到我就算你赢：通过保持语义的命令重实现实现抗检测器的规避",
+ "az": "",
+ "tl": "提出一种在保持语义的前提下重新实现命令的规避方法，用来绕过检测器。",
+ "top": "malware-analysis-obfuscation",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "detection evasion",
+  "command obfuscation",
+  "semantics-preserving",
+  "command re-realization"
+ ]
+}

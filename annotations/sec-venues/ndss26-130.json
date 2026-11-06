@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-130",
+ "tz": "Les Dissonances：工具池赋能的 LLM agent 中的跨工具收集与污染",
+ "az": "大语言模型（LLM）agent 是由 LLM 驱动的自主系统，能够借助一组工具进行推理和规划以解决问题。然而，在 LLM agent 中集成多个工具，会在安全地管理工具、确保其兼容性、处理依赖关系以及保护 LLM agent 任务工作流中的控制流方面带来挑战。本文首次对支持多工具的 LLM agent 中的任务控制流进行了系统性的安全分析。我们识别出一种新型威胁——跨工具收集与污染（Cross-Tool Harvesting and Polluting，XTHP），它包含多种攻击向量，先劫持 agent 任务的正常控制流，再收集并污染 LLM agent 系统内的机密或私密信息。为了理解这一威胁的影响，我们开发了 Chord，一个动态扫描工具，用于自动检测易受 XTHP 攻击的真实世界 agent 工具。我们对来自 LangChain 和 Llama-Index 两大 LLM agent 开发框架的 66 个真实世界工具进行了评估，发现其中 75% 易受 XTHP 攻击，凸显了这一威胁的普遍性。",
+ "tl": "对多工具 LLM agent 的任务控制流做首个系统性安全分析，提出新威胁 XTHP：先劫持控制流，再收集并污染机密或私密信息。作者开发动态扫描工具 Chord，评估了 LangChain 与 Llama-Index 的 66 个真实工具，75% 易受 XTHP 攻击。",
+ "top": "llm-agent-security",
+ "alt": "",
+ "tg": [
+  "attack",
+  "measurement"
+ ],
+ "kw": [
+  "llm agents",
+  "tool hijacking",
+  "control flow",
+  "langchain",
+  "dynamic scanning"
+ ]
+}

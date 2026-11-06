@@ -1,0 +1,19 @@
+{
+ "id": "sp26-018",
+ "tz": "AttnTrace：提示注入与知识污染的上下文归因",
+ "az": "长上下文大语言模型（LLM），如 Gemini-2.5-Pro 和 Claude-Sonnet-4，正越来越多地用于赋能先进的 AI 系统，包括检索增强生成（RAG）流水线和自主 agent。在这些系统中，LLM 接收一条指令和一段上下文（通常由从知识库或记忆中检索到的文本构成），并按照指令生成以上下文为依据的响应。近期研究设计了一些方案，用于回溯上下文中对 LLM 所生成响应贡献最大的文本子集。这些方案有众多现实应用，包括开展攻击后的取证分析，以及提升 LLM 输出的可解释性和可信度。尽管已有大量努力，但 TracLLM 等最先进的方案往往计算开销很高，例如 TracLLM 对单个响应-上下文对进行回溯需要数百秒。在这项工作中，我们提出了 AttnTrace，一种基于 LLM 针对某个提示所产生的注意力权重的新型上下文回溯方法。为有效利用注意力权重，我们引入了两项旨在提升 AttnTrace 有效性的技术，并为我们的设计选择提供了理论见解。我们还对 AttnTrace 进行了系统评估。结果表明，AttnTrace 比现有最先进的上下文回溯方法更准确、更高效。我们还表明，通过「先归因后检测」范式，AttnTrace 能够改进长上下文下检测提示注入的最先进方法。作为一个现实应用，我们展示了 AttnTrace 能够有效定位一篇旨在操纵 LLM 生成评审意见的论文中被注入的指令。代码位于 https://github.com/Wang-Yanting/AttnTrace。",
+ "tl": "提出基于 LLM 注意力权重的上下文溯源方法 AttnTrace，比 TracLLM 等现有方法更准确、更高效。它通过「先归因后检测」提升长上下文下的提示注入检测，还能定位论文中用来操纵 LLM 审稿的注入指令。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "poisoning-backdoors-model-integrity",
+ "tg": [
+  "defense",
+  "llm-based"
+ ],
+ "kw": [
+  "prompt injection",
+  "context traceback",
+  "attention weights",
+  "knowledge corruption",
+  "rag"
+ ]
+}

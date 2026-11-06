@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-416",
+ "tz": "SecureDrop 协议：面向所有人的端到端加密举报",
+ "az": "",
+ "tl": "提出 SecureDrop 协议，为举报场景提供端到端加密通信，标题强调面向所有人（只有标题）。",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "securedrop",
+  "whistleblowing",
+  "end-to-end encryption",
+  "anonymous communication"
+ ]
+}

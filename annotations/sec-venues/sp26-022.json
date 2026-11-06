@@ -1,0 +1,17 @@
+{
+ "id": "sp26-022",
+ "tz": "BACHunter：检测智能网联汽车中的访问控制失效漏洞",
+ "az": "",
+ "tl": "提出 BACHunter，用于检测智能网联汽车中的访问控制缺陷漏洞。",
+ "top": "automotive-vehicle-systems",
+ "alt": "web-application-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "broken access control",
+  "intelligent connected vehicles",
+  "vulnerability detection",
+  "automotive security"
+ ]
+}

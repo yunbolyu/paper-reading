@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-221",
+ "tz": "SYSYPHUZZ：追求更多覆盖率的压力",
+ "az": "内核模糊测试能有效发现漏洞。现有内核模糊测试器主要以最大化代码覆盖率为目标，但仅凭覆盖率并不能保证探索充分。此外，以最大化覆盖率为目标的现有模糊测试器已经进入瓶颈期。这一紧迫局面凸显了一个新方向的必要性：面向代码频率的内核模糊测试。然而，增加对低频内核代码的探索面临两个关键挑战：（1）资源受限，难以在不引发任务爆炸的前提下为低频区域调度足够多的任务；（2）随机变异常常破坏以低频区域为目标的系统调用之间的上下文依赖，从而降低模糊测试的有效性。本文首先通过在 Linux 内核中评估 Syzkaller，对不均衡的代码覆盖率进行了细粒度研究，并据此提出 SYSYPHUZZ，一种旨在提升对测试不足的代码区域的探索的内核模糊测试器。SYSYPHUZZ 引入了选择性任务调度（Selective Task Scheduling），以动态地对探索任务进行优先级排序和管理，避免任务爆炸。它还采用保持上下文的变异（Context-Preserving Mutation）策略，以降低破坏重要执行上下文的风险。我们将 SYSYPHUZZ 与最先进（SOTA）的内核模糊测试器 Syzkaller 和 SyzGPT 进行了对比评估。结果表明，SYSYPHUZZ 显著减少了探索不足的代码区域数量，发现了 31 个 Syzkaller 未能发现的独有漏洞和 27 个 SyzGPT 未能发现的漏洞。此外，SYSYPHUZZ 还发现了 5 个 Syzbot 未能发现的漏洞，而 Syzbot 持续运行在数百台虚拟机上，这表明了 SYSYPHUZZ 的有效性。为评估 SYSYPHUZZ 对 SOTA 模糊测试器的增强作用，我们将其与 SyzGPT 集成，得到 SyzGPTsysy，其多发现了 33% 的独有漏洞，凸显了 SYSYPHUZZ 的潜力。所有已发现的漏洞均已负责任地披露给 Linux 维护者。我们在 https://github.com/HexHive/Sysyphuzz 发布了 SYSYPHUZZ 的源代码，并正在尝试将其上游合入 Syzkaller。",
+ "tl": "SYSYPHUZZ 是面向低频内核代码的 fuzzer，采用选择性任务调度与保上下文变异。它分别发现 31 个 Syzkaller 和 27 个 SyzGPT 漏掉的独有 bug，另有 5 个 Syzbot 漏掉的 bug。与 SyzGPT 集成后，独有 bug 多出 33%。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "kernel fuzzing",
+  "syzkaller",
+  "code frequency",
+  "task scheduling",
+  "context-preserving mutation"
+ ]
+}

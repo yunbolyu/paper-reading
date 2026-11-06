@@ -26,7 +26,8 @@ listing 后端是**增量**的：
     （换一台机器、或别人抓的合集，都走这条）。
   - 已滚出 recent 窗口的日子用 --catchup 补：arxiv.org/catchup/<cat>/<day> 能取任意一天的
     New + Cross-list（和 recent 页同口径，不含 Replacements）。
-  - 只收 --month 当月的公告日；窗口里别的月份的日子如果那个月的名单里还没有，会报错提醒去补跑。
+  - 只收 --month 当月的公告日；窗口里别的月份的日子如果那个月的名单里还没有，会报错提醒去补跑；
+    决定不回头补旧月时加 --ignore-other-months，只警告不报错。
 """
 from __future__ import annotations
 
@@ -40,7 +41,20 @@ API = "https://export.arxiv.org/api/query"
 WWW = "https://arxiv.org"
 UA = "paper-reading-static-site/1.0 (site builder; contact via GitHub issues)"
 
-EDT = timezone(timedelta(hours=-4))  # 9 月处于夏令时；跨到冬令时后需改成 -5
+def eastern(t: datetime) -> datetime:
+    """UTC 时刻换成美东时间，夏令时按日期自动判（3 月第二个周日 ~ 11 月第一个周日）。
+    只有 api 后端推导公告日用得到；listing 后端的公告日是页面上直接给的。"""
+    try:
+        from zoneinfo import ZoneInfo
+        return t.astimezone(ZoneInfo("America/New_York"))
+    except Exception:  # 没有 tz 数据库时手算
+        y = t.year
+        def nth_sunday(month: int, n: int) -> datetime:
+            d = datetime(y, month, 1, 2, tzinfo=timezone(timedelta(hours=-5)))
+            d += timedelta(days=(6 - d.weekday()) % 7 + 7 * (n - 1))
+            return d
+        dst = nth_sunday(3, 2) <= t < nth_sunday(11, 1)
+        return t.astimezone(timezone(timedelta(hours=-4 if dst else -5)))
 
 
 PACE = 3.5   # arXiv 要求 >= 3 秒一个请求
@@ -200,7 +214,8 @@ def load_known(slug: str, raw_f: Path) -> dict[str, dict]:
 
 
 def fetch_via_listing(category: str, month: str, slug: str, known: dict[str, dict],
-                      catchup: list[str], save=None) -> tuple[list[dict], dict[str, list[str]], list[str]]:
+                      catchup: list[str], save=None,
+                      ignore_other_months: bool = False) -> tuple[list[dict], dict[str, list[str]], list[str]]:
     """增量：recent 窗口（+ --catchup 指定的日子）的分日名单并进 days 文件，缺的论文按 id 抓 abs，
     再按名单给论文标公告日（整日齐了才标）。"""
     days = load_days(slug)
@@ -254,7 +269,10 @@ def fetch_via_listing(category: str, month: str, slug: str, known: dict[str, dic
         print(f"  ⚠ recent 窗口里还有别的月份的公告日 {other_month_gaps} 没进对应月的名单——"
               f"这次只收 {month}，那几天要用对应的 --month 再跑一次，滚出窗口就只能靠 --catchup 了",
               file=sys.stderr)
-        failed.append(f"其他月份未收: {other_month_gaps}")
+        if ignore_other_months:
+            print("    （--ignore-other-months：不当作错误，那几天就不收了）", file=sys.stderr)
+        else:
+            failed.append(f"其他月份未收: {other_month_gaps}")
     return list(papers.values()), days, failed
 
 
@@ -324,7 +342,7 @@ def announce_day(published_utc: str) -> str:
     t = datetime.fromisoformat(published_utc.replace("Z", "+00:00"))
     if t.tzinfo is None:
         t = t.replace(tzinfo=timezone.utc)
-    t = t.astimezone(EDT)
+    t = eastern(t)
     d = t.replace(hour=0, minute=0, second=0, microsecond=0)
     if t.hour > 14 or (t.hour == 14 and (t.minute or t.second)):
         d += timedelta(days=1)
@@ -368,6 +386,8 @@ def main() -> None:
                     help="listing 后端：收 recent 页整个公告窗口（默认）")
     ap.add_argument("--check-recent", action="store_true")
     ap.add_argument("--catchup", help="listing 后端：再用 catchup 页补这些公告日（逗号分隔），用于已滚出 recent 窗口的日子")
+    ap.add_argument("--ignore-other-months", action="store_true",
+                    help="listing 后端：recent 窗口里别的月份没收齐的公告日只警告不报错（只跟 recent、不回头补旧月时用）")
     args = ap.parse_args()
 
     slug = f"arxiv-{args.category.split('.')[-1].lower()}-{args.month}"
@@ -382,7 +402,8 @@ def main() -> None:
     if args.via == "listing":
         catchup = [d.strip() for d in (args.catchup or "").split(",") if d.strip()]
         papers, days, failed = fetch_via_listing(args.category, args.month, slug,
-                                                 load_known(slug, f), catchup, save)
+                                                 load_known(slug, f), catchup, save,
+                                                 ignore_other_months=args.ignore_other_months)
         save(papers, days)
     else:
         papers, days = fetch_via_api(args.category, args.month)

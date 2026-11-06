@@ -1,0 +1,18 @@
+{
+ "id": "sp26-180",
+ "tz": "RISCy Cache Coherence：通过指令/数据缓存不一致实现无需计时器的架构级缓存攻击",
+ "az": "",
+ "tl": "利用指令缓存与数据缓存之间的不一致，构造不依赖计时器的架构级缓存攻击。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "cache coherence",
+  "instruction cache",
+  "data cache",
+  "timer-free attack",
+  "cache side channel"
+ ]
+}

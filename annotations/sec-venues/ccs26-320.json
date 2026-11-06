@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-320",
+ "tz": "PHPBench：面向 PHP Web 模糊测试的可验证、分层基准的自动化生成",
+ "az": "",
+ "tl": "提出 PHPBench，自动生成可验证、分层次的 PHP Web 模糊测试基准",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "web-application-security",
+ "tg": [
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "web fuzzing",
+  "php",
+  "benchmark generation",
+  "web application"
+ ]
+}

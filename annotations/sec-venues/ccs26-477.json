@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-477",
+ "tz": "你的合成图像就是一份自白:对图像到图像生成模型植入木马以重建私有输入",
+ "az": "",
+ "tl": "对图到图生成模型植入木马，使其生成的合成图像可以被用来重建用户的私有输入。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "trojan attack",
+  "image-to-image generation",
+  "input reconstruction",
+  "generative models"
+ ]
+}

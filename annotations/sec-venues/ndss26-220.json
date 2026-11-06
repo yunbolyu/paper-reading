@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-220",
+ "tz": "SVDefense：基于奇异值分解的梯度反演攻击有效防御",
+ "az": "联邦学习（FL）无需共享原始数据即可实现协作式模型训练，但易受梯度反演攻击（GIA）的威胁，即对手从共享梯度中重构私有数据。现有防御要么给嵌入式平台带来不切实际的计算开销，要么无法同时实现隐私保护和良好的模型效用。此外，许多防御很容易被已获知防御细节的自适应对手绕过。为解决这些局限，我们提出了 SVDefense，这是一种针对 GIA 的新型防御框架，它利用截断奇异值分解（SVD）来混淆梯度更新。SVDefense 引入了三项关键创新：可适应客户端脆弱程度的自适应能量阈值（Self-Adaptive Energy Threshold）、在增强隐私保护的同时有选择地保留关键梯度信息以实现有效模型训练的逐通道加权近似（Channel-Wise Weighted Approximation），以及用于类别不平衡下有效模型聚合的逐层加权聚合（Layer-Wise Weighted Aggregation）。我们的大量评估表明，SVDefense 在图像分类、人体活动识别和关键词检出等多种应用中均优于现有防御，能够在对模型精度影响极小的情况下提供稳健的隐私保护。此外，SVDefense 可实际部署于各种资源受限的嵌入式平台。论文被接收后，我们将公开代码。",
+ "tl": "SVDefense 用截断 SVD 混淆联邦学习中的梯度更新，以防御梯度反演攻击。方法包含自适应能量阈值、逐通道加权近似与逐层加权聚合。在图像分类、人体活动识别、关键词识别上优于现有防御，对模型精度影响小，并可部署在资源受限的嵌入式平台上。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "gradient inversion attack",
+  "federated learning",
+  "singular value decomposition",
+  "gradient obfuscation",
+  "embedded platforms"
+ ]
+}

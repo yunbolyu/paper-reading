@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-004",
+ "tz": "「仅此一次」的假象：揭露并缓解 Android 一次性权限模型中的隐蔽位置跟踪",
+ "az": "",
+ "tl": "揭示 Android 一次性权限模型下的隐蔽位置追踪问题，并提出缓解措施（仅有标题）",
+ "top": "os-kernel-isolation",
+ "alt": "mobile-app-ecosystems",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "android",
+  "one-time permission",
+  "location tracking",
+  "permission model"
+ ]
+}

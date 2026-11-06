@@ -1,0 +1,24 @@
+{
+ "slug": "sec-venues",
+ "title": "安全四大会 · 2026",
+ "venues": [
+  "IEEE S&P 2026",
+  "USENIX Security 2026",
+  "ACM CCS 2026",
+  "NDSS 2026"
+ ],
+ "count": 1363,
+ "by_venue": {
+  "IEEE S&P 2026": 254,
+  "USENIX Security 2026": 362,
+  "ACM CCS 2026": 482,
+  "NDSS 2026": 265
+ },
+ "with_abstract": 880,
+ "translated": 880,
+ "classified": 1363,
+ "themes": 11,
+ "topics": 56,
+ "awards": 28,
+ "generated": "2026-11-05T11:08:47+00:00"
+}

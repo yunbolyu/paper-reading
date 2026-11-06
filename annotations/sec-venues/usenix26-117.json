@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-117",
+ "tz": "Facade：基于深度上下文异常检测的高精度内部威胁检测",
+ "az": "拥有特权访问权限的内部人员有能力对其所在组织造成巨大危害。即使只发生一次内部威胁事件，也可能是灾难性的，既造成经济损失，又损害声誉。这类威胁是最难检测的威胁之一，因为攻击活动夹杂在大量合法活动之中。尽管这是一种严重的威胁，但除少数存在各种局限的研究之外，相关文献很少，导致这些研究无法在大规模组织中实际部署。我们提出 Facade（Fast and Accurate Contextual Anomaly DEtection），这是一个高精度的深度学习系统，自 2018 年以来一直作为 Google 抵御内部威胁的最后一道防线。Facade 是一个创新的自监督系统，通过考虑每个事件周围的上下文（包括所涉及的用户和资源的相关事实）来检测可疑事件。它围绕一个新的多模态模型构建，该模型在企业文档访问、SQL 表访问以及 HTTP/RPC 请求日志上训练。为了克服带标签事件数据的稀缺问题，Facade 采用了一种仅在良性活动上训练的新型对比学习策略。Facade 检测内部攻击者时的误报率极低，低于 0.01%。对于单个恶意事件（例如对敏感文档的非法访问），误报率低至 0.0003%。据我们所知，Facade 是唯一一个误报率低到足以用于大型企业环境的内部风险异常检测系统。",
+ "tl": "介绍 Facade：Google 自 2018 年起使用的自监督深度上下文异常检测系统，基于文档访问、SQL 表访问与 HTTP/RPC 日志做多模态建模，只用良性活动做对比学习来检测内部威胁。对内部攻击者的误报率低于 0.01%，对单个违规事件低至 0.0003%。",
+ "top": "intrusion-detection-dos",
+ "alt": "ai-security-operations-analysis",
+ "tg": [
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "insider threat",
+  "anomaly detection",
+  "contrastive learning",
+  "self-supervised learning"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-228",
+ "tz": "基于 LWE 的大全域（多授权方）ABE",
+ "az": "",
+ "tl": "基于 LWE 构造大全域（多授权方）属性基加密（ABE）方案",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "attribute-based encryption",
+  "learning with errors",
+  "multi-authority abe",
+  "large universe",
+  "lattice cryptography"
+ ]
+}

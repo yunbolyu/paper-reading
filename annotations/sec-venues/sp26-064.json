@@ -1,0 +1,18 @@
+{
+ "id": "sp26-064",
+ "tz": "通过寄存器隐藏与 ShadowCFI 限制秘密可达性以抵御瞬态执行攻击",
+ "az": "",
+ "tl": "通过寄存器隐藏（Register Hiding）与 ShadowCFI 限制秘密数据的可达性，以防御瞬态执行攻击。",
+ "top": "transient-execution-side-channels",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "transient execution",
+  "spectre",
+  "register hiding",
+  "control-flow integrity",
+  "secret reachability"
+ ]
+}

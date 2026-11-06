@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-125",
+ "tz": "分而治之：通过从数百万代码仓库中合成真实变体来揭示 SAST 规则缺陷",
+ "az": "",
+ "tl": "从数百万个代码仓库中合成贴近真实的代码变体，用分而治之的方式揭示静态应用安全测试（SAST）规则的缺陷。",
+ "top": "program-binary-analysis",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "static application security testing",
+  "sast rules",
+  "variant synthesis",
+  "false negatives"
+ ]
+}

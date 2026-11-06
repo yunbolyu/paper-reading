@@ -1,0 +1,17 @@
+{
+ "id": "sp26-111",
+ "tz": "这是特性而非缺陷：面向机密云应用的安全且可审计的状态回滚",
+ "az": "",
+ "tl": "面向机密云应用，提出安全且可审计的状态回滚机制，把回滚作为一项功能而不是漏洞来处理",
+ "top": "tee-confidential-computing",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "state rollback",
+  "confidential computing",
+  "auditability",
+  "cloud applications"
+ ]
+}

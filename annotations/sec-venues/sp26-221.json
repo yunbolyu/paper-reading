@@ -1,0 +1,17 @@
+{
+ "id": "sp26-221",
+ "tz": "RPKI 时代 IP 租赁的威胁图景",
+ "az": "",
+ "tl": "分析 RPKI 时代 IP 地址租赁的威胁图景。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "ip leasing",
+  "rpki",
+  "bgp",
+  "internet routing security"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sp26-181",
+ "tz": "Robot：两轮通信的鲁棒门限 BBS+",
+ "az": "",
+ "tl": "提出 Robot，一种两轮完成的鲁棒门限 BBS+ 签名方案。",
+ "top": "threshold-distributed-keys",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "threshold signatures",
+  "bbs+",
+  "round complexity",
+  "robustness",
+  "anonymous credentials"
+ ]
+}

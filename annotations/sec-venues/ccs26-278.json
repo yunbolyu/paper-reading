@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-278",
+ "tz": "N00B：面向大众的边界检查",
+ "az": "",
+ "tl": "提出 N00B，一种面向大众的边界检查方案。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "bounds checking",
+  "memory safety",
+  "spatial safety",
+  "compiler instrumentation"
+ ]
+}

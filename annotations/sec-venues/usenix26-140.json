@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-140",
+ "tz": "H3Act：自动化度量 CDN 中 HTTP/3 到 HTTP/1.1 转换的语义转换异常",
+ "az": "内容分发网络（CDN）正在采用 HTTP/3 以提升性能；然而，出于兼容性考虑，它们往往需要将其转换为 HTTP/1.1。这种转换产生了显著的攻击面，并可能重新引入 HTTP/2 或 HTTP/1 中已确认甚至已修补的漏洞。遗憾的是，现有工具难以适应 HTTP/3 环境，也难以有效利用已积累的攻击知识。为克服这些挑战，并在黑盒 CDN 环境中系统性地度量 HTTP/3 到 HTTP/1.1 的转换异常，我们提出 H3Act，这是一个面向 HTTP/3 到 HTTP/1.1 语义转换异常的双 agent、知识驱动的模糊测试框架。我们的方法将大语言模型（LLM）与混合检索增强生成（RAG）相结合，自动将协议规范和历史威胁情报转换为高精度的 HTTP/3 测试载荷，从而支持对语义转换风险的回归测试。在对包括 Cloudflare、Cloudfront 和 Tencent CDN 在内的 9 个商业 CDN 的大规模研究中，我们发现协议安全性出现了显著的回退，即旧协议中的漏洞在 HTTP/3 中被重新引入。我们的研究识别出涵盖多个类别的 7 种常见攻击向量，包括请求走私、缓存投毒和拒绝服务（DoS）放大。每个 CDN 至少对其中一种攻击向量存在漏洞。我们已负责任地披露了这些漏洞，并已获得部分厂商的确认。这些发现凸显出，CDN 生态系统目前在追求协议性能改进的同时，缺乏维持安全一致性检查的能力。",
+ "tl": "提出双 agent、知识驱动的模糊测试框架 H3Act，用 LLM 加混合 RAG 把协议规约和历史威胁情报转成 HTTP/3 测试载荷；测了 9 家商用 CDN，发现 HTTP/3 转 HTTP/1.1 时旧协议漏洞重新出现，识别出 7 种常见攻击向量（涵盖请求走私、缓存投毒、DoS 放大等类别），每家 CDN 至少受其中一种影响",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "web-application-security",
+ "tg": [
+  "llm-based",
+  "measurement",
+  "attack"
+ ],
+ "kw": [
+  "http/3",
+  "cdn",
+  "request smuggling",
+  "cache poisoning",
+  "retrieval-augmented generation"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-017",
+ "tz": "针对 LLM 网页 agent 的页内提示注入的大规模测量",
+ "az": "",
+ "tl": "对 LLM Web agent 面临的页面内提示注入做大规模测量。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "llm-agent-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "prompt injection",
+  "web agents",
+  "llm agents",
+  "measurement"
+ ]
+}

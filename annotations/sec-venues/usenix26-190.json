@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-190",
+ "tz": "Meerkat：借助 PoC 变异推动动态二分定位的实际极限",
+ "az": "Linux 内核漏洞一旦被发现，开发者就要承担修补它这一艰巨任务。Syz-bisect 等分诊工具提供了一种称为二分定位（bisection）的根因分析，它系统地检查历史内核提交中是否存在该漏洞，直至确定引入漏洞的提交（Bug-Introducing Commit，BiC）。遗憾的是，Syz-bisect 只能为 35% 的漏洞正确找出 BiC。为了在不超出其时间与资源限制的前提下改进 Syz-bisect，我们找出了 Syz-bisect 可改进的三个方面：漏洞去重、使用所有可用的 PoC，以及 PoC 变异。我们的方案 Meerkat 是首个应用可扩展 PoC 变异的动态二分定位工具，相比 Syz-bisect 提升了 64%。通过对 Meerkat 二分定位结果的深入人工分析，我们发现动态二分定位受到严重制约，原因包括：漏洞检测器随内核版本变化、漏洞代码附近的改动，以及会阻碍动态分析的无关漏洞。基于这些问题的性质，我们认为 Meerkat 已逼近现实中动态二分定位所能达到的实际极限。此外，我们修正了 13 个漏洞的基准真值，从而改进了供未来研究使用的数据集。",
+ "tl": "提出动态二分工具 Meerkat，通过 bug 去重、使用全部可用 PoC 以及可扩展的 PoC 变异，定位 Linux 内核漏洞的引入提交，结果比 Syz-bisect 提升 64%。人工分析发现动态二分受三类因素制约：漏洞检测器随内核版本变化、漏洞代码附近的改动、阻碍动态分析的无关漏洞。作者据此认为 Meerkat 已接近动态二分的实际极限，并修正了 13 个 bug 的 ground truth。",
+ "top": "os-kernel-isolation",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "linux kernel",
+  "bisection",
+  "bug-introducing commit",
+  "poc mutation",
+  "syzbot"
+ ]
+}

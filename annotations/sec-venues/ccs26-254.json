@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-254",
+ "tz": "Melior：基于 zkSNARK 的可验证混合整数规划",
+ "az": "",
+ "tl": "提出 Melior，基于 zkSNARK 实现可验证的混合整数规划求解。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "zksnark",
+  "mixed-integer programming",
+  "verifiable computation",
+  "optimization",
+  "zero-knowledge proofs"
+ ]
+}

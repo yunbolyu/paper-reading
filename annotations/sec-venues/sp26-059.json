@@ -1,0 +1,17 @@
+{
+ "id": "sp26-059",
+ "tz": "Crucible：通过透明软件仿真为商用 CPU 加装漏洞",
+ "az": "",
+ "tl": "提出 Crucible：通过透明的软件仿真为商用 CPU 加装漏洞。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cpu vulnerability",
+  "software emulation",
+  "commodity cpu",
+  "microarchitecture"
+ ]
+}

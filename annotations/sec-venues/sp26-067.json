@@ -1,0 +1,17 @@
+{
+ "id": "sp26-067",
+ "tz": "暴露的描述符：利用描述符洪泛破坏 Tor 匿名性",
+ "az": "",
+ "tl": "利用描述符洪泛（descriptor flood）破坏 Tor 的匿名性。",
+ "top": "anonymity-censorship",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "tor",
+  "onion service descriptor",
+  "descriptor flood",
+  "anonymity"
+ ]
+}

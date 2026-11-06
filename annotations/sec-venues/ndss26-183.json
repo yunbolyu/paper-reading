@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-183",
+ "tz": "PrivCode：当代码生成遇上差分隐私",
+ "az": "大语言模型（LLM）在代码生成与补全方面表现出色。然而，在私有数据集上微调这些模型可能引发隐私与专有信息方面的担忧，例如敏感个人信息的泄露。差分隐私（DP）代码生成通过生成在保留统计特性的同时降低隐私泄露担忧的合成数据集，为保护敏感代码提供理论保证。然而，由于严格的语法依赖以及隐私与效用之间的权衡，DP 代码生成面临重大挑战。我们提出 PrivCode，首个专为代码数据集设计的 DP 合成器。它采用两阶段框架以同时提升隐私性与效用。在第一阶段，即「隐私净化」（privacy-sanitizing），PrivCode 使用 DP-SGD 训练模型来生成满足 DP 的合成代码，同时引入语法信息以保持代码结构。第二阶段称为「效用提升」（utility-boosting），在合成的无隐私代码上对更大的预训练 LLM 进行微调，以缓解 DP 造成的效用损失，从而提升所生成代码的效用。在四个 LLM 上的大量实验表明，PrivCode 在四个基准下的各类测试任务中生成了效用更高的代码。实验还证实了其在不同隐私预算下保护敏感数据的能力。我们在 GitHub 链接处提供了复现包。",
+ "tl": "提出首个面向代码数据集的差分隐私合成器 PrivCode：第一阶段用 DP-SGD 结合语法信息生成合成代码，第二阶段用这些代码微调更大的预训练 LLM。在四个 LLM、四个基准上生成的代码效用更高。",
+ "top": "differential-privacy",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "defense",
+  "llm-based"
+ ],
+ "kw": [
+  "differential privacy",
+  "code generation",
+  "synthetic data",
+  "dp-sgd",
+  "large language models"
+ ]
+}

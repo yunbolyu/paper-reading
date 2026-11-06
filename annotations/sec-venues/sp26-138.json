@@ -1,0 +1,14 @@
+{
+ "id": "sp26-138",
+ "tz": "NetPanic：无法通过 syscall 触及的攻击面",
+ "az": "",
+ "tl": "提出 NetPanic，研究一类无法通过系统调用触达的攻击面。",
+ "top": "os-kernel-isolation",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "attack surface",
+  "syscall",
+  "operating system kernel"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-361",
+ "tz": "重访用于门限全同态加密的 Shamir 秘密分享",
+ "az": "",
+ "tl": "重新审视用 Shamir 秘密分享构造门限全同态加密的方法。",
+ "top": "threshold-distributed-keys",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "threshold fhe",
+  "shamir secret sharing",
+  "fully homomorphic encryption",
+  "threshold cryptography"
+ ]
+}

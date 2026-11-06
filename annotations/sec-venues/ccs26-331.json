@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-331",
+ "tz": "预处理的私有函数求值：为查找表实现次线性在线复杂度",
+ "az": "",
+ "tl": "研究带预处理的私有函数求值，目标是让查找表求值的在线复杂度达到亚线性。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private function evaluation",
+  "preprocessing",
+  "lookup tables",
+  "secure computation",
+  "sublinear online complexity"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sp26-206",
+ "tz": "SpecAuditor：为 LLM 驱动的漏洞检测生成审计规约",
+ "az": "",
+ "tl": "按标题，提出 SpecAuditor，为 LLM 驱动的漏洞检测生成审计规约",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "audit specifications",
+  "llm",
+  "bug detection",
+  "specification generation"
+ ]
+}

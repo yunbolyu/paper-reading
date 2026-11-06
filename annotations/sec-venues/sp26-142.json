@@ -1,0 +1,17 @@
+{
+ "id": "sp26-142",
+ "tz": "基于弯曲波束的不可定位干扰",
+ "az": "",
+ "tl": "利用弯曲波束（curving beams）实现不可定位的干扰。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "jamming",
+  "curving beams",
+  "localization",
+  "wireless"
+ ]
+}

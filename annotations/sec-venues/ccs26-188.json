@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-188",
+ "tz": "好缓存，坏缓存：利用 DNSSEC 验证失败实施 DNS 缓存投毒攻击",
+ "az": "",
+ "tl": "利用 DNSSEC 验证失败，对 DNS 缓存发起投毒攻击。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "dns cache poisoning",
+  "dnssec",
+  "dns resolver",
+  "validation failure"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "sp26-063",
+ "tz": "deepSURF：通过对 LLM 增强的 harness 进行模糊测试检测 Rust 中的内存安全漏洞",
+ "az": "尽管 Rust 默认保证内存安全，它也允许使用 unsafe 代码，而 unsafe 代码一旦被误用就可能引入内存安全漏洞。遗憾的是，现有用于检测 Rust 内存错误的工具通常检测能力有限、对 Rust 特有类型处理不足，或严重依赖人工干预。为解决这些局限，我们提出了 deepSURF，这是一个将静态分析与 LLM 引导的模糊测试 harness 生成相结合的工具，可有效识别 Rust 库中的内存安全漏洞，专门针对 unsafe 代码。deepSURF 提出了一种处理泛型的新方法：用自定义类型替换泛型，并为所需的 trait 生成定制实现，使模糊测试器能够在被测库中模拟用户定义的行为。此外，deepSURF 还利用 LLM 动态增强模糊测试 harness，便于探索复杂的 API 交互，并显著提高暴露内存安全漏洞的可能性。我们在 63 个真实世界的 Rust crate 上评估了 deepSURF，成功重新发现了 30 个已知的内存安全错误，并发现了 12 个此前未知的漏洞（其中 11 个已被分配 RustSec ID，3 个已被修复），相比最先进的工具有明显改进。",
+ "tl": "提出 deepSURF：结合静态分析与 LLM 引导的 harness 生成来模糊测试 Rust 库的 unsafe 代码，泛型改用自定义类型替换；在 63 个真实 crate 上重新发现 30 个已知内存安全错误，并发现 12 个未知漏洞（11 个获 RustSec 编号，3 个已修复）。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "rust",
+  "unsafe code",
+  "fuzzing harness",
+  "memory safety",
+  "static analysis"
+ ]
+}

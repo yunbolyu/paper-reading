@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-288",
+ "tz": "NotaryMark：面向文生图扩散模型黑盒数据集使用审计的多比特水印",
+ "az": "",
+ "tl": "提出 NotaryMark，一种多比特水印方法，用于在黑盒条件下审计文生图扩散模型是否使用了某个数据集。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "generative-content-deepfakes-watermarking",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "dataset usage auditing",
+  "multi-bit watermarking",
+  "text-to-image",
+  "diffusion models",
+  "black-box"
+ ]
+}

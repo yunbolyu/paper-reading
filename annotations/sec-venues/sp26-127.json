@@ -1,0 +1,18 @@
+{
+ "id": "sp26-127",
+ "tz": "MAD-DAG：保护区块链共识免受 MEV 影响",
+ "az": "区块链安全受到自私挖矿的威胁，即矿工（运营者）偏离协议以增加自己的收益。不利条件会加剧自私挖矿：rushing（自私矿工在网络传播上的优势）、由区块内容导致的区块奖励波动（称为矿工可提取价值，MEV），以及接受自私矿工贿赂的小事顺从（petty-compliant）矿工。最先进的抗自私挖矿区块链协议 Colordag 并未处理这些不利条件，并且只有在其延迟高到不切实际时才被证明是安全的。我们提出 MAD-DAG（Mutually-Assured-Destruction Directed-Acyclic-Graph，相互保证毁灭的有向无环图），这是第一个在不利条件下对抗自私挖矿的实用协议。MAD-DAG 依靠其新颖的账本函数实现这一点：该函数会丢弃相互竞争成为最长链的等长链的内容。我们通过马尔可夫决策过程（MDP）对理性矿工建模，分析了 Colordag 和 MAD-DAG 中的自私挖矿。我们设计了偏向自私矿工的保守奖励规则，得到自私挖矿收益的上界，从而为两者都获得了可处理的模型。据我们所知，这是实用的基于 DAG 的区块链中第一个可处理的自私挖矿模型。由此我们能够得到安全门限的下界，即矿工要从自私挖矿中获利所需的最小算力比例。在 Colordag 和 Bitcoin 都失效的不利条件下，MAD-DAG 仍能抵御，而在其他条件下保持相当的安全性。例如，在存在小事顺从矿工且区块奖励波动程度较高时，MAD-DAG 的安全门限在 11% 至 31% 之间，而 Colordag 和 Bitcoin 在所有波动程度下均为 0%。",
+ "tl": "提出 MAD-DAG 协议，用新的账本函数丢弃竞争最长链的等长链的内容，在 MEV、rushing 和收受贿赂的小事顺从矿工等不利条件下抵御自私挖矿；用 MDP 建模得出安全门限的下界，在存在小事顺从矿工且区块奖励波动较高时为 11% 至 31%，而 Colordag 和比特币均为 0%",
+ "top": "consensus-bft",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "selfish mining",
+  "dag blockchain",
+  "miner extractable value",
+  "markov decision process",
+  "consensus"
+ ]
+}

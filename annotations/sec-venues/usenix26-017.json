@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-017",
+ "tz": "在语境中分析密码学:一种密码学原生的威胁建模方法",
+ "az": "我们观察到,密码学现有的规范并不要求协议分析者记录已部署系统应当具备的社会技术属性。为帮助弥合这一潜在差距,我们开发了一个框架,可将社会技术维度引入密码系统的分析,尤其是在被广泛接受的密码学建模技术之上,便于对所提出的密码部署进行「语境内」分析。为探究该框架的效用,我们以 Apple 2021 年的 CSAM 扫描提案为案例研究。我们展示了该框架如何自然地呈现出针对 Apple 该提案的许多批评,并帮助我们识别出该提案此前未被记录的一项属性。",
+ "tl": "提出一个框架，在广泛接受的密码学建模技术之上加入社会技术维度，对密码系统做「结合部署情境」的分析；以 Apple 2021 年的 CSAM 扫描提案为案例，该框架自然覆盖了对提案的多项批评，并识别出一项此前未被记录的性质。",
+ "top": "protocol-analysis-formal",
+ "alt": "developers-organizations-practice",
+ "tg": [],
+ "kw": [
+  "threat modeling",
+  "sociotechnical analysis",
+  "cryptographic protocols",
+  "csam scanning",
+  "cryptographic modeling"
+ ]
+}

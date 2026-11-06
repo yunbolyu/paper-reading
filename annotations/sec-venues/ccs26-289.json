@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-289",
+ "tz": "NTPIR：基于 NTRU 的高效静默预处理 PIR",
+ "az": "",
+ "tl": "提出 NTPIR，一种基于 NTRU、采用静默预处理的高效私有信息检索（PIR）方案。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "private information retrieval",
+  "ntru",
+  "silent preprocessing",
+  "lattice-based cryptography"
+ ]
+}

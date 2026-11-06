@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-264",
+ "tz": "（分布式）多项式承诺的 Shred-to-Shine 蜕变",
+ "az": "简洁非交互式知识论证（SNARK）依赖多项式承诺方案（PCS）来简洁地验证多项式求值。基于线性码的高性能多线性 PCS（MLPCS）降低了证明者开销，而分布式 MLPCS 通过在多个证明者之间并行化承诺与打开操作，使开销进一步降低。我们采用快速 Reed–Solomon 邻近性交互式预言机证明（FRI），提出了 PIPFRI，一种 MLPCS，它兼具线性时间可编码码 PCS 的线性时间证明，以及 Reed–Solomon（RS）PCS 的紧凑证明与快速验证。通过降低快速傅里叶变换与哈希的开销，PIPFRI 的证明速度是基于 RS 的 DeepFold（USENIX Security '25）的 10 倍，同时保持有竞争力的证明大小与验证者时间。与基于线性时间可编码码的 Orion（CRYPTO '22）相比，PIPFRI 的证明速度是其 3.5 倍，证明大小与验证者时间降至原来的 1/15。作为一种线性可扩展的分布式变体，我们提出了 DEPIPFRI，它增加了可问责性，并将单个多项式分布到多个证明者上，实现了首个面向通用电路的基于编码的分布式 SNARK。值得注意的是，DeVirgo（CCS '22）缺乏可问责性且仅支持多个相互独立的多项式，与之相比，DEPIPFRI 的证明者时间快至 25 倍，证明者之间的通信量降至原来的 1/7。我们将 shred-to-shine 确定为关键洞见：把一个多项式划分为各自独立处理的片段，同时保持证明大小与验证者时间。进入配对（pairing）体制后，这一洞见得到一个基于群的 MLPCS，与 Kate–Zaverucha–Goldberg（TCC '13）的多线性变体相比，其结构化参考串（SRS）缩短至原来的 1/16，打开速度是其 10 倍。",
+ "tl": "提出基于 FRI 的多线性多项式承诺 PIPFRI，证明速度是 DeepFold 的 10 倍、Orion 的 3.5 倍。其分布式变体 DEPIPFRI 支持问责，相比 DeVirgo，证明者时间快至 25 倍，证明者间通信降至原来的 1/7。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "polynomial commitment",
+  "snark",
+  "fri",
+  "distributed proving",
+  "reed-solomon codes"
+ ]
+}

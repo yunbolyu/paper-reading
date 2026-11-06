@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-050",
+ "tz": "BUIzz：通过浏览器用户界面上的交互模拟发现策略执行 Bug",
+ "az": "现代 Web 生态依赖内容安全策略（CSP）和 SameSite cookie 属性等安全策略头来实现客户端防御。由于浏览器负责执行这些头，浏览器在策略执行方面的 Bug 会直接削弱这些防御。尽管近期研究尝试发现此类 Bug，但它们在很大程度上忽略了由浏览器用户界面（BUI）上的用户交互所触发的 Bug。本文提出 BUIZZ，首个能够识别由 BUI 级用户交互触发的策略执行 Bug 的测试框架。BUIZZ 首先参考浏览器手册、右键上下文菜单和已知浏览器 Bug 收集一套全面的交互集合，然后通过操作系统级模拟在测试页面上执行每种交互及其组合。BUIZZ 不采用跨浏览器差分测试，而是利用交互前后 oracle 检查应用交互前后的执行不一致，从而在单个浏览器内实现 Bug 检测。我们发现了 35 个安全 Bug 和三个功能 Bug，覆盖包括 Chrome 和 Firefox 在内的六款浏览器，以此证明 BUIZZ 的有效性。我们的报告已促成 14 个安全 Bug 被修复，产生了七个 CVE 以及 14,700 美元的漏洞赏金。",
+ "tl": "BUIZZ 是首个针对浏览器用户界面交互所触发的策略执行 Bug 的测试框架，用 OS 级模拟执行交互，并以交互前后的执行一致性作为 oracle，在单个浏览器内即可检测；在六款浏览器中发现 35 个安全 Bug 和 3 个功能 Bug，14 个安全 Bug 已修复，获 7 个 CVE 和 14,700 美元赏金",
+ "top": "browser-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "content security policy",
+  "samesite cookie",
+  "browser user interface",
+  "policy enforcement",
+  "interaction simulation"
+ ]
+}

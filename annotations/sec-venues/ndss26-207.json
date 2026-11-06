@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-207",
+ "tz": "缓存中的暗影：揭示并缓解 LLM 推理中 KV-cache 的隐私风险",
+ "az": "键值（KV）缓存存储中间的注意力计算结果（Key 和 Value 对）以避免重复计算，是加速大语言模型（LLM）推理的一项基本机制。然而，这一效率优化带来了显著但尚未被充分探索的隐私风险。本文首次对这些漏洞进行了全面分析，证明攻击者可以直接从 KV-cache 中重建敏感的用户输入。我们设计并实现了三种不同的攻击向量：直接的 Inversion Attack、适用范围更广且更强大的 Collision Attack，以及基于语义的 Injection Attack。这些方法展示了 KV-cache 隐私泄露问题的现实可行性与严重程度。为缓解这一问题，我们提出了 KV-Cloak，一种新颖、轻量且高效的防御机制。KV-Cloak 使用基于可逆矩阵的混淆方案，并结合算子融合来保护 KV-cache。我们的大量实验表明，KV-Cloak 能有效挫败所有提出的攻击，将重建质量降至随机噪声水平。关键的是，它在几乎不降低模型准确率、性能开销极小的情况下实现了这种强健的安全性，为可信的 LLM 部署提供了一个实用的解决方案。",
+ "tl": "首次全面分析 LLM 推理中 KV-cache 的隐私风险，设计反演、碰撞、注入三种攻击，能从 KV-cache 重建用户输入；提出基于可逆矩阵混淆的防御 KV-Cloak，能挡住这三种攻击，几乎不损失模型精度。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "private-verifiable-ml",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "kv-cache",
+  "llm inference",
+  "input reconstruction",
+  "obfuscation",
+  "privacy leakage"
+ ]
+}

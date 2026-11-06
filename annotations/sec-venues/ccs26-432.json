@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-432",
+ "tz": "Trapped Handler：通过抢占操纵对 NVIDIA vGPU 实施的实用性能降级攻击",
+ "az": "",
+ "tl": "提出 Trapped Handler，通过操纵 NVIDIA vGPU 的抢占机制实施实用的性能降级攻击",
+ "top": "gpu-accelerator-security",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "nvidia vgpu",
+  "gpu virtualization",
+  "preemption",
+  "performance degradation attack"
+ ]
+}

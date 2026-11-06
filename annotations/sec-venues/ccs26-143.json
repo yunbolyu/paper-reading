@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-143",
+ "tz": "CHERI 上高效的基于链接的隔间化",
+ "az": "我们提出了一种基于 CHERI 内存安全构建的、高效的基于链接的进程内隔间化模型，它能够对整个 UNIX 用户态实现细粒度隔间化，并在桌面系统上扩展到 10K+ 个隔间。该模型沿现有库边界进行的「一键式」隔间化，对 Chromium 等大型应用通常能在每个进程中容纳 500+ 个隔间，远超其他机制所支持的并发可用保护域数量（例如 Intel MPK 最多为 16 个）。自定义策略还可以进一步细分库。在测试的数千个 C/C++ 程序中，只有 V8 JavaScript 引擎需要源码级适配（涉及垃圾回收和 JIT 编译的改动代码不足 300 行）。我们通过编译器工具链和操作系统的支持，为 Armv8-A 和 RISC-V 的 CHERI 扩展版本实现了该模型。案例研究展示了隔间之间内存的顺畅委托、感知隔间的调试与可视化，以及向复杂的托管语言运行时的可扩展性，体现了我们单地址空间模型的优势。我们在多种处理器上进行评估，包括 Arm 的超标量 Morello，以及值得注意的、首款商用的支持 CHERI 的 RISC-V 应用核心——Codasip 的顺序双发射 X730。",
+ "tl": "基于 CHERI 提出基于链接的进程内隔间化模型，可沿现有库边界一键隔间化。对 Chromium 等大型应用每个进程通常容纳 500 个以上隔间，在桌面系统上可扩展到 1 万个以上；所测数千个 C/C++ 程序中只有 V8 需要源码级适配（改动不足 300 行）。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "cheri",
+  "compartmentalization",
+  "capability hardware",
+  "morello",
+  "dynamic linking"
+ ]
+}

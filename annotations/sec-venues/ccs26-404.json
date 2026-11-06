@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-404",
+ "tz": "TACITA：无需客户端交互的门限聚合",
+ "az": "",
+ "tl": "提出 TACITA，一种不需要客户端交互的门限聚合方案。",
+ "top": "threshold-distributed-keys",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "threshold aggregation",
+  "secure aggregation",
+  "threshold cryptography",
+  "non-interactive clients"
+ ]
+}

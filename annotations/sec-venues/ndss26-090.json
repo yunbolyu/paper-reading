@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-090",
+ "tz": "Entente：基于联邦学习的网络日志图跨孤岛入侵检测",
+ "az": "基于图的网络入侵检测系统（GNIDS）在检测组织内部及跨组织边界的复杂网络攻击（如高级持续性威胁，APT）方面已获得显著发展势头。尽管取得了令人满意的检测准确率，并展现出对不断变化的攻击和正常模式的适应能力，现有 GNIDS 主要假设集中式的数据环境。然而，由于隐私法规和运营限制日益增多，灵活的数据收集并不总是现实或可行的。我们认为，GNIDS 的实际发展需要考虑分布式的数据收集环境，并利用联邦学习（FL）作为应对这一突出挑战的可行范式。我们发现，由于客户端之间的图异质性以及不同 GNIDS 所采取的多样设计选择等问题，将 FL 简单地应用于 GNIDS 不太可能有效。我们通过一组针对图数据集的新技术来解决这些问题，包括参考图合成、图草图和自适应贡献缩放，最终开发出新系统 ENTENTE。通过利用领域知识，ENTENTE 能够同时实现有效性、可扩展性和鲁棒性。在大规模 LANL、OpTC 和 Pivoting 数据集上的实证评估表明，ENTENTE 优于 SOTA FL 基线。我们还在针对 GNIDS 场景定制的 FL 投毒攻击下评估 ENTENTE，结果显示它能将攻击成功率限制在较低水平，体现了其鲁棒性。总体而言，我们的研究为构建跨孤岛 GNIDS 指明了一个有前景的方向。",
+ "tl": "提出 ENTENTE，用联邦学习做跨机构的图式网络入侵检测，含参考图合成、图草图与自适应贡献缩放；在 LANL、OpTC、Pivoting 数据集上优于 SOTA 联邦学习基线，在针对性投毒攻击下能把攻击成功率压在较低水平。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "network intrusion detection",
+  "federated learning",
+  "graph learning",
+  "apt detection",
+  "poisoning robustness"
+ ]
+}

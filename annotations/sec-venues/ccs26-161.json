@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-161",
+ "tz": "文件通知攻击：对 Linux、Windows 和 macOS 上文件通知系统的侧信道泄漏进行模板化与利用",
+ "az": "",
+ "tl": "研究 Linux、Windows 与 macOS 文件通知系统中的侧信道泄漏，提出对这类泄漏做模板化的方法，并据此实现「文件通知攻击」。",
+ "top": "os-kernel-isolation",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "side channel",
+  "file notification",
+  "inotify",
+  "template attack",
+  "operating systems"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-421",
+ "tz": "深思之险:推理训练如何稀释语言模型的安全性",
+ "az": "",
+ "tl": "研究推理训练如何削弱语言模型的安全性。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "reasoning training",
+  "safety alignment",
+  "language model",
+  "reasoning model"
+ ]
+}

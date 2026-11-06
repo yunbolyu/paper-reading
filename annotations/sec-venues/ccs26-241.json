@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-241",
+ "tz": "LogVOLE：面向零知识及更多场景的简洁高效的选定输入 VOLE",
+ "az": "",
+ "tl": "提出 LogVOLE，一种简洁且高效的选择输入 VOLE 构造，用于零知识证明及其他场景。",
+ "top": "zero-knowledge-proofs",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "vole",
+  "chosen-input vole",
+  "zero-knowledge proofs",
+  "succinctness"
+ ]
+}

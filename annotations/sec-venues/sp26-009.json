@@ -1,0 +1,15 @@
+{
+ "id": "sp26-009",
+ "tz": "AESpoly：利用 AES 与多项式哈希之间指令级并行性的对称密钥密码设计",
+ "az": "",
+ "tl": "利用 AES 与多项式哈希之间的指令级并行，设计对称密钥密码方案 AESpoly。",
+ "top": "signatures-credentials-primitives",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "aes",
+  "polynomial hash",
+  "instruction-level parallelism",
+  "symmetric-key cryptography"
+ ]
+}

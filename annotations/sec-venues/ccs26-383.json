@@ -1,0 +1,20 @@
+{
+ "id": "ccs26-383",
+ "tz": "SkillScope：面向 Agent Skill 的细粒度最小权限强制执行",
+ "az": "Agent Skill 将元数据、自然语言指令和可执行资源打包为可复用的能力包，已成为扩展 LLM agent 的一种实用方式。然而，这一日益壮大的 Skill 生态带来了新的合规风险：某个 Skill 可能执行超出用户当前请求所允许范围的高影响动作，从而违反最小权限原则。现有的 Skill 检测方法不足以应对这一问题，因为该问题本质上以任务为条件：同一个动作在某一用户提示下可能是合理的，而在另一提示下则属于权限过度。本文提出 SkillScope，一个面向 Agent Skill 的细粒度最小权限强制执行框架。SkillScope 采用基于图的分析方法，将指令层面的流程与代码层面的操作建模为细粒度的动作节点。它提取潜在的权限过度候选项，通过运行时分析在由图实例化的用户任务下对其进行验证，并通过控制流权限约束对已验证的权限过度动作加以限制。我们通过有效性实验和大规模真实世界测量对 SkillScope 进行评估。SkillScope 在权限过度检测上取得了 94.53% 的 Skill 级 F1 分数。在真实环境中，SkillScope 在 68,312 个有效的真实世界 Skill 中验证出 6,590 个存在权限过度行为，表明违反最小权限的情况在当前 Skill 生态中十分普遍。在权限约束评估中，SkillScope 将触发的任务内权限过度动作实例减少了 88.56%，同时保留了合法任务的完成能力。",
+ "tl": "提出 SkillScope，用图模型把指令级流程和代码级操作建成动作节点，结合用户任务检测并约束 Agent Skills 的越权行为。越权检测在技能级达到 94.53% 的 F1；在 68,312 个真实 Skills 中确认 6,590 个存在越权；约束后触发的越权实例减少 88.56%，正常任务仍能完成。",
+ "top": "llm-agent-security",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense",
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "agent skills",
+  "least privilege",
+  "over-privilege detection",
+  "graph-based analysis",
+  "llm agents"
+ ]
+}

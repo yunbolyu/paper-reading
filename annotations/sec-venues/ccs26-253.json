@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-253",
+ "tz": "MChammer：DDR5 系统上 CPU 级 Rowhammer 防御措施的系统性刻画",
+ "az": "",
+ "tl": "提出 MChammer，对 DDR5 系统上 CPU 层面的 Rowhammer 防御措施做系统性刻画。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "rowhammer",
+  "ddr5",
+  "cpu-level countermeasures",
+  "dram",
+  "characterization"
+ ]
+}

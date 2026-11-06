@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-238",
+ "tz": "TranSPArent：通过自动化框架抽象在通用单页应用中检测污点式漏洞",
+ "az": "单页应用（SPA）框架允许开发者用高层组件（如搜索框）在单个 HTML 页面中构建复杂的 Web 应用。SPA 的一个研究问题是如何检测污点式漏洞，因为 SPA 框架以新的形式重新引入了不安全的 DOM API，例如将 SPA 组件参数作为污点 sink。尽管已有工作致力于改进 SPA 中的漏洞检测，但据我们所知，它们严重依赖硬编码的污点 sink，这些 sink 不仅需要针对每个不同的 SPA 框架人工整理，还可能遗漏某些不安全的 SPA API，导致检测出的漏洞中出现漏报。本文提出 TranSPArent，一种 SPA 漏洞检测工具，它结合静态与动态分析自动抽象 SPA 框架以揭示框架特有的 sink，从而促成端到端的静态漏洞检测。TranSPArent 首先从一组不安全的 DOM API 出发，向上进行反向污点分析直至框架接口，以揭示接口的哪一部分可能污染 DOM API。这一自动化框架抽象对每个 SPA 框架只需进行一次。然后，TranSPArent 在检测到的 SPA sink 与攻击者可控的 source 之间寻找数据流路径，以检测每个应用中的污点式漏洞。我们在一个 GitHub 仓库数据库上评估了 TranSPArent，发现了 11 个零日漏洞，其中包括一个拥有 24k+ GitHub 星标用户、每月 3000 万次请求的仓库。目前，已有四个零日漏洞得到开发者修复和/或确认。在评估过程中，TranSPArent 从三个使用最广泛的 SPA 框架 Vue、React 和 Angular 中共发现了 19 个中间 SPA sink。其中 14 个新发现的 sink 未被最先进的静态分析工具 CodeQL 标准库收录。",
+ "tl": "提出 TranSPArent：结合静态与动态分析自动抽象 SPA 框架，识别框架特有的污点汇点，再做端到端静态污点检测；在 GitHub 仓库中发现 11 个零日漏洞，并在 Vue、React、Angular 中找到 19 个汇点，其中 14 个不在 CodeQL 标准库中。",
+ "top": "web-application-security",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "single page application",
+  "taint analysis",
+  "framework abstraction",
+  "web vulnerability detection",
+  "static analysis"
+ ]
+}

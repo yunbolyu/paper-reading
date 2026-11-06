@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-227",
+ "tz": "真实环境中 Web 浏览器指纹的大规模测量与缓解",
+ "az": "",
+ "tl": "在真实环境中对 Web 浏览器指纹做大规模测量，并研究其在真实世界中的缓解",
+ "top": "web-tracking-fingerprinting",
+ "alt": "browser-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "browser fingerprinting",
+  "web tracking",
+  "large-scale measurement",
+  "mitigation"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-160",
+ "tz": "FHEMIST：一种用于高效削减 FHE 计算中 bootstrapping 的最大独立集技术",
+ "az": "",
+ "tl": "提出 FHEMIST，一种最大独立集技术，用于在 FHE 计算中高效削减 bootstrapping。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "fully homomorphic encryption",
+  "bootstrapping",
+  "maximum independent set",
+  "fhe compiler optimization"
+ ]
+}

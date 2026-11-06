@@ -1,0 +1,17 @@
+{
+ "id": "sp26-155",
+ "tz": "PLaTypus：限制跨模块跳转以缓解代码复用攻击",
+ "az": "",
+ "tl": "提出 PLaTypus，通过限制跨模块跳转来缓解代码复用攻击。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "code-reuse attacks",
+  "cross-module transitions",
+  "control-flow restriction",
+  "exploit mitigation"
+ ]
+}

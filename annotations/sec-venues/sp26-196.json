@@ -1,0 +1,17 @@
+{
+ "id": "sp26-196",
+ "tz": "站点隔离已死：站点隔离在 agent 式浏览器与扩展中是如何被打破的",
+ "az": "",
+ "tl": "分析站点隔离在 agent 式浏览器与浏览器扩展中是如何被打破的。",
+ "top": "browser-security",
+ "alt": "llm-agent-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "site isolation",
+  "agentic browser",
+  "browser extension",
+  "same-origin policy"
+ ]
+}

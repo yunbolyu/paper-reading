@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-016",
+ "tz": "由 LLM 驱动的模糊测试框架：检测 PLC 中的逻辑指令 bug",
+ "az": "可编程逻辑控制器（PLC）通过编译进设备固件的、由厂商提供的逻辑指令库来实现工业运行的自动化。这些指令库可能存在安全缺陷，当它们通过物理控制例程、面向网络的服务或 PLC 运行时子系统被利用时，可能导致权限违规、内存破坏或数据泄露。本文提出 LogicFuzz，这是首个专门针对 PLC 固件中逻辑指令设计的模糊测试框架。LogicFuzz 构建语义依赖图（SDG），同时刻画 PLC 代码中的操作语义与指令间依赖关系。借助 SDG 并配合使能信号机制，LogicFuzz 自动合成针对特定指令的种子程序，显著减少人工工作量，并能在真实 PLC 硬件上实现可控、可重置的模糊测试。为发现受控制流触发条件（即调用模式）约束的 bug，LogicFuzz 对 SDG 进行变异，使指令调用上下文多样化。为暴露由数据触发的故障，它在有效语义约束下执行覆盖率引导的参数变异。此外，LogicFuzz 集成了多源 oracle，监测运行时日志、状态 LED 和通信状态，以在模糊测试过程中检测指令级故障。我们在来自三家主要厂商的六台量产 PLC 上评估 LogicFuzz，发现了 19 个指令级 bug，其中包括四个此前未知的漏洞。",
+ "tl": "提出 LogicFuzz，称是首个专门针对 PLC 固件逻辑指令的模糊测试框架，借助语义依赖图与使能信号自动合成种子程序，并配多源 oracle 检测失效；在三家主要厂商的六款量产 PLC 上发现 19 个指令级 bug，其中 4 个是此前未知的漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "ics-critical-infrastructure",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "plc",
+  "fuzzing",
+  "logic instructions",
+  "semantic dependency graph",
+  "industrial control systems"
+ ]
+}

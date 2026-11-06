@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-454",
+ "tz": "VeriPRAC：面向安全的逐行激活计数的可验证形式化契约",
+ "az": "",
+ "tl": "提出 VeriPRAC，为安全的逐行激活计数（PRAC）机制提供可验证的形式化契约。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "hardware-design-security",
+ "tg": [
+  "formal-verification",
+  "defense"
+ ],
+ "kw": [
+  "per row activation counting",
+  "formal contracts",
+  "rowhammer",
+  "hardware verification"
+ ]
+}

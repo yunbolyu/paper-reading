@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-038",
+ "tz": "打破隔离:通过跨域攻击看待 Hypervisor 利用的新视角",
+ "az": "Hypervisor 正受到严重内存安全漏洞的威胁,其中指针破坏是最普遍也最严重的形式之一。现有的利用框架依赖于在宿主机中找到高度受限的结构并准确确定它们的运行时地址,而在这类结构稀少、又被地址空间布局随机化(ASLR)进一步混淆的 hypervisor 环境中,这种做法并不奏效。我们转而观察到,现代虚拟化环境表现出较弱的内存隔离——guest 内存完全由攻击者控制,却可从宿主机访问,这为利用提供了可靠的原语。基于这一观察,我们首次对跨域攻击(Cross-Domain Attacks,CDA)进行了系统性刻画并建立分类体系,这是一类通过复用 guest 内存实现能力提升的利用技术。为了将这一过程自动化,我们开发了一个系统,它能够识别跨域 gadget,将其与被破坏的指针相匹配,合成触发输入,并组装出完整的利用链。我们在 QEMU 和 VirtualBox 上对 15 个真实世界漏洞的评估表明,CDA 具有广泛的适用性和有效性。",
+ "tl": "利用虚拟化环境中客户机内存可被宿主机访问的弱隔离，作者称首次系统刻画了跨域攻击（CDA）并给出分类。系统能自动识别跨域 gadget、匹配被破坏的指针、合成触发输入并组装利用链，在 QEMU 与 VirtualBox 的 15 个真实漏洞上验证了适用性",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "hypervisor exploitation",
+  "pointer corruption",
+  "cross-domain attack",
+  "exploit generation",
+  "qemu"
+ ]
+}

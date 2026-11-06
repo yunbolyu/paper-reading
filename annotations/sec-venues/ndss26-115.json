@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-115",
+ "tz": "识别 QUIC 实现中的逻辑漏洞",
+ "az": "QUIC 是一种现代传输协议，正日益被主要平台和服务采用，因此其安全性与正确性至关重要。然而，QUIC 规范与实现的复杂性带来了出现细微而危险的逻辑缺陷的机会。现有的 QUIC 测试工具主要关注内存相关漏洞，难以检测逻辑漏洞。因此，目前逻辑漏洞的发现仍高度依赖人工审计。本文提出 MerCuriuzz，一种新颖的黑盒模糊测试框架，旨在自动发现 QUIC 实现中的逻辑漏洞。我们针对 16 个广泛使用的 QUIC 实现评估了 MerCuriuzz，发现了 14 个此前未知的逻辑漏洞，影响 quiche、xquic 和 aioquic 等主流实现。这些漏洞会带来严重的安全风险，使攻击者能够耗尽服务器资源、使服务崩溃，或使合法用户无法访问服务器。我们将这些漏洞归为六类，并提出缓解策略。我们还向受影响的厂商负责任地披露了发现的问题，其中 11 个得到了厂商（如 Cloudflare 和阿里云）的确认并获得奖励。",
+ "tl": "提出黑盒 fuzzing 框架 MerCuriuzz，专找 QUIC 实现中的逻辑漏洞。在 16 个常用实现中发现 14 个未知漏洞，可导致资源耗尽、服务崩溃或拒绝服务；其中 11 个已被厂商确认并给予奖励。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "quic",
+  "black-box fuzzing",
+  "logic vulnerabilities",
+  "protocol implementation",
+  "denial of service"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-146",
+ "tz": "面向浮点计算的高效 SNARK",
+ "az": "",
+ "tl": "构造一种面向浮点运算的高效 SNARK，用来证明浮点计算的正确性。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "snark",
+  "floating-point",
+  "zero-knowledge proof",
+  "verifiable computation"
+ ]
+}

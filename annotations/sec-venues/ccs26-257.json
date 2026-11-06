@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-257",
+ "tz": "Meta-PBS：紧凑的高精度可编程自举",
+ "az": "",
+ "tl": "提出 Meta-PBS，一种紧凑的高精度可编程自举（programmable bootstrapping）方法。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "fully homomorphic encryption",
+  "programmable bootstrapping",
+  "high precision",
+  "compact ciphertext"
+ ]
+}

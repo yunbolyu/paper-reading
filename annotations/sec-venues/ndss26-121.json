@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-121",
+ "tz": "IoTBec：面向黑盒 IoT 设备的准确高效的重复性漏洞检测框架",
+ "az": "IoT 设备的激增导致漏洞利用不断增多。现有的漏洞检测方法严重依赖固件或源代码进行分析，这使其在真实的黑盒场景中的效率受到严重影响。为解决这一局限，我们提出 IoTBec，一个独立于固件和源代码的新型重复性漏洞检测框架。IoTBec 创新性地基于黑盒接口和已知漏洞信息构建漏洞接口签名（Vulnerability Interface Signature，VIS），该签名用于将潜在的重复性漏洞与目标设备进行匹配。随后，该框架将这种基于签名的检测与大语言模型（LLM）驱动的模糊测试深度结合：一旦匹配成功，IoTBec 会自动利用 LLM 生成有针对性的模糊测试载荷用于验证。为评估 IoTBec，我们在五大 IoT 厂商的设备上开展了大量实验。结果表明，IoTBec 发现的漏洞数量是当前最先进（SOTA）黑盒模糊测试方法的 7 倍多，精确率为 100%，召回率为 93.37%。总体而言，IoTBec 共检测到 183 个漏洞，其中 169 个已被分配 CVE 编号；在这些漏洞中，53 个为新发现，平均 CVSS 3.x 评分为 8.61，涵盖缓冲区溢出、命令注入和 CSRF 问题。值得注意的是，通过 LLM 驱动的模糊测试，IoTBec 还发现了 25 个此前未知的漏洞。实验证据表明，IoTBec 独立于固件和源代码的独特范式提升了检测效率，并使发现新型漏洞和变种漏洞成为可能。我们将在 https://github.com/IoTBec 发布 IoTBec 的源代码和实验数据。",
+ "tl": "提出不依赖固件和源码的黑盒 IoT 重复漏洞检测框架 IoTBec。它用漏洞接口签名匹配目标设备，再用 LLM 生成模糊测试载荷做验证。在五家厂商的设备上，发现的漏洞数是现有黑盒模糊测试方法的 7 倍以上，精确率 100%，召回率 93.37%，共检出 183 个漏洞，其中 53 个为新发现。",
+ "top": "firmware-embedded",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "iot firmware",
+  "recurring vulnerability",
+  "black-box fuzzing",
+  "vulnerability signature",
+  "llm-driven fuzzing"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sp26-254",
+ "tz": "zkFuzz：用于零知识电路有效模糊测试的基础与框架",
+ "az": "零知识（ZK）电路支持保护隐私的计算，是许多密码协议的核心。Circom 等系统将 witness 计算与电路约束合并在同一个程序中，从而简化了 ZK 开发。然而，即便是很小的错误也可能危及 ZK 程序的安全性——约束不足（under-constrained）的电路可能接受无效的 witness，而约束过度（over-constrained）的电路则可能拒绝有效的 witness。静态分析器往往不够精确、误报率高，而形式化工具难以应对真实电路的规模。此外，现有工具忽略了若干关键行为，例如中间计算和程序中止，因此会漏掉许多漏洞。我们的理论贡献是 Trace-Constraint Consistency Test（TCCT），这是一种基础性的、与语言无关的 ZK 电路缺陷形式化定义。TCCT 提供了统一的语义，涵盖了先前的定义，并同时刻画约束不足和约束过度两类漏洞，揭示了先前工具无法触及的 ZK 缺陷的完整空间。我们的系统贡献是 zkFuzz，这是一个基于程序变异的新型模糊测试框架，用于检测 TCCT 违反。zkFuzz 在一个新颖的适应度函数引导下，系统地变异 ZK 程序的计算逻辑，并利用定制的启发式方法注入精心构造的输入以暴露缺陷。我们在 452 个用 Circom（ZK 开发领域的主流编程系统）编写的真实 ZK 电路上评估了 zkFuzz。zkFuzz 成功发现了 85 个缺陷，其中包括 59 个零日漏洞，其中 39 个已获开发者确认并修复；这些缺陷中包括因先前工作的形式化定义存在根本局限而无法被其检测到的缺陷，并因此获得了数以千计的漏洞赏金。我们对另一种新兴的 ZK 电路 DSL——Noir——所做的初步研究也表明，zkFuzz 具备支持多种 DSL 的可行性。",
+ "tl": "提出统一刻画 ZK 电路欠约束与过约束缺陷的 TCCT，并实现基于程序变异的 fuzzing 框架 zkFuzz：在 452 个真实 Circom 电路中找到 85 个 bug，其中 59 个为零日，开发者已确认并修复 39 个。",
+ "top": "zero-knowledge-proofs",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge circuits",
+  "circom",
+  "fuzzing",
+  "under-constrained circuits",
+  "program mutation"
+ ]
+}

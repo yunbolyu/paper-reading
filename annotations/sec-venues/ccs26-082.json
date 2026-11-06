@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-082",
+ "tz": "CameraBlinder：用低功率激光致盲无线安防摄像头",
+ "az": "",
+ "tl": "提出 CameraBlinder，用低功率激光致盲无线安防摄像头。",
+ "top": "sensor-signal-attacks",
+ "alt": "firmware-embedded",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "laser attack",
+  "wireless security camera",
+  "camera blinding",
+  "physical-signal attack"
+ ]
+}

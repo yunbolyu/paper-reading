@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-468",
+ "tz": "当诈骗者回话时：通过基于 LLM 的交互理解潜在的不受欢迎来电",
+ "az": "",
+ "tl": "借助基于 LLM 的交互与骚扰、诈骗来电方对话，以此研究潜在的不受欢迎来电。",
+ "top": "scams-fraud-cybercrime",
+ "alt": "ai-security-operations-analysis",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "phone scams",
+  "unwanted calls",
+  "conversational agent",
+  "scam interaction"
+ ]
+}

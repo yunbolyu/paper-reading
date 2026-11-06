@@ -1,0 +1,18 @@
+{
+ "id": "sp26-230",
+ "tz": "TÄMU:在 (GlobalPlatform) API 层模拟可信应用",
+ "az": "",
+ "tl": "提出 TÄMU，在 GlobalPlatform API 层仿真可信应用（Trusted Applications）。",
+ "top": "tee-confidential-computing",
+ "alt": "firmware-embedded",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "trusted applications",
+  "globalplatform api",
+  "emulation",
+  "trustzone",
+  "rehosting"
+ ]
+}

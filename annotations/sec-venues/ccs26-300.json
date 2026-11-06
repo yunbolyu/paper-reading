@@ -1,0 +1,20 @@
+{
+ "id": "ccs26-300",
+ "tz": "一键泄露：刻画基于 MNO 的单点登录网站的真实使用情况与威胁影响",
+ "az": "基于移动网络运营商（Mobile Network Operator，MNO）的单点登录（MNO-based Single Sign-On，MSSO）是一种依赖移动数据会话的免密码认证框架。与传统 SSO 不同，它将身份提供方（Identity Provider，IdP）转移到 MNO，并将认证锚点转移到服务提供方（Service Provider，SP）。MSSO 的部署日益增多，并已从移动 app 扩展到网站，但其 Web 生态与安全风险在很大程度上仍未被探索。我们分析了主流的 MSSO 部署，识别出一个 3 阶段工作流，其中存在三类可导致信任劫持的信任缺陷。我们进一步演示了 One-Click-to-Leak（OCL）攻击，即仅需访问一次网页即可泄露敏感的身份信息（如手机号码）。我们与一家领先的安全公司合作，开展了首个针对基于 Web 的 MSSO 的大规模纵向研究。我们设计了一个分层检测框架，利用被动 DNS 关联以及基于搜索数据的 URL 重建来识别启用了 MSSO 的网站。在一年的时间里，我们在 729 个根域名（apex domain）下识别出 116,852 个网站 URL。在这些 URL 中，73.6% 至少存在一种信任缺陷：69.4% 暴露了开发者凭据，27.1% 在用户同意之前就签发了高权限令牌，表明可促成 OCL 攻击的信任缺陷十分普遍。在这 729 个根域名中，31.8% 依赖 Reseller（转售商），使得在所分析的流程中下游 SP 对 MNO 不可见。脚本分析识别出 101 个与 OCL 攻击行为高度相关的网站。我们与合作方一起追踪了一个具有代表性、后来被执法部门查封的上游平台，并揭示了一个已变现的地下生态。经脱敏的后端数据显示，该平台在三天内收集了 14,100 名用户的手机号码，并将其与浏览活动等敏感信息关联。我们的工作对基于 Web 的 MSSO 部署及其安全影响进行了全面研究。通过负责任的披露，我们的工作有助于保护移动认证生态。",
+ "tl": "分析基于移动运营商的单点登录（MSSO）的网页部署，发现三类信任缺陷并演示一键泄露攻击 OCL；一年内在 729 个根域名下识别出 116,852 个 URL，其中 73.6% 至少有一种信任缺陷。",
+ "top": "authentication-identity",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "measurement",
+  "attack",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "single sign-on",
+  "mobile network operator",
+  "trust defects",
+  "passive dns",
+  "phone number leakage"
+ ]
+}

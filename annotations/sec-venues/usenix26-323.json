@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-323",
+ "tz": "UncoreBleed：针对 SGX enclave 执行的无 AEX、高分辨率、低噪声侧信道攻击",
+ "az": "诸如 Intel SGX 之类的可信执行环境通过将 enclave 与操作系统和 hypervisor 隔离，提供了强大的机密性与完整性保证。已有工作声称 SGX 会禁用 PMC 以缓解侧信道攻击。本文表明，现代处理器具有 uncore PMC，其在 SGX 下的行为尚未得到充分评估。基于这一观察，我们研究了生产模式 SGX enclave 中 PMC 的状态，推翻了「性能监控被抑制」这一长期以来的看法：uncore PMC 会记录与 enclave 执行相关的事件。我们进一步在 mesh 到内存的 uncore 子系统中发现了一个关键事件，可实现 64 B 粒度的基于地址的监控。通过逆向工程，我们揭示了其过滤机制、可编程性、可用性，以及在支持 SGX 的各款 Xeon 处理器上的地址映射。基于该事件，我们提出 UncoreBleed，这是首个基于 PMC、无 AEX、高分辨率且低噪声的针对 SGX 的侧信道攻击。在现成 SGX 平台上最先进的软件防御 TLBlur 与 AEX-Notify 存在的情况下，UncoreBleed 仍能从 enclave 中的 Libjpeg 重建图片，并通过单次解密提取 RSA 私钥。我们的发现表明，处于活跃状态的 uncore PMC 对 enclave 机密性构成了此前被低估的威胁，凸显了重新审视 SGX 关于性能监控的安全假设的必要性。",
+ "tl": "发现生产模式 SGX enclave 执行时，非核心（uncore）性能计数器仍会记录相关事件，并在 mesh 到内存的 uncore 子系统中找到一个可做 64 B 粒度地址监控的事件、逆向其机制，据此实现 UncoreBleed 攻击；在启用 TLBlur 与 AEX-Notify 的条件下，仍能重建 Libjpeg 图片，并从单次解密中提取 RSA 私钥。",
+ "top": "tee-confidential-computing",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intel sgx",
+  "uncore pmc",
+  "side channel",
+  "aex-free",
+  "reverse engineering"
+ ]
+}

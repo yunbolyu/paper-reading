@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-184",
+ "tz": "LPG:在直连手机的 LEO 卫星网络中提升你的位置隐私水平",
+ "az": "多租户直连手机(D2C)的低地球轨道(LEO)卫星网络会将移动网络运营商(MNO)管理的身份与卫星网络运营商(SNO)可见的位置关联起来,从而给用户的位置隐私带来重大风险。现有的隐私方案不适用于这些卫星环境中资源受限的硬件和轨道动态特性。我们提出 LPG(Location Privacy Game),这是首个面向 D2C LEO、提供用户可配置位置隐私的协议层方案。LPG 通过身份与位置解耦来实现这一点:SNO 提供连接服务但看不到用户身份,而 MNO 管理服务和计费但无法获得精确的位置信息。LPG 支持离线的安全认证与密钥协商,无需向卫星暴露用户身份;支持用户为满足基本服务需求而按所选地理粒度配置位置披露;并通过保护隐私的结算确保 MNO 与 SNO 之间的公平计费。我们在真实在轨 LEO 卫星和商用手机上的实现表明,LPG 在资源受限、高度动态的 LEO 环境中是实用且可行的。",
+ "tl": "提出 LPG，作者称其为首个面向多租户直连手机 LEO 卫星网络的协议层位置隐私方案：通过身份与位置解耦，支持不向卫星暴露用户身份的离线认证与密钥协商、按用户选定粒度披露位置，以及运营商之间的隐私保护结算；已在真实在轨卫星与商用手机上实现验证。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "leo satellite",
+  "direct-to-cell",
+  "location privacy",
+  "authentication and key agreement",
+  "identity-location decoupling"
+ ]
+}

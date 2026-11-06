@@ -1,0 +1,15 @@
+{
+ "id": "sp26-094",
+ "tz": "GoSSamer：轻量且线性通信的异步（动态主动）秘密分享及其应用",
+ "az": "",
+ "tl": "提出 GoSSamer：一个轻量、通信量为线性的异步（动态主动）秘密分享方案，并讨论其应用。",
+ "top": "threshold-distributed-keys",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "asynchronous secret sharing",
+  "proactive secret sharing",
+  "dynamic committees",
+  "linear communication"
+ ]
+}

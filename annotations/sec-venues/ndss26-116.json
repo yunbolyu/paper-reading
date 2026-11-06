@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-116",
+ "tz": "Idioms：借助定义良好的类型大幅增强本地神经反编译的简单有效框架",
+ "az": "反编译器帮助逆向工程师在比汇编代码更高的抽象层次上分析软件。遗憾的是，由于编译是有损的，传统的确定性反编译器生成的代码缺少许多使源代码本来具有可读性的特征，例如变量名和类型名。神经反编译器提供了以统计方式补全这些细节的令人兴奋的可能性。遗憾的是，现有的神经反编译工作存在大量局限，使其无法用于真实代码，例如无法给出用户自定义复合类型的定义。在这项工作中，我们提出了 Idioms，一种简单、可泛化且有效的神经反编译方法，它可以将任意 LLM 微调为神经反编译器，使其在生成反编译代码的同时生成相应的用户自定义类型定义；我们还提出了一个新数据集 Realtype，其中包含比现有神经反编译基准复杂得多、也更贴近真实的类型。我们表明，我们的方法在神经反编译上取得了最先进的结果。在现有最具挑战性的基准 EXEBENCH 上，我们的模型达到 54.4% 的准确率，而 LLM4Decompile 为 46.3%，Nova 为 37.5%；在 REALTYPE 上，我们的模型的表现至少高出 95%。",
+ "tl": "提出 Idioms，可把任意 LLM 微调成神经反编译器，在输出代码的同时生成用户自定义类型定义；同时发布类型更复杂的数据集 Realtype。在 EXEBENCH 上准确率 54.4%，LLM4Decompile 为 46.3%；在 Realtype 上至少好 95%。",
+ "top": "ai-security-operations-analysis",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "neural decompilation",
+  "type recovery",
+  "reverse engineering",
+  "llm fine-tuning"
+ ]
+}

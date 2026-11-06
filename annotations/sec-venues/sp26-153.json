@@ -1,0 +1,17 @@
+{
+ "id": "sp26-153",
+ "tz": "Phoenix：基于自校正同步的 DDR5 Rowhammer 攻击",
+ "az": "",
+ "tl": "提出 Phoenix，一种针对 DDR5 内存的 Rowhammer 攻击，用可自我校正的同步机制来实施攻击。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "rowhammer",
+  "ddr5",
+  "dram",
+  "synchronization"
+ ]
+}

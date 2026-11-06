@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-366",
+ "tz": "Rogue：可更新的矩阵查找论证及其在可验证数据库中的应用",
+ "az": "",
+ "tl": "提出可更新的矩阵查找论证 Rogue，并把它应用于可验证数据库。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "lookup arguments",
+  "verifiable databases",
+  "updatable proofs",
+  "zero-knowledge proofs"
+ ]
+}

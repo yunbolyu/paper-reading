@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-304",
+ "tz": "Opaque Shader:通过显式图形 API 在 GPU 上进行动态代码执行",
+ "az": "",
+ "tl": "借助显式图形 API 在 GPU 上实现动态代码执行。",
+ "top": "gpu-accelerator-security",
+ "alt": "malware-analysis-obfuscation",
+ "tg": [],
+ "kw": [
+  "gpu",
+  "shader",
+  "dynamic code execution",
+  "graphics api"
+ ]
+}

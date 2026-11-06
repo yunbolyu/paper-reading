@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-346",
+ "tz": "当 HTTP 402 遇上区块链：新兴 x402 支付的风险",
+ "az": "x402 是一种面向 Web API 和自主 AI agent 的新兴支付协议。它的兴起源于能够自主购买在线服务访问权限的、基于 LLM 的 agent。x402 通过一套支付协商流程扩展了 HTTP 402，并将支付凭证验证和链上结算委托给第三方 facilitator。因此，facilitator 成为众多独立商户共用的支付基础设施。这使信任与校验集中在单一组件上，一个缺陷就可能影响许多服务。尽管主要厂商已迅速采用，主网上的活动也具有经济意义，但真实环境中 x402 部署的安全状况仍缺乏刻画。我们首次系统性地研究了当前由 facilitator 中介的 x402 实际部署中的授权正确性与执行安全性，针对作为关键支付基础设施的 facilitator 提出了八条安全规则。基于对规则违反情况的分析，我们推导出四种新的攻击向量，包括 Free Shopping、Asset Theft、Service Denial 和 Gas Abuse。这些攻击利用真实世界中 facilitator 和服务器实现的弱点，造成严重危害，包括商户的直接经济损失、facilitator 所持资产被盗、由赞助方支付的 gas/手续费无上限增长，以及支付服务中断。为了大规模评估 x402 部署的安全性，我们提出了一个半自动化的黑盒工具，并将其应用于 15 个主要的 x402 facilitator，这些 facilitator 合计被超过 6 万名卖家和 36 万名买家使用。令人担忧的是，我们发现所有被评估的 facilitator 均存在违规。我们已向受影响方负责任地披露了发现，他们确认了这些问题并采取了缓解措施，其中包括 Coinbase 所做的修改。最后，我们用对最近超过 1.19 亿笔 Base 和 Solana 交易的实证测量来补充受控测试，量化了 x402 的采用情况、facilitator 的中心化程度以及生态系统层面的风险指标。",
+ "tl": "系统研究 x402 支付协议中 facilitator 的授权与执行安全，归纳八条安全规则并提出四类攻击，用半自动黑盒工具测试 15 个主要 facilitator，全部存在违规，并测量逾 1.19 亿笔 Base 与 Solana 交易。",
+ "top": "defi-smart-contracts-mev",
+ "alt": "web-application-security",
+ "tg": [
+  "attack",
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "x402",
+  "http 402",
+  "payment protocol",
+  "facilitator",
+  "ai agent payments"
+ ]
+}

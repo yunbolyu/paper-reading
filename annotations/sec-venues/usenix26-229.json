@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-229",
+ "tz": "PrivacyShield：中继 BLE 信标以对抗未经请求的追踪",
+ "az": "Apple 的 Find My、Google 的 Find My Device 或 Samsung 的 SmartThings Find 等离线查找网络经常被滥用来跟踪毫无防备的受害者。这些网络允许用户在物品上附着小巧廉价的标签，以便在物品丢失时对其定位。标签通过低功耗蓝牙（BLE）信标宣告自己的存在，附近联网的设备（如智能手机）则向查找网络上报其位置。然而，离线查找标签价格低廉、体积小易于隐藏，这使其对恶意行为者颇具吸引力，他们会把标签放在毫不知情的受害者身上。附近的设备乃至受害者自己的设备随后会在不知情的情况下向跟踪者上报受害者的位置。我们分析了离线查找网络所部署的反跟踪措施，重点关注 Apple 的 Find My 和 Google 的 Find My Device。我们展示了恶意行为者如何绕过这些措施，并提出了 PrivacyShield，一种保护被跟踪受害者的新型中继网络。我们的网络利用了离线查找 BLE 信标未经认证且可被中继到任意位置这一事实。被中继的信标会使第三方设备向查找网络上报错误的位置，从而混淆受害者的位置。我们展示了 PrivacyShield 在掩盖标签位置方面的有效性，并展示了该系统在面对破坏其使用的尝试时的鲁棒性。随后，我们为离线查找网络提供商提出了改进跟踪防护的实用建议。",
+ "tl": "分析 Apple Find My 与 Google Find My Device 的反跟踪机制并给出绕过方法；提出 PrivacyShield 中继网络，利用离线查找 BLE 信标没有认证的特点，把信标转发到别处，使第三方设备上报错误位置，从而掩盖受害者位置。实验展示了其掩盖效果与抗反制能力。",
+ "top": "mobile-app-ecosystems",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "offline finding network",
+  "find my",
+  "bluetooth low energy",
+  "anti-stalking",
+  "beacon relay"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-364",
+ "tz": "在 Squirrel 中对后量子密码学进行机械化的鲁棒逻辑基础",
+ "az": "",
+ "tl": "为在 Squirrel 中机械化后量子密码学提供鲁棒的逻辑基础。",
+ "top": "protocol-analysis-formal",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "squirrel prover",
+  "post-quantum cryptography",
+  "mechanized proofs",
+  "computational security logic"
+ ]
+}

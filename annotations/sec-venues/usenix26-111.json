@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-111",
+ "tz": "利用选择性推测防御中的隐藏资源争用",
+ "az": "瞬态执行攻击不断演化，已不再局限于以缓存为中心的信道，这推动了选择性推测防御的出现：这类防御只延迟 transmit 指令，力图以较低开销提供全面保护。在这项工作中，我们表明，若干最先进的选择性推测防御建立在共同的假设之上，而这些假设忽略了重要的微架构行为，留下了系统性的盲区，使得依赖秘密的保留站（reservation station，RS）争用成为可能。我们的分析指出了优化后的选择性推测设计中的三点局限。第一，现有的 transmit 分类法侧重于发射（issue）之后的执行效应，遗漏了分派阶段的信道，例如指令中依赖操作数的 μop 扩展（如带 REP 前缀的字符串操作），它们在执行之前就造成了依赖操作数的 RS 占用。第二，「延迟至解析完成」的策略关注的是基于重定向的控制流泄露，但谓词化指令（如 x86 CMOV 和 RISC-V Zicond）无需分支解析即可实现依赖秘密的选择，使秘密能够左右依赖操作数的 μop 扩展（如 REP 迭代次数）。最后，「较旧 μop 优先」的分配策略假定，优先处理非瞬态 μop 即可避免不安全的争用，但未被延迟的算术 μop 和缓存命中的访存 μop 仍可能通过放大延迟的依赖链造成依赖秘密的 RS 压力。基于这些发现，我们构造了 Spectre-v1 风格的 gadget，在 x86 和 RISC-V 的 gem5 模型上绕过了 STT/DOLMA。我们进一步在真实 CPU 上验证了 RS 争用效应，包括一个基于 REP MOVSB 和 REP STOSB 的概念验证，以及由我们的 LLVM pass 识别出的一种真实世界 RS 争用模式，展示了真实的 gadget 结构和可测量的信号。最后，我们提出了增强的 STT 机制，能以适度的性能开销弥补既有的以及新暴露的缺口。",
+ "tl": "指出多种选择性推测防御忽视保留站争用，构造 Spectre-v1 式 gadget 在 x86 与 RISC-V gem5 模型上绕过 STT/DOLMA，在真实 CPU 上验证 REP 指令 PoC，并提出加固的 STT",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "transient execution",
+  "spectre",
+  "reservation station contention",
+  "selective speculation",
+  "stt"
+ ]
+}

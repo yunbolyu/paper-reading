@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-276",
+ "tz": "SoK：Capability 操作系统：未来终于到来了吗？",
+ "az": "Capability 操作系统已经存在了六十年，然而我们仍没有一种系统化的方式来比较这些系统及其不同的设计方面。我们甚至对 capability 在这些系统中的目的都缺乏共识。鉴于近来不同领域对 capability 系统的兴趣重新兴起，我们给出了此类系统的定义，以及一组用于描述和区分它们的特征。随后，我们将这些特征应用于具有开创性的 capability 系统，给出了过去六十年间涌现的基本设计方法的分类体系。我们的结果引出了对该领域后续研究的讨论，并指出了构建纯 object-capability 系统所面临的开放挑战。",
+ "tl": "给出 capability 操作系统的定义和一组用于描述、区分它们的特征，用这些特征分析具有开创性的 capability 系统，归纳出六十年来形成的基本设计方法分类，并讨论构建纯 object-capability 系统的开放挑战。",
+ "top": "os-kernel-isolation",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "sok"
+ ],
+ "kw": [
+  "capability systems",
+  "object capabilities",
+  "operating systems",
+  "access control",
+  "taxonomy"
+ ]
+}

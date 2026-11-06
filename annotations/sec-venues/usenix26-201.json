@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-201",
+ "tz": "MULCOTAINT：通过硬件/软件协同设计实现高效的多标签动态污点分析",
+ "az": "多标签动态污点分析（M-DTA）在漏洞分析等细粒度分析场景中至关重要。然而，现有的软件方案存在严重的性能问题。硬件方案虽然前景可观，但它们是单标签的，难以扩展到 M-DTA。我们提出了一个通过硬件/软件协同设计实现的高效 M-DTA 框架，名为 MULCOTAINT。我们借助协处理器架构将污点分析与正常执行解耦，并解决了若干挑战，例如将污点计算设计为向量化计算、用页表管理污点标签，以及提供污点分析引擎的功能接口。我们构建了一个包含 5 种类型共 32 个程序的数据集，并开展了性能评估与漏洞分析实验。结果表明，MULCOTAINT 具有高性能和可接受的内存占用，并具备详细的漏洞分析能力。MULCOTAINT 优于软件方案（TaintRabbit 和 PANDA）以及硬件方案（HardTaint、RAFT 和 FineDIFT）。基于各自基线的开销增长，最大差异可达「MULCOTAINT vs. PANDA」的「1.14x vs. 4409.09x」，而 HardTaint 的平均开销增长是 MULCOTAINT 的 19.57 倍。尽管 MULCOTAINT 原型的硬件成本高于面向嵌入式的 RAFT 和 FineDIFT，但考虑到 M-DTA 的复杂逻辑，这一成本是可以接受的。",
+ "tl": "提出软硬件协同的多标签动态污点分析框架 MULCOTAINT，用协处理器把污点分析和正常执行分开，污点计算做成向量化运算，污点标签用页表管理。在含 32 个程序的数据集上，性能优于 TaintRabbit、PANDA 以及 HardTaint 等硬件方案。",
+ "top": "program-binary-analysis",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "dynamic taint analysis",
+  "multi-tag taint",
+  "hardware/software co-design",
+  "coprocessor",
+  "vulnerability analysis"
+ ]
+}

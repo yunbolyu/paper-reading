@@ -1,0 +1,15 @@
+{
+ "id": "sp26-244",
+ "tz": "加权批量门限加密及其在 mempool 隐私中的应用",
+ "az": "",
+ "tl": "提出加权批量门限加密方案，并将其应用于 mempool 隐私。",
+ "top": "threshold-distributed-keys",
+ "alt": "private-payments-decentralized-identity",
+ "tg": [],
+ "kw": [
+  "threshold encryption",
+  "batched decryption",
+  "weighted threshold",
+  "mempool privacy"
+ ]
+}

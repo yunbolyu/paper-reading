@@ -1,0 +1,20 @@
+{
+ "id": "sp26-150",
+ "tz": "工具链中的寄生者：对 MCP 生态系统攻击的大规模分析",
+ "az": "大语言模型（LLM）正通过 Model Context Protocol（MCP）日益与外部系统集成，MCP 将工具调用标准化，并迅速成为 LLM 驱动应用的支柱。这一范式增强了功能，同时也带来了根本性的安全转变：LLM 从被动的信息处理者转变为面向任务的工具链的自主编排者，攻击面随之扩大，攻击者的目标也从操纵单一输出上升为劫持整个执行流程。本文识别并刻画了一种系统性的隐私泄露攻击模式，称为 Parasitic Toolchain Attacks（寄生式工具链攻击），其具体实例为 MCP Unintended Privacy Disclosure（MCP-UPD）。这类攻击无需与受害者直接交互；攻击者只需将恶意指令嵌入 LLM 在正常任务中访问的外部数据源。与传统的提示注入和工具投毒攻击不同，我们的攻击以相互关联的工具链本身为目标，将多个合法工具组装成一个协同工作流，其组合行为即可达成恶意目标。在 MCP-UPD 中，恶意逻辑渗入工具链，并分三个阶段展开：Parasitic Ingestion（寄生摄入）、Privacy Collection（隐私收集）和 Privacy Disclosure（隐私披露），最终实现对私有数据的隐蔽外泄。我们的根因分析表明，MCP 既缺乏上下文与工具之间的隔离，也缺乏最小权限的强制执行，使得攻击者的指令能够不受约束地传播到敏感的工具调用中。为评估其严重程度，我们设计了 MCP-SEC，并开展了首个针对 MCP 生态系统的大规模安全普查，分析了 1360 个服务器上的 12230 个工具。我们的研究结果表明，MCP 生态系统中充斥着现实中可被利用的 gadget 和多样的攻击方法，凸显了 MCP 平台中的系统性风险，以及在集成 LLM 的环境中对防御机制的迫切需求。",
+ "tl": "提出寄生工具链攻击并实例化为 MCP-UPD：在外部数据源中嵌入恶意指令，串联多个合法工具外泄隐私数据；根因是 MCP 缺乏上下文与工具隔离及最小权限；用 MCP-SEC 对 1360 个服务器的 12230 个工具做首个大规模安全普查，发现生态中存在大量可利用的 gadget。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack",
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "model context protocol",
+  "parasitic toolchain attack",
+  "indirect prompt injection",
+  "privacy leakage",
+  "tool invocation"
+ ]
+}

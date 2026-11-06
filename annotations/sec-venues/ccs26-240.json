@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-240",
+ "tz": "Logit Laundering：规避大语言模型中的数据使用审计",
+ "az": "",
+ "tl": "提出 Logit Laundering，一种规避大语言模型数据使用审计的方法。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "data-use auditing",
+  "large language models",
+  "audit evasion",
+  "logits"
+ ]
+}

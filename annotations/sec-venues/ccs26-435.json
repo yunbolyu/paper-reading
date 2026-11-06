@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-435",
+ "tz": "TriMatch：通过 3D 对象感知的对称性检查检测 Linux 内核内存缺陷",
+ "az": "",
+ "tl": "提出 TriMatch，用三维的、对象感知的对称性检查来检测 Linux 内核中的内存缺陷。",
+ "top": "os-kernel-isolation",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "linux kernel",
+  "memory bugs",
+  "symmetry checking",
+  "bug detection"
+ ]
+}

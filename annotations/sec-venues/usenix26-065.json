@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-065",
+ "tz": "基于 VOLE-in-the-Head 证明与 MAYO 陷门的具体高效盲签名",
+ "az": "盲签名（Chaum，CRYPTO 82）是许多隐私保护应用（如匿名凭证或电子现金方案）中的重要构件。近年来，人们对基于后量子假设（主要是格）构建盲签名产生了浓厚兴趣。尽管性能有所提升，但尚无构造在计算和通信方面达到实用的效率。现有最先进方案要求每次向验证者出示一个基于格的盲签名时至少需要 20 KB 的通信量，且证明者耗时超过 100 ms。在本工作中，我们提出另一个方向，即一种可能具有后量子安全性的盲签名方案 PoMFRIT。它建立在 VOLE-in-the-head 零知识证明系统（Baum 等，CRYPTO 2023）之上，并将其与 MAYO 数字签名方案（Beullens，SAC 2021）相结合。我们实现了 PoMFRIT 的多个版本，以展示安全性与性能之间的权衡，并提供我们构造的详细基准测试。签名颁发需要 0.45 KB 的通信量，所得盲签名大小为 6.7 KB。即使对于具有 128 位安全性的保守构造，出示盲签名也可在 76 ms 以内完成。作为我们盲签名方案的构件，我们实现了首个针对 SHA-3 系列哈希函数的 VOLE-in-the-head 证明，我们认为这具有独立的研究价值。",
+ "tl": "提出可能具备后量子安全的盲签名方案 PoMFRIT，基于 VOLE-in-the-Head 零知识证明与 MAYO 签名构造。签发通信 0.45 KB，签名 6.7 KB，128 位安全下出示签名用时不到 76 ms。另外实现了首个针对 SHA-3 系列哈希的 VOLE-in-the-Head 证明。",
+ "top": "signatures-credentials-primitives",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "blind signatures",
+  "vole-in-the-head",
+  "mayo",
+  "post-quantum",
+  "zero-knowledge proofs"
+ ]
+}

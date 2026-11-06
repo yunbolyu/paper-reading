@@ -1,0 +1,17 @@
+{
+ "id": "sp26-058",
+ "tz": "针对密码管理器泄露凭据检查服务的凭据提取攻击",
+ "az": "",
+ "tl": "针对密码管理器的泄露凭据检查服务，提出凭据提取攻击。",
+ "top": "authentication-identity",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "password manager",
+  "compromised credential checking",
+  "credential extraction",
+  "password security"
+ ]
+}

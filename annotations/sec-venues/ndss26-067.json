@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-067",
+ "tz": "跨边界移动追踪：探究 WebView 中从 Java 到 JavaScript 的信息扩散",
+ "az": "WebView 是在 Android 应用中嵌入基于 Web 的内容的一种常用方式。虽然它们提供与浏览器类似的功能并在隔离的上下文中执行，但应用可以在运行时动态注入 JavaScript 代码，从而直接干预 WebView。尽管已有工作对应用的 Java 代码做了大量分析，但现有框架对 WebView 内部所执行 JavaScript 代码的可见性有限。因此，人们对 WebView 内执行的脚本的行为和特征，以及是否存在隐私违规，了解有限。为填补这一空白，我们提出 WebViewTracer，一个旨在于运行时动态分析 WebView 内 JavaScript 代码执行的框架。我们的系统将 WebView 内的 JavaScript 执行轨迹与 Java 方法调用信息相结合，从而同时捕获 Java SDK 与 Web 脚本之间发生的信息交换。我们利用 WebViewTracer，在 1 万个 Android 应用的数据集上，对 WebView 内的隐私违规行为开展了首次大规模动态分析。我们检测到 4,597 个加载 WebView 的应用，并发现其中超过 69% 会向 WebView 注入通常 JavaScript 代码无法访问的敏感信息和与追踪相关的信息，包括广告 ID（Advertising ID）和 Android build ID 等标识符。关键的是，这些应用中有 90% 使用基于 Web 的 API 将这些信息外传到第三方服务器。我们还发现了 WebView 内的 JavaScript 代码使用常见 Web 指纹技术的具体证据，这些技术可以补充其追踪信息。我们观察到，WebView 的动态特性正被积极用于在移动追踪生态系统的多个参与方之间扩散敏感信息，这表明了 Android WebView 带来的隐私风险。通过揭示这些持续存在的隐私违规，我们的研究旨在促使平台相关方对嵌入式 Web 技术的使用加强审视，并强调需要额外的保护措施。",
+ "tl": "提出 WebViewTracer，结合 WebView 内 JavaScript 执行轨迹与 Java 方法调用做动态分析；在 1 万个 Android 应用中，4,597 个加载 WebView，其中超过 69% 向其注入广告 ID 等敏感与追踪信息，这些应用中 90% 经 Web API 外传给第三方服务器",
+ "top": "mobile-app-ecosystems",
+ "alt": "web-tracking-fingerprinting",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "android webview",
+  "javascript injection",
+  "mobile tracking",
+  "dynamic analysis",
+  "fingerprinting"
+ ]
+}

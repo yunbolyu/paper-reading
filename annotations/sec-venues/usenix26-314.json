@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-314",
+ "tz": "Tracegram：以时间感知的多示例学习构建轨迹级流量分析",
+ "az": "现代网络行为跨越多个流并随时间演变，使得跨流的时间上下文与共现上下文对可靠的流量分析至关重要。这一需求在安全领域尤为关键，因为攻击会在较长的时间间隔内、跨多个流依次经历侦察、投递、命令与控制以及横向移动。现有的数据包级或单流方法割裂了这一上下文，限制了其在轨迹级分类、检测和归因上的表现。我们将轨迹（trace）作为分析单元，提出 Tracegram，它将轨迹级分析表述为多示例学习（Multiple Instance Learning）。Tracegram 将逐流编码器与时间感知的聚合模块相结合，以跨流进行推理、保留长程依赖，并产生关键流归因信号，以支持分析人员验证和取证。我们的验证涵盖理论与实践。我们从理论上论证了基于 MIL 的分解对轨迹级流量分析的合理性，并在四个公开数据集上针对多项任务开展了大量实验，结果显示其性能优于或可比于最先进的方法。最后，对 DAPT 数据集中 APT 轨迹的案例研究表明，Tracegram 能够突出与攻击阶段相对应的流，从而支持有针对性的调查。",
+ "tl": "提出 Tracegram，以跨多条流的 trace 为分析单元，用带时序感知聚合的多示例学习做 trace 级流量分类、检测与归因。在四个公开数据集上优于或持平现有方法，DAPT 的 APT 案例中标出的关键流与攻击阶段对应。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "traffic analysis",
+  "multiple instance learning",
+  "apt detection",
+  "flow attribution"
+ ]
+}

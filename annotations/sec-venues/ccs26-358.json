@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-358",
+ "tz": "重新思考 RPKI 中的隔离：针对 RPKI 验证的跨发布源攻击",
+ "az": "",
+ "tl": "重新审视 RPKI 中的隔离假设，提出针对 RPKI 验证过程的跨发布源（cross-publication-origin）攻击。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "rpki",
+  "route origin validation",
+  "bgp security",
+  "publication point"
+ ]
+}

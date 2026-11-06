@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-175",
+ "tz": "PhishLang：基于 MobileBERT 的实时、完全客户端钓鱼检测框架",
+ "az": "我们提出 PhishLang，首个实现为基于 Chromium 的浏览器扩展的完全客户端反钓鱼框架。PhishLang 利用轻量级语言模型（MobileBERT），实现对钓鱼网站的实时、设备端检测。传统的启发式或基于静态特征的模型难以应对规避性威胁，而深度学习方法对客户端而言资源消耗过大；与之不同，PhishLang 分析页面源代码的上下文结构，检测性能与若干最先进模型相当，同时内存消耗最低仅为同类架构的七分之一。在 3.5 个月的时间里，我们对该框架进行了实时部署，成功识别出约 2.6 万个钓鱼 URL，其中许多未被主流反钓鱼黑名单检出，从而表明 PhishLang 有潜力辅助现有检测措施。另一方面，该浏览器扩展优于若干反钓鱼工具，在零日阶段检出了超过 91% 的威胁。PhishLang 还表现出很强的对抗鲁棒性，通过解析器层面的防御与对抗再训练相结合，抵御了 16 类现实的问题空间规避。为了同时帮助终端用户和研究社区，我们已将 PhishLang 框架和浏览器扩展开源。",
+ "tl": "提出 PhishLang，用 MobileBERT 分析网页源码的上下文结构，以 Chromium 浏览器扩展的形式在端侧实时检测钓鱼网站。检测性能与多种先进模型相当，内存占用最低仅为同类架构的七分之一。3.5 个月的实时部署中识别出约 2.6 万个钓鱼 URL，零日阶段检出超过 91% 的威胁，并能抵御 16 类问题空间规避。",
+ "top": "ml-detection-malware-phishing",
+ "alt": "browser-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "phishing detection",
+  "mobilebert",
+  "browser extension",
+  "client-side detection",
+  "adversarial robustness"
+ ]
+}

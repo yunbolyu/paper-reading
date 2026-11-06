@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-370",
+ "tz": "通过 Shadow Memory 保护 LLM agent 抵御长程威胁",
+ "az": "随着由大语言模型（LLM）驱动的 agent 越来越多地被部署来执行复杂的现实任务，它们面临着一类日益增多的攻击，这类攻击利用用户、agent 与环境之间的长时间交互来达成在单轮场景中难以实现的恶意目标。此类长程威胁对 LLM agent 在关键领域的安全部署构成了重大风险。本文提出 ShadowMem，一个新颖的防御框架，旨在应对各类长程威胁。受系统安全中「影子栈」抽象的启发，ShadowMem 维护一个专用的、以安全为中心的 agent 式记忆，在 agent 的整个执行轨迹中提炼并保留对安全至关重要的上下文，并利用这一 shadow memory 在待执行动作真正执行之前主动评估其风险。大量评估表明，ShadowMem 在多种长程威胁上的检测准确率大幅优于现有防御，对大多数攻击能够实现早期检测，并且只给 agent 的效用带来可以忽略的开销。据我们所知，ShadowMem 是第一个使用 agent 式记忆方法来检测并缓解长程威胁的框架，为这一关键挑战确立了新的范式，并为未来研究开辟了有前景的方向。相关 artifact 可在 https://github.com/ZJUWYH/ShadowMem 获取。",
+ "tl": "提出 ShadowMem，借鉴「影子栈」思路，为 LLM agent 维护一份专门用于安全的影子记忆。它在整条执行轨迹中提炼并保留安全关键上下文，在动作执行前评估风险，以防御长程攻击。评估显示，它在多种长程威胁上的检测准确率大幅超过现有防御，多数攻击能在早期发现，对 agent 效用的开销可忽略。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "defense",
+  "llm-based"
+ ],
+ "kw": [
+  "llm agents",
+  "long-horizon attacks",
+  "agentic memory",
+  "shadow memory",
+  "action risk assessment"
+ ]
+}

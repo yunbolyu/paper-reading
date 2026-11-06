@@ -1,0 +1,15 @@
+{
+ "id": "sp26-239",
+ "tz": "VIA：通信高效的单服务器私有信息检索",
+ "az": "",
+ "tl": "提出 VIA：一种通信开销低的单服务器私有信息检索（PIR）方案。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private information retrieval",
+  "single-server pir",
+  "communication efficiency",
+  "lattice-based cryptography"
+ ]
+}

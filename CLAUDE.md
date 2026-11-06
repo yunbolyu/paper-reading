@@ -5,21 +5,20 @@
 
 ## 目录关系（重要）
 
-这个仓库和数据来源是**两个独立的 git 仓库，同级目录，不要嵌套**：
+这个仓库和原作者的数据来源是**两个独立的 git 仓库，同级目录，不要嵌套**：
 
 ```
 ~/Desktop/
-├── Obsidian Vault/   → yunbo-notes 仓库。私人笔记与研究资料，抓取脚本在这里。
+├── Obsidian Vault/   → yunbo-notes 仓库。私人笔记与研究资料，cs.SE 旧链路的抓取脚本在这里。
 └── paper-reading/    → 本仓库。只放可公开的数据与页面。
 ```
 
 **绝不要把 vault 的内容加进这个仓库**，也不要从 vault 目录部署 Pages——那边有未公开的研究资料。
 
-导出脚本需要读 vault，路径可用环境变量覆盖：
-
-```bash
-VAULT=/path/to/vault python3 tools/build_site.py --month 2026-09
-```
+**2026-11 起仓库换了维护者，没有那个 vault。** cs.SE 改走和 cs.CR 一样的仓库自足链路
+（`fetch_arxiv.py` → `annotate_collection.py` → `fetch_institutions.py` → `build_collection.py`，
+`annotate_collection.py` 的 `TAXONOMY["cs.SE"]` 是对照已发布 783 篇归纳的）。`tools/build_site.py` 只作存档，
+2026-09 / 10 两个月 cs.SE 的逐篇标注源在 vault 里、仓库只有公开数据，标注提示里的分数校准会直接从公开数据现算。
 
 ## 合集
 
@@ -28,7 +27,13 @@ VAULT=/path/to/vault python3 tools/build_site.py --month 2026-09
 | `collections/arxiv-se-<YYYY-MM>/` | arXiv cs.SE 日榜，按公告日分榜，每月一个合集（2026-09 起） | 证据强度 / 新颖性 / 贡献类型 |
 | `collections/arxiv-cr-<YYYY-MM>/` | arXiv cs.CR 日榜，同上结构 | 同上 |
 | `collections/se-venues/` | ICSE·FSE·ASE·ISSTA 2026 研究轨道 1,005 篇 | 无评分，只有主题体系与中译 |
+| `collections/sec-venues/` | IEEE S&P·USENIX Security·CCS·NDSS 2026 全部录用论文 | 同 se-venues：主题树（`tools/sec_taxonomy.py`）+ 中译，无评分 |
 | `collections/ai-venues/` | ICLR·ICML·NeurIPS 九届 36,237 篇 | T1–T5 分级 / A1–A12 原型 |
+
+**sec-venues 页面是生成的，不要手改。** 模板是 `collections/se-venues/index.html`，`tools/make_sec_venues_page.py`
+做带命中次数校验的替换（和 make_cr_page 一个做法）。数据链路见 README「安全四大会合集」；
+会议官网在云端环境里是拦住的，录用列表是在桌面端浏览器里抓的，NDSS / USENIX 官网带摘要，
+S&P / CCS 只有标题作者，摘要按标题从 arXiv 补（`tools/match_arxiv.py`，约三成能补到），补不到的只有标题。
 
 **除 `arxiv-se-2026-09` 外的 arXiv 合集页都是生成的，不要手改。** 模板是
 `collections/arxiv-se-2026-09/index.html`：cs.CR 9 月页由 `tools/make_cr_page.py` 生成（16 处替换，
@@ -37,6 +42,10 @@ VAULT=/path/to/vault python3 tools/build_site.py --month 2026-09
 
 **按月发布（2026-10-01 用户定的）**：arXiv 日榜从 2026-09 起每月一个合集，更早的月份不发。
 换月步骤见 README「换月」。上个月最后几天要先按上个月跑完再切。
+
+**只跟 recent，不回头补（2026-11-05 用户定的）**：2026-10 只收到 10-01、10-02 两个公告日，之后停更一个月，
+决定不用 `--catchup` 补 10 月，首页 `ARXIV_NOTES` 给 10 月标了「不完整」。以后再断更也照此办理：
+`fetch_arxiv.py --ignore-other-months` 跳过窗口里没收齐的旧月。
 
 **se-venues 的源数据带个人相关度字段。** 它来自 Conference Paper Atlas（SE 四大会 + AI 三会合在一起
 的那个 artifact），每篇有 `rel` / `rn`——按个人研究方向打的相关度与理由。`tools/build_se_venues.py`
@@ -72,24 +81,9 @@ se-venues 干脆没有评分维度，只有主题归类与翻译，也不要给�
 ## 日常更新
 
 抓取和 AI 标注在本地跑（不往 GitHub 放 API key），推上来后 Actions 自动部署。
-前两步在 vault 里，后两步在本仓库：
-
-```bash
-cd ~/Desktop/Obsidian\ Vault
-python3 Scripts/arxiv_se_web.py --weekly            # 抓取 + 翻译分类
-python3 Scripts/arxiv_objective.py --month 2026-09  # 只给新论文补客观评价（增量）
-
-cd ~/Desktop/paper-reading
-python3 tools/build_site.py --month 2026-09
-python3 tools/fetch_institutions.py --slug arxiv-se-2026-09 --since 2026-09-22
-python3 tools/build_site.py --month 2026-09          # 再导一次，把机构并进去
-git add -A && git commit -m "update" && git push
-```
-
-顺序不能反：客观评分依赖翻译分类已完成。
-
-cs.CR 全在本仓库（README「日常更新」）：`fetch_arxiv.py` → `annotate_collection.py` →
-`fetch_institutions.py` → `build_collection.py`。
+cs.SE 与 cs.CR 都在本仓库（README「日常更新」）：`fetch_arxiv.py` → `annotate_collection.py` →
+`fetch_institutions.py` → `build_collection.py`，`--category` 换一下即可。
+标注的 `venue` 字段（comment 里写明的录用去向）从 2026-11 起由评级段顺手抽出来，可以为空；旧标注没有这个键。
 
 - `fetch_arxiv.py` 是**增量**的：本机没有 `.cache/fetch/<slug>.raw.json` 时从已发布的 `papers.json` 还原，
   不要删了 raw 重抓——recent 只有最近 5 个公告日，覆盖写会把更早的论文整批丢掉。只收 `--month` 当月的公告日。
@@ -128,6 +122,7 @@ cs.CR 全在本仓库（README「日常更新」）：`fetch_arxiv.py` → `anno
   撞 429 记 30 分钟冷却、元数据永久缓存、API 不通自动改走 `arxiv.org/abs/` 页面。
   `python3 Scripts/arxiv_se_web.py --status` 看状态。**不要把间隔调小。**
 - **macOS Python 根证书**：`http()` 优先用 certifi，否则每个请求都 `CERTIFICATE_VERIFY_FAILED`。
+- **美东夏令时**：api 后端推导公告日用的美东偏移按日期自动判（`fetch_arxiv.eastern`），不用再手改 -4/-5。
 - **标注批大小 `BATCH=6`**：12 篇时一个坏转义会让整批 JSON 解析失败。
   `extract_json` 整批失败会逐个抢救顶层对象，`annotate_batch` 按字段完整性重问缺的那几篇。
 - **cs.SE 合集有 60 篇没有公告日**：月初批量归档进来的，arXiv 不保留历史公告日，

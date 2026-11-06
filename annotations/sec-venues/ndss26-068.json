@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-068",
+ "tz": "通过 PCP Massaging 对 Linux 内核实施跨缓存攻击",
+ "az": "尽管针对内存破坏防御的研究已持续数十年，内核内存分配器仍然是一个关键的攻击面。虽然近期的缓解策略削弱了传统攻击技术的有效性，但我们表明，稳健的跨缓存攻击依然可行，并构成严重威胁。本文提出 PCPLOST，一种跨缓存内存 massaging 技术，它通过谨慎地利用侧信道来推断内核分配器的内部状态，从而绕过主线内核中的缓解措施。我们展示了越界（OOB）漏洞，以及经由 pivoting 的释放后使用（UAF）和双重释放（DF）漏洞，即使存在噪声，也能通过跨缓存攻击在所有通用缓存上被可靠利用。我们利用 PCPLOST 利用了 6 个已公开披露的 CVE，以验证该方法的通用性和稳健性，并讨论了可能的缓解措施。该方法在获得跨缓存布局方面具有很高的可靠性（多数情况下超过 90%），这表明当前的缓解策略无法在 Linux 内核中提供针对此类攻击的全面保护。",
+ "tl": "提出 PCPLOST 跨缓存内存 massaging 技术，借助侧信道推断 Linux 内核分配器内部状态，绕过主线缓解措施；即使存在噪声，也能在所有通用缓存上可靠利用 OOB 及经 pivoting 的 UAF、DF 漏洞，已用于利用 6 个公开 CVE，获得跨缓存布局的可靠性多数情况下超过 90%",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "cross-cache attack",
+  "linux kernel",
+  "pcp",
+  "heap exploitation",
+  "use-after-free"
+ ]
+}

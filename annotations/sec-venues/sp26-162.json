@@ -1,0 +1,17 @@
+{
+ "id": "sp26-162",
+ "tz": "PrintSpy：通过电磁侧信道对商用激光打印机进行像素级窃听",
+ "az": "",
+ "tl": "提出 PrintSpy，利用电磁侧信道对商用激光打印机做像素级窃听。",
+ "top": "sensor-signal-attacks",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "electromagnetic side channel",
+  "laser printer",
+  "eavesdropping",
+  "emanation"
+ ]
+}

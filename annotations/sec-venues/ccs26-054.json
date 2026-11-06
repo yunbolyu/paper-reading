@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-054",
+ "tz": "自动学习漏洞模式以实现 Web 应用的可扩展静态分析",
+ "az": "",
+ "tl": "研究自动学习漏洞模式，用于 Web 应用的可扩展静态分析",
+ "top": "web-application-security",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "static analysis",
+  "vulnerability patterns",
+  "web applications",
+  "pattern learning"
+ ]
+}

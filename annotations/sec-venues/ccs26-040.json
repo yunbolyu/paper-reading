@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-040",
+ "tz": "Areopagus：容忍被腐化分片、开销经过优化的异步分片区块链",
+ "az": "",
+ "tl": "提出 Areopagus，一种能容忍被攻陷分片、并优化开销的异步分片区块链。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "sharding",
+  "asynchronous consensus",
+  "blockchain",
+  "corrupted shards"
+ ]
+}

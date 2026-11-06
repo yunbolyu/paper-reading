@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-139",
+ "tz": "Looma：面向云应用的低延迟 PQTLS 认证架构",
+ "az": "量子计算机威胁着破解经典 TLS 的密码学基础，促使人们转向后量子密码学。然而，后量子认证会带来显著的性能开销，在握手频率很高的云环境中的双向 TLS 尤其如此。我们提出 Looma，一种快速的后量子认证架构，它将认证拆分为快速的、位于关键路径上的签名/验证操作，以及缓慢的、异步执行的、位于关键路径之外的预计算，从而在不牺牲安全性的前提下降低握手延迟。Looma 集成到 TLS 1.3 后，与基于 Dilithium-2 的基线相比，将 PQTLS 握手延迟最多降低了 44%。我们的结果表明，用 Looma 在云环境中扩展后量子安全通信是切实可行的。",
+ "tl": "Looma 是一种后量子 TLS 认证架构。它把认证拆成两部分：握手路径上快速的签名与验证，以及路径外异步完成的慢速预计算。集成进 TLS 1.3 后，握手延迟比基于 Dilithium-2 的基线最多降低 44%。",
+ "top": "post-quantum-crypto",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "post-quantum tls",
+  "mutual tls",
+  "dilithium",
+  "handshake latency",
+  "cloud authentication"
+ ]
+}

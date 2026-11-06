@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-182",
+ "tz": "G-Fence：面向联邦图的安全、高效且满足差分隐私的图神经网络训练",
+ "az": "",
+ "tl": "提出 G-Fence，用于在联邦图数据上做安全、高效且满足差分隐私的图神经网络训练。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "graph neural networks",
+  "federated learning",
+  "differential privacy",
+  "secure training"
+ ]
+}

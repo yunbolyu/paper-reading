@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-386",
+ "tz": "基于可信执行环境的加密数据库快照通过树木年代学泄露明文直方图",
+ "az": "",
+ "tl": "指出基于可信执行环境的加密数据库的快照会通过「树木年代学」方式泄露明文直方图。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "encrypted database",
+  "trusted execution environment",
+  "snapshot attack",
+  "histogram leakage"
+ ]
+}

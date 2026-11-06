@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-470",
+ "tz": "当追踪开始学习：反指纹防御下基于学习的浏览器指纹识别",
+ "az": "",
+ "tl": "研究在反指纹防御存在的情况下，基于学习的浏览器指纹追踪。",
+ "top": "web-tracking-fingerprinting",
+ "alt": "browser-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "browser fingerprinting",
+  "anti-fingerprinting",
+  "machine learning",
+  "web tracking"
+ ]
+}

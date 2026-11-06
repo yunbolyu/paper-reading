@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-299",
+ "tz": "TensorZKP：重新利用 GPU Tensor Core 实现高性能零知识证明",
+ "az": "GPU Tensor Core 是专为加速矩阵乘法而设计的专用硬件单元，已成为人工智能革命背后的主要引擎。鉴于其带来的指数级性能增益，使密码学实现与这一硬件演进保持一致至关重要。这一点对零知识证明（ZKP）尤为突出，它是一种密码学原语，目前面临证明生成成本高昂的难题。现有的 ZKP GPU 实现完全依赖通用 SIMT 核心，使 Tensor Core 的巨大算力未被利用。本文提出 TensorZKP，首个利用 Tensor Core 加速 ZKP 的 GPU 框架。由于 Tensor Core 是为低精度矩阵乘法设计的，将 ZKP 的算术映射到这种硬件上并非易事。为弥合这一差距，我们开发了与 Tensor Core 兼容的有限域算术，并将 ZKP 的各模块（特别是 sum-check 协议和 Spielman 码）重新表述为矩阵乘法任务。此外，我们设计了一个异步的 warp 特化框架，对内存访问、Tensor Core 矩阵运算和基于 SIMT 的模约简进行流水线化。我们以 HyperPlonk 作为多项式交互式预言机证明（Polynomial Interactive Oracle Proof，PIOP），以 Brakedown 作为多项式承诺方案（Polynomial Commitment Scheme，PCS），实例化了这些优化，以实现端到端的证明生成。评估结果表明 TensorZKP 效率显著。在 2^25 规模下，底层构件的完成时间分别为：内积 0.85 ms、标量-向量乘法 0.91 ms、二次 sum-check 4.04 ms、编码器 11.58 ms。对于含 2^25 个乘法门的电路，TensorZKP 的证明生成时间仅为 215.28 毫秒，相比 CPU 基线加速 955×，相比最先进的基于 SIMT 的 GPU 实现提升 36.2×。",
+ "tl": "提出 TensorZKP，即首个利用 GPU Tensor Core 加速零知识证明的框架，把 sum-check 与 Spielman 编码改写为矩阵乘法；在 2 的 25 次方个乘法门的电路上，证明生成耗时 215.28 毫秒，比 CPU 基线快 955 倍，比基于 SIMT 的 GPU 实现快 36.2 倍",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "gpu tensor cores",
+  "sum-check",
+  "hyperplonk",
+  "brakedown"
+ ]
+}

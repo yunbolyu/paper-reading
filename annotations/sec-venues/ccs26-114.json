@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-114",
+ "tz": "指定验证者动态 zk-SNARK 及其在动态索引证明中的应用",
+ "az": "",
+ "tl": "构造指定验证者的动态 zk-SNARK，并把它用于动态索引证明（Proofs of Index）",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "zk-snark",
+  "designated verifier",
+  "dynamic proofs",
+  "proofs of index"
+ ]
+}

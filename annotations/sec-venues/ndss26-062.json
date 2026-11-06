@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-062",
+ "tz": "基于收缩式消息传递的多层 GNN 收敛隐私框架",
+ "az": "差分隐私（DP）已被引入图神经网络（GNN），用于在各类应用中保护敏感的结构信息，例如边、节点及相关特征。一种主流做法是对消息传递过程施加扰动，而消息传递是大多数 GNN 架构的核心。然而，现有方法的隐私代价通常随层数线性增长（例如发表于 Usenix Security'23 的 GAP），最终需要过大的噪声才能维持合理的隐私水平。当使用已被证明性能优于单层 GNN 的多层 GNN 处理含敏感信息的图数据时，这一局限尤为突出。本文通过对消息传递过程应用隐私放大技术，并利用标准 GNN 运算固有的收缩性质，从理论上证明了隐私预算随层数收敛。受这一分析启发，我们提出了一种简单而有效的收缩图层（Contractive Graph Layer，CGL），它在保证理论所需收缩性的同时保持模型效用。我们的框架 CARIBOU 同时支持训练与推理，配备收缩聚合模块、隐私分配模块和隐私审计模块。实验评估表明，CARIBOU 显著改善了隐私与效用之间的权衡，并在隐私审计任务中取得了更优的性能。",
+ "tl": "利用标准 GNN 运算固有的收缩性和隐私放大技术，在理论上证明多层 GNN 消息传递的隐私预算随层数收敛。据此提出收缩图层 CGL 和框架 CARIBOU，同时支持训练与推理，改善了隐私和效用之间的权衡。",
+ "top": "differential-privacy",
+ "alt": "private-verifiable-ml",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "differential privacy",
+  "graph neural networks",
+  "privacy amplification",
+  "contractive message passing",
+  "privacy auditing"
+ ]
+}

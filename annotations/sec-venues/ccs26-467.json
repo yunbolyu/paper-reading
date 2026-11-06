@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-467",
+ "tz": "当模格泄露时：针对 ML-DSA 实现的水平融合攻击",
+ "az": "",
+ "tl": "针对 ML-DSA 实现提出水平融合（horizontal fusion）攻击，利用其模格（module lattice）结构的泄露。",
+ "top": "crypto-implementation-security",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "ml-dsa",
+  "side-channel attack",
+  "horizontal attack",
+  "module lattice",
+  "post-quantum signature"
+ ]
+}

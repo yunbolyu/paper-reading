@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-393",
+ "tz": "万恶之平方根：Falcon 中多余平方根的危险",
+ "az": "",
+ "tl": "分析 Falcon 中多余的平方根运算带来的危险。",
+ "top": "post-quantum-crypto",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "falcon",
+  "post-quantum signatures",
+  "lattice cryptography",
+  "square root"
+ ]
+}

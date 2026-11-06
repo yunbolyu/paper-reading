@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-380",
+ "tz": "简单且具体高效的分层双重 ORAM",
+ "az": "",
+ "tl": "提出一种简单且具体效率高的分层双重不经意 RAM（Doubly ORAM）构造。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "oram",
+  "doubly oblivious ram",
+  "hierarchical oram",
+  "oblivious computation"
+ ]
+}

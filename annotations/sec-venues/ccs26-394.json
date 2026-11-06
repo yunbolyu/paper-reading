@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-394",
+ "tz": "SteamFuzz：通过自动消息窗口推断提升固件模糊测试",
+ "az": "",
+ "tl": "提出 SteamFuzz，通过自动推断消息窗口来提升固件模糊测试。",
+ "top": "firmware-embedded",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "firmware fuzzing",
+  "message window inference",
+  "embedded systems",
+  "fuzzing"
+ ]
+}

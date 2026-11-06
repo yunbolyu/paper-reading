@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-011",
+ "tz": "仲夏夜的 Meme 之梦：Meme 币生态中的市场操纵调查",
+ "az": "从病毒式传播的笑话到价值数十亿美元的现象，meme 币已成为加密货币市场中最受欢迎的板块之一。与比特币等以实用性为导向的加密资产不同，meme 币的价值主要来自社区情绪，因而容易遭到操纵。本研究对 meme 币生态进行了前所未有的跨链分析，考察了 Ethereum、BNB Smart Chain、Solana 和 Base 上的 34,988 个代币。我们刻画了它们的代币经济学（tokenomics），并通过为期三个月的纵向分析追踪其增长。我们发现，在高回报（>100%）代币中，高达 82.89% 存在人为增长策略的证据，这些策略旨在制造市场关注度的虚假表象。这些策略包括刷量交易（wash trading），以及我们定义的一种新型操纵形式——基于流动性池的价格膨胀（Liquidity Pool-Based Price Inflation，LPI），即小额的策略性买入就能触发价格的急剧上涨。我们发现，拉高出货（pump and dump）和跑路（rug pull）等获利变现方案，通常紧随刷量交易或 LPI 等初始操纵之后，这表明早期操纵如何为后续的利用奠定基础。我们量化了这些方案造成的经济影响，识别出超过 17,000 个受害者地址，已实现损失超过 930 万美元。这些发现表明，组合式操纵在表现突出的 meme 币中十分普遍，说明它们的剧烈涨幅往往是由协同行动而非自然的市场动态所驱动。",
+ "tl": "跨 Ethereum、BNB Smart Chain、Solana、Base 四条链测量 34,988 个 meme 币，高回报代币中 82.89% 有人为拉升迹象，定义了新的流动性池价格抬升操纵 LPI，识别出 17,000 多个受害地址，已实现损失超过 930 万美元",
+ "top": "defi-smart-contracts-mev",
+ "alt": "scams-fraud-cybercrime",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "meme coin",
+  "wash trading",
+  "market manipulation",
+  "rug pull",
+  "pump and dump"
+ ]
+}

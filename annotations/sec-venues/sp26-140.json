@@ -1,0 +1,14 @@
+{
+ "id": "sp26-140",
+ "tz": "盗贼之间无信义：基于可背叛性的不可转让匿名令牌",
+ "az": "",
+ "tl": "基于「可背叛性」（betrayability）构造不可转让的匿名令牌。",
+ "top": "signatures-credentials-primitives",
+ "alt": "authentication-identity",
+ "tg": [],
+ "kw": [
+  "anonymous tokens",
+  "non-transferability",
+  "betrayability"
+ ]
+}

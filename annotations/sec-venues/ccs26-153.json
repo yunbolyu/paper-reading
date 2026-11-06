@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-153",
+ "tz": "利用 IXP 路由服务器中的漏洞实施隐蔽的 BGP 劫持",
+ "az": "",
+ "tl": "研究 IXP 路由服务器上的漏洞，并利用这些漏洞实施隐蔽的 BGP 劫持。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "bgp hijacking",
+  "internet exchange point",
+  "route server",
+  "routing security"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sp26-210",
+ "tz": "StepStone：通过用户态库实现基于 LLM 的 GPU 内核驱动模糊测试",
+ "az": "",
+ "tl": "提出 StepStone，借助大模型、经由用户态库对 GPU 内核驱动做模糊测试。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "gpu driver",
+  "kernel fuzzing",
+  "llm",
+  "user-space library"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-302",
+ "tz": "一个证明统治一切:面向 Z2k 上不诚实多数且含 dealer 的主动安全 MPC 的实用次线性验证",
+ "az": "",
+ "tl": "为 Z2k 上不诚实多数且带 dealer 的主动安全 MPC 设计实用的亚线性验证方案，只用一个证明完成验证。",
+ "top": "mpc-fhe",
+ "alt": "zero-knowledge-proofs",
+ "tg": [],
+ "kw": [
+  "secure multi-party computation",
+  "z2k",
+  "dishonest majority",
+  "sublinear verification",
+  "active security"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-005",
+ "tz": "一个无泄漏的隐私集合运算框架",
+ "az": "",
+ "tl": "提出一个无泄漏的隐私集合运算框架。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private set operations",
+  "private set intersection",
+  "secure computation",
+  "leakage"
+ ]
+}

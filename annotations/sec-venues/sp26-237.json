@@ -1,0 +1,15 @@
+{
+ "id": "sp26-237",
+ "tz": "VerfCNN：面向卷积神经网络的最优复杂度 zkSNARK",
+ "az": "",
+ "tl": "提出 VerfCNN：一种面向卷积神经网络的 zkSNARK，标题称其复杂度达到最优。",
+ "top": "zero-knowledge-proofs",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "zksnark",
+  "convolutional neural networks",
+  "verifiable inference",
+  "zkml"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-238",
+ "tz": "小客户端存储的可验证 PIR",
+ "az": "",
+ "tl": "构造一种可验证的私有信息检索（PIR）方案，只需要少量客户端存储。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private information retrieval",
+  "verifiable pir",
+  "client storage",
+  "malicious server"
+ ]
+}

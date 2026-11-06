@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-420",
+ "tz": "Theseus:基于资源引导语义建模的智能 Web 爬取",
+ "az": "",
+ "tl": "提出 Theseus，通过资源引导的语义建模实现智能 Web 爬取。",
+ "top": "web-application-security",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "web crawling",
+  "semantic modeling",
+  "web scanning",
+  "crawler coverage"
+ ]
+}

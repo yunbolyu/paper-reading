@@ -1,0 +1,15 @@
+{
+ "id": "sp26-112",
+ "tz": "Jazzer：面向 Java 生态中语义漏洞的覆盖率引导模糊测试",
+ "az": "",
+ "tl": "Jazzer：面向 Java 生态的覆盖率引导模糊测试，针对语义类漏洞",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "coverage-guided fuzzing",
+  "java",
+  "semantic vulnerabilities",
+  "jvm"
+ ]
+}

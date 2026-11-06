@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-021",
+ "tz": "你的站点真的隔离了吗？自动检测站点隔离实现中的逻辑漏洞",
+ "az": "站点隔离（Site Isolation）是现代浏览器的核心安全机制之一。通过把 JavaScript 即时编译器或 HTML 渲染等部分限制在沙箱进程中，浏览器显著降低了内存破坏错误的影响。此外，该机制还能防御 Spectre 等微架构攻击。启用站点隔离后，浏览器会把与某个站点相关的全部处理限制在该站点自己的沙箱进程中，与特权浏览器进程之间的所有通信都通过交换 IPC 消息完成。然而，这要求浏览器进程记录哪个渲染进程属于哪个站点；否则，攻击者可以利用渲染进程中的内存破坏问题，通过发送恶意 IPC 消息去攻击其他站点，进而泄露 cookie 等敏感数据，甚至实现通用跨站脚本（Universal Cross-Site Scripting）。本文提出了首个自动检测此类漏洞（称为站点隔离绕过，Site Isolation bypass）的方法，适用于 Firefox 和 Chrome。为此，我们提出了一种新颖的 oracle，通过在进程层面标记跨站数据泄露，来检测导致站点隔离绕过漏洞的语义缺陷。此外，我们设计了一个模糊测试器，通过钩住 IPC 通信来模拟被攻陷的渲染进程，尝试把浏览器进程当作混淆代理（confused deputy）加以利用。我们的工作在 Chrome 和 Firefox 中发现了四个安全漏洞：其中三个危害较轻的漏洞会跨站泄露数据，而第四个漏洞可使攻击者完全控制受害站点。",
+ "tl": "提出首个自动检测站点隔离绕过的方法：以进程级跨站数据泄漏为 oracle，并用模拟被攻破渲染进程、挂钩 IPC 的 fuzzer，在 Chrome 与 Firefox 中发现 4 个漏洞",
+ "top": "browser-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "site isolation",
+  "ipc fuzzing",
+  "confused deputy",
+  "renderer compromise",
+  "test oracle"
+ ]
+}

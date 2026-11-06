@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-088",
+ "tz": "Differential Trust：带有按纪元加权更新的动态多权威匿名凭证",
+ "az": "匿名凭证（ACs）是保护隐私的身份认证的基础，允许用户在不泄露身份的情况下证明自己拥有某些属性。最先进的匿名凭证将凭证签发分散到多个权威机构，通常采用 Shamir 秘密分享或聚合签名等技术。这种做法增强了系统的健壮性并消除了单点故障，但在凭证签发阶段平等对待所有权威机构。这种一视同仁的处理忽略了不同权威机构在可信度或所持权益上的差异。这一局限在权益证明（Proof-of-Stake）网络等现代去中心化系统中尤为突出，因为节点之间固有的信任差异无法在凭证签发过程中得到利用。为解决这一局限，我们提出了带纪元权重的多权威匿名凭证（Multi-Authority Anonymous Credentials with Epoch-Based Weights，MA-ACEW）这一概念，它是首个在凭证签发中考虑权威机构权重分布的多权威匿名凭证（MA-AC）模型。关键在于，当权威机构的权重分布在不同纪元间发生变化时，MA-ACEW 能够高效地更新凭证。MA-ACEW 的核心是我们提出的新型纪元绑定 Pointcheval-Sanders 签名（Epoch-Bound Pointcheval-Sanders Signature，EB-PS）原语，它将签名绑定到特定的时间纪元。这种时间绑定既支持纪元内基于权重的凭证签发，也支持跨纪元的高效非交互式凭证更新。我们形式化了 EB-PS 的 EUF-eCMA 不可伪造性要求，并在一个新的 STB-GPS 假设下证明我们的构造满足该要求。随后我们证明 MA-ACEW 构造实现了不可伪造性、匿名性和盲性。最后，我们给出了展示 EB-PS 和 MA-ACEW 效率的基准测试。值得一提的是，出示一个由 128 个部分凭证聚合而成的凭证平均只需 10.68 毫秒。",
+ "tl": "提出 MA-ACEW，称其为首个在凭证签发中考虑权威机构权重分布的多权威匿名凭证模型。核心是纪元绑定的 Pointcheval-Sanders 签名 EB-PS，支持纪元内按权重签发和跨纪元非交互更新；EB-PS 在新的 STB-GPS 假设下被证明满足 EUF-eCMA 不可伪造性，MA-ACEW 被证明具备不可伪造性、匿名性和盲性。出示由 128 个部分凭证聚合的凭证平均仅需 10.68 ms。",
+ "top": "signatures-credentials-primitives",
+ "alt": "threshold-distributed-keys",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "anonymous credentials",
+  "multi-authority",
+  "pointcheval-sanders signature",
+  "proof of stake",
+  "weighted issuance"
+ ]
+}

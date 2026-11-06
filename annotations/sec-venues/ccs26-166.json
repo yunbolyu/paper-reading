@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-166",
+ "tz": "针对受商用虚拟化混淆器保护的恶意软件的强制执行",
+ "az": "",
+ "tl": "研究对受商用虚拟化混淆器保护的恶意软件进行强制执行。",
+ "top": "malware-analysis-obfuscation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "forced execution",
+  "malware analysis",
+  "virtualization obfuscation",
+  "commercial packer"
+ ]
+}

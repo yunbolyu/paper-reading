@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-189",
+ "tz": "GoSe：基于运行时选项关系建模的命令行选项序列生成，用于安全测试",
+ "az": "",
+ "tl": "提出 GoSe，在运行时为命令行选项之间的关系建模，据此生成选项序列，用于安全测试。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "command-line options",
+  "fuzzing",
+  "option relationship",
+  "security testing"
+ ]
+}

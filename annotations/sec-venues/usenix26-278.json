@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-278",
+ "tz": "SoK：DARPA 的 AI Cyber Challenge（AIxCC）：竞赛设计、架构与经验教训",
+ "az": "DARPA 的 AI Cyber Challenge（AIxCC，2023–2025）是迄今规模最大的竞赛，旨在构建完全自主的网络推理系统（CRS），这些系统利用 AI 的最新进展——尤其是大语言模型（LLM）——来发现并修复真实世界开源软件中的漏洞。本文首次对 AIxCC 进行了系统性分析。我们依据设计文档、源代码、执行轨迹，以及与组织者和参赛团队的讨论，考察了竞赛的结构与关键设计决策，刻画了入围决赛的 CRS 的架构方法，并在最终排行榜之外分析了竞赛结果。我们的分析揭示了真正推动 CRS 表现的因素，指出了各团队取得的真正技术进步，并暴露了仍有待未来研究解决的局限。最后，我们总结了对组织未来竞赛的经验教训，以及关于在实践中部署自主 CRS 的更广泛见解。",
+ "tl": "依据设计文档、源代码、执行轨迹以及与组织方和参赛队的交流，系统分析 DARPA AIxCC 的竞赛结构、决赛 CRS 的架构与比赛结果，找出真正决定 CRS 表现的因素和仍未解决的局限。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "sok",
+  "llm-based"
+ ],
+ "kw": [
+  "aixcc",
+  "cyber reasoning system",
+  "autonomous vulnerability discovery",
+  "vulnerability remediation",
+  "large language models"
+ ]
+}

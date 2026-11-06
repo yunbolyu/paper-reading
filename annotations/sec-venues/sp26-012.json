@@ -1,0 +1,17 @@
+{
+ "id": "sp26-012",
+ "tz": "AI 写了我的论文，我只得到了这个漏报：评估商用 AI 文本检测器的有效性",
+ "az": "",
+ "tl": "测量商用 AI 文本检测器的有效性，从标题看关注的是漏报（false negative）。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "ai text detection",
+  "commercial detectors",
+  "false negative",
+  "llm-generated text"
+ ]
+}

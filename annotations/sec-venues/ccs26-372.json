@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-372",
+ "tz": "Schnorr 签名与 MuSig2 可联合安全使用，即使在确定性钱包中也是如此",
+ "az": "",
+ "tl": "标题称 Schnorr 签名与 MuSig2 可以联合安全地使用，即使在确定性钱包中也是如此（只有标题，无摘要）。",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "schnorr signatures",
+  "musig2",
+  "multi-signatures",
+  "deterministic wallets",
+  "joint security"
+ ]
+}

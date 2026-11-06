@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-262",
+ "tz": "当心堆：防止 CHERI 隔间之间的 capability 泄漏",
+ "az": "",
+ "tl": "关注 CHERI 隔间之间经由堆发生的 capability 泄漏，并提出防止这类泄漏的方法。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cheri",
+  "capability leakage",
+  "compartmentalization",
+  "heap"
+ ]
+}

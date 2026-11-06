@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-460",
+ "tz": "将 QNAME 最小化武器化：通过解析器编排实现无需基础设施的 DNS 放大",
+ "az": "",
+ "tl": "利用 DNS 的 QNAME 最小化机制，通过编排解析器实现无需基础设施的 DNS 放大。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "dns",
+  "qname minimization",
+  "amplification attack",
+  "recursive resolver",
+  "ddos"
+ ]
+}

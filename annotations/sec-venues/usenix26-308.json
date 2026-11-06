@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-308",
+ "tz": "TIMESLICE-SANDWICH:一种利用时间片调度的 GPU 侧信道攻击",
+ "az": "现代 GPU 支持并发应用之间的资源共享,由此引入了侧信道攻击的风险。尽管已有研究探索了利用共享 GPU 资源的 GPU 侧信道,但时间片调度(当今 GPU 中资源共享的一项标准特性)在侧信道攻击方面的安全影响在很大程度上仍未被探索。在本研究中,我们分析了 GPU 时间片调度机制下并发执行所引起的时序变化。我们首先确定时间片的上界,然后利用该上界估计并发程序时间片的持续时长,最终使我们能够推断该程序整体的 GPU 利用率模式。基于这一发现,我们提出 TIMESLICE-SANDWICH,一种新颖的 GPU 侧信道攻击,它利用时间片时长的变化来推断并区分受害者的执行模式。与已有的 GPU 侧信道攻击不同,TIMESLICE-SANDWICH 不要求对特定共享资源存在争用。在我们的实验中,TIMESLICE-SANDWICH 在神经网络恢复攻击中平均取得 94.40% 的 F1 分数,在 Google Chrome 上的网站指纹攻击中平均取得 92.84% 的 Top-1 准确率,证明了其有效性。即使存在噪声,我们的攻击在神经网络恢复上仍平均取得 73.74% 的 F1 分数。最后,我们讨论了应对现代 GPU 资源共享架构中由时间片模式带来的侧信道风险的潜在缓解措施。",
+ "tl": "提出 GPU 侧信道攻击 TIMESLICE-SANDWICH：利用 GPU 时间片调度中时间片时长的变化推断受害程序的执行模式，不需要争用特定的共享资源。神经网络恢复攻击的平均 F1 为 94.40%，有噪声时为 73.74%；Chrome 网站指纹攻击的平均 Top-1 准确率为 92.84%。",
+ "top": "gpu-accelerator-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "gpu side channel",
+  "time-sliced scheduling",
+  "website fingerprinting",
+  "neural network recovery"
+ ]
+}

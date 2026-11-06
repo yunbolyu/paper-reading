@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-109",
+ "tz": "DeepIvy：借助 CPU 侧可信执行环境迈向加速器级速度的安全模型推理",
+ "az": "",
+ "tl": "提出 DeepIvy：借助 CPU 侧 TEE 做安全模型推理，目标是让速度接近加速器。",
+ "top": "private-verifiable-ml",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "secure inference",
+  "trusted execution environment",
+  "accelerator",
+  "model inference"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-226",
+ "tz": "KingsGuard：在真实世界 TEE 漏洞下保护 Enclave 数据",
+ "az": "可信执行环境（TEE）通过提供免受不可信软件影响的隔离 enclave，已成为保护敏感计算的基石。然而，enclave 代码和底层硬件设计中的漏洞会削弱其安全保证，即使有强隔离保证，敏感数据仍可能泄露。本文提出 KINGSGUARD，一种新型 TEE 设计，系统性地监控并控制敏感数据在 enclave 内部的传播。通过在硬件中实施细粒度的数据流跟踪与检查，我们的方法确保敏感数据不会离开 enclave 边界，从而弥合了 TEE 理想化威胁模型与其实际实现之间的差距。此外，为了在安全性与实际功能之间取得平衡，我们在 enclave 边界处引入了受控降密（declassification），允许有意地向外部世界释放数据。我们在 RISC-V 处理器上实现的 KINGSGUARD，在 FPGA 上综合后带来 10.8% 的硬件面积开销和 5.69% 的性能开销。",
+ "tl": "提出 KingsGuard TEE 设计，在硬件中做细粒度数据流跟踪与检查，阻止敏感数据离开 enclave，并支持边界处的受控降密（declassification）；在 RISC-V 处理器上实现，FPGA 综合后硬件面积开销 10.8%，性能开销 5.69%",
+ "top": "tee-confidential-computing",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "trusted execution environment",
+  "enclave",
+  "information flow tracking",
+  "declassification",
+  "risc-v"
+ ]
+}

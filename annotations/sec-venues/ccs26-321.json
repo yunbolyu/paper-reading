@@ -1,0 +1,20 @@
+{
+ "id": "ccs26-321",
+ "tz": "PiMRef：利用知识库不变量推断不断演化的鱼叉式钓鱼邮件",
+ "az": "钓鱼邮件是网络犯罪杀伤链中的关键一环，原因在于受害者邮箱账户的可达性高，且发起钓鱼活动的成本低。钓鱼邮件这种不断演化的特性，使得传统的基于规则和基于特征工程的钓鱼邮件检测器在攻防猫鼠游戏中处境艰难。在这项工作中，我们表明，大语言模型（LLM）可以被有效利用来生成基于个人画像的鱼叉式钓鱼邮件，从而攻破主流范式的钓鱼邮件检测器。为防御这类基于 LLM 的鱼叉式钓鱼攻击，我们提出 PiMRef，这是首个基于参照的方案，利用基于知识的不变量来检测不断演化的钓鱼邮件，针对的是鱼叉式钓鱼所特有的身份冒充攻击。我们的依据在于：有说服力的钓鱼邮件往往包含「可证伪的声明」，这些声明与某些真实世界的事实相矛盾。在技术上，给定一封邮件，PiMRef (i) 发现发件人声称的身份，(ii) 对照一个可动态扩展的知识库验证发件人的邮件域名，(iii) 推断鼓励对方进行下一步互动的行动号召指令。与 D-Fence、HelpHed 和 ChatSpamDetector 等现有基线相比，PimRef 将误报率降至 0.81%，同时在 Nazario 和 PhishPot 等传统钓鱼基准上保持 90.7%-93.1% 的召回率。在 SpearMail 上（这是我们新构建的基准，包含 14,672 封针对 681 个公开个人画像、由 LLM 生成的鱼叉式钓鱼邮件），PimRef 达到 86.4% 的召回率，且不产生额外误报。我们的代码已公开于 https://github.com/code-philia/PhishEmail。",
+ "tl": "提出 PiMRef。它借助知识库中的不变量识别冒充身份的鱼叉式钓鱼邮件。PiMRef 在常规基准上误报率为 0.81%、召回率为 90.7%–93.1%，在新建的 LLM 生成鱼叉邮件基准 SpearMail 上召回率为 86.4%，且没有增加误报。",
+ "top": "ml-detection-malware-phishing",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "defense",
+  "benchmark-dataset",
+  "llm-based"
+ ],
+ "kw": [
+  "spear-phishing",
+  "phishing email detection",
+  "knowledge base",
+  "identity impersonation",
+  "llm-generated phishing"
+ ]
+}

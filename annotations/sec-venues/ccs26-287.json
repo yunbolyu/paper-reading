@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-287",
+ "tz": "带私有元数据比特的非交互式匿名令牌",
+ "az": "",
+ "tl": "构造一种非交互式匿名令牌，令牌可携带一个私有元数据比特。",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "anonymous tokens",
+  "private metadata bit",
+  "non-interactive",
+  "privacy pass"
+ ]
+}

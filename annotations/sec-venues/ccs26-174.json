@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-174",
+ "tz": "从载荷到插件：JavaScript 注入攻击活动的 Web 规模生态归因",
+ "az": "",
+ "tl": "在 Web 规模上把 JavaScript 注入攻击活动的载荷追溯到插件生态，完成攻击活动的生态归因。",
+ "top": "attack-campaign-measurement",
+ "alt": "web-application-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "javascript injection",
+  "attack attribution",
+  "plugin ecosystem",
+  "web measurement"
+ ]
+}

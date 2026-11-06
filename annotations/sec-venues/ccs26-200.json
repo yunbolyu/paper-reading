@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-200",
+ "tz": "HoneyCodes：验证方被攻陷后仍可审计的短码认证",
+ "az": "",
+ "tl": "提出 HoneyCodes，一种在验证方被攻破后仍可审计的短码认证方案。",
+ "top": "authentication-identity",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "short-code authentication",
+  "verifier compromise",
+  "auditability",
+  "authentication"
+ ]
+}

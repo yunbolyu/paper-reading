@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-306",
+ "tz": "PackCNN：面向基于 BSGS 的隐私保护卷积神经网络推理的自适应数据打包",
+ "az": "",
+ "tl": "PackCNN 为基于 BSGS 的隐私保护卷积神经网络推理设计自适应数据打包方法。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "privacy-preserving inference",
+  "homomorphic encryption",
+  "bsgs",
+  "data packing",
+  "cnn"
+ ]
+}

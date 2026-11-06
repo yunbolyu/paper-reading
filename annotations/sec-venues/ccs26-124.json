@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-124",
+ "tz": "面向高效门限 CKKS 的分布式密钥生成",
+ "az": "",
+ "tl": "面向高效门限 CKKS 的分布式密钥生成。",
+ "top": "threshold-distributed-keys",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "distributed key generation",
+  "threshold fhe",
+  "ckks",
+  "homomorphic encryption"
+ ]
+}

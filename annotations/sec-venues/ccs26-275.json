@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-275",
+ "tz": "MTEscape：通过常规内存破坏漏洞绕过异步内核 MTE",
+ "az": "",
+ "tl": "提出 MTEscape，借助常规内存破坏漏洞绕过内核中异步模式的 MTE 防护。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "memory tagging extension",
+  "kernel exploitation",
+  "memory corruption",
+  "mitigation bypass"
+ ]
+}

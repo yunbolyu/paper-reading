@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-343",
+ "tz": "当 AIOps 变成「AI Oops」：通过遥测数据操纵颠覆 LLM 驱动的 IT 运维",
+ "az": "面向 IT 运维的 AI（AIOps）正在改变组织管理复杂软件系统的方式，它将异常检测、事件诊断和修复自动化。现代 AIOps 方案日益依赖基于 LLM 的自主 agent 来解读遥测数据并以极少的人工干预采取纠正措施，有望带来更快的响应速度和运维成本节约。在这项工作中，我们对 AIOps 方案进行了首次安全分析，表明 AI 驱动的自动化再一次带来了深重的安全代价。我们证明，攻击者可以操纵系统遥测数据，误导 AIOps agent 采取损害其所管理基础设施完整性的行动。我们提出了一些技术，可通过诱发错误的请求可靠地注入遥测数据，这些请求借助一种对抗式奖励黑客（reward-hacking）来影响 agent 行为：即看似合理但并不正确的系统错误解读，从而引导 agent 的决策。我们的攻击方法 AIOpsDoom 是全自动的——结合了侦察、模糊测试和 LLM 驱动的对抗输入生成——并且无需任何关于目标系统的先验知识。为应对这一威胁，我们提出 AIOpsShield，一种防御机制，它利用遥测数据的结构化特性以及用户生成内容所起的作用极小这一点，对遥测数据进行净化。实验表明，AIOpsShield 能可靠地阻断基于遥测数据的攻击，且不影响 agent 的正常性能。最终，这项工作揭示了 AIOps 是一种新兴的、可导致系统被攻陷的攻击向量，并强调了对具备安全意识的 AIOps 设计的迫切需求。",
+ "tl": "对 AIOps 做了首次安全分析。提出全自动攻击 AIOpsDoom，通过诱发错误的请求篡改遥测数据，误导 LLM 运维 agent 执行破坏基础设施的操作。另提出防御 AIOpsShield，实验显示它能拦截这类攻击且不影响正常性能。",
+ "top": "llm-agent-security",
+ "alt": "ai-security-operations-analysis",
+ "tg": [
+  "attack",
+  "defense",
+  "llm-based"
+ ],
+ "kw": [
+  "aiops",
+  "llm agents",
+  "telemetry manipulation",
+  "reward hacking",
+  "telemetry sanitization"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-413",
+ "tz": "Rust 安全性的幻象：用 LLM 检测模块化的 unsafe 函数",
+ "az": "",
+ "tl": "用 LLM 检测 Rust 代码中的模块化 unsafe 函数，标题把这类问题称为 Rust 安全的「幻象」（只有标题）。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "rust",
+  "unsafe code",
+  "memory safety",
+  "large language models"
+ ]
+}

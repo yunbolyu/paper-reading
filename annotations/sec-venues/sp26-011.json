@@ -1,0 +1,17 @@
+{
+ "id": "sp26-011",
+ "tz": "Agent 式 Concolic 执行",
+ "az": "",
+ "tl": "提出「agentic concolic execution」：用 agent 来做 concolic 执行（具体的 agent 设计与评估对象，标题未说明）。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "concolic execution",
+  "llm agents",
+  "symbolic execution",
+  "vulnerability discovery"
+ ]
+}

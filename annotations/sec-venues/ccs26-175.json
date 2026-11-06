@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-175",
+ "tz": "从提示到 Pwn：在 ML 推理过程中利用 GPU 内存错误",
+ "az": "",
+ "tl": "研究在 ML 推理过程中，如何由提示词入手利用 GPU 内存错误实施攻击。",
+ "top": "gpu-accelerator-security",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "gpu",
+  "memory errors",
+  "ml inference",
+  "exploitation"
+ ]
+}

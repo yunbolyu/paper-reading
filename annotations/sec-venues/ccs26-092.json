@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-092",
+ "tz": "面向分布式输入集合的通信高效私有 Join and Compute",
+ "az": "",
+ "tl": "面向分布式输入集合，提出一种通信高效的私有 Join and Compute（Private Join and Compute）方法。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private join and compute",
+  "private set intersection",
+  "secure multi-party computation",
+  "communication efficiency"
+ ]
+}

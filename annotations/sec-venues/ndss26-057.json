@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-057",
+ "tz": "CoLD:面向网络入侵检测的协同标签去噪框架",
+ "az": "标签噪声是网络入侵检测中的一大挑战,会导致错误分类并降低检测准确率。现有处理噪声标签的方法往往缺乏对网络流量的深入洞察,只是盲目地重构标签分布来过滤带噪标签的样本,因而性能欠佳。本文从因果关联的角度揭示了噪声标签对入侵检测模型的影响,将性能下降归因于网络流量中跨类别特征的局部一致性。受此启发,我们提出 CoLD,一个面向网络入侵检测的协同标签去噪框架(Collaborative Label Denoising)。CoLD 将原始特征集划分为多个子集,并采用局部联合学习(Local Joint Learning)来打破局部一致性,迫使编码器学习细粒度且鲁棒的表示。它进一步应用因果协同去噪(Causal Collaborative Denoising),通过分析多个表示与其可能的真实标签之间的因果差异来检测并过滤噪声标签,从而得到一个净化后的数据集,用于训练抗噪声的分类器。在多个基准数据集上的实验表明,CoLD 能有效提升分类性能以及对标签噪声的鲁棒性,凸显了其在噪声环境中增强网络入侵检测系统的潜力。",
+ "tl": "从因果关联角度解释标签噪声如何损害入侵检测模型，提出 CoLD 框架：先把特征集拆成多个子集做局部联合学习，再按多个表征与其可能真实标签之间的因果分歧过滤噪声标签；在多个基准数据集上提升了分类性能和对标签噪声的鲁棒性。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "network intrusion detection",
+  "label noise",
+  "label denoising",
+  "causal inference",
+  "representation learning"
+ ]
+}

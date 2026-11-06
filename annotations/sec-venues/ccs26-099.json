@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-099",
+ "tz": "跨用户/应用的网络攻击——通过恶意用户/应用劫持 TCP 连接并投毒 DNS 缓存",
+ "az": "针对 TCP 以及（基于 UDP 的）DNS 客户端—服务器连接的 off-path 网络攻击，如今通常被认为不具可行性，原因是这些协议内置了安全特性，例如分别采用随机化的 TCP（初始）序列号和随机化的 UDP 源端口。在这项工作中，我们反驳了这一假设：我们证明，运行在客户端上的无特权恶意应用（实际上处于 off-path 位置）与远程 off-path 攻击者相结合，即可对此类连接发起强大的网络攻击。我们展示了恶意应用与远程攻击者之间这种本地—远程协作如何能够推断敏感的连接状态，包括 TCP 序列号和 DNS 存根解析器的 UDP 源端口。我们的攻击利用 bind() 等标准 socket API 调用、IP 选项等协议机制，以及 cBPF 和 procfs 等操作系统特性，来推断目标连接所使用的 TCP 初始序列号（ISN）和 UDP 源端口。具体而言，我们利用了主流操作系统中所实现的 ISN 生成算法的某些特性。我们在 Linux、Android、Windows、macOS 和 iOS 上演示了 TCP 连接劫持，并针对 Windows、Android 以及 Linux 中广泛使用的 systemd-resolved DNS 存根解析器演示了 DNS 缓存投毒。我们在多种操作系统和现实部署环境下评估了我们的技术，其中包括位于保留端口的 NAT 集成路由器之后的环境。我们已将这些技术披露给 Microsoft、Apple、Linux 和 Google，并促成了若干补丁的发布。",
+ "tl": "让客户端上无特权的恶意应用与远程 off-path 攻击者配合，用 bind()、IP 选项、cBPF 和 procfs 推断 TCP 初始序列号与 UDP 源端口。在 Linux、Android、Windows、macOS、iOS 上演示了 TCP 劫持，在 Windows、Android、systemd-resolved 上演示了 DNS 缓存投毒，相关厂商已发布多个补丁。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "tcp hijacking",
+  "dns cache poisoning",
+  "off-path attack",
+  "initial sequence number",
+  "side channel"
+ ]
+}

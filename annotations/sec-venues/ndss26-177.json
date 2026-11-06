@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-177",
+ "tz": "PIRANHAS：非层级异步 swarm 中的隐私保护远程证明",
+ "az": "远程证明是评估远程设备完整性的一种基础安全机制。在实践中，证明方案的广泛采用受到两方面阻碍：缺乏公开可验证性，以及现有协议需要交互。Ebrahimi 等人（NDSS'24）近期的一项工作构造了公开可验证的非交互式远程证明，但忽略了证明敏感系统时的另一项重要需求：隐私保护。类似的需求也出现在 IoT swarm 中：许多可能在处理敏感数据的设备需要共同产生一份单一的证明。本文同时应对这两项挑战。我们提出 PIRANHAS，一种面向单个设备和 swarm 的、公开可验证、异步且匿名的证明方案。我们利用 zk-SNARK，将任意经典的对称式远程证明方案转换为非交互、公开可验证且匿名的方案。验证者只能确认证明的有效性，而无法获知所涉设备的任何身份信息。对于 IoT swarm，PIRANHAS 使用递归 zk-SNARK 为整个 swarm 聚合证明。我们的系统支持任意网络拓扑，并允许节点动态加入和离开网络。我们为单设备和 swarm 两种设置提供了形式化安全性证明，表明我们的构造满足所期望的安全保证。此外，我们使用 Noir 和 Plonky2 框架提供了该方案的开源实现，聚合运行时间仅为 356ms。",
+ "tl": "提出 PIRANHAS，用 zk-SNARK 把对称远程证明方案改造成非交互、可公开验证且匿名的方案，用递归 zk-SNARK 聚合整个 IoT 群的证明。基于 Noir 与 Plonky2 开源实现，聚合耗时 356ms。",
+ "top": "zero-knowledge-proofs",
+ "alt": "firmware-embedded",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "remote attestation",
+  "zk-snark",
+  "iot swarm",
+  "anonymous attestation",
+  "recursive proofs"
+ ]
+}

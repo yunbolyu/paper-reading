@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-249",
+ "tz": "面向私有集合运算的恶意安全洗牌分布式 OPRF",
+ "az": "",
+ "tl": "构造一种具备恶意安全性的洗牌式分布式 OPRF 协议，并将其应用于私有集合运算。",
+ "top": "mpc-fhe",
+ "alt": "threshold-distributed-keys",
+ "tg": [],
+ "kw": [
+  "oblivious pseudorandom function",
+  "distributed oprf",
+  "malicious security",
+  "shuffle",
+  "private set operations"
+ ]
+}

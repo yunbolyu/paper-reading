@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-014",
+ "tz": "Alias 等于 Zone？通过跟随 CNAME 的跨域验证对域名托管服务实施大规模隐蔽接管",
+ "az": "CNAME 记录定义了域名之间的别名关系，被广泛用于服务托管和负载均衡。我们发现，主流域名托管提供商在域名所有权验证过程中误解了 CNAME 的语义。它们会把经过 CNAME 重定向之后的 DNS 记录当作别名域名的有效挑战令牌，即使这些域名并未配置任何令牌。基于这一缺陷，我们提出了 ALIASLEAP，一种新型域名接管攻击，能够劫持 CNAME 链中别名域名的托管服务。ALIASLEAP 在现实世界中构成严重威胁：我们识别出四家电子邮件托管提供商和七家 Web 托管提供商存在漏洞，影响超过两百万个域名，其中包括 Tranco Top 1M 域名列表中的 20 万个。ALIASLEAP 具有很强的隐蔽性，因为存在漏洞的 CNAME 链通常是合法且长期存在的：约一半持续超过 12 个月，多达 19,819 个域名已暴露超过 10 年。我们提出了缓解策略，并向 11 家受影响的托管提供商负责任地披露了 ALIASLEAP，其中八家予以确认。我们呼吁互联网社区重新审视 CNAME 记录的使用实践与能力边界。",
+ "tl": "发现域名托管商在所有权验证中错误跟随 CNAME，据此提出域名接管攻击 ALIASLEAP，确认 4 家邮件与 7 家 Web 托管商受影响，涉及 200 多万个域名（含 Tranco Top 1M 中的 20 万个），已向 11 家披露，8 家确认",
+ "top": "internet-protocols-infrastructure",
+ "alt": "web-application-security",
+ "tg": [
+  "attack",
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "cname",
+  "domain takeover",
+  "domain ownership verification",
+  "dns",
+  "hosting providers"
+ ]
+}

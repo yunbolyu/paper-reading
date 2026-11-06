@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-291",
+ "tz": "STALEUS：通过内存不一致性攻破 AMD SEV-SNP",
+ "az": "AMD SEV-SNP 在 AMD 平台上提供机密计算能力。为了保护机密虚拟机，AMD 依赖一个称为平台安全处理器（Platform Security Processor，PSP）的可信协处理器。PSP 运行在一个 Arm 核上，该核通过专用硬件桥接连接到 x86 互连。我们证明，恶意的 hypervisor 可以配置其中一个桥接，使 PSP 相对于 x86 缓存处于缓存不一致状态。我们提出了一种名为 STALEUS 的新型攻击，展示如何利用这一漏洞攻破 SEV-SNP。我们通过在一个已完成完整远程证明（fully attested）的 CVM 内实现任意读写原语，展示了 STALEUS 的影响。",
+ "tl": "提出 STALEUS 攻击。恶意 hypervisor 可以配置连接 PSP 与 x86 互连的一座硬件桥，使 PSP 与 x86 缓存失去一致性，从而攻破 SEV-SNP，在完成远程证明的 CVM 内获得任意读写原语。",
+ "top": "tee-confidential-computing",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "amd sev-snp",
+  "platform security processor",
+  "cache incoherence",
+  "malicious hypervisor",
+  "confidential vm"
+ ]
+}

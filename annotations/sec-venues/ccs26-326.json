@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-326",
+ "tz": "PORTA：系统化发现身份代理（Identity Broker）中的漏洞",
+ "az": "",
+ "tl": "提出 PORTA，用于系统化地发现身份代理（identity broker）中的漏洞。",
+ "top": "authentication-identity",
+ "alt": "web-application-security",
+ "tg": [],
+ "kw": [
+  "identity broker",
+  "single sign-on",
+  "vulnerability discovery",
+  "authentication"
+ ]
+}

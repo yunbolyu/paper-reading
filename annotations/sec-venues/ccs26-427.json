@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-427",
+ "tz": "Titan：基于群上 IOP 的高效多项式承诺",
+ "az": "",
+ "tl": "提出 Titan，从群上的交互式预言证明（IOP）构造高效的多项式承诺方案",
+ "top": "zero-knowledge-proofs",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "polynomial commitments",
+  "interactive oracle proofs",
+  "groups",
+  "snark"
+ ]
+}

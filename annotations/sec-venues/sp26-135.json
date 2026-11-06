@@ -1,0 +1,18 @@
+{
+ "id": "sp26-135",
+ "tz": "NanoTag：面向 ARM MTE 上高效字节粒度溢出检测的系统支持",
+ "az": "内存安全漏洞（如缓冲区溢出和释放后使用）是生产环境中软件安全问题的主要成因。基于软件的方法（例如 Address Sanitizer（ASAN））可以高精度地检测此类漏洞，但开销高得难以接受。ARM 的内存标记扩展（Memory Tagging Extension，MTE）为在硬件中以低得多的开销检测这些漏洞提供了一条有前景的替代途径。本文对 ARM MTE 的首个量产实现（Google Pixel 8）进行了深入调查，发现与 ASAN 等基于软件的方法相比，MTE 在漏洞检测上只能达到较粗的精度，主要原因在于其 16 字节的标记粒度。为解决这一问题，我们提出 NANOTAG，这是一个在未经修改的、启用 MTE 的二进制程序中，仅需对内存分配器做极少改动，即可按字节粒度概率性检测缓冲区溢出的系统，并为内部测试引入了显式的检测–性能权衡。NANOTAG 通过为可能需要粒度内溢出检测的标记粒度块（tag granule）设置绊线（tripwire）来实现字节粒度的缓冲区溢出检测。对绊线的内存访问会在软件中触发额外的溢出检测，而其余访问则仍使用 MTE 的硬件来检测漏洞。我们基于 Scudo Hardened Allocator 实现了 NANOTAG，它是自 Android 11 起 Android 上的默认内存分配器。我们在主流基准测试和真实案例研究上的评估结果表明，NANOTAG 能检测到几乎与 ASAN 一样多的内存安全漏洞，同时在 MTE SYNC 模式下产生与 Scudo Hardened Allocator 相近的运行时开销。",
+ "tl": "研究了首个量产的 ARM MTE 实现（Google Pixel 8），发现其 16 字节标记粒度导致检测精度较粗。为此提出 NanoTag：基于 Scudo 分配器，用 tripwire 在未修改的二进制上按概率检测字节粒度的溢出。在所测基准与真实案例上，检出的内存安全漏洞接近 ASAN，开销与 MTE SYNC 模式下的 Scudo 相近。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "arm mte",
+  "memory tagging",
+  "buffer overflow detection",
+  "scudo allocator",
+  "address sanitizer"
+ ]
+}

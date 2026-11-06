@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-384",
+ "tz": "SLAC：在 Apple Silicon 上通过系统级缓存实现的访问驱动式 CPU 到 GPU 侧信道攻击",
+ "az": "现代异构片上系统（System-on-Chip）设计将 CPU 核心与 GPU 集成在一起，二者共享末级缓存（LLC）或系统级缓存（SLC）。这种共享暴露出一个新的跨域攻击面，而现有针对集成平台的攻击，要么利用粗粒度的缓存占用争用，要么要求攻击者与受害者在 GPU 上共驻才能获得精确的计时测量。本文以 Apple Silicon 异构 SoC 为目标，发现 GPU 的内存访问会在共享 SLC 中留下组级（set-level）足迹，且无特权的 CPU 进程可以观察到这些足迹。这一敏锐的观察使我们首次实现了针对 GPU 工作负载的细粒度、访问驱动式、Prime+Probe 风格的 CPU 到 GPU 缓存侧信道攻击。我们首先逆向了 Apple M1 SLC 的组索引函数，以及本地私有缓存与 SLC 之间的交互。基于这些发现，我们构建了 CPrime+CProbe SLC 侧信道技术，可在缓存组粒度上从 CPU 监控 GPU 受害者的活动。随后我们提出一种加速变体 GPrime+CProbe，攻击者借助 GPU 更快地对 SLC 进行 priming，使隐蔽信道吞吐量增至原来的 6.4 倍。最后，我们利用这些新的侧信道演示了两种端到端隐私攻击：针对图神经网络（GNN）的图边重建攻击，在五个数据集上达到 90% 的边准确率；以及 LLM 隐私攻击，在 TinyLlama 和 GPT-2 Medium 模型上恢复输入关键词的准确率最高达 94.8%，恢复模型响应的准确率最高达 88.9%。我们的结果揭示了 Apple Silicon 中一类新的微架构漏洞，并呼吁为异构 SoC 设计安全的系统缓存。",
+ "tl": "在 Apple Silicon 上逆向 M1 系统级缓存（SLC）的组索引函数，构建从 CPU 侧监测 GPU 负载的 Prime+Probe 类侧信道 CPrime+CProbe。加速变体让隐蔽信道吞吐量提升到 6.4 倍。对 GNN 的图边重建准确率达 90%；对 TinyLlama 与 GPT-2 Medium 的输入关键词恢复准确率最高 94.8%。",
+ "top": "gpu-accelerator-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "cache side channel",
+  "system-level cache",
+  "apple silicon",
+  "prime+probe",
+  "gpu"
+ ]
+}

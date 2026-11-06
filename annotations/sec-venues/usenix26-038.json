@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-038",
+ "tz": "BenchChecker：评估面向 LLM 的缺陷修复基准的可信度",
+ "az": "尽管大语言模型（LLM）在自动程序修复（APR）方面展现出潜力，但现有基准存在数据污染问题，即测试样本出现在训练集中，从而人为抬高了性能。为此，我们提出 BenchChecker，一个同时兼容开源与闭源模型的框架，通过检测此类污染来支持更可信的评估。基于「持续存在的补丁很可能保留在用于训练的近期仓库快照中」这一观察，BenchChecker 采用基于取证的两阶段检测流程，仅使用模型的文本输出以及公开的仓库历史。第一阶段进行仓库存在性测试，用代码前缀探测模型，以推断其训练中是否包含该仓库；第二阶段进行补丁存在性测试，通过相似度对齐和测试套件验证来确认补丁的持续存在。在以 The Stack v2 训练的 StarCoder-15B、StarCoder2-15B 和 CodeGen2-16B 上的评估表明，BenchChecker 在六个基准上实现了稳健的检测，AUC 约为 0.9。此外，将 BenchChecker 应用于 SWE-bench Verified 和 Multi-SWE-bench 发现，在中等难度任务上，过滤被污染的样本会使大多数 LLM 的报告解决率相对原始解决率降低超过 20%。",
+ "tl": "提出 BenchChecker，基于取证思路分两阶段检测程序修复基准的数据污染：先查仓库是否在训练集中，再查补丁是否在快照中留存。在三个模型、六个基准上 AUC 约 0.9。用它过滤 SWE-bench Verified 与 Multi-SWE-bench 后，多数 LLM 在中等难度任务上的解决率相对下降超过 20%。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "data contamination",
+  "automatic program repair",
+  "benchmark credibility",
+  "swe-bench",
+  "training data detection"
+ ]
+}

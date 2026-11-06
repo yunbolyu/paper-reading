@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-341",
+ "tz": "PSDissect：一种基于 CFG 引导、保持语义的 PowerShell 脚本交互式去混淆框架",
+ "az": "",
+ "tl": "提出 PSDissect，一个由控制流图引导、保持语义的交互式 PowerShell 脚本去混淆框架。",
+ "top": "malware-analysis-obfuscation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "powershell",
+  "deobfuscation",
+  "control flow graph",
+  "script obfuscation"
+ ]
+}

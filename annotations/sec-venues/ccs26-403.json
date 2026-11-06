@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-403",
+ "tz": "SymSan：通过参数空间对称性缓解大语言模型中的恶意软件嵌入",
+ "az": "",
+ "tl": "提出 SymSan，利用参数空间对称性缓解把恶意软件嵌入大语言模型参数的攻击。",
+ "top": "malware-analysis-obfuscation",
+ "alt": "poisoning-backdoors-model-integrity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "malware embedding",
+  "large language models",
+  "parameter space symmetry",
+  "model integrity"
+ ]
+}

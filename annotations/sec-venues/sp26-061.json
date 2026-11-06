@@ -1,0 +1,16 @@
+{
+ "id": "sp26-061",
+ "tz": "基于分解的洗牌隐私放大最优界",
+ "az": "洗牌已被证明可以放大差分隐私保证，从而获得更有利的隐私—效用权衡。为刻画并计算这种放大效应，已有两个基础性的分析框架被提出：Balle 等人（CRYPTO 2019）提出的 privacy blanket，以及 Feldman 等人（FOCS 2021、SODA 2023）提出的 clone（包括标准版本与更强的变体）。这些框架有共同的基础：将本地随机化器分解为结构化的组成部分再加以分析。在这项工作中，我们提出了一个统一的分析框架——通用 clone 范式（general clone paradigm），它涵盖了所有可能的分解，clone 分解与 blanket 分解是其中的特例。在该框架内，我们确定了最优分解，它恰好就是 privacy blanket 所使用的分解。此外，我们基于快速傅里叶变换（FFT）设计了一种简单高效的算法，用于计算最优的隐私放大界。实验结果表明，我们计算得到的上界与下界几乎吻合，说明了我们方法的紧致性。基于该方法，我们还推导出了洗牌模型中 LDP 机制的联合（joint）组合与并行（parallel）组合的最优放大界。",
+ "tl": "提出涵盖所有分解方式的通用 clone 范式，clone 与 privacy blanket 两种分解是它的特例，并确定最优分解正是 privacy blanket 所用的那种；再用基于 FFT 的算法计算最优放大界，实验中上界与下界几乎吻合；还推导出洗牌模型中 LDP 机制联合组合与并行组合的最优放大界。",
+ "top": "differential-privacy",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "differential privacy",
+  "shuffle model",
+  "privacy amplification",
+  "local differential privacy",
+  "fast fourier transform"
+ ]
+}

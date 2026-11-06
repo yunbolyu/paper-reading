@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-015",
+ "tz": "身边的「外星人」：观测公共互联网上的私有或保留 IP",
+ "az": "欺骗流量仍是网络卫生方面的一大隐患，因为它通过掩盖攻击来源、妨碍取证分析，使分布式拒绝服务（DDoS）攻击成为可能。网络卫生不佳的一个关键指标，是公共互联网中存在 Bogon 流量，即携带无效或不可路由源地址的数据包，其成因是配置错误或过滤不足。尽管 BCP 38 和 BCP 84 等源地址验证（SAV）建议由来已久，Bogon 过滤的部署仍不一致。在这项工作中，我们分析了 CAIDA Ark 平台 2017–2024 年共八年的 traceroute 测量数据，并辅以来自 RIPE RIS 和 RouteViews 的历史 BGP 数据，以量化数据平面中 Bogon 地址的普遍程度及其特征。我们观察到对最佳实践的普遍不遵从：82.69% 至 97.83% 的 Ark 观测点遇到的 traceroute 路径中含有 Bogon IP，且以 RFC1918 地址为主。总体而言，21.11% 的 traceroute 包含 RFC1918 地址，涉及 RFC6598（1.68%）和 RFC3927（0.08%）的比例则更小。我们识别出 15,500 多个转发 Bogon 流量的自治系统（AS），但其中只有 11.88% 在超过一半的测量中如此。与 Spoofer 项目和 MANRS 交叉比对后发现，控制平面与数据平面的保证之间存在显著差距：转发 Bogon 源数据包的 AS 中有 52.71% 被归类为不可欺骗，这表明 SAV 的部署并不完整或并不有效。",
+ "tl": "基于 CAIDA Ark 八年（2017–2024）traceroute 数据，并结合 BGP 历史数据，测量公网数据面中的 Bogon 地址：82.69% 到 97.83% 的观测点会遇到含 Bogon IP 的路径，超过 15,500 个 AS 转发 Bogon 流量，其中 52.71% 被归为不可伪造。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "bogon addresses",
+  "source address validation",
+  "ip spoofing",
+  "traceroute",
+  "bcp 38"
+ ]
+}

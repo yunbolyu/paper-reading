@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-270",
+ "tz": "Sliced Rényi Pufferfish 隐私：易处理的隐私化机制与带梯度裁剪的隐私学习",
+ "az": "我们研究 Pufferfish 隐私（PP）族中隐私化机制的设计与隐私计量。具体而言，鉴于近期的 Rényi Pufferfish 隐私（RPP）框架存在维数灾难，且缺乏适用于迭代学习的实用组合工具，我们提出了 Sliced Rényi Pufferfish 隐私（SRPP）。SRPP 保留了 PP/RPP 的语义（可自定义的秘密，以及具有概率感知的秘密与数据集之间的关系），同时通过 Average SRPP 和 Joint SRPP 两种切片度量，以基于投影的量化取代高维 Rényi 散度。我们构建了切片 Wasserstein 机制，给出了可靠的 SRPP 证书和闭式的高斯噪声校准。针对迭代学习系统，我们引入了带梯度裁剪的 SRPP-SGD 方案，以及基于 History-Uniform Caps（HUC）和感知子采样的变体（sa-HUC）的新计量器，使得在共同的切片几何下能够实现先分解后组合的隐私化以及可加组合。在静态和迭代隐私化上的实验表明，所提框架展现出良好的隐私-效用权衡，以及实用的可扩展性。",
+ "tl": "针对 Rényi Pufferfish 隐私的维度灾难问题和迭代学习中缺少组合工具的问题，提出切片版 SRPP，给出切片 Wasserstein 机制和闭式高斯噪声校准，并设计带梯度裁剪的 SRPP-SGD 及 HUC 类隐私核算器；实验显示隐私与效用的权衡较好，且具实际可扩展性。",
+ "top": "differential-privacy",
+ "alt": "private-verifiable-ml",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "pufferfish privacy",
+  "renyi divergence",
+  "sliced wasserstein",
+  "gradient clipping",
+  "privacy accounting"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-317",
+ "tz": "PhantomChannel：利用 BLE 链路层流量解析边界盲区的寄生式隐蔽信道",
+ "az": "",
+ "tl": "提出 PhantomChannel，利用 BLE 链路层流量中的解析边界盲区构建寄生式隐蔽信道",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "bluetooth low energy",
+  "covert channel",
+  "link layer",
+  "parsing"
+ ]
+}

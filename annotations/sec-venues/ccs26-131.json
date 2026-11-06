@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-131",
+ "tz": "DRIP：通过逐 token 表示编辑与残差融合防御提示注入",
+ "az": "大语言模型（LLM）正越来越多地被集成到 IT 基础设施中，按照预先定义的指令处理用户数据。然而，传统 LLM 仍然容易受到提示注入攻击，即恶意用户向数据中注入指令性 token 以颠覆模型行为。现有防御方法训练 LLM 在语义上区分数据 token 与指令 token，但仍难以（1）在效用与安全性之间取得平衡，以及（2）防止数据中类似指令的语义覆盖预期指令。我们提出 DRIP，它（1）精确地移除数据部分 token 中的指令语义，同时保留其数据语义；（2）即使在强对抗内容下，也能稳健地保持预期指令的作用。为了对数据 token 进行「去指令化」，DRIP 引入了一种数据整理与训练范式，其中包含一个轻量级的表示编辑模块，用于编辑数据部分中类似指令的 token 的嵌入，在不损害效用的前提下增强安全性。为确保指令不可被覆盖，DRIP 增加了一个极小的残差模块，削弱对抗性数据覆盖原始指令的能力。我们在 LLaMA 8B 和 Mistral 7B 上评估 DRIP，在三个提示注入基准（SEP、AlpacaFarm 和 InjecAgent）上与 StruQ、SecAlign、ISE 和 PFT 进行比较。DRIP 将角色分离得分提高了 12-49%，在自适应攻击下将攻击成功率降低了 66% 以上，并且与未做防御的模型效用相当，为提示注入鲁棒性确立了新的最先进水平。",
+ "tl": "提出提示注入防御 DRIP：用轻量的表示编辑模块去除数据段中 token 的指令语义，再用残差模块防止原指令被覆盖。在 LLaMA 8B 与 Mistral 7B 上，角色分离得分提升 12-49%，自适应攻击下攻击成功率降低 66% 以上，效用与未防御模型相当。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "prompt injection",
+  "representation editing",
+  "instruction-data separation",
+  "adaptive attacks"
+ ]
+}

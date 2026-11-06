@@ -1,0 +1,16 @@
+{
+ "id": "ndss26-099",
+ "tz": "FirmCross：检测基于 Linux 的固件中现代 C-Lua 混合 Web 服务里的污点式漏洞",
+ "az": "静态污点分析已成为检测基于 Linux 的固件 Web 服务中潜在漏洞的一项基本技术。然而，现有工作普遍过度简化了固件 Web 服务的构成。具体而言，漏洞检测的范围只考虑 C 二进制文件（即从目标固件中提取出的那些）。在这项工作中，我们观察到现代固件广泛地将 Lua 脚本/字节码与 C 二进制文件结合起来实现混合 Web 服务，显然，那些面向 C 二进制文件的漏洞检测技术很难取得令人满意的性能。有鉴于此，我们提出了 FirmCross，一个专门面向 C-Lua 混合 Web 服务的自动化污点式漏洞检测器。与现有检测器相比，FirmCross 能够自动对目标固件中的 Lua 字节码进行去混淆，额外识别 Lua 代码空间中独特的污点源，并系统地捕获 C-Lua 跨语言污点流。在评估中，在包含来自 11 家厂商的 73 个固件镜像的数据集上，FirmCross 检测到的漏洞数量是 SoTA 方法（即 MangoDFA 和 LuaTaint）的 6.82～14.5 倍。值得注意的是，FirmCross 帮助在目标固件镜像中发现了 610 个 0-day 漏洞。在向厂商报告这些漏洞后，截至目前已分配了 31 个漏洞编号。",
+ "tl": "FirmCross 面向 Linux 固件中由 C 与 Lua 混合实现的 Web 服务做跨语言污点分析，并能对 Lua 字节码去混淆。在 11 家厂商的 73 个固件上，检出漏洞数为 MangoDFA、LuaTaint 的 6.82～14.5 倍，共发现 610 个 0-day，已获 31 个漏洞编号。",
+ "top": "firmware-embedded",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "taint analysis",
+  "linux-based firmware",
+  "lua bytecode",
+  "cross-language analysis",
+  "web services"
+ ]
+}

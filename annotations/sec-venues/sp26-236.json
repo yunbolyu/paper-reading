@@ -1,0 +1,17 @@
+{
+ "id": "sp26-236",
+ "tz": "Vega：基于现有凭证的低延迟零知识证明",
+ "az": "",
+ "tl": "提出 Vega：一种能在现有凭证上生成零知识证明的低延迟方案。",
+ "top": "zero-knowledge-proofs",
+ "alt": "authentication-identity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "credentials",
+  "low latency",
+  "selective disclosure"
+ ]
+}

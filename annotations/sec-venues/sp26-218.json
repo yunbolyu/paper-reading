@@ -1,0 +1,17 @@
+{
+ "id": "sp26-218",
+ "tz": "声音背后的人：揭秘基于多模态大语言模型的音频私人属性画像",
+ "az": "",
+ "tl": "研究多模态大语言模型从音频中对说话人私人属性进行画像的问题。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "audio privacy",
+  "attribute inference",
+  "multimodal large language models",
+  "voice profiling"
+ ]
+}

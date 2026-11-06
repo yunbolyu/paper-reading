@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-291",
+ "tz": "Olingo：支持 DKG 与可识别中止的门限格签名",
+ "az": "",
+ "tl": "提出 Olingo，一种支持分布式密钥生成（DKG）与可识别中止的门限格签名方案。",
+ "top": "threshold-distributed-keys",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "threshold signatures",
+  "lattice-based signatures",
+  "distributed key generation",
+  "identifiable abort"
+ ]
+}

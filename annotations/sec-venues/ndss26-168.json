@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-168",
+ "tz": "PANDORA:基于不确定性感知度量学习的边缘物联网轻量级对抗防御",
+ "az": "本质上资源受限的物联网(IoT)设备快速增多,显著扩大了攻击面,并暴露出网络中的关键脆弱点。因此,依赖静态的、基于签名方法的传统入侵检测系统(IDS)已越来越过时。现代对手如今采用复杂的、自动化的、往往是全新的(零日)攻击,可以轻易绕过这类传统防御。此外,现有基于机器学习的 IDS 模型在真实场景中往往无法应对概念漂移等挑战,也无法泛化到未见过的威胁。为弥补这些不足,我们提出 PANDORA(Probabilistic Adversarial Network Defense Over Resource-constrained Architectures),这是一个用于检测边缘设备上零日攻击的新型端到端框架。PANDORA 有三项关键贡献:1)它学习不确定性感知的概率嵌入,以构建网络流量的稳健表示;2)它引入一种新颖的概率流形结构化与距离(PMSD)损失函数,可实现有效的零样本泛化;3)它采用高效的 Mamba-专家混合(MoE)架构,用于端侧部署。为验证我们的方法,我们还提出了 TTDFIOTIDS2025 数据集,这是一个新的高保真基准,包含复杂的、通过程序生成的攻击。我们的大量评估表明,PANDORA 显著优于最先进的模型,在 CICIDS2017 上仅需 10 样本适配即可达到 0.971 的 F1 分数。关键的是,它在域偏移下的零样本检测中准确率最高可达 99%;部署在 Raspberry Pi 上时,内存占用低至 24 MB,吞吐量最高可达 4.26 flows/sec,证明了其在实时边缘安全中的实际可行性。",
+ "tl": "提出 PANDORA，面向边缘 IoT 的零日攻击检测框架，结合不确定性感知的概率嵌入、PMSD 损失与 Mamba-MoE 架构，并发布新数据集 TTDFIOTIDS2025。在 CICIDS2017 上 10-shot 适配的 F1 为 0.971，域偏移下零样本检测准确率最高 99%。部署在 Raspberry Pi 上时内存占用 24 MB，吞吐最高 4.26 flows/sec。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "intrusion detection",
+  "zero-day attack",
+  "metric learning",
+  "mixture of experts",
+  "edge iot"
+ ]
+}

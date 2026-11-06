@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-243",
+ "tz": "迷失于迁移：揭示并行 Java-Kotlin 实现中的 Android 框架漏洞",
+ "az": "Android 在应用和核心系统组件中除 Java 之外也采用了 Kotlin。在这一转变过程中，我们观察到 Android 开源项目（AOSP）中存在并行实现，即同一组件同时以 Java 和 Kotlin 实现。原则上，它们的功能目的完全相同；实际上，却可能出现细微的语义差异。这类差异本身并不是漏洞，但它们提供了有用的线索，可能揭示周边强制执行逻辑中的缺陷。据我们所知，本文首次对 Android 框架中的 Java-Kotlin 并行实现进行了系统性研究，并考察了其安全影响。我们设计并构建了 ParaDroid，一个能够大规模识别并行方法并比较其行为的分析框架。ParaDroid 将代码规范化为字节码级别的中间表示，重建类到源码的映射，并利用大语言模型推理方法语义、识别行为差异。在 AOSP Android 14-16 上的评估中，ParaDroid 识别出 329 对并行方法和 37 处存在漏洞的差异。我们已将可被利用的问题负责任地披露给 Android 安全团队。其中三个漏洞和两个缺陷已被确认，并已分配两个 CVE 编号。我们的结果表明，并行的 Java-Kotlin 代码路径为发现现代 Android 中的安全缺陷提供了一个切实可行的攻击面。",
+ "tl": "对 Android 框架中 Java 与 Kotlin 的并行实现做系统研究。构建的 ParaDroid 借助 LLM 比对方法语义，在 AOSP Android 14-16 上找出 329 对并行方法、37 处有漏洞的语义差异，其中 3 个漏洞获确认，分配了 2 个 CVE。",
+ "top": "os-kernel-isolation",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "llm-based",
+  "measurement"
+ ],
+ "kw": [
+  "android framework",
+  "aosp",
+  "kotlin migration",
+  "semantic divergence",
+  "vulnerability discovery"
+ ]
+}

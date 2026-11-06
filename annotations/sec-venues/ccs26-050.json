@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-050",
+ "tz": "带张量门的认证混淆",
+ "az": "",
+ "tl": "研究带张量门（tensor gates）的认证混淆（authenticated garbling）",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "authenticated garbling",
+  "garbled circuits",
+  "tensor gates",
+  "secure multi-party computation"
+ ]
+}

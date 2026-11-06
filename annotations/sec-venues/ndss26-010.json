@@ -1,0 +1,20 @@
+{
+ "id": "ndss26-010",
+ "tz": "需要采取行动：GitHub Actions 安全实践的混合方法研究",
+ "az": "GitHub Actions 已成为主流的持续集成/持续交付（CI/CD）平台，然而 SolarWinds 和 tj-actions/changed-files 等近期供应链攻击凸显了此类系统中的严重安全漏洞。尽管 GitHub 提供了官方安全实践来缓解这些风险，但这些实践在现实中的落实程度仍然未知。我们开展了一项混合方法研究，分析了 338,812 个公开仓库并调查了 100 多名开发者，以了解 GitHub Actions 中安全实践的落实情况。我们的发现表明，五项关键安全实践的落实率低得惊人，范围从 0.6% 到 52.9%。我们识别出三大主要障碍：缺乏认知（最多达 71.6% 的未采用者不知道这些实践）、对适用性的误解，以及对运维成本的担忧。组织所有权、近期开发活跃度等仓库特征与更好的安全实践落实显著相关。基于这些实证洞见，我们提出了可操作的建议：使干预策略与适当的自动化程度相匹配，改进通知设计以支持认知，加强平台和 IDE 层面的辅助，并澄清关于风险和适用性的文档说明。",
+ "tl": "用混合方法研究 GitHub Actions 安全实践的落实情况：分析 338,812 个公开仓库并调查 100 多名开发者，五项关键实践的落实率在 0.6% 到 52.9% 之间；归纳出缺乏认知、对适用性的误解、担心运维成本三类障碍。",
+ "top": "supply-chain-patching",
+ "alt": "developers-organizations-practice",
+ "tg": [
+  "measurement",
+  "human-study",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "github actions",
+  "ci/cd security",
+  "software supply chain",
+  "security practices",
+  "mixed-methods study"
+ ]
+}

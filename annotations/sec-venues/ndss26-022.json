@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-022",
+ "tz": "防御 LLM 间接提示注入攻击，只需注意力",
+ "az": "大语言模型（LLM）已被集成到许多应用（如 web agent）中，以执行更复杂的任务。然而，由 LLM 驱动的应用易受间接提示注入（Indirect Prompt Injection，IPI）攻击，即指令经由不可信的外部数据源被注入。本文提出了 Rennervate，一个用于检测和阻止 IPI 攻击的防御框架。Rennervate 利用注意力特征在细粒度的 token 级别检测隐蔽的注入，从而实现精确的净化，在消除 IPI 攻击的同时保持 LLM 的功能。具体而言，token 级检测器通过一种两步注意力池化机制实现，该机制聚合注意力头和响应 token 以进行 IPI 检测与净化。此外，我们构建了一个细粒度 IPI 数据集 FIPI，并将其开源以支持后续研究。大量实验验证了 Rennervate 优于 15 种商业和学术界的 IPI 防御方法，在 5 个 LLM 和 6 个数据集上取得了高精确率。我们还证明了 Rennervate 可迁移到未见过的攻击，并且对自适应对手具有鲁棒性。",
+ "tl": "提出 Rennervate，利用注意力特征经两步注意力池化在 token 级检测并清除间接提示注入，并构建 FIPI 数据集；在 5 个 LLM、6 个数据集上优于 15 种商用与学术防御",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "llm-agent-security",
+ "tg": [
+  "defense",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "indirect prompt injection",
+  "attention features",
+  "token-level detection",
+  "sanitization",
+  "adaptive attack"
+ ]
+}

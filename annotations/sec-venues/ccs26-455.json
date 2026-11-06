@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-455",
+ "tz": "VUnitFuzz：将 PHP sink 验证从整体执行中解耦，用于污点式漏洞检测",
+ "az": "",
+ "tl": "提出 VUnitFuzz，把 PHP 汇聚点（sink）的验证从整体执行中拆出来，用于检测污点类漏洞。",
+ "top": "web-application-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "php",
+  "taint-style vulnerability",
+  "sink verification",
+  "fuzzing",
+  "web application"
+ ]
+}

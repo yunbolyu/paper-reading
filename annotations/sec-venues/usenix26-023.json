@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-023",
+ "tz": "ARM MTE 的实际性能",
+ "az": "我们首次对 ARM MTE 硬件性能在四种不同微架构上进行了全面分析：Google Pixel 8 和 Pixel 9 上的 ARM Big（A7x）、Little（A5x）和 Performance（Cortex-X）核心，以及 Ampere Computing 的 AmpereOne CPU 核心。我们还包含了对 Apple M5 芯片上 MTE 的初步分析。我们在 MTE 的主要应用——概率性内存安全——上考察其性能，既使用 SPEC CPU 基准测试，也使用 RocksDB、Nginx、PostgreSQL 和 Memcached 等服务器工作负载。虽然 MTE 通常表现出较为适度的开销，但我们也在某些基准测试上观察到高达 6.64× 的性能下降。我们找出了这些开销的微架构成因，以及未来处理器中可以改进之处。随后，我们分析了 MTE 在更专门的安全应用中的性能，如内存追踪、time-of-check time-of-use 防护、沙箱和 CFI。在其中一些情形下，MTE 目前即具有显著优势，而在另一些情形下，其收益微乎其微，或将取决于未来的硬件。最后，我们探讨了先前刻画 MTE 性能的工作在哪些方面因方法或实验错误而不完整或不正确。",
+ "tl": "在 Pixel 8/9 的三类核心与 AmpereOne 上全面测量 ARM MTE 的性能，并对 Apple M5 做了初步分析。在 SPEC 与服务器负载上，开销通常不大，但部分基准最高慢 6.64 倍；论文找出造成这些开销的微架构原因，评估了 MTE 在内存追踪、TOCTOU 防护、沙箱与 CFI 中的表现，并指出以往工作因方法或实验错误而不完整或不正确之处。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "arm mte",
+  "memory tagging",
+  "memory safety",
+  "performance overhead",
+  "microarchitecture"
+ ]
+}

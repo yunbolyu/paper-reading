@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-344",
+ "tz": "qedb：富有表达力且模块化的可验证数据库（无需 SNARK）",
+ "az": "",
+ "tl": "提出 qedb，一个不依赖 SNARK、兼具表达力与模块化的可验证数据库。",
+ "top": "zero-knowledge-proofs",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "verifiable databases",
+  "verifiable computation",
+  "authenticated queries",
+  "snark-free"
+ ]
+}

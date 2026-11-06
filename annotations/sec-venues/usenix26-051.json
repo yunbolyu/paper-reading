@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-051",
+ "tz": "Bulbasaur：面向灰盒模糊测试的分支引导在线变异器生成",
+ "az": "覆盖率引导的灰盒模糊测试（CGF）的关键在于生成能够满足分支约束的输入，以探索代码的深层区域。现有的 CGF 技术提出了多种方法来提高求解此类约束的概率，但它们仍然依赖通用变异器，而通用变异器缺乏精确操纵相关输入字节以满足复杂约束的能力。我们的分析表明，LLM 可以通过生成定制化的变异器来更准确地求解分支约束。这些变异器使模糊测试器能够对到达目标分支的输入进行局部化且可复用的修改，从而产生精确的变异以满足目标约束。为此，我们提出 Bulbasaur，一个基于 LLM 在线生成变异器的分支引导框架。Bulbasaur 采用 hard frontier 引导的分支选择来识别关键分支，持续收集并组织相关的静态与动态上下文以支持高质量的变异器生成，并采用高效且自适应的策略在模糊测试过程中应用所生成的变异器。我们在 FuzzBench 和 UniFuzz 基准上评估 Bulbasaur。结果表明，与最先进的模糊测试器相比，Bulbasaur 将行覆盖率和分支覆盖率分别最高提升 23.18% 和 24.46%，发现了 21 个所有基线均未发现的漏洞，并在 OSS-Fuzz 上发现了 15 个此前未知的漏洞，所有这些漏洞均已被分配 CVE 编号。",
+ "tl": "Bulbasaur 在灰盒模糊测试中以分支为导向，在线用 LLM 生成定制变异器来求解分支约束；在 FuzzBench 与 UniFuzz 上，相对最先进的模糊测试器，行覆盖率与分支覆盖率最多提升 23.18% 与 24.46%，发现 21 个所有基线均未发现的漏洞，并在 OSS-Fuzz 上发现 15 个此前未知的漏洞，均已获 CVE",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "greybox fuzzing",
+  "mutator generation",
+  "branch constraints",
+  "coverage-guided fuzzing",
+  "fuzzbench"
+ ]
+}

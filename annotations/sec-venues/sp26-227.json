@@ -1,0 +1,18 @@
+{
+ "id": "sp26-227",
+ "tz": "Transparent Domain eXtensions：通过 DDR5 内存总线介入攻破 Intel 可信执行环境实现",
+ "az": "",
+ "tl": "通过在 DDR5 内存总线上进行介入，攻破 Intel 可信执行环境（TEE）的实现。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "memory bus interposition",
+  "ddr5",
+  "intel tdx",
+  "trusted execution environment",
+  "confidential computing"
+ ]
+}

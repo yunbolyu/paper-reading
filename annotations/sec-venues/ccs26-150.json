@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-150",
+ "tz": "评估 Web 上的持续访问攻击",
+ "az": "",
+ "tl": "评估 Web 上的持续访问（ongoing access）攻击。",
+ "top": "web-application-security",
+ "alt": "authentication-identity",
+ "tg": [],
+ "kw": [
+  "ongoing access",
+  "web security",
+  "session management",
+  "access revocation"
+ ]
+}

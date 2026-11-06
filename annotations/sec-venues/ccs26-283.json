@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-283",
+ "tz": "多元多项式通用哈希函数的新设计",
+ "az": "",
+ "tl": "给出基于多元多项式的通用哈希函数的新设计。",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "universal hash function",
+  "multivariate polynomial",
+  "message authentication",
+  "symmetric cryptography"
+ ]
+}

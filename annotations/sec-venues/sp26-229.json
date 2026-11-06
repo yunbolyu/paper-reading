@@ -1,0 +1,15 @@
+{
+ "id": "sp26-229",
+ "tz": "TrigFuzz：以触发条件为导向的定向模糊测试",
+ "az": "",
+ "tl": "提出 TrigFuzz，用触发条件引导定向模糊测试。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "directed fuzzing",
+  "triggering conditions",
+  "vulnerability discovery",
+  "greybox fuzzing"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sp26-006",
+ "tz": "一种无需额外成本的以太坊 PoS 活性攻击",
+ "az": "",
+ "tl": "提出一种针对以太坊权益证明的活性攻击，按标题所述，攻击者无需额外成本。",
+ "top": "consensus-bft",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "ethereum",
+  "proof of stake",
+  "liveness attack",
+  "consensus"
+ ]
+}

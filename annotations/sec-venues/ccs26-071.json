@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-071",
+ "tz": "BoardRunner：基于高保真组合式设备模型的自动固件重托管",
+ "az": "",
+ "tl": "提出 BoardRunner，用高保真、可组合的设备模型自动完成固件重托管。",
+ "top": "firmware-embedded",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "firmware rehosting",
+  "device models",
+  "embedded systems",
+  "emulation"
+ ]
+}

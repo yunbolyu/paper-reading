@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-248",
+ "tz": "MAKO：通过类型关系展开精化间接调用目标",
+ "az": "",
+ "tl": "提出 MAKO，通过展开类型关系来精化间接调用的目标集合。",
+ "top": "program-binary-analysis",
+ "alt": "memory-safety-exploitation",
+ "tg": [],
+ "kw": [
+  "indirect call resolution",
+  "type analysis",
+  "call graph",
+  "control-flow integrity"
+ ]
+}

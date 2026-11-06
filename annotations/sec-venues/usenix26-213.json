@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-213",
+ "tz": "Orbit：利用整数线性规划技术优化安全推理中的 rescale 与 bootstrap 放置",
+ "az": "全同态加密（FHE）允许在不解密的情况下对加密数据进行计算。理论上，FHE 使隐私保护机器学习成为可能。然而在实践中，它对真实工作负载而言仍慢得不切实际。拖慢速度的一大来源是 bootstrap 操作；在面向张量工作负载的常用 FHE 方案 CKKS 中，尺度管理和 rescale 操作使这一速度下降进一步加剧。面向机器学习推理的 FHE 编译器旨在通过将高层张量程序编译为优化的 CKKS 计算，使 bootstrap 放置与尺度管理变得高效而简单。遗憾的是，现有方法错失了关键的优化机会，因为它们忽视了 CKKS 程序的一个关键性质：bootstrap 与 rescale 的放置通过层级预算（level budget）从根本上相互耦合。在本文中，我们提出 Orbit，一个 FHE 编译器，它通过一种新颖的整数线性规划（ILP）建模联合优化 bootstrap 与 rescale 的放置，该建模同时考虑密文层级与尺度约束。为使这一建模对结构化张量工作负载（尤其是卷积神经网络）可求解，我们引入了三种技术，在保持最优性的同时降低 ILP 的复杂度。在五种工作负载和多种密码学参数配置下，Orbit 相比 DaCapo 取得 19% 的几何平均加速，相比 Orion 为 73%，相比 ReSBM 为 52%，将编译时间控制在 6 分钟以内，并使模型精度保持在与明文执行相差 0.3% 以内。",
+ "tl": "提出 FHE 编译器 Orbit，用整数线性规划联合优化 CKKS 中 bootstrap 与 rescale 的放置位置。在五个工作负载上，几何平均速度比 DaCapo、Orion、ReSBM 分别快 19%、73%、52%，编译时间不超过 6 分钟。",
+ "top": "mpc-fhe",
+ "alt": "private-verifiable-ml",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "fully homomorphic encryption",
+  "ckks",
+  "bootstrapping",
+  "integer linear programming",
+  "fhe compiler"
+ ]
+}

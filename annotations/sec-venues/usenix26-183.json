@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-183",
+ "tz": "具有理论基础的低成本硬标签对抗攻击",
+ "az": "仅依赖 top-1 预测的硬标签黑盒攻击,是最具挑战性、同时也最具实际意义的威胁模型之一。尽管近期取得了进展,现有方法仍面临两个关键局限:(1)它们忽视了初始化的关键作用,主要关注优化策略;(2)它们严重依赖经验性启发式方法,缺乏理论保证。为弥补这一差距,我们建立了一个统一的理论框架,表明现有的符号翻转(sign-flipping)式硬标签攻击可以被理解为对真实梯度符号的近似。在这一有原则的分析指导下,我们提出了一种新型攻击框架,其特点是零查询初始化策略和模式驱动优化(Pattern-Driven Optimization,PDO)算法。我们提供了理论保证:我们的初始化相比随机基线与真实梯度符号具有更高的余弦相似度,并且我们的 PDO 模块相比基线搜索方法实现了显著更低的查询复杂度。在 CIFAR-10、ImageNet 和 ObjectNet 上开展的大量实验——涵盖标准模型与对抗训练模型、商用 API 以及 CLIP 模型——表明,我们的方法在成功率和效率两方面均持续优于 SOTA 硬标签攻击,在低查询预算下尤其如此。此外,我们的方法在被破坏的数据(ImageNet-C)、生物医学图像(PathMNIST)以及分割等稠密预测任务上表现出稳健的泛化能力。值得注意的是,它绕过了有状态防御 Blacklight,检出率为 0%。",
+ "tl": "建立统一理论框架，把现有符号翻转式硬标签攻击解释为对真实梯度符号的近似，并据此提出零查询初始化与模式驱动优化算法 PDO；在 CIFAR-10、ImageNet、ObjectNet 上，成功率与效率均持续优于 SOTA 硬标签攻击，低查询预算下尤其明显；能绕过有状态防御 Blacklight，检出率为 0%。",
+ "top": "adversarial-examples-robustness",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "hard-label attack",
+  "black-box adversarial attack",
+  "query efficiency",
+  "gradient sign estimation",
+  "stateful defense"
+ ]
+}

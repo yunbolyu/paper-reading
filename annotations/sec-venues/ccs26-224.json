@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-224",
+ "tz": "保持 KEM-IND-CCA 安全性的 Jasmin ML-KEM 编译",
+ "az": "",
+ "tl": "研究 Jasmin 实现的 ML-KEM 的编译过程，使编译后的代码保持 KEM 的 IND-CCA 安全性。",
+ "top": "crypto-implementation-security",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "ml-kem",
+  "jasmin",
+  "secure compilation",
+  "ind-cca",
+  "verified cryptography"
+ ]
+}

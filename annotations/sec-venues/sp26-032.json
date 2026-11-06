@@ -1,0 +1,17 @@
+{
+ "id": "sp26-032",
+ "tz": "BreakFAST：针对 Infinity Fabric 的混淆代理攻击以攻破 AMD SEV-SNP",
+ "az": "",
+ "tl": "提出 BreakFAST，一种针对 AMD Infinity Fabric 的混淆代理攻击，用于攻破 AMD SEV-SNP。",
+ "top": "tee-confidential-computing",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "amd sev-snp",
+  "infinity fabric",
+  "confused deputy",
+  "confidential computing"
+ ]
+}

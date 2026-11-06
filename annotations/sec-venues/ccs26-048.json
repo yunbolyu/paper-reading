@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-048",
+ "tz": "AuditPay：可控监督下的匿名支付",
+ "az": "",
+ "tl": "提出 AuditPay，一种支持可控监督的匿名支付方案。",
+ "top": "private-payments-decentralized-identity",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "anonymous payments",
+  "auditability",
+  "regulatory oversight",
+  "privacy"
+ ]
+}

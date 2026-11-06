@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-094",
+ "tz": "针对胁迫的不经意方案编译：Anamorphic 构造",
+ "az": "",
+ "tl": "提出一种「变形（anamorphic）」构造，把不经意方案编译成能抵抗胁迫的形式。",
+ "top": "signatures-credentials-primitives",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "anamorphic encryption",
+  "coercion resistance",
+  "oblivious schemes",
+  "cryptographic compiler"
+ ]
+}

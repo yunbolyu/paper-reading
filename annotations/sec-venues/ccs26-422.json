@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-422",
+ "tz": "想得更多，harness 更好：基于数据流聚合与工作流分解的自动 harness 生成",
+ "az": "",
+ "tl": "提出一种结合数据流聚合与工作流分解的自动 harness 生成方法。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [],
+ "kw": [
+  "harness generation",
+  "fuzzing",
+  "dataflow aggregation",
+  "workflow decomposition"
+ ]
+}

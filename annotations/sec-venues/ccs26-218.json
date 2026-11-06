@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-218",
+ "tz": "IoTProber：基于分层图检索增强生成的互联网规模 IoT 设备识别",
+ "az": "",
+ "tl": "提出 IoTProber，用层次化图检索增强生成方法做互联网规模的 IoT 设备识别。",
+ "top": "ai-security-operations-analysis",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "iot device identification",
+  "retrieval-augmented generation",
+  "graph rag",
+  "internet-wide scanning"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-211",
+ "tz": "STIR/SHAKEN：一杯密码学笨拙的鸡尾酒",
+ "az": "",
+ "tl": "分析 STIR/SHAKEN 在密码学方面的笨拙之处。",
+ "top": "protocol-analysis-formal",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "stir/shaken",
+  "caller id authentication",
+  "telephony",
+  "cryptographic protocol"
+ ]
+}

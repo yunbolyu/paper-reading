@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-015",
+ "tz": "摊销随机数开销：基于 Common Shares 的 SDitH 签名高效掩码实现",
+ "az": "MPC-in-the-Head（MPCitH）签名在后量子部署中颇具吸引力，但其在结构上易受侧信道泄漏的影响：验证会打开几乎所有模拟视图，因此任何与剩余未打开视图相关的泄漏都可能被放大并被利用来恢复见证（witness）。在 NIST 附加签名征集轮次所考虑的基于 MPCitH 的签名候选方案中，Syndrome-Decoding-in-the-Head（SDitH）-Hypercube 对此问题尤为敏感，因为其签名过程结合了：（i）涉及非线性算术计算的离线末方补全，（ii）在线 Baum–Nof（BN）算术检查，以及（iii）生成或吸收含秘密值的 Keccak 海绵调用。据我们所知，这是首个在 Cortex-M4 上针对 SDitH-Hypercube、与协议兼容的实现级掩码保护架构。我们的实现结合了三种技术，每种技术保护一个对攻击至关重要的热点：（i）Common Shares，用于摊销离线阶段掩码乘法所需的掩码随机数；（ii）Sec/Pub 类型规范，尽早重构在 transcript 中公开的值及验证者可重构的值，以避免在线 BN 内核中代价高昂的 Sec×Sec gadget；（iii）选择性掩码 Keccak 后端，仅应用于含秘密值的海绵调用位置。在 L1 参数集上，Common Shares 将算术掩码随机数从强不干扰（SNI）配置的 8.37 KiB/签名降至 16 B/签名，而 Sec/Pub 类型化优化则从在线 BN 内核中减少了 3,264 B/签名。当对 Keccak 进行掩码时，掩码随机数主要由海绵函数主导：使用 DOM-Keccak 时为 41,118.75 KiB/签名，使用 SNI-Keccak 时为 82,237.50 KiB/签名，这促使我们采用选择性掩码哈希和可调后端。我们在 Cortex-M4 上实现了低栈占用的参考签名器以及所有受保护的签名器。在各受保护配置中，签名耗时 913.7–1,542.0 Mcycles（为参考实现的 1.84×–3.10×），占用不超过 155.6 KiB flash、136.7 KiB 静态 RAM 和 7.96 KiB 签名栈。在 Cortex-M4 上进行的 100 万条轨迹的一阶固定对随机测试向量泄漏评估（TVLA）实验显示，保护之后不再检测到先前观察到的泄漏峰值。",
+ "tl": "据作者所知首个协议兼容的 SDitH-Hypercube 掩码实现（Cortex-M4），结合 Common Shares、Sec/Pub 类型规范与选择性掩码 Keccak；L1 参数下算术掩码随机数从每签名 8.37 KiB 降到 16 B，签名耗时为参考实现的 1.84 至 3.10 倍，100 万条轨迹的 TVLA 不再检出原有泄漏峰",
+ "top": "crypto-implementation-security",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "sdith",
+  "mpc-in-the-head",
+  "masking",
+  "side-channel",
+  "cortex-m4"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-408",
+ "tz": "TDDM-Melatt：面向可泛化加密流量分类的解耦记忆与扩散框架",
+ "az": "加密流量的广泛采用对当前基于网络流量监测的安全态势感知系统提出了严峻挑战。在现有的数据集驱动的训练与测试研究中，虚假特征相关性引发的捷径学习（shortcut learning），以及真实世界流量的长尾分布造成的样本不均衡，使得流量识别性能难以泛化到真实世界的网络流量。针对这些局限，我们提出 TDDM-Melatt，一种基于解耦记忆并结合基于扩散的数据增强的流量分类框架。首先，我们设计了 Melatt，一种记忆解耦的流量表征模型，它采用竞争门控长短期记忆网络（Competitive Gating Long Short-Term Memory，CG-LSTM）来构建编码器和解码器。我们设计了一种无虚假相关的预训练与推理范式，采用严格的拓扑匿名化和冻结预训练编码器的策略，切断模型学习虚假特征的路径。在推理阶段，由下游分类器在冻结的表征之上高效地完成分类。其次，我们提出了一种针对流量数据特点设计的流量去噪扩散模型（Traffic Denoising Diffusion Model，TDDM）。我们在 4 个具有代表性的公开基准数据集上开展了大量实验。在严格的流级别划分与匿名化条件下，TDDM-Melatt 优于 6 个基础分类模型和 6 个 SOTA 表征学习模型。所提出的方法为真实网络环境中的加密流量分类提供了一条新的、有效的技术路径。",
+ "tl": "提出 TDDM-Melatt：基于 CG-LSTM 的记忆解耦表征模型，配合严格拓扑匿名化与冻结预训练编码器切断虚假特征的学习路径，再用流量去噪扩散模型做数据增强；在 4 个公开基准数据集上、严格流级别划分与匿名化条件下优于 6 个基础分类模型与 6 个 SOTA 表征学习模型。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "encrypted traffic classification",
+  "diffusion model",
+  "data augmentation",
+  "shortcut learning",
+  "lstm"
+ ]
+}

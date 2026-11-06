@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-038",
+ "tz": "ArchProof：面向 ONNX 模型中休眠门路径后门的可靠输出贡献证书",
+ "az": "",
+ "tl": "提出 ArchProof，针对 ONNX 模型中休眠门控路径后门给出可靠（sound）的输出贡献证书。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "architectural backdoor",
+  "onnx",
+  "certification",
+  "model integrity"
+ ]
+}

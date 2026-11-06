@@ -1,0 +1,15 @@
+{
+ "id": "sp26-031",
+ "tz": "对后量子 Hash-and-Sign 签名进行盲化",
+ "az": "",
+ "tl": "研究对后量子 Hash-and-Sign 签名的盲化。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "blind signature",
+  "hash-and-sign",
+  "post-quantum signature",
+  "lattice"
+ ]
+}

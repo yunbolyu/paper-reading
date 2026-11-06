@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-284",
+ "tz": "针对 BFV 和 BGV 的新 IND-CPA-D 攻击",
+ "az": "",
+ "tl": "针对 BFV 与 BGV 同态加密方案提出新的 IND-CPA-D 攻击。",
+ "top": "mpc-fhe",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "ind-cpa-d",
+  "bfv",
+  "bgv",
+  "homomorphic encryption",
+  "decryption leakage"
+ ]
+}

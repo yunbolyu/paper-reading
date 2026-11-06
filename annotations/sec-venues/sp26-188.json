@@ -1,0 +1,17 @@
+{
+ "id": "sp26-188",
+ "tz": "秘密状态泄漏攻击及其对 EMV 非接触式支付 App 的影响",
+ "az": "",
+ "tl": "研究针对 EMV 非接触式支付应用的秘密状态泄漏攻击，并分析这类攻击的影响。",
+ "top": "mobile-app-ecosystems",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "emv",
+  "contactless payment",
+  "mobile payment apps",
+  "secret state leakage"
+ ]
+}

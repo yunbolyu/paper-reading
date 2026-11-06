@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-049",
+ "tz": "BugAuditor：通过不一致的防御性代码审计检测 Bug",
+ "az": "现代软件系统包含复杂的行为，处理不当时容易产生 Bug。检测此类 Bug 需要可靠的 oracle，而构造 oracle 需要项目特定的知识，因此十分困难。先前的研究主要从可比较的代码偏差、文档或历史 Bug 中获取 oracle。然而，这些来源本身存在局限，导致许多项目特定的 Bug 未被检测到。本文提出将不一致的防御性处理作为一种新的 Bug oracle，用于 LLM 驱动的 Bug 审计。具体而言，我们观察到现实系统中存在大量防御性代码，开发者在安全敏感的上下文中主动应用防御性处理以预防 Bug，而此类处理中的不一致可能预示着 Bug。为实现这一想法，我们设计了 BugAuditor，一个通过不一致的防御性处理进行 Bug 审计的框架。BugAuditor 首先在整个代码库中定位防御性代码片段；然后对代码进行推理，推断其安全意图和底层防御模式，刻画相关的安全敏感行为与防御性处理；最后，BugAuditor 应用推断出的模式审计代码库，并报告同一安全敏感行为在不同上下文中的不一致防御性处理。我们在 Linux 内核上评估 BugAuditor。结果表明，BugAuditor 能有效挖掘防御性代码中蕴含的、现有方法所遗漏的项目特定知识。利用推断出的防御模式，BugAuditor 检测到 54 个长期潜伏的 Bug，包括资源泄漏、信息泄漏和无效指针解引用。截至目前，已有 20 个 Bug 在最新版本中得到确认并修复，并有两个已被分配 CVE 编号。",
+ "tl": "提出把代码库中不一致的防御性处理作为 LLM 驱动 Bug 审计的新 oracle，BugAuditor 推断防御模式后审计 Linux 内核，发现 54 个长期潜伏的 Bug，其中 20 个已确认修复，2 个已获 CVE",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "bug oracle",
+  "defensive code",
+  "linux kernel",
+  "llm-driven auditing",
+  "resource leak"
+ ]
+}

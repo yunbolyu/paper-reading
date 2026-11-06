@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-251",
+ "tz": "MARS：陈旧危险不确定性下救援信息物理系统的单调授权",
+ "az": "",
+ "tl": "提出 MARS，在危险信息陈旧带来的不确定性下，为救援信息物理系统提供单调授权机制。",
+ "top": "ics-critical-infrastructure",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cyber-physical systems",
+  "rescue cps",
+  "monotonic authority",
+  "stale hazard information",
+  "authorization"
+ ]
+}

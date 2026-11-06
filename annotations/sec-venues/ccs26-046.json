@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-046",
+ "tz": "证明整体、增量验证：可信执行环境中基于惰性验证的全程序完整性",
+ "az": "",
+ "tl": "在可信执行环境中对整个程序做证明，再通过惰性验证增量地完成验证，以实现全程序完整性。",
+ "top": "tee-confidential-computing",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "trusted execution environment",
+  "remote attestation",
+  "program integrity",
+  "lazy verification"
+ ]
+}

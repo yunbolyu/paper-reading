@@ -1,0 +1,18 @@
+{
+ "id": "sp26-019",
+ "tz": "受众注入攻击：针对基于 Web 的授权与认证标准的一类新攻击",
+ "az": "",
+ "tl": "提出一类针对 Web 授权与认证标准的新攻击「受众注入攻击」（Audience Injection Attacks）。",
+ "top": "authentication-identity",
+ "alt": "web-application-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "audience injection",
+  "web authentication",
+  "authorization standards",
+  "oauth",
+  "single sign-on"
+ ]
+}

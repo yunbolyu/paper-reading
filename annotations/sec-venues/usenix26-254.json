@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-254",
+ "tz": "通过上下文知识注入保护检索增强的代码生成：面向嵌入式 IoT 应用的案例",
+ "az": "基于仓库的检索增强代码生成（RACG）越来越多地用于嵌入式 IoT 开发，其做法是从固定版本的 RTOS/SDK 仓库（如 Zephyr OS）中检索代码和文档。在这一场景下，安全风险往往是版本继承而来的：即使没有检索投毒，生成的应用也可能调用看似无害的公开 API，而这些 API 会间接到达固定快照中存在漏洞的内部例程，从而继承已知的 CVE。现有的安全 RACG 流水线主要关注任务级意图和通用漏洞模式，可能会遗漏与仓库和版本相关的暴露。与此同时，传统的 CVE 扫描器可以标记出存在漏洞的位置，却无法判断这些漏洞能否通过生成器在基于仓库的生成过程中所选定的公开 API 被触达。本文提出 IoTRAGuarder，这是一个上下文知识注入框架，使安全加固与仓库约束下生成时的 API 选择保持一致。IoTRAGuarder（i）通过静态分析加上一个证据门控的 LLM 来弥合间接调用和由宏驱动的「调用图孤岛」，从而恢复从 CVE 所在的内部位置到暴露它们的公开 API 的可审计反向调用链；（ii）构建一个版本感知的安全知识库，将受影响的版本区间与暴露的公开 API 绑定，并附带可直接用于提示的约束、更安全的替代方案或规避/升级指引；（iii）执行双层的、与 API 对齐的在线检索，将简洁的、与版本匹配的约束注入最终提示中。我们在涉及四个 LLM 的 44 个真实世界 Zephyr 任务上评估 IoTRAGuarder。与此前最先进的安全 RACG 基线相比，IoTRAGuarder 将整体安全成功率从 5.11% 提升到 78.41%。",
+ "tl": "提出 IoTRAGuarder，用静态分析加 LLM 还原从 CVE 所在内部函数到公开 API 的反向调用链，按版本建安全知识库，生成代码时把约束注入提示词；在 44 个真实 Zephyr 任务、4 个 LLM 上，与此前最先进的安全 RACG 基线相比，整体安全成功率从 5.11% 提升到 78.41%。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "retrieval-augmented code generation",
+  "secure code generation",
+  "zephyr",
+  "cve reachability",
+  "embedded iot"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sp26-109",
+ "tz": "高效模型检测与安全处理器设计的相互作用：以安全推测执行为例",
+ "az": "",
+ "tl": "以安全推测为案例，研究高效模型检验与安全处理器设计之间的相互作用",
+ "top": "hardware-design-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "model checking",
+  "secure speculation",
+  "secure processor design",
+  "formal verification"
+ ]
+}

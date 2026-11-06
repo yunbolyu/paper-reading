@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-353",
+ "tz": "通过构造修复 ReDoS：面向保持语言不变的正则表达式变换的可认证代数推导",
+ "az": "",
+ "tl": "提出一种基于可认证代数推导的正则表达式变换方法，在保持所匹配语言不变的前提下，通过构造方式修复 ReDoS 问题。",
+ "top": "program-binary-analysis",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense",
+  "formal-verification"
+ ],
+ "kw": [
+  "redos",
+  "regular expression",
+  "regex repair",
+  "algebraic derivation",
+  "language preservation"
+ ]
+}

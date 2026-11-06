@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-168",
+ "tz": "KernelRCA：借助上下文因果链辅助 Linux 内核内存破坏的根因分析",
+ "az": "持续模糊测试基础设施已经发现了大量 bug。在这种情况下，人们提出了自动化根因分析（RCA），以减少理解 bug 根因所需的昂贵人工投入。然而，现有的根因表示形式都被设计成孤立的形式。分析人员仍然需要手工推断完整的 bug 触发过程，包括调用上下文和数据依赖，而由于 OS 内核的复杂性，这一点非常困难。本文提出上下文因果链（contextual causality chain，CC-chain），这是一种新颖的根因表示，用于直观反映 Linux 内核中内存破坏的完整 bug 触发过程。CC-chain 展示了促成 bug 的指令，以解释导致 bug 的相应异常行为，同时展示这些指令之间的调用上下文和数据依赖，帮助分析人员快速理解 bug 是如何发生的。为了自动构建 CC-chain，我们设计了根因分析系统 KernelRCA，包括选择性追踪、上下文信息恢复和链式根因分析。KernelRCA 成功诊断了 Linux 内核中 54 个各种类型的真实内存破坏，表现优于现有的崩溃报告和 KASAN 报告。用户研究表明，KernelRCA 的报告显著有助于人类分析人员理解和修复 bug。",
+ "tl": "提出上下文因果链这种根因表示，把致错指令、调用上下文与数据依赖串成一条链，并实现 KernelRCA 自动构建。成功诊断 54 个 Linux 内核真实内存破坏，效果优于现有崩溃报告与 KASAN 报告；用户研究显示它显著帮助分析人员理解与修复 bug。",
+ "top": "os-kernel-isolation",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense",
+  "human-study"
+ ],
+ "kw": [
+  "root cause analysis",
+  "linux kernel",
+  "memory corruption",
+  "kasan",
+  "fuzzing triage"
+ ]
+}

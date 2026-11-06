@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-325",
+ "tz": "Poros：具有优化跨分片交易处理的安全高并行分片区块链",
+ "az": "",
+ "tl": "提出 Poros。这是一个安全、高并行的分片区块链，对跨分片交易的处理做了优化。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "sharding",
+  "blockchain",
+  "cross-shard transaction",
+  "parallelism"
+ ]
+}

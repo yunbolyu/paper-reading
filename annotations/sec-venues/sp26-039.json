@@ -1,0 +1,17 @@
+{
+ "id": "sp26-039",
+ "tz": "我还能得到更多吗？针对加密 SQL 的增量推断攻击",
+ "az": "",
+ "tl": "针对加密 SQL 提出一种增量式推断攻击，从中获取更多信息。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "encrypted sql",
+  "inference attack",
+  "encrypted database",
+  "leakage"
+ ]
+}

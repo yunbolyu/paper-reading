@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-280",
+ "tz": "SoK：历史不会重演，但 Android 设计层面的漏洞在 OpenHarmony 中如出一辙",
+ "az": "Android 在全球占据主导性的市场份额，因而受到安全研究人员的大量审视。多年来，不仅在其实现层面，在其设计层面也发现并修复了许多安全问题。有趣的是，学术界尚未进一步对这些设计缺陷进行系统化整理。这是一个重要的空白，尤其是近来许多手机厂商开始开发自己的移动操作系统（OS）。这些系统虽然不一定复用 Android 的代码，但由于常以 Android 为起点，可能沿用其大部分设计。一个典型的例子是华为的新操作系统 OpenHarmony，它已部署在超过十亿台设备上，但其安全性尚未在学术界得到研究。我们认为，Android 中的设计层面漏洞（Design-Level Vulnerabilities）可能影响这些新兴的移动操作系统，使其用户面临风险。在本文中，我们系统地研究了 Android 中的设计层面漏洞及其对新兴移动 OS 的影响。首先，我们回顾了来自工业界和学术界的 116 篇关于 Android 的出版物，并提取出 56 个 Android 设计中报告的独特漏洞。针对每一个漏洞，我们给出了一套可复用的审计方法，以便对新兴移动 OS 进行测试。第二步，我们将这些审计方法应用于 OpenHarmony，并证明 OpenHarmony 存在其中 24 个漏洞，包括危害用户隐私、可实现隐蔽权限提升以及损害系统整体可靠性的漏洞。",
+ "tl": "审阅 116 篇 Android 相关的业界与学术文献，提取 56 个独立的设计层漏洞，并为每个给出可复用的审计方法；将这些方法用于 OpenHarmony，发现它受其中 24 个漏洞影响，其中包括危害用户隐私、可实现隐蔽提权和损害系统整体可靠性的漏洞。",
+ "top": "os-kernel-isolation",
+ "alt": "mobile-app-ecosystems",
+ "tg": [
+  "sok",
+  "attack"
+ ],
+ "kw": [
+  "android",
+  "openharmony",
+  "design-level vulnerabilities",
+  "mobile operating systems",
+  "privilege escalation"
+ ]
+}

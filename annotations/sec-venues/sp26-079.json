@@ -1,0 +1,17 @@
+{
+ "id": "sp26-079",
+ "tz": "Euston:高效且用户友好的非交互式安全 Transformer 推理",
+ "az": "",
+ "tl": "提出 Euston，一个非交互式的安全 Transformer 推理方案，目标是高效和易用",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "secure inference",
+  "transformer",
+  "non-interactive",
+  "privacy-preserving machine learning"
+ ]
+}

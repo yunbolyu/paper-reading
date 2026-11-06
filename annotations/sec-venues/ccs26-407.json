@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-407",
+ "tz": "TapSpy：移动应用中会话回放的语义使用分析与三角化风险评估",
+ "az": "",
+ "tl": "提出 TapSpy，对移动应用中会话回放功能做语义化的使用分析，并用三角互证的方式评估其风险。",
+ "top": "mobile-app-ecosystems",
+ "alt": "privacy-compliance-regulation",
+ "tg": [],
+ "kw": [
+  "session replay",
+  "mobile apps",
+  "privacy risk",
+  "third-party sdk"
+ ]
+}

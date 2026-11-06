@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-088",
+ "tz": "CircumVolve：利用大语言模型自动发现审查规避策略",
+ "az": "",
+ "tl": "提出 CircumVolve，用大语言模型自动发现审查规避策略。",
+ "top": "ai-security-operations-analysis",
+ "alt": "anonymity-censorship",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "censorship evasion",
+  "large language model",
+  "strategy discovery",
+  "automated evasion"
+ ]
+}

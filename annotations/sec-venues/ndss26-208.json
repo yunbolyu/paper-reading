@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-208",
+ "tz": "我该信任你吗？重新思考基于区域隔离原则的 DNS bailiwick 检查",
+ "az": "DNS 缓存投毒攻击通过向解析器注入伪造的资源记录，隐蔽地劫持域名访问。为应对这类攻击，解析器采用 bailiwick 检查这一关键防御机制，用于过滤 DNS 响应中潜在的恶意记录。然而，在第三方服务的场景下，域名所有权与传统自上而下的区域委派模型之间出现了错位，这对 bailiwick 检查的有效性构成了重大挑战。在本文中，我们对 bailiwick 检查的设计与实现进行了系统分析。我们证明，主流解析器普遍遵循一种保守原则：只要资源记录满足最低限度的约束，无论其与发起查询是否直接相关，解析器都会将其缓存。基于这一发现，我们提出了一种新型缓存投毒攻击（称为 CUCKOO DOMAIN）：攻击者只需控制单个子域名，就能攻陷其父域名或同级域名。测试结果表明，包括 BIND9 和 Microsoft DNS 在内的七种主流 DNS 解析器实现均存在漏洞。通过大规模测量研究，我们确认 44.64% 的开放解析器和 21 家主要的公共 DNS 服务商同样面临风险。此外，我们发现由 No-IP、ClouDNS 和 Akamai 等 7 家服务商提供的超过一百万个子域名，可能会通过该攻击被劫持。我们已进行了负责任的披露，向受影响的软件厂商和服务提供商报告了问题。BIND9、Unbound、PowerDNS 和 Technitium 已确认我们的报告，并分配了 3 个 CVE。我们呼吁社区和软件厂商共同应对现代服务生态系统给 bailiwick 检查的有效性带来的新挑战。",
+ "tl": "系统分析 DNS bailiwick 检查，提出只控制一个子域就能毒化父域或兄弟域的缓存投毒攻击 CUCKOO DOMAIN；7 个主流解析器实现受影响，44.64% 的开放解析器和 21 家公共 DNS 有风险，已获 3 个 CVE。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "attack",
+  "measurement"
+ ],
+ "kw": [
+  "dns cache poisoning",
+  "bailiwick checking",
+  "dns resolver",
+  "subdomain hijacking",
+  "bind9"
+ ]
+}

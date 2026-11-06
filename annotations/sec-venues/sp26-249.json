@@ -1,0 +1,17 @@
+{
+ "id": "sp26-249",
+ "tz": "WRATH：通过与水印无关的黑盒失效攻击，让水印的鲁棒性反噬自身",
+ "az": "",
+ "tl": "提出 WRATH，一种不依赖具体水印方案的黑盒水印失效攻击，思路是把水印自身的鲁棒性反过来用作攻击手段。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "watermarking",
+  "watermark removal",
+  "black-box attack",
+  "robustness"
+ ]
+}

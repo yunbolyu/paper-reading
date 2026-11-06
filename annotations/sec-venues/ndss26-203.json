@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-203",
+ "tz": "SAGA：用于治理 AI agent 式系统的安全架构",
+ "az": "基于大语言模型（LLM）的 agent 越来越多地在极少人工干预的情况下自主地相互交互、协作并委派任务。面向 agent 式系统治理的行业指南强调，用户需要对自己的 agent 保持全面控制，以减轻恶意 agent 可能造成的损害。已有若干 agent 式系统设计涉及 agent 的身份、授权和委派，但仍停留在纯理论层面，没有具体的实现和评估。最重要的是，它们没有提供由用户控制的 agent 管理。为填补这一空白，我们提出 SAGA，一种可扩展的、用于治理 agent 式系统的安全架构（Security Architecture for Governing Agentic systems），为用户提供对其 agent 生命周期的监督。在我们的设计中，用户把自己的 agent 注册到一个中心实体，即 Provider；Provider 维护 agent 的联系信息和用户定义的访问控制策略，并帮助 agent 对 agent 间通信执行这些策略。我们引入了一种用于派生访问控制令牌的密码学机制，它可对 agent 与其他 agent 的交互提供细粒度控制，并给出形式化的安全保证。我们在多个 agent 式任务上评估 SAGA，使用位于不同地理位置的 agent 以及多种端侧和云端 LLM，结果表明在广泛的条件下性能开销极小，且不影响底层任务的效用。我们的架构能够实现自主 agent 的安全可信部署，加速这一技术在敏感环境中的负责任采用。",
+ "tl": "提出 agentic 系统治理安全架构 SAGA：用户在中心 Provider 注册 agent 并定义访问控制策略，用密码学派生的访问控制令牌约束 agent 间通信；在多种 agent 任务、多地部署和多种端侧与云端 LLM 上评估，性能开销很小，任务效用不受影响。",
+ "top": "llm-agent-security",
+ "alt": "authentication-identity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "llm agents",
+  "agent governance",
+  "access control",
+  "inter-agent communication",
+  "access control tokens"
+ ]
+}

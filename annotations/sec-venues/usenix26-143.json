@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-143",
+ "tz": "健康隐患，谨慎处理：调查 Android Health Connect 的隐私风险",
+ "az": "Android 的 Health Connect 框架是近期推出的，用于统一各应用间的健康与健身数据管理，并承诺通过设备端存储和细粒度权限提供透明性、用户控制和隐私保护。在本文中，我们首次对 Health Connect 进行了实证调查，表明其设计存在固有缺陷，带来严重的隐私风险，其中包括可被用来绕过现有访问控制机制的隐蔽通信信道。据此，我们使用动态分析系统地检查了 Health Connect 应用，发现了普遍存在的侵犯隐私行为。我们发现，60.9% 的应用不符合 Health Connect 的 UI 数据透明性指南，25.6% 的应用没有报告健康记录的收集或共享。此外，19.6% 的应用通过网络外传 Health Connect 数据（包括由其他应用生成的记录），并将健康信息（如血压）与姓名、电子邮件、广告 ID 和电话号码等个人身份信息结合在一起。这些做法违反了 Google 的政策，也损害了用户对控制权的期望。我们已向 Android 的 Health Connect 团队披露了这些发现，他们核实了我们的发现，并告知我们，我们的研究使他们得以加强审核与政策执行流程，并对不良行为者采取行动。尽管这是朝正确方向迈出的一步，但我们的研究表明，Health Connect 的设计未能达到其既定目标，并最终削弱了 Android 近年来引入的隐私保护。",
+ "tl": "作者称这是对 Android Health Connect 的首个实证研究，指出其设计缺陷可形成绕过访问控制的隐蔽信道；用动态分析检查接入该框架的应用，发现 60.9% 未遵守 UI 数据透明准则，25.6% 未申报健康记录的收集或共享，19.6% 把 Health Connect 数据连同姓名、邮箱、广告 ID 等标识信息经网络外传",
+ "top": "mobile-app-ecosystems",
+ "alt": "privacy-compliance-regulation",
+ "tg": [
+  "measurement",
+  "attack"
+ ],
+ "kw": [
+  "android health connect",
+  "health data",
+  "covert channel",
+  "dynamic analysis",
+  "data exfiltration"
+ ]
+}

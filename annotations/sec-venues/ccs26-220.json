@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-220",
+ "tz": "时间问题：检测高层次综合设计中的时序侧信道漏洞",
+ "az": "",
+ "tl": "研究如何检测高层次综合（HLS）硬件设计中的时序侧信道漏洞。",
+ "top": "hardware-design-security",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "high-level synthesis",
+  "timing side channel",
+  "hardware design",
+  "vulnerability detection"
+ ]
+}

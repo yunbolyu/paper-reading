@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-356",
+ "tz": "RESTGuardian：通过高效依赖推断与深度漏洞检测实现面向 RESTful API 的自动化黑盒模糊测试",
+ "az": "",
+ "tl": "提出 RESTGuardian，一个针对 RESTful API 的自动化黑盒模糊测试工具，通过高效推断接口间依赖并做深层漏洞检测来发现漏洞。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "web-application-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "rest api fuzzing",
+  "black-box fuzzing",
+  "dependency inference",
+  "web api security"
+ ]
+}

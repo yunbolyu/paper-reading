@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-065",
+ "tz": "超越匿名集：对抗环境下分布式洗牌的安全模型",
+ "az": "",
+ "tl": "为对抗环境下的分布式洗牌提出一个不再局限于匿名集的安全模型。",
+ "top": "anonymity-censorship",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "distributed shuffling",
+  "anonymity sets",
+  "security model",
+  "mix network"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-354",
+ "tz": "基于补丁引导的路由推断与 sink 探索复现 Web 应用漏洞",
+ "az": "",
+ "tl": "提出一种复现 Web 应用漏洞的方法：以补丁为引导做路由推断，并对 sink 做探索。",
+ "top": "web-application-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "web vulnerability reproduction",
+  "patch-guided analysis",
+  "routing inference",
+  "sink exploration"
+ ]
+}

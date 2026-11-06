@@ -1,0 +1,17 @@
+{
+ "id": "sp26-030",
+ "tz": "超越控制平面：理解并形式化验证云身份服务中的跨服务缺陷",
+ "az": "",
+ "tl": "研究云身份服务中控制平面之外的跨服务缺陷，对其进行理解与形式化验证。",
+ "top": "authentication-identity",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "cloud identity service",
+  "access control",
+  "cross-service flaw",
+  "formal verification"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-046",
+ "tz": "Bridges to Self：通过 Localhost 实现移动端静默的 Web 到 App 跟踪",
+ "az": "现代浏览器和移动操作系统利用沙箱和进程隔离来分离 Web 与 App 上下文。然而，本文表明，这些隔离保证在实践中可以被打破，而且已经被 Meta 和 Yandex 在 Android 设备上打破，用于实现将 Web 跟踪与原生身份相桥接的跨上下文跟踪。我们结合来自美国和欧盟观测点的大规模网页爬取与系统化的 Android 应用分析，刻画了一类此前未被记录的 Web 到 App 跟踪范式，它们利用 HTTP(S)、WebSocket 和 WebRTC 等 Web 标准，在 localhost 上连接移动端与 Web 上下文。通过将假名化的 Web cookie 与长期有效的原生用户 ID 相关联，这些通道可实现持久而隐蔽的跨上下文跟踪以及去匿名化。这一新技术能够绕过清除 cookie、无痕模式（Incognito mode）、移动广告 ID（MAID）重置、VPN 以及 Android 工作/个人配置文件分离等保护措施。我们进一步表明，Meta Pixel 和 Yandex Metrica 在用户接受 cookie 同意横幅之前就已发起 localhost 桥接。我们评估了各浏览器在我们负责任披露之后针对这些攻击所做的补丁工作与防御，也评估了即将推出的本地网络访问（Local Network Access，LNA）权限，该权限会在访问 localhost 和本地网络地址时引入用户提示。在此过程中，我们发现了另外一些能够绕过这些保护的侧信道：(i) WebRTC 中的全局单播 IPv6 地址；(ii) 针对 *.local 域名的 mDNS 查询。我们的结果与随文附上的法律分析共同揭示了结构性缺陷，表明有必要重新审视平台和浏览器的隔离原则、威胁与信任模型、协议标准以及应用审核流程，以防止未来出现跨上下文滥用。",
+ "tl": "结合美国和欧盟观测点的大规模网页爬取与 Android 应用分析，揭示 Meta 与 Yandex 通过 localhost 把网页 Cookie 关联到原生用户 ID 的跨上下文追踪。该做法能绕过清除 Cookie、无痕模式、VPN 等防护，作者还发现了能绕过浏览器补丁与 LNA 权限的额外侧信道。",
+ "top": "web-tracking-fingerprinting",
+ "alt": "mobile-app-ecosystems",
+ "tg": [
+  "measurement",
+  "attack"
+ ],
+ "kw": [
+  "web-to-app tracking",
+  "localhost",
+  "android",
+  "webrtc",
+  "meta pixel"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-448",
+ "tz": "理解网站的 Passkey 策略与用户沟通",
+ "az": "",
+ "tl": "研究网站的 passkey 策略，以及网站如何向用户说明 passkey。",
+ "top": "authentication-identity",
+ "alt": "usable-security",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "passkey",
+  "fido2",
+  "website policy",
+  "user communication",
+  "authentication"
+ ]
+}

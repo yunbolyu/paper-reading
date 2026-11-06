@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-294",
+ "tz": "流式函数秘密分享及其应用",
+ "az": "从软件和在线服务的用户那里收集统计数据对提升服务质量至关重要，但在保护个人隐私的同时获得这类洞察仍然是一项挑战。函数秘密分享（function secret sharing，FSS）是解决该问题的一种有前景的工具。然而，对于流式分析（消息被持续发送，并且需要在到来的消息上反复执行安全计算任务），基于 FSS 的方案仍面临若干挑战。我们引入了一种新的密码学原语，称为流式函数秘密分享（streaming function secret sharing，SFSS），它是 FSS 的一种新变体，特别适合对流式消息进行安全计算。我们形式化了 SFSS 并提出了具体构造，包括针对点函数和谓词函数的 SFSS，以及针对一般函数的可行性结果。SFSS 以简单且模块化的方式支撑了若干有前景的应用，包括条件转密（conditional transciphering）、策略隐藏聚合（policy-hiding aggregation）和属性隐藏聚合（attribute-hiding aggregation）。特别是，我们对 SFSS 的形式化与构造发现了现有方案中的安全缺陷和效率瓶颈，而基于 SFSS 的方案以渐近意义上和具体意义上更优的效率和/或增强的功能达到了预期的安全目标。",
+ "tl": "提出新密码原语「流式函数秘密分享」（SFSS），面向在持续到达的消息上反复执行安全计算的场景。论文给出形式化定义，以及点函数、谓词函数的具体构造和通用函数的可行性结果。SFSS 用于条件转密、隐藏策略或隐藏属性的聚合等应用，并指出了已有方案的安全缺陷与效率瓶颈。",
+ "top": "mpc-fhe",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "function secret sharing",
+  "streaming analytics",
+  "private aggregation",
+  "point function",
+  "transciphering"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-072",
+ "tz": "提升针对加密数据库的查询恢复：基于最小泄露的高精度、高效推断攻击",
+ "az": "",
+ "tl": "针对加密数据库提出只需极少泄漏的推断攻击，目标是提高查询恢复的准确率和效率。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "query recovery",
+  "encrypted databases",
+  "inference attacks",
+  "leakage-abuse"
+ ]
+}

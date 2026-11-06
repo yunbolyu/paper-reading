@@ -1,0 +1,18 @@
+{
+ "id": "sp26-178",
+ "tz": "重新审视 PQ WireGuard：基于强化 KEM 的新设计及全面安全性分析",
+ "az": "",
+ "tl": "对后量子 WireGuard 做全面的安全分析，并基于强化 KEM 提出新的 PQ WireGuard 设计。",
+ "top": "post-quantum-crypto",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "post-quantum cryptography",
+  "wireguard",
+  "kem",
+  "key exchange",
+  "protocol security analysis"
+ ]
+}

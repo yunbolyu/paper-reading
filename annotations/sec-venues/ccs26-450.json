@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-450",
+ "tz": "通用可组合的适配器签名",
+ "az": "",
+ "tl": "在通用可组合（UC）框架下研究适配器签名。",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "adaptor signatures",
+  "universal composability",
+  "provable security"
+ ]
+}

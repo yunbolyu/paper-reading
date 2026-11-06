@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-205",
+ "tz": "SECV：利用硬件信任锚保护联网车辆",
+ "az": "现代车辆将车外网络（EVN）与车内网络（IVN）整合在一起，以支持导航、诊断和空中升级。这种融合使 EVN 平台成为 IVN 网关处控制消息的新来源，打破了「网关只过滤来自简单、隔离且被隐式信任的传统 ECU 的流量」这一传统假设。相反，EVN 平台上运行着一个复杂的 EVN 管理器，带有完整的操作系统和多个应用，大大扩大了攻击面：被攻陷的操作系统或应用可以伪造控制消息，从而规避网关过滤。我们提出 SECV，一种运行时安全机制，使 IVN 网关即使在 EVN 管理器被攻陷时，也能准确验证源自 EVN 的控制消息。SECV 在可信执行环境（TEE）内对所有从 EVN 到 IVN 的流量进行中介，执行逐应用的验证，并附加密码学证明。这些证明由 IVN 网关使用硬件安全模块（HSM）进行验证，以较低的开销提供可靠的消息认证。SECV 解决了 TEE–HSM 信任建立、实时中介以及被攻陷情况下的稳健归因等实际挑战。SECV 在配备 ARM TrustZone 和符合 EVITA 的 HSM 的车载 SoC 上实现，在提供强安全保证的同时，仅带来 6.5% 的传输几何平均开销，并在极端通信突发期间仅增加 1.5% 的消息丢失，在满足实时约束的同时有效缓解了源自 EVN 的攻击。",
+ "tl": "提出 SECV：在 TEE 内中介车外网络到车内网络的全部流量，按应用校验并附加密码学证明，由 IVN 网关用 HSM 验证；在带 TrustZone 和符合 EVITA 的 HSM 的车载 SoC 上实现，传输开销几何平均为 6.5%，极端通信突发下消息丢失多 1.5%。",
+ "top": "automotive-vehicle-systems",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "connected vehicles",
+  "in-vehicle network",
+  "trustzone",
+  "hardware security module",
+  "gateway"
+ ]
+}

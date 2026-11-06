@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-308",
+ "tz": "PAPER：在 leveled FHE 上利用低次多项式近似与结构优化实现隐私保护卷积神经网络",
+ "az": "近期使用全同态加密（FHE）的工作使深度卷积神经网络（CNN）的非交互式隐私保护推理成为可能。然而，这些方法的性能仍然受限于对 bootstrapping 的严重依赖——这是一种代价高昂的 FHE 操作，需跨多个层应用，会严重拖慢推理。此外，它们依赖对非线性激活函数的高次多项式近似，这会增加乘法深度，并使准确率比明文 ReLU 模型降低 2-5%。在这项工作中，我们弥合了基于 FHE 的非交互式 CNN 与其明文对应模型之间的准确率差距，同时实现比现有方法更快的推理。我们提出了一种 ReLU 的二次多项式近似，它对非线性激活达到理论最小乘法深度，并配合一种基于惩罚项的训练策略。我们进一步引入结构优化，使 CNN 所需的 FHE 层级数相比已有工作减少为原来的五分之一，从而可以在不使用 bootstrapping 的 leveled FHE 下运行深度 CNN 模型。为进一步加速推理并恢复多项式近似通常造成的准确率损失，我们引入了参数聚类，并结合涉及数据布局与集成技术的联合策略。在 CIFAR 和 Tiny-ImageNet 数据集上对 VGG 和 ResNet 模型的实验表明，我们的方法实现的隐私推理速度最高可达已有工作的 4 倍，准确率与明文 ReLU 模型相当。",
+ "tl": "提出 ReLU 的二次多项式近似、基于惩罚项的训练与结构优化，使所需 FHE 层级减至已有工作的五分之一，深层 CNN 可在 leveled FHE 下免 bootstrapping 运行。在 CIFAR 与 Tiny-ImageNet 上的 VGG、ResNet 实验中，隐私推理速度最高可达已有工作的 4 倍，准确率与明文 ReLU 模型相当。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "fully homomorphic encryption",
+  "leveled fhe",
+  "polynomial approximation",
+  "privacy-preserving inference",
+  "cnn"
+ ]
+}

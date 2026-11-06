@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-381",
+ "tz": "单一媒介，多重视角：揭示并利用 AI 服务媒体预处理流水线中的语义鸿沟",
+ "az": "",
+ "tl": "揭示并利用 AI 服务媒体预处理流水线中的语义鸿沟：同一媒介会被解读出多重视角。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "media preprocessing",
+  "semantic gap",
+  "ai services",
+  "multimodal models"
+ ]
+}

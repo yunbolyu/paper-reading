@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-140",
+ "tz": "错失节拍：理解并缓解容器隔离中的失同步风险",
+ "az": "当今容器所提供的隔离，是通过高度协同地利用 Linux namespace 和 cgroup 来实现的。然而，这一容器保护的基础已因计算范式的演进而受到动摇，尤其是 serverless 计算的出现，它对跨 namespace 的资源共享有强烈需求。这种共享削弱了容器的隔离模型，引发了我们在研究中发现的 namespace-cgroup 失同步（namespace-cgroup desynchronization，NCD）漏洞。本文对这类风险展开研究，旨在找出其根本原因并理解其影响。我们的研究表明，主流容器工具均存在 NCD 风险，我们发现了四个新漏洞和一个 bug 即是明证。从根本上说，namespace 共享扩大了容器的隔离边界，这可能与 cgroup 所设定的限制相冲突，从而破坏两种机制共同提供的保护。现有容器工具往往无法调和这种矛盾。为应对这一挑战并满足 namespace 共享的需求，我们提出一种内核级方案，统一 namespace 与 cgroup 在监控容器实例资源方面彼此割裂的职责。我们的设计将由 namespace 负责的资源管理与由 cgroup 实施的资源限制结合起来，并明确二者应遵循的协同策略。分析与评估表明，我们的方法能有效缓解 NCD 风险，同时给 Linux 内核、主流容器工具和真实应用带来的开销可忽略不计，并与这些系统保持完全兼容。",
+ "tl": "研究容器跨命名空间共享资源时出现的命名空间与 cgroup 不同步（NCD）风险，在主流容器工具中发现 4 个新漏洞和 1 个 bug。论文提出内核级方案，统一两者的资源监管职责；据评估，开销可忽略，兼容性完整。",
+ "top": "os-kernel-isolation",
+ "alt": "",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "container isolation",
+  "linux namespaces",
+  "cgroups",
+  "serverless",
+  "kernel"
+ ]
+}

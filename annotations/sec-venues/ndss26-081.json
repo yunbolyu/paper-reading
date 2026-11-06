@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-081",
+ "tz": "面向私有区块链间机密互操作的分布式广播加密",
+ "az": "分布式账本技术（DLT）网络之间的互操作取决于账本状态能否安全地从一个网络传输到另一个网络。对于账本访问仅限于已注册成员的私有网络，这一点尤其具有挑战性。现有方法依赖一个可信的中心化代理：它接收某个网络的加密账本状态，将其解密，再发送给另一个网络的成员。这种方法虽然有效，但违背了 DLT 的立身原则，即避免单点故障（或单一信任源）。本文利用完全分布式的广播加密（fully-distributed broadcast encryption，简称 FDBE），构建了一个用于私有网络间机密信息共享的完全去中心化协议。与传统的广播加密（BE）相比，FDBE 的特点是分布式的初始化与密钥生成：互不信任的各方无需可信初始化即可就 BE 的公钥达成一致，并安全地推导出各自的解密密钥。给定任意一个 FDBE，两个私有网络即可按如下方式安全地共享信息：一个网络中的发送方使用另一个网络的 FDBE 公钥，为该网络的成员加密消息。所得构造在简化的通用可组合性（UC）框架下是安全的。为进一步展示该方法的实用性，我们给出了首个具有常数大小解密密钥和密文的 FDBE 实例，并通过一个参考实现评估其性能，该实现考虑了 Hyperledger Cacti 互操作框架内的两个私有 Hyperledger Fabric 网络。",
+ "tl": "用完全分布式广播加密（FDBE）构建去中心化协议，让私有区块链之间无需可信中心代理即可机密共享账本状态。该协议在简化 UC 框架下可证安全。文中给出首个解密密钥与密文均为常数大小的 FDBE 实例化，并在 Hyperledger Fabric 与 Cacti 上实现评估。",
+ "top": "threshold-distributed-keys",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "broadcast encryption",
+  "distributed key generation",
+  "blockchain interoperability",
+  "hyperledger fabric",
+  "universal composability"
+ ]
+}

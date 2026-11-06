@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-149",
+ "tz": "HyperAudit：面向云平台的用户透明且高效的系统审计",
+ "az": "系统审计是云平台的一项关键安全原语，但现有的审计框架把日志收集模块放在易被攻陷的 guest 内核中。这一设计暴露了较大的攻击面，并使竞态条件攻击成为可能：攻陷内核的攻击者可以篡改尚未提交的日志，并抹除攻陷之前的痕迹。已有的安全收集器通过频繁的同步提交或定时提交来缓解这一问题，但会带来不可忽视的运行时开销。我们提出了 HyperAudit，一种由 hypervisor 辅助的审计架构，它把日志收集模块与 guest 内核隔离开来，同时保持收集的高效与可部署性。HyperAudit 将一个与内核无关的收集器注入到隐藏的内存区域中，用仅执行（execute-only）权限保护其代码，并通过 guard page 陷入机制保护日志缓冲区，从而最小化暴露的攻击面。日志由位于专用 Secure VM 中的消费者异步拉取，避免了周期性的同步提交。在审计领域通用的假设（即内核被攻陷之后生成的日志不可信）下，HyperAudit 保证攻陷之前所有日志的完整性，能够抵御竞态条件攻击和洪泛攻击。我们在 x86 和 Arm 上实现了 HyperAudit，无需额外硬件，结果表明，与 eAudit 和 HitchHiker 相比，它使日志密集型应用的开销分别降低了 49% 和 66%，甚至优于仅在 host 端的收集器。",
+ "tl": "提出虚拟机监控器辅助的云平台审计架构 HyperAudit，把日志采集模块与客户机内核隔离并由安全 VM 异步拉取，保证入侵前日志完整性；在 x86 与 Arm 上实现，日志密集应用开销比 eAudit 和 HitchHiker 分别降低 49% 和 66%",
+ "top": "os-kernel-isolation",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "system auditing",
+  "hypervisor",
+  "log integrity",
+  "cloud security",
+  "execute-only memory"
+ ]
+}

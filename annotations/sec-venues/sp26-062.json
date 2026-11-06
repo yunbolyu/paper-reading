@@ -1,0 +1,15 @@
+{
+ "id": "sp26-062",
+ "tz": "Decor：面向非线性函数安全求值的随机性委托计算",
+ "az": "",
+ "tl": "提出 Decor：在随机数上做委托计算，用于非线性函数的安全求值。",
+ "top": "mpc-fhe",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "secure computation",
+  "nonlinear functions",
+  "delegated computation",
+  "correlated randomness"
+ ]
+}

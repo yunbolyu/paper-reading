@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-262",
+ "tz": "WhiteCloak：如何在安全聚合中追究匿名恶意客户端的责任？",
+ "az": "随着人工智能的进步和各行业数字化程度的不断提高，个人数据的收集与分析规模持续增长，对个人数据和身份的隐私保护提出了更高的要求。然而，ACORN（USENIX 2023）等现有安全聚合方法虽然保证了输入数据的隐私性与合规性，却无法满足客户端匿名性的要求。若简单地使用匿名凭证，先前已被识别出的恶意客户端（例如使用不合规数据的客户端）就可以通过更新凭证重新进入聚合轮次，从而逃避责任追究。为解决这一问题，我们提出 WhiteCloak，这是首个在客户端匿名下保证可追责性的安全聚合方案。WhiteCloak 要求每个客户端 i 在第 τ 轮使用一个匿名凭证 ĩ_τ 参与。在参与之前，每个客户端必须提交一份零知识证明，证明自己未被列入黑名单，从而防止恶意客户端通过更换凭证来逃避责任追究。WhiteCloak 可以无缝集成到现有框架中。在 SHAKESPEARE 数据集上的联邦学习实验中，WhiteCloak 仅增加 1.77s 的额外处理时间和 35.68KB 的通信开销，分别仅占 ACORN 总开销的 0.34% 和 0.1%。",
+ "tl": "提出 WhiteCloak，自称首个在客户端匿名前提下仍可问责的安全聚合方案：客户端用匿名凭证参与，并以零知识证明自证未被列入黑名单；在 SHAKESPEARE 联邦学习实验中仅额外增加 1.77 秒处理时间和 35.68KB 通信。",
+ "top": "mpc-fhe",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "secure aggregation",
+  "anonymous credentials",
+  "zero-knowledge proof",
+  "accountability",
+  "federated learning"
+ ]
+}

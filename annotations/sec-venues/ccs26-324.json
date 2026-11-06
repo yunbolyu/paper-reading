@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-324",
+ "tz": "PolyVoice：利用簇级漏洞对说话人验证系统实施一对多冒充",
+ "az": "",
+ "tl": "提出 PolyVoice。它利用说话人验证系统在簇层面的漏洞，实现一对多的身份冒充攻击。",
+ "top": "adversarial-examples-robustness",
+ "alt": "authentication-identity",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "speaker verification",
+  "voice impersonation",
+  "cluster-level vulnerability",
+  "biometric authentication"
+ ]
+}

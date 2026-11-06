@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-165",
+ "tz": "登堂入室：揭示移动应用中的多步授权利用",
+ "az": "",
+ "tl": "揭示移动应用中的多步授权利用问题。",
+ "top": "mobile-app-ecosystems",
+ "alt": "web-application-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "mobile application",
+  "authorization",
+  "multi-step exploitation",
+  "access control"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "ccs26-456",
+ "tz": "VUPER：经过验证的 ASN.1 UPER 解析器",
+ "az": "ASN.1 是一种被广泛使用的接口描述语言，而 UPER（Unaligned Packed Encoding Rules，非对齐紧凑编码规则）是其关键编码规则之一，在蜂窝网络和车联网（V2X）通信等安全攸关领域尤为流行。为保证这一基础设施的正确性与安全性，我们提出 VUPER，一个用于生成经过验证的 ASN.1 UPER 解析器的框架。我们首先形式化了比特精确解析器的概念，并找出了可证明解析器与序列化器之间往返一致性的性质，同时兼顾 ASN.1 的向后/向前兼容等特性。随后，我们为 ASN.1 基本类型与结构实现并验证了解析器与序列化器组合子，同时遵循 UPER 规范。我们还开发了一个编译器，可将 ASN.1 定义翻译为经过验证的解析器。最后，我们开发了一个以 VUPER 解析器作为测试 oracle 的动态测试框架。为实证评估我们的方法，我们使用 5G 和 V2X 通信协议测试了 7 个开源和 4 个商业 ASN.1 解析器。VUPER 在主流解析器中发现了 20 类不一致，并表现出对 ASN.1 UPER 标准更严格的遵循。此外，我们通过利用这些解析器漏洞演示了具体的攻击。",
+ "tl": "提出生成经验证 ASN.1 UPER 解析器的框架 VUPER，以它作测试预言测了 7 个开源、4 个商用解析器，发现 20 类不一致并演示了具体攻击。",
+ "top": "protocol-analysis-formal",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "formal-verification",
+  "defense",
+  "attack"
+ ],
+ "kw": [
+  "asn.1",
+  "uper",
+  "verified parser",
+  "5g",
+  "v2x"
+ ]
+}

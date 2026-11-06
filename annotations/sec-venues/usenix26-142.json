@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-142",
+ "tz": "HasteBoots：在数秒内证明 TFHE 可编程自举",
+ "az": "全同态加密（FHE）可以对加密数据进行计算，从而保障外包计算的隐私。然而，验证 FHE 计算的完整性仍然是一个重大挑战，对自举（bootstrapping）这一 FHE 中计算量最大的操作而言尤其如此。先前的方法，包括基于 zkVM 的方案和通用 SNARK，效率低下，证明生成时间从数小时到数天不等。在这项工作中，我们提出 HasteBoots，一种专为带可编程自举的 TFHE 定制的简洁论证。通过为商环上的算术运算设计高效协议，HasteBoots 能在几秒内完成带可编程自举的 TFHE 求值的证明生成，显著优于当前最先进的 Zama（CCS'25）。此外，HasteBoots 支持对多个 TFHE 求值和自举进行批处理，而先前工作由于证明成本过高，在实践中无法支持这一特性。HasteBoots 可以在一分钟内证明一批 16 个操作，同时保持简洁的验证，仅需 126 ms，证明大小为 0.28 MB。我们的方法展示了可扩展、高效的可验证 FHE 的潜力，为实用的隐私保护计算铺平了道路。",
+ "tl": "提出面向 TFHE 可编程 bootstrapping 的简洁论证 HasteBoots，设计了商环上算术运算的高效协议，单次带 bootstrapping 的 TFHE 计算几秒内生成证明，性能明显优于 Zama（CCS'25）；支持批处理，16 个操作的批次一分钟内证完，验证只要 126 ms，证明大小 0.28 MB",
+ "top": "zero-knowledge-proofs",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "verifiable fhe",
+  "tfhe",
+  "programmable bootstrapping",
+  "succinct argument",
+  "quotient ring"
+ ]
+}

@@ -46,6 +46,9 @@ h2{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:
 .soon:hover{border-color:var(--border)}
 .pill{display:inline-block; font-family:var(--mono); font-size:10px; letter-spacing:.05em; padding:2px 7px;
   border-radius:20px; border:1px solid var(--border-strong); color:var(--muted); margin-left:8px; vertical-align:2px}
+.pill.warn{color:var(--accent); border-color:var(--accent)}
+.card.partial{opacity:.78}
+.card p em{color:var(--muted); font-style:normal}
 .rubric{background:var(--surface); border:1px solid var(--border); border-radius:11px; padding:18px 22px}
 .rubric dl{display:grid; grid-template-columns:auto minmax(0,1fr); gap:9px 16px; margin:0; font-size:13.2px}
 .rubric dt{font-weight:600; color:var(--ink); white-space:nowrap}
@@ -70,6 +73,12 @@ h2{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:
     <p>软工四大会 2026 研究轨道的<strong>全部录用论文</strong>，按 12 个主题 / 52 个子题组织；
     每篇配中文标题、一句话概括与摘要中译，可按会议与主题筛选、全文检索。</p>
     <div class="meta" id="seVenueMeta"><span>载入中…</span></div>
+  </a>
+  <a class="card" href="collections/sec-venues/">
+    <h3>安全四大会 · S&amp;P / USENIX Security / CCS / NDSS 2026<span class="pill">会议</span><span class="pill">安全</span></h3>
+    <p>安全四大顶会 2026 的<strong>全部录用论文</strong>，按 11 个主题 / 56 个子题组织；
+    每篇配中文标题、一句话概括与摘要中译（S&amp;P、CCS 官网无摘要的按标题从 arXiv 补），可按会议与主题筛选、全文检索。</p>
+    <div class="meta" id="secVenueMeta"><span>载入中…</span></div>
   </a>
   <a class="card" href="collections/ai-venues/">
     <h3>AI Venue Ledger · ICLR / ICML / NeurIPS</h3>
@@ -114,6 +123,14 @@ fetch("collections/se-venues/data/meta.json").then(function(r){ return r.json();
     '<span>已中译 ' + (m.translated||0).toLocaleString() + '</span>' +
     '<span>杰出论文 ' + (m.awards||0) + '</span>';
 }).catch(function(){ document.getElementById("seVenueMeta").innerHTML = '<span>数据未载入</span>'; });
+fetch("collections/sec-venues/data/meta.json").then(function(r){ return r.json(); }).then(function(m){
+  document.getElementById("secVenueMeta").innerHTML =
+    '<span><b>' + m.count.toLocaleString() + '</b>篇</span>' +
+    '<span><b>' + (m.venues||[]).length + '</b>个会议</span>' +
+    '<span>有摘要 ' + (m.with_abstract||0).toLocaleString() + '</span>' +
+    '<span>已中译 ' + (m.translated||0).toLocaleString() + '</span>' +
+    '<span>杰出论文 ' + (m.awards||0) + '</span>';
+}).catch(function(){ document.getElementById("secVenueMeta").innerHTML = '<span>数据未载入</span>'; });
 fetch("collections/ai-venues/data/meta.json").then(function(r){ return r.json(); }).then(function(m){
   document.getElementById("aiMeta").innerHTML =
     '<span><b>' + m.count.toLocaleString() + '</b>篇</span>' +
@@ -123,6 +140,9 @@ fetch("collections/ai-venues/data/meta.json").then(function(r){ return r.json();
 }).catch(function(){ document.getElementById("aiMeta").innerHTML = '<span>数据未载入</span>'; });
 // arXiv 日榜每月一个合集；新月份加在最前面（README「换月」）
 var ARXIV_MONTHS = ["2026-10", "2026-09"];
+// 没收齐的月份：卡片上标「不完整」并说明原因。2026-10 只收到月初两个公告日，之后一个月没更新，
+// recent 窗口早已滚过去，决定不回头补（README「只跟 recent」）。
+var ARXIV_NOTES = { "2026-10": "只收到 10-01、10-02 两个公告日，其余未收录" };
 var ARXIV_CATS = [
   { key: "se", name: "cs.SE", pill: "",
     desc: "每个公告日一张榜，当天论文按<strong>证据强度 + 新颖性</strong>排序；也可以切到全月看，" +
@@ -142,10 +162,12 @@ var ARXIV_CATS = [
     var mm = parseInt(month.slice(5), 10);
     ARXIV_CATS.forEach(function(c){
       var slug = "arxiv-" + c.key + "-" + month;
-      html += '<a class="card" href="collections/' + slug + '/">' +
+      var note = ARXIV_NOTES[month];
+      html += '<a class="card' + (note ? ' partial' : '') + '" href="collections/' + slug + '/">' +
         '<h3>arXiv ' + c.name + ' 日榜 · ' + month.slice(0,4) + ' 年 ' + mm + ' 月' +
-        (c.pill ? '<span class="pill">' + c.pill + '</span>' : '') + '</h3>' +
-        '<p>' + c.desc + '</p>' +
+        (c.pill ? '<span class="pill">' + c.pill + '</span>' : '') +
+        (note ? '<span class="pill warn">不完整</span>' : '') + '</h3>' +
+        '<p>' + c.desc + (note ? ' <em>' + note + '。</em>' : '') + '</p>' +
         '<div class="meta" id="meta-' + slug + '"><span>载入中…</span></div></a>';
     });
   });

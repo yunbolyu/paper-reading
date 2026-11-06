@@ -1,0 +1,18 @@
+{
+ "id": "sp26-057",
+ "tz": "冲破防线：利用段错误并以链式利用绕过 Intel CET",
+ "az": "",
+ "tl": "研究利用段错误（segfault），并通过链式利用绕过 Intel CET。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intel cet",
+  "segmentation fault",
+  "control-flow integrity",
+  "code reuse",
+  "exploitation"
+ ]
+}

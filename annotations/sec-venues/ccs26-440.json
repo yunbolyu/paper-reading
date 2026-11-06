@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-440",
+ "tz": "通过零权限 IMU 将日常耳机变为全双工语音窃听平台",
+ "az": "",
+ "tl": "利用日常耳机中无需权限的 IMU，把耳机变成全双工语音窃听平台。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "speech eavesdropping",
+  "imu",
+  "earphones",
+  "zero-permission sensor",
+  "side channel"
+ ]
+}

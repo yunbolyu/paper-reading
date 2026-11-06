@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-351",
+ "tz": "WILD 攻击：通过远程众包数据注入隐蔽地破坏基于 Wi-Fi 的地理定位",
+ "az": "传统的 Wi-Fi 定位系统（WPS）欺骗攻击虽然看似有效，但由于缺乏隐蔽性和持久性，未能引起人们对 WPS 安全的重大关注。本文提出一种新型的 WILD 攻击，通过颠覆 WPS 的核心基础设施——位置查找表（LLT）来破坏 WPS 的安全性。在该攻击中，攻击者远程为目标 Wi-Fi 接入点提交伪造的众包报告，诱使 WPS 提供商依据伪造而非合法的数据更新 LLT。我们考察了四家广泛部署的 WPS 提供商——Google、Apple、高德（A-Map）和 WiGLE——发现它们都接受伪造报告，并采用各不相同的策略来解决合法数据与伪造数据之间的冲突。利用这些策略，攻击者可以造成两种形式的 LLT 颠覆：LLT 表项篡改和 LLT 表项删除，即使攻击者停止活动，二者仍可持续数周。我们进一步给出三个案例研究，展示 WILD 攻击在现实世界中的影响，并提出缓解此类威胁的对策。",
+ "tl": "提出 WILD 攻击，远程提交伪造的众包报告篡改 Wi-Fi 定位系统的位置查找表，所测的 Google、Apple、高德、WiGLE 四家都接受伪造报告，篡改或删除的条目在攻击停止后仍持续数周。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "wi-fi positioning system",
+  "geolocation spoofing",
+  "crowdsourced data injection",
+  "location lookup table"
+ ]
+}

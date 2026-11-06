@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-056",
+ "tz": "AVP-Inspect：面向商用现货 Apple Vision Pro 应用隐私分析的信息-物理协同测试",
+ "az": "XR 设备具备远超传统计算平台的全方位数据收集能力，因而带来了严重的隐私问题。已有工作通过网络流量分析，在 Meta Quest 系列等基于 Android 的 XR 设备上展示了隐私问题，但对 Apple Vision Pro（AVP）设备关注甚少，主要原因是 AVP 设备的封闭性及相关的技术挑战。在本工作中，我们大胆尝试通过在 AVP 设备上进行自动化测试，从网络流量中检测 AVP 应用的隐私违规行为。我们的核心洞见是：有效的 AVP 应用测试需要对信息（软件）和物理（硬件）两类组件进行协同控制，我们称之为信息-物理协同测试（Coordinated Cyber-Physical Testing）。基于这一洞见，我们设计并实现了 AVP-Inspect，这是一个面向 AVP 应用的自动化动态分析框架，克服了 AVP 生态闭源性所带来的重大挑战。AVP-Inspect 由三个组件构成：通过构建定制硬件设备实现的自动设备控制器、通过设计全新探索引擎实现的 3D UI 探索器，以及通过为 AVP 构建统一隐私分类体系实现的隐私违规检测器。我们首先在人工构建的真值数据集上评估了 AVP-Inspect，随后对从 App Store 下载的 324 个 AVP 应用开展了大规模分析，每个应用测试 20 分钟。我们发现 188 个（58.0%）应用存在至少一项违规，并且超过 60% 的网络流量流未被恰当披露。",
+ "tl": "提出 AVP-Inspect，以信息-物理协同测试的方式，结合定制硬件构成的自动设备控制器、新的 3D UI 探索引擎和为 AVP 构建的统一隐私分类体系，自动动态测试 Apple Vision Pro 应用并从网络流量中检测隐私违规；对 App Store 上 324 个应用各测试 20 分钟，188 个（58.0%）至少有一项违规，超过 60% 的网络流量流未被恰当披露",
+ "top": "privacy-compliance-regulation",
+ "alt": "mobile-app-ecosystems",
+ "tg": [
+  "measurement",
+  "defense"
+ ],
+ "kw": [
+  "apple vision pro",
+  "xr privacy",
+  "dynamic analysis",
+  "network traffic analysis",
+  "privacy disclosure"
+ ]
+}

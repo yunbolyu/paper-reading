@@ -1,0 +1,18 @@
+{
+ "id": "sp26-156",
+ "tz": "被主机投毒：Web 应用中主机名投毒（Host Name Poisoning）的大规模测量",
+ "az": "",
+ "tl": "对 Web 应用中的主机名投毒问题做大规模测量。",
+ "top": "attack-campaign-measurement",
+ "alt": "web-application-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "host name poisoning",
+  "host header",
+  "web applications",
+  "measurement"
+ ]
+}

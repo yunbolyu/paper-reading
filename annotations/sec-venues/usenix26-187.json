@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-187",
+ "tz": "MASLeak：调查并揭示多 agent 系统中的知识产权泄露漏洞",
+ "az": "大语言模型（LLM）的快速发展催生了多 agent 系统（MAS），使其能够通过协作完成复杂任务。然而，MAS 错综复杂的特性，包括其架构、agent 间交互以及复杂的内部通信处理，引发了对知识产权（IP）保护的严重担忧。本文提出 MASLEAK，这是首个在实际黑盒设置下系统性地从 MAS 中提取 IP 的框架。我们假设一个现实的攻击者，只能向系统的公开 API 提交查询并观察最终输出，对内部架构和后端 LLM 信息没有任何先验知识。受计算机蠕虫在网络主机间传播并感染易受攻击主机的方式启发，MASLEAK 精心构造对抗性查询 q，以诱使每个 MAS agent 给出响应、传播并保留这些响应，从而暴露一整套专有组件，包括 agent 数量、拓扑、系统提示、任务指令和工具使用情况。我们构建了首个包含 810 个 MAS 应用的合成数据集，并在包括 Coze 和 CrewAI 在内的真实世界 MAS 应用上评估 MASLEAK。MASLEAK 在提取 MAS 的 IP 方面取得了很高的准确率：在大多数情况下，系统提示和任务指令的平均攻击成功率为 87%，系统架构为 92%。最后，我们讨论了研究发现的影响以及潜在的防御措施。",
+ "tl": "提出 MASLeak 框架，攻击者只能调用公开 API 并观察最终输出，在黑盒条件下提取多 agent 系统的 agent 数量、拓扑、系统提示、任务指令与工具使用等知识产权。在 810 个合成 MAS 应用及 Coze、CrewAI 上测试，系统提示与任务指令的平均攻击成功率为 87%。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "llm-agent-security",
+ "tg": [
+  "attack",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "multi-agent systems",
+  "intellectual property extraction",
+  "system prompt leakage",
+  "black-box attack",
+  "llm"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-204",
+ "tz": "NOIR：基于开源 LLM 的隐私保护代码生成",
+ "az": "尽管大语言模型（LLM）驱动的代码生成提升了软件开发效率，但它也带来了知识产权和数据安全风险，其根源在于服务提供方（云端）会观察到客户端的提示和生成的代码，而这些内容在商业系统中可能是专有的。为缓解这一问题，我们提出 NOIR，这是首个保护客户端提示和生成代码不被云端获知的框架。NOIR 在客户端使用编码器和解码器，将提示的嵌入编码后发送到云端，由 LLM 得到增强后的嵌入，再在客户端本地解码以生成代码。由于云端可以利用这些嵌入推断提示和生成的代码，NOIR 引入了一种新机制来实现不可区分性，即在提示和代码所用词表上、于 token 嵌入层面提供的一种本地差分隐私保护，并在客户端采用一个与数据无关的随机化分词器。这些组件能够有效抵御诚实但好奇的云端发起的重构攻击和频率分析攻击。使用开源 LLM 进行的大量分析和实验结果表明，在面对攻击仍保持强隐私的情况下，NOIR 在基准测试上显著优于现有基线，这些基准包括 Evalplus（MBPP 和 HumanEval，Pass@1 分别为 76.7 和 77.4）以及 BigCodeBench（Pass@1 为 38.7，仅比原始 LLM 下降 1.77%）。",
+ "tl": "提出 NOIR，自称首个对云端保护客户端提示与生成代码的框架。客户端用编码器和解码器，配合 token 嵌入级本地差分隐私与随机化分词器。在 BigCodeBench 上 Pass@1 为 38.7，比原始 LLM 只下降 1.77%。",
+ "top": "private-verifiable-ml",
+ "alt": "differential-privacy",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "privacy-preserving code generation",
+  "local differential privacy",
+  "embedding",
+  "randomized tokenizer",
+  "llm"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-429",
+ "tz": "面向本地差分隐私三角形计数协议的有效且隐蔽的数据投毒攻击",
+ "az": "",
+ "tl": "研究针对本地差分隐私三角形计数协议的数据投毒攻击，目标是兼顾攻击效果与隐蔽性",
+ "top": "differential-privacy",
+ "alt": "poisoning-backdoors-model-integrity",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "local differential privacy",
+  "triangle counting",
+  "data poisoning",
+  "graph statistics"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-011",
+ "tz": "常数开销的 2PC 内存操作程序",
+ "az": "",
+ "tl": "研究在两方安全计算（2PC）中以常数开销执行带内存读写操作的程序。",
+ "top": "mpc-fhe",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "two-party computation",
+  "secure computation",
+  "ram programs",
+  "oblivious memory"
+ ]
+}

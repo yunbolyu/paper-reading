@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-171",
+ "tz": "窥探黑盒内部：基于 GPU 电磁侧信道的远距离、可扩展模型架构窥探",
+ "az": "随着深度神经网络（DNN）越来越多地应用于自动驾驶和人脸识别等安全关键场景，它们也成为对抗攻击的目标。然而，DNN 的机密信息（包括模型架构）通常对攻击者是隐藏的，因此对抗攻击往往只能在黑盒设置下发起，效果受限。本文提出 ModelSpy，一种基于 GPU 电磁（EM）泄漏的隐蔽式 DNN 架构窥探攻击。ModelSpy 能够在数米之外、甚至隔着墙壁提取完整的模型架构。ModelSpy 基于一个关键观察：在 DNN 推理期间，GPU 会辐射出远场 EM 信号，该信号呈现出与架构相关的幅度调制。我们开发了一个分层重建模型，从含噪的 EM 信号中恢复细粒度的架构细节。为了在多样且不断演进的架构上增强可扩展性，我们利用外部 EM 泄漏与 GPU 内部活动之间的相关性，设计了一种迁移学习方案。我们设计并实现了一个概念验证系统来证明 ModelSpy 的可行性。在五款高端消费级 GPU 上的评估表明，ModelSpy 的架构重建精度很高，其中层分割达到 97.6%，超参数估计达到 94.0%，工作距离最远可达 6 米。此外，ModelSpy 重建出的 DNN 与受害者架构的性能相当，并能有效增强黑盒对抗攻击。",
+ "tl": "提出 ModelSpy，利用 GPU 推理时远场电磁信号里随架构变化的幅度调制，在数米外甚至隔墙重建 DNN 的完整架构。在五款高端消费级 GPU 上，层切分准确率 97.6%，超参数估计准确率 94.0%，工作距离最远 6 米。重建出的模型可用于增强黑盒对抗攻击。",
+ "top": "gpu-accelerator-security",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "electromagnetic side channel",
+  "gpu",
+  "model architecture extraction",
+  "transfer learning",
+  "black-box adversarial attack"
+ ]
+}

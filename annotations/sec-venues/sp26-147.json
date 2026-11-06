@@ -1,0 +1,15 @@
+{
+ "id": "sp26-147",
+ "tz": "乐观异步动态委员会主动秘密分享",
+ "az": "",
+ "tl": "研究异步网络下支持动态委员会的主动秘密分享，方案采用乐观式设计。",
+ "top": "threshold-distributed-keys",
+ "alt": "consensus-bft",
+ "tg": [],
+ "kw": [
+  "proactive secret sharing",
+  "asynchronous",
+  "dynamic committee",
+  "optimistic protocol"
+ ]
+}

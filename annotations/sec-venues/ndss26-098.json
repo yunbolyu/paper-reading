@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-098",
+ "tz": "FirmAgent：利用模糊测试辅助 LLM agent 发现 IoT 固件漏洞",
+ "az": "IoT 设备的迅速普及带来了大量安全漏洞。现有的漏洞检测技术存在各种弱点：静态分析方案（包括大语言模型，LLM）误报率高，且不提供 PoC（概念验证）样本，而动态分析方案（如模糊测试）往往漏报率高。为应对这些挑战，我们提出了 FirmAgent，这是首个利用模糊测试辅助 LLM agent 发现 IoT 固件漏洞的混合方案。我们的设计源于一个关键观察：模糊测试能够准确识别固件中与输入相关的代码点，而静态分析能够从这些代码点出发全面分析程序路径。FirmAgent 利用模糊测试收集运行时输入点（即污点源）并重建潜在漏洞路径。然后，它应用一个 LLM agent 沿潜在路径进行上下文感知的污点分析，并应用另一个 LLM agent 对模糊测试生成的测试用例进行优化，以生成 PoC 测试用例。我们在 14 个真实世界的 IoT 固件上评估了 FirmAgent。它发现了 182 个漏洞，精确率为 91%，其中包括 140 个此前未知的漏洞，有 17 个已被分配 CVE 编号。我们的结果表明，FirmAgent 在检测能力和精确率两方面都显著优于 SOTA 工具。",
+ "tl": "FirmAgent 先用 fuzzing 收集固件运行时的输入点并重建潜在漏洞路径，再由 LLM agent 沿路径做污点分析并生成 PoC。在 14 个真实 IoT 固件上发现 182 个漏洞，精度 91%，其中 140 个此前未知、17 个已获 CVE 编号。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "firmware-embedded",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "iot firmware",
+  "fuzzing",
+  "llm agent",
+  "taint analysis",
+  "proof-of-concept"
+ ]
+}

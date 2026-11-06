@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-271",
+ "tz": "通过不经意排序扩展实现更高效的、支持重数的秘密分享连接",
+ "az": "",
+ "tl": "借助不经意排序扩展，为秘密分享数据上的带重数连接提出更高效的方案。",
+ "top": "mpc-fhe",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "secret sharing",
+  "secure join",
+  "oblivious sort",
+  "multiplicity",
+  "secure multi-party computation"
+ ]
+}

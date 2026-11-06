@@ -1,0 +1,18 @@
+{
+ "id": "sp26-117",
+ "tz": "通过值推断实现与语言无关的 ZKP 程序计算-约束不一致性检测",
+ "az": "",
+ "tl": "提出一种与语言无关的检测方法，通过值推断发现零知识证明程序中计算与约束不一致的缺陷。",
+ "top": "zero-knowledge-proofs",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "zkp circuits",
+  "under-constrained bugs",
+  "value inference",
+  "static analysis"
+ ]
+}

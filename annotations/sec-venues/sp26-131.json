@@ -1,0 +1,17 @@
+{
+ "id": "sp26-131",
+ "tz": "LiDO-DAG 框架下 Mysticeti 共识协议的机械化安全性与活性证明",
+ "az": "",
+ "tl": "在 LiDO-DAG 框架下，为 Mysticeti 共识协议给出机械化的安全性与活性证明。",
+ "top": "consensus-bft",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "dag consensus",
+  "mysticeti",
+  "mechanized proof",
+  "safety and liveness"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-252",
+ "tz": "MAYA：一种具有快速验证的简短洗牌论证",
+ "az": "",
+ "tl": "提出 MAYA，一种证明短小、验证速度快的洗牌论证（shuffle argument）。",
+ "top": "zero-knowledge-proofs",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "shuffle argument",
+  "zero-knowledge argument",
+  "succinct proofs",
+  "fast verification",
+  "verifiable shuffle"
+ ]
+}

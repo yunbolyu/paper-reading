@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-258",
+ "tz": "MetaMancer：针对 LLM agent 的实用工具选择攻击",
+ "az": "",
+ "tl": "提出 MetaMancer，一种针对 LLM agent 的实用化工具选择攻击。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "llm agents",
+  "tool selection attack",
+  "tool calling",
+  "agent security"
+ ]
+}

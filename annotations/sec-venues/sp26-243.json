@@ -1,0 +1,17 @@
+{
+ "id": "sp26-243",
+ "tz": "WebCloak：刻画并缓解 LLM 驱动的 Web agent 作为智能爬虫带来的威胁",
+ "az": "",
+ "tl": "WebCloak 刻画 LLM 驱动的 Web agent 作为智能爬虫带来的威胁，并提出缓解方法。",
+ "top": "llm-agent-security",
+ "alt": "web-application-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "llm web agent",
+  "web scraping",
+  "anti-scraping",
+  "content protection"
+ ]
+}

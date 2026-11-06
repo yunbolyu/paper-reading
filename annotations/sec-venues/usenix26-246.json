@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-246",
+ "tz": "Revelio：VoIP 封锁的全球研究",
+ "az": "过去十年间，网络审查大幅增加。以往的审查检测工作主要集中在网页上，而 VoIP 审查的现状与机制仍然缺乏了解。本文通过提出 Revelio，开展了首个 VoIP 封锁的全球研究；Revelio 是一个能够大规模系统性检测并全面分析 VoIP 审查的系统。此前唯一的相关工作仅限于两个国家，且需要作者亲赴现场进行测量；与之不同，Revelio 通过精心构造探测数据包并策略性地利用目标国家内部的 IP 地址空间，实现对 VoIP 封锁的远程发现，从而能够检测到原本不可见的 VoIP 审查。借助 Revelio，我们研究了 71 个国家，涵盖 11 个广泛使用的 VoIP 应用。研究结果显示，有 19 个国家存在 VoIP 封锁的证据，主要是通过对 STUN 流量的针对性干扰实现的。通过分析数据包轨迹，我们逆向工程了审查行为，并发现了四类、六种子类型的中间盒，它们由各应用特有的 STUN 数据包触发。我们进一步分析了 HTTP 和 HTTPS 层面的域名级封锁，揭示了仅 VoIP 通话被封锁而消息收发仍可访问的情形。总体而言，本研究通过提供对一种尚未被充分研究、却极为普遍的审查形式的首个全面的全球视角，增进了隐私与审查研究社区的理解。我们公开了代码，以支持可复现性和未来研究。",
+ "tl": "提出 Revelio，通过构造探测包并利用目标国家内的 IP 地址空间远程检测 VoIP 封锁；在 71 个国家、11 款 VoIP 应用上测量，发现 19 个国家存在封锁，主要方式是干扰 STUN 流量",
+ "top": "anonymity-censorship",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "voip censorship",
+  "stun",
+  "censorship measurement",
+  "middleboxes",
+  "remote probing"
+ ]
+}

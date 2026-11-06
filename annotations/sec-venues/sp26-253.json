@@ -1,0 +1,17 @@
+{
+ "id": "sp26-253",
+ "tz": "Zelda：具有无条件安全性的高效多服务器预处理 PIR",
+ "az": "",
+ "tl": "提出 Zelda，一种具有无条件安全性的高效多服务器预处理 PIR 方案。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "private information retrieval",
+  "preprocessing pir",
+  "multi-server",
+  "unconditional security"
+ ]
+}

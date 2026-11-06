@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-323",
+ "tz": "PoisonCap：面向 CHERI 的高效分层时间安全",
+ "az": "本文提出 PoisonCap：面向 CHERI 系统的可扩展时间安全方案，提供严格的 use-after-free 防护和初始化安全。高效的内存安全正日益成为编程语言、操作系统和硬件设计的优先事项，而 CHERI 是一个领先的软硬件系统，提供原生的空间安全，并为时间内存安全奠定了基础。当前最先进的 CHERI 时间安全方案 Cornucopia Reloaded 提供的是 use-after-reallocation 安全，而非更强的 use-after-free 安全，并且无法强制实施初始化安全。我们表明，一种新的「poison」capability 格式可用于强制实施严格的 use-after-free 安全和初始化安全，还可向微架构传达内存状态，以便对隔离（quarantined）内存进行高效的缓存管理。我们利用 capability 边界实现对内存投毒权限的优雅委托，使嵌套的分配器能够在不干扰上游分配器的前提下，对其使用者强制实施安全。PoisonCap 可以取代 Cornucopia 的影子位图（shadow bitmap），还会在重新分配时自动将内存清零，或可选地在写入之前发生读取（read-before-write）时触发陷阱（trap），以强制实施初始化安全。因此，相对于在重新分配前清零的 Cornucopia 基线，它不产生根本性的额外开销，在不增加性能开销的情况下增强了 CHERI 的时间安全。",
+ "tl": "提出 PoisonCap。它为 CHERI 引入一种 poison capability 格式，实现严格的 use-after-free 防护与初始化安全，并可替代 Cornucopia 的影子位图。与先清零再重分配的 Cornucopia 基线相比，没有根本性的额外开销。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cheri",
+  "temporal memory safety",
+  "use-after-free",
+  "capability",
+  "initialisation safety"
+ ]
+}

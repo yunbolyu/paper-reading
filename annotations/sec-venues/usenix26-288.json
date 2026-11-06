@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-288",
+ "tz": "RISC-V 硅片上的 Spectre：针对商用乱序处理器的攻击与防御",
+ "az": "推测执行攻击已在主流 x86 和 ARM 架构上得到了广泛研究。然而在 RISC-V 上，研究主要集中于开源的学术设计。商用 RISC-V 硅片被普遍认为过于简单而不会存在漏洞，因此迄今尚未在真实硬件上演示过端到端攻击，Linux 内核等关键软件也仍未部署缓解措施。在本文中，我们对这一假设提出挑战。我们系统地评估了所有商用乱序 RISC-V 处理器（SiFive P550 和 T-Head Xuantie C910/C920），发现它们易受一系列 Spectre 攻击，并演示了首个在真实 RISC-V 硬件上泄漏任意内核内存的 Spectre 攻击。令人担忧的是，我们的分析表明，编译器、操作系统和应用程序中的缓解措施在很大程度上仍然缺失，并且 RISC-V 指令集缺少专用的推测屏障。作为权宜之计，我们通过实验刻画了在商用处理器上哪些指令可以终止推测。我们还审计了 Linux 内核中的 Spectre gadget 并贡献了补丁，其中若干已被上游接受。最后，我们评估并基准测试了基于软件的 Spectre 缓解措施，并为不断发展的 RISC-V 生态系统给出建议，为在真实硬件进入安全关键部署时保障其安全奠定基础。",
+ "tl": "系统评估了目前所有商用乱序 RISC-V 处理器（SiFive P550、T-Head 玄铁 C910/C920），发现它们易受多种 Spectre 攻击，并首次在真实 RISC-V 硬件上实现泄漏任意内核内存的 Spectre 攻击。文中还刻画了哪些指令能中止推测执行，审计 Linux 内核的 gadget 并提交补丁（部分已被上游接受），同时评测了软件缓解方案。",
+ "top": "transient-execution-side-channels",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "spectre",
+  "risc-v",
+  "speculative execution",
+  "linux kernel",
+  "speculation barrier"
+ ]
+}

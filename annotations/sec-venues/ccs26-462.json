@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-462",
+ "tz": "服务器看到了什么？理解 split inference 中大语言模型的隐私泄露",
+ "az": "在资源受限设备上部署大语言模型（LLM）仍然具有挑战性，这促使人们关注 split inference：模型在客户端与服务器之间切分，仅传输中间激活，以减轻计算负担并增强隐私。然而，split inference 的隐私保护能力，尤其是在 LLM 场景下，尚未得到详尽研究。为填补这一空白，我们提出 ActInv，它通过求解中间激活匹配问题来重建客户端的输入。大量评估表明，即使面对高斯噪声注入和激活稀疏化等常见的基于扰动的防御，ActInv 仍能实现高保真重建。为系统地理解这一脆弱性，我们提出了扰动放大因子（Perturbation Amplification Factor，PAF），一种用于量化某一层固有抗重建能力的度量。我们的分析表明，隐私脆弱性在各层之间并不均匀：有些层极易泄露，而另一些层则具有天然的抵抗能力。此外，我们证明，通过校准扰动方向以在反向传播期间最大化重建误差，可以显著提升防御效果。基于这些洞见，我们设计了 PriPert，并开展了涵盖隐私、效用和计算开销的全面评估，以证明其有效性。",
+ "tl": "针对 LLM 分割推理提出 ActInv，通过匹配中间激活重建客户端输入，在高斯噪声注入和激活稀疏化等常见扰动防御下仍能高保真重建；还提出衡量各层抗重建能力的 PAF 指标，并设计了校准扰动方向的防御 PriPert。",
+ "top": "private-verifiable-ml",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "split inference",
+  "activation inversion",
+  "input reconstruction",
+  "llm privacy",
+  "perturbation defense"
+ ]
+}

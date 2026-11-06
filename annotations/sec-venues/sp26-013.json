@@ -1,0 +1,17 @@
+{
+ "id": "sp26-013",
+ "tz": "APEX：面向加密数据库的精确、并行、高表达力同态执行",
+ "az": "",
+ "tl": "提出 APEX，面向加密数据库的同态执行方案，标题强调准确、并行、表达能力强。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "homomorphic encryption",
+  "encrypted database",
+  "parallel execution",
+  "query processing"
+ ]
+}

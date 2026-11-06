@@ -1,0 +1,15 @@
+{
+ "id": "sp26-151",
+ "tz": "Parasol Compiler：突破 FHE 程序效率的边界",
+ "az": "",
+ "tl": "提出 Parasol 编译器，目标是提升全同态加密（FHE）程序的效率。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "fully homomorphic encryption",
+  "fhe compiler",
+  "program efficiency",
+  "compiler optimization"
+ ]
+}

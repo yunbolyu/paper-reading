@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-140",
+ "tz": "解释对自动驾驶中物理对抗攻击下驾驶员态势感知的影响：一项驾驶模拟器研究",
+ "az": "",
+ "tl": "用驾驶模拟器研究在自动驾驶遭受物理对抗攻击时，系统给出的解释如何影响驾驶员的态势感知。",
+ "top": "autonomous-driving-robotics",
+ "alt": "usable-security",
+ "tg": [
+  "human-study"
+ ],
+ "kw": [
+  "automated driving",
+  "physical adversarial attacks",
+  "situation awareness",
+  "explanations",
+  "driving simulator"
+ ]
+}

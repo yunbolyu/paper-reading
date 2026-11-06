@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-272",
+ "tz": "SMASH：面向隐私保护大语言模型的可扩展恶意安全混合多方计算框架",
+ "az": "大语言模型（LLM）的迅猛崛起引发了对隐私保护推理的迫切需求。然而，现有的恶意安全多方计算（MPC）框架在扩展到大模型时面临「性能崩塌」，主要原因是非线性算子的通信开销为二次方（O(n2)）以及份额转换代价高昂。本文提出 SMASH，一个高度可扩展、恶意安全的混合 MPC 框架，突破了这些瓶颈。SMASH 引入了一种新颖的基于 DFT 的旋转技术和一种轻量级的零知识知识证明（ZKPoK）构造来计算非线性运算。该方法首次实现了相对于参与方数量的线性通信复杂度（O(n)），且与函数复杂度无关。此外，SMASH 提供了一套高效的转换协议（A2L/L2A 以及基于 SM-LUT 的 A2B/B2A），在不依赖昂贵密码学原语的情况下衔接算术域与布尔域。大量基准测试表明，SMASH 在运行时间上最多比最先进的框架（如 MP-SPDZ、MD-ML）快 18.9 倍，通信量最多降至原来的 1/103。凭借恒定轮数的在线阶段和较低的广域网敏感性，SMASH 为安全的、地理上分布式的 LLM 部署铺平了道路，在对抗鲁棒性与实际效率之间实现了前所未有的平衡。",
+ "tl": "提出面向 LLM 隐私推理的恶意安全混合 MPC 框架 SMASH，用基于 DFT 的旋转技术与轻量 ZKPoK 计算非线性算子，使通信复杂度对参与方数呈线性；对比 MP-SPDZ、MD-ML 等框架，运行时间最多快 18.9 倍，通信量最多降至原来的 1/103。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "maliciously secure mpc",
+  "privacy-preserving inference",
+  "large language models",
+  "share conversion",
+  "zero-knowledge proof of knowledge"
+ ]
+}

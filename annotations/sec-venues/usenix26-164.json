@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-164",
+ "tz": "Jailbreaking the AMD Secure Processor:实现对 SEV-SNP 未公开安全边界的实时分析",
+ "az": "AMD 的 Secure Nested Paging（SEV-SNP）利用其硬件信任根 AMD Secure Processor（ASP）来保护虚拟机。然而，其安全性依赖于复杂而不透明的固件特性，例如动态热补丁机制，这些特性造成了不受独立审查的攻击面。为克服这一「黑盒」难题，我们提出 ASPBreaker，这是首个实用的、完全确定性的 ASP 越狱，它通过利用内存别名（memory aliasing）与检查时到使用时（TOCTOU）漏洞的一种新颖组合来实现。借助这一越狱作为实时分析的工具，我们展示了如何在存在漏洞的固件版本上获得任意代码执行，并以此破坏后续已完全打补丁的固件版本的安全性。我们的分析揭示了关键缺陷，并实现了针对最新固件的两种实用攻击：一种使攻击者能够解密虚拟机的内存，另一种则绕过现有缓解措施来伪造证明报告。我们已负责任地披露这些发现，它们表明 SEV-SNP 的前向安全模型存在根本性的破绽，并凸显了对不透明固件边界进行独立审计的迫切需要。",
+ "tl": "提出 ASPBreaker，结合内存别名与 TOCTOU 漏洞，作者称其为首个实用且完全确定性的 AMD 安全处理器越狱。借此做实时分析，演示利用有漏洞固件上的任意代码执行破坏后续已打全补丁固件的安全性，并实现针对最新固件的两种攻击：解密虚拟机内存，以及绕过现有缓解措施伪造证明报告。",
+ "top": "tee-confidential-computing",
+ "alt": "firmware-embedded",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "amd sev-snp",
+  "amd secure processor",
+  "toctou",
+  "attestation forgery",
+  "firmware"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "ndss26-051",
+ "tz": "CHAMELEOSCAN：通过 LLM 驱动的 UI 探索揭示并检测 iOS Chameleon 应用",
+ "az": "Chameleon 应用在提交审核时呈现合法功能，安装后再转变为非法变体，以此规避 iOS App Store 的审核。尽管这类应用十分普遍，但其背后的转换方法以及开发者与用户之间的共谋机制仍然缺乏了解。现有检测方法受限于静态分析或对元数据的依赖，面对混合实现、新型变体或元数据稀少的实例时效果不佳。为解决这些局限，我们建立了一个经过整理的数据集，包含通过隐蔽分发渠道收集的 500 个 iOS Chameleon 应用，从而能够系统地识别出 10 类不同的转换模式（其中 4 种此前未见记录）。基于这些发现，我们提出 ChameleoScan，这是首个由 LLM 驱动的自动化 UI 探索框架，用于可靠地验证 Chameleon 应用。该系统通过其核心创新——预测式元数据分析、语义界面理解以及与人类相当的交互策略——在保持局部决策可解释性的同时确保全局检测的一致性。在 1,644 个 iOS 应用上的全面评估表明了其实际有效性（检出率 9.85%，精确率 92.59%），相关发现已获 Apple 正式确认。实现与数据集见 https://github.com/ChameleoScan。",
+ "tl": "从隐蔽分发渠道收集 500 个 iOS 变色龙应用，归纳出 10 类变形模式，其中 4 类此前未见记载；论文称所提的 ChameleoScan 是首个由 LLM 驱动 UI 探索的检测框架，在 1,644 个应用上检出率 9.85%、精确率 92.59%，相关发现已获 Apple 确认。",
+ "top": "mobile-app-ecosystems",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "measurement",
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "ios",
+  "chameleon apps",
+  "app store review",
+  "ui exploration",
+  "llm"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-037",
+ "tz": "Behind Bars：利用内存屏障对 NVIDIA MIG 缓存划分的侧信道攻击",
+ "az": "NVIDIA 多实例 GPU（MIG）是一项旨在为大型数据中心 GPU 提供隔离与安全多租户能力的功能。MIG 将单个 GPU 划分为多个实例，每个实例拥有专用的硬件资源，例如 L2 缓存切片。MIG 还被文档描述为 NVIDIA 机密计算栈的基础，通过提供硬件隔离的可信执行环境来实现。然而，MIG 的安全性声明值得更仔细的审视，尤其是考虑到 GPU 内存系统的复杂性及其众多（文档稀少的）内存指令。在这项工作中，我们以实证方式考察了启用 MIG 时 GPU L2 缓存的行为。我们发现，尽管采用了划分设计，跨实例的 L2 缓存干扰仍然存在。具体而言，一个 MIG 实例中产生的内存屏障（membar）会产生副作用，跨 L2 分区传播，并影响其他实例中某些加载操作的时序。我们还发现，这些 membar 可由特定的 GPU 活动触发，例如 kernel 启动。基于这些观察，我们开发了一种新的基于时序的侧信道攻击，其中位于一个 MIG 实例中的攻击者可以推断另一个实例中受害者的 kernel 启动模式。我们表明，该攻击会危及广泛使用的 GPU 应用（例如大语言模型推理）的机密性，因为这些应用中的 kernel 启动模式与敏感信息相关。",
+ "tl": "实测开启 NVIDIA MIG 后 GPU L2 缓存的行为，发现一个实例产生的内存屏障会跨 L2 分区影响其他实例中某些加载操作的时序，且可由 kernel 启动等 GPU 活动触发。据此构建基于时序的侧信道，推断另一实例中受害者的 kernel 启动模式，可危及大语言模型推理等应用的机密性。",
+ "top": "gpu-accelerator-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "nvidia mig",
+  "gpu side channel",
+  "l2 cache",
+  "memory barrier",
+  "multi-tenancy"
+ ]
+}

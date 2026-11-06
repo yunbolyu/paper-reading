@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-128",
+ "tz": "LatticeBox：面向可扩展低延迟隔离的软硬件协同设计框架",
+ "az": "现代软件系统越来越依赖分区隔离（compartmentalization）来隔离不可信或可能存在漏洞的组件，例如第三方驱动和 JIT 编译代码。然而，现有的硬件隔离技术存在可扩展性受限、切换延迟高以及安全保证不足的问题。特别是，一些分区隔离技术所使用的权限修改指令（如 Intel MPK 的 WRPKRU）可能被不可信代码利用，这使安全部署过程变得复杂。本文提出 LatticeBox，一个软硬件协同设计的框架，利用基于格的访问控制模型来解决这些局限。LatticeBox 将权限和内存区域编码为紧凑的、层次化的 N 位向量。这一设计使硬件架构能够将域切换延迟降低到单个 CPU 周期，并从根本上防止权限切换指令被滥用。此外，LatticeBox 采用一条定制指令（lp_land）来强制实施严格的跨域控制流完整性，有效防止未授权的间接函数调用。我们在 RISC-V BOOM 核上实现了 LatticeBox，并使用微基准测试和真实应用（包括 WebAssembly 运行时和 Linux 内核模块）对其进行评估。结果表明，LatticeBox 的域切换速度最高可达 Intel MPK 的 180 倍，同时支持细粒度、可扩展的隔离。在真实工作负载上的评估显示其性能影响不大：增强后的 WebAssembly 运行时仅有 2% 的减速，运行隔离 Linux 内核模块的 ApacheBench 吞吐量仅降低 3%。",
+ "tl": "提出软硬件协同的分区隔离框架 LatticeBox。它用基于格的访问控制模型把权限和内存区域编码成 N 位向量，域切换只需一个 CPU 周期，并用定制指令实施跨域控制流完整性。在 RISC-V BOOM 上实现后，域切换速度最高可达 Intel MPK 的 180 倍，增强后的 WebAssembly 运行时只慢 2%。",
+ "top": "os-kernel-isolation",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "compartmentalization",
+  "hardware-software co-design",
+  "risc-v",
+  "control-flow integrity",
+  "intel mpk"
+ ]
+}

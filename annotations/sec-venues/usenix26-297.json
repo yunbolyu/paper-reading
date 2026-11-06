@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-297",
+ "tz": "对 Geedge Networks 防火墙源代码泄露的技术分析",
+ "az": "2025 年 9 月，Geedge Networks（一家与中国防火长城有关联的中国 DPI 公司）的 10 万余份内部文档（包括代码、通信记录等）被公开泄露。本文分析了此次泄露中的源代码，重点关注 Geedge Networks 的旗舰产品天狗安全网关（Tiangou Secure Gateway，TSG）防火墙。我们跨多个代码仓库工作，成功构建并运行了 TSG 的本地副本，揭示了其架构的关键方面，包括其能够解析的协议，以及用于审查网站、代理和其他资源的封锁规则格式。最后，我们从 TSG 中提取出若干指纹，包括自定义随机数生成器和解析上的特异之处，借此可以识别其使用情况以及防火长城中类似的部署。这是商用 DPI 的源代码首次被泄露，而我们的工作是对国家级审查基础设施中所用核心防火墙组件的首次代码分析。这项前所未有的调查所提供的见解，可以帮助规避工具开发者和互联网安全研究人员进一步理解现代审查技术的能力与局限。",
+ "tl": "分析 2025 年 9 月泄露的 Geedge Networks 源码，在本地构建并运行其 TSG 防火墙，揭示其可解析的协议与封锁规则格式，并提取自定义随机数生成器、解析特异性等指纹，用于识别其在防火长城中的使用",
+ "top": "anonymity-censorship",
+ "alt": "intrusion-detection-dos",
+ "tg": [],
+ "kw": [
+  "internet censorship",
+  "deep packet inspection",
+  "great firewall",
+  "source code leak",
+  "fingerprinting"
+ ]
+}

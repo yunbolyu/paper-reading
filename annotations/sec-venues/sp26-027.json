@@ -1,0 +1,15 @@
+{
+ "id": "sp26-027",
+ "tz": "兼得两者之长：面向安全分析的 V8 嵌入方中有效的外部桥接识别",
+ "az": "",
+ "tl": "面向安全分析，研究如何在 V8 嵌入方中有效识别外部桥接（foreign bridge）。",
+ "top": "program-binary-analysis",
+ "alt": "browser-security",
+ "tg": [],
+ "kw": [
+  "v8",
+  "javascript engine embedder",
+  "foreign bridge",
+  "cross-language analysis"
+ ]
+}

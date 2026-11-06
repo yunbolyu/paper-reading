@@ -1,0 +1,17 @@
+{
+ "id": "sp26-173",
+ "tz": "Rain：利用旧漏洞从公有云中瞬态泄露数据",
+ "az": "",
+ "tl": "提出 Rain，利用旧漏洞从公有云中瞬态泄露数据（仅有标题，无摘要）。",
+ "top": "transient-execution-side-channels",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "transient execution",
+  "public cloud",
+  "data leakage",
+  "microarchitectural attack"
+ ]
+}

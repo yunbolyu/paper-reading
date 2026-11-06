@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-221",
+ "tz": "通过激活稀释实现越狱：神经元引导的语言模型自适应分解",
+ "az": "",
+ "tl": "提出一种越狱方法：在神经元层面引导，对语言模型做自适应分解，通过稀释激活来绕过安全机制。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "jailbreak",
+  "activation dilution",
+  "neuron-guided",
+  "large language models"
+ ]
+}

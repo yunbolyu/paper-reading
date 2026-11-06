@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-445",
+ "tz": "理解 HTTP/2 对抗网页指纹攻击的隐私保护潜力",
+ "az": "网站指纹（WF）攻击仅凭加密的 HTTPS 流量就能推断用户访问了哪个网页，即使不解密也会危害隐私。WF 防御通常通过噪声、填充、延迟或流拆分来整形流量，但它们大多是从 Tor 或 VPN 等封装协议的角度来研究的，而不是在应用层（HTTP）。在这项工作中，我们关注由部署最广泛的 HTTP 版本 HTTP/2 所实现的应用层防御。我们展示了如何通过客户端（HTTPOS、LLaMA、FRONT、Tamaraw）和服务器端（ALPaCA、Tamaraw）的 HTTP/2 特性来模拟已知防御。我们进一步表明，HTTP/2 的特性，例如主动资源建议（proactive resource suggestion）、多路复用和流量控制，为可在两端部署的轻量而有效的防御提供了尚未开发的潜力。我们使用一个统一的蓝图来评估这些防御：该蓝图按数据集校准防御参数，然后结合实际攻击、信息论泄露估计和开销测量。对于每种防御，该框架会找出经超参数调优的最强指纹识别模型，并使用两种信息论泄露估计器估计该防御所引入的剩余不确定性，同时兼顾该防御在隐私与开销之间的权衡。",
+ "tl": "研究在应用层利用 HTTP/2 特性实现网页指纹防御：在客户端与服务端模拟 HTTPOS、LLaMA、FRONT、Tamaraw、ALPaCA 等已有防御，探讨基于 HTTP/2 特性的轻量防御潜力，并用统一框架结合调优后的攻击、信息论泄露估计与开销测量进行评估。",
+ "top": "web-tracking-fingerprinting",
+ "alt": "anonymity-censorship",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "website fingerprinting",
+  "http/2",
+  "traffic analysis",
+  "information leakage",
+  "padding"
+ ]
+}

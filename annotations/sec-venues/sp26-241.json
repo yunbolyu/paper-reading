@@ -1,0 +1,17 @@
+{
+ "id": "sp26-241",
+ "tz": "利用反射率伪造不可见几何体以欺骗点云",
+ "az": "",
+ "tl": "利用反射率伪造不可见的几何结构，对点云实施欺骗。",
+ "top": "autonomous-driving-robotics",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "point cloud",
+  "lidar spoofing",
+  "reflectivity",
+  "perception deception"
+ ]
+}

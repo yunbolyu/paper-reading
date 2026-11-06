@@ -1,0 +1,15 @@
+{
+ "id": "sp26-195",
+ "tz": "具备可验证性与均衡效率的单服务器有状态 PIR",
+ "az": "",
+ "tl": "提出一种单服务器有状态 PIR 方案，兼具可验证性与均衡的效率。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private information retrieval",
+  "stateful pir",
+  "verifiability",
+  "single server"
+ ]
+}

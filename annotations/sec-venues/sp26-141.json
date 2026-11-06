@@ -1,0 +1,18 @@
+{
+ "id": "sp26-141",
+ "tz": "无密码，无问题？Passkey 采用与使用情况的大规模现场研究",
+ "az": "",
+ "tl": "通过大规模实地研究，考察 passkey 的采用情况与实际使用方式。",
+ "top": "authentication-identity",
+ "alt": "usable-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "passkeys",
+  "passwordless authentication",
+  "field study",
+  "adoption"
+ ]
+}

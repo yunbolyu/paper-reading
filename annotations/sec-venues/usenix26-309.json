@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-309",
+ "tz": "TONTOU:论中和时刻到使用时刻窗口的可利用性",
+ "az": "近期部署的 Spectre v2 缓解措施会在切换特权上下文时或在间接分支执行之前，通过域隔离或清洗来中和分支预测器状态。这些防御假定，在被中和的状态被使用之前，后续的分支预测器行为不受攻击者影响。遗憾的是，本文表明这一假设在近期的 AMD 和 Intel CPU 上并不成立。我们发现，后中和（中和时刻到使用时刻，Time-of-Neutralization to Time-of-Use，TONTOU）窗口可被攻击者利用来重新投毒预测器。具体而言，在后中和窗口内，攻击者可将受害者的控制流重定向到一个更新预测器的训练 gadget。为重定向控制流，我们提出 INTERRUPT INJECTION，这是一种利用后中和窗口的原语，其依据是中断几乎可以在任意时刻发生。借助该原语，我们证明攻击者可以在近期的 AMD 和 Intel CPU 上于内核执行期间触发错误预测。为证明其实用性，我们使用 INTERRUPT INJECTION 构建了一个端到端利用，在 AMD Zen 2 上以 5.47 字节/秒的速率泄露任意内核内存，尽管部署了最新的中和技术。",
+ "tl": "指出 Spectre v2 缓解在分支预测器状态被中和之后、到被使用之前，存在可被利用的时间窗口。作者提出 INTERRUPT INJECTION 原语，借中断把受害者控制流重定向到训练 gadget，从而重新投毒预测器，在近期的 AMD 与 Intel CPU 上于内核执行期间触发误预测。在 AMD Zen 2 上，尽管部署了最新的中和技术，仍实现了端到端利用，以 5.47 字节每秒的速率泄漏任意内核内存。",
+ "top": "transient-execution-side-channels",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "spectre v2",
+  "branch predictor",
+  "interrupt injection",
+  "kernel memory leak",
+  "mitigation bypass"
+ ]
+}

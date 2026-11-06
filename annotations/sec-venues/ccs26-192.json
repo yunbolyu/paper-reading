@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-192",
+ "tz": "带提示的 HAWK：基于侧信道泄露的代数密钥恢复",
+ "az": "",
+ "tl": "针对 HAWK 签名方案，以侧信道泄漏作为提示，做代数方法的密钥恢复。",
+ "top": "post-quantum-crypto",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "hawk signature",
+  "side-channel",
+  "key recovery",
+  "algebraic attack",
+  "lattice"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-110",
+ "tz": "HoneySat：一个基于网络的卫星蜜罐框架",
+ "az": "卫星是支撑现代社会运转的关键任务服务（例如 GPS）的骨干。多年来，卫星因其难以解读的架构以及对隐匿式安全（security by obscurity）的依赖而被认为是安全的。然而，技术进步已使这些假设不再成立，为潜在攻击铺平了道路。遗憾的是，目前没有办法收集针对卫星的攻击者技术数据，这阻碍了为研发防御对策提供依据的情报的生成。本文提出 HoneySat，这是首个高交互卫星蜜罐框架，能够令人信服地模拟真实世界中的 CubeSat（一种小型卫星 SmallSat）。为证明 HoneySat 的有效性，我们对 SmallSat 运营者进行了调查，并将 HoneySat 部署在互联网上。结果表明，90% 的卫星运营者认同 HoneySat 提供了逼真的模拟。此外，HoneySat 在真实环境中成功欺骗了攻击者，并收集到 22 次真实世界的攻击者交互。最后，我们进行了硬件在环操作，HoneySat 成功与一颗在轨运行的 SmallSat 任务卫星进行了通信。",
+ "tl": "HoneySat 是高交互卫星蜜罐框架，能逼真地模拟 CubeSat。在调查中，90% 的卫星运营者认为模拟逼真；在互联网上部署后收集到 22 次真实攻击交互；还在硬件在环实验中与在轨小卫星成功通信。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "defense",
+  "human-study"
+ ],
+ "kw": [
+  "honeypot",
+  "satellite security",
+  "cubesat",
+  "deception",
+  "threat intelligence"
+ ]
+}

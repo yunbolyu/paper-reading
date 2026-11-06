@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-107",
+ "tz": "端到端加密的协作文档",
+ "az": "协作文档（如 Google Docs、Microsoft 365）常常包含个人或财务数据等敏感信息。在这项工作中，我们将目前（主要）仅限于消息传递场景的端到端加密（E2EE）保护扩展到协作文档。我们梳理并形式化了端到端加密协作文档（End-to-End-Encrypted Collaborative Documents）的安全性需求与功能需求。随后，我们提出了一个实现 E2EE-CD 的通用框架，将端到端加密的异步广播信道与任何能够保证文档全局一致视图的编辑协调机制相结合。我们给出了形式化证明，将我们的 E2EE-CD 方案的安全性直接与底层端到端加密通信信道的安全性相关联。接着，我们梳理了面向调查记者的 E2EE-CD 的额外部署需求，并设计了 SignalCD，这是一个构建在 Signal 群组消息协议之上、针对该场景量身定制的 E2EE-CD 系统。我们分析了 SignalCD 的安全保证，实现了原型，并通过实验表明我们的方案足够高效，能够支持实时协作。",
+ "tl": "形式化端到端加密协作文档的安全与功能需求，给出基于端到端加密异步广播信道的通用框架及安全性证明，并在 Signal 群组消息协议上构建面向调查记者的 SignalCD，原型效率足以支持实时协作",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "end-to-end encryption",
+  "collaborative documents",
+  "signal protocol",
+  "group messaging",
+  "provable security"
+ ]
+}

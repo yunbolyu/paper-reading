@@ -1,0 +1,17 @@
+{
+ "id": "sp26-217",
+ "tz": "通行密钥的承诺：多因素认证方法的可用性对比研究",
+ "az": "",
+ "tl": "对多种多因素认证方式做对比可用性研究，考察 passkey 与其他 MFA 方法在使用体验上的差别。",
+ "top": "usable-security",
+ "alt": "authentication-identity",
+ "tg": [
+  "human-study"
+ ],
+ "kw": [
+  "passkey",
+  "multi-factor authentication",
+  "usability study",
+  "fido"
+ ]
+}

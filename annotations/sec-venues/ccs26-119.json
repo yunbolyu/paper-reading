@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-119",
+ "tz": "dfence：面向 Spectre 时代高效且有效的软硬件协同防护的细粒度推测屏障",
+ "az": "Spectre-PHT 和 Spectre-STL 等推测执行攻击在现代处理器中仍然是严重的安全隐患。虽然 Speculative Load Hardening（SLH）等基于软件的缓解措施能够有效防御 Spectre-PHT，但其适用范围有限，且需要由软件管理的推测掩码，这既容易出错，开销也高。针对 Spectre-STL 的防御（例如 Speculative Store Bypass Disable 位，SSBD）会带来额外的性能开销，并且缺乏细粒度控制。在这项工作中，我们提出 dfence，这是一条新的 CPU 指令，它推广了 SLH，只需极少的硬件支持即可同时缓解 Spectre-PHT 和 Spectre-STL。dfence 使开发者能够标注敏感寄存器，由硬件确保这些值不会在瞬态执行中泄漏。我们在 Proteus CPU 上实现了 dfence，并评估了其安全性与性能，结果表明在我们的基准测试中平均性能开销低于 1%。此外，为了支持简便而安全的采用，我们设计了一个类型系统，用于静态验证 dfence 指令在代码中的放置是否正确。",
+ "tl": "提出新 CPU 指令 dfence，把 SLH 推广为同时缓解 Spectre-PHT 与 Spectre-STL，开发者标注敏感寄存器、由硬件防止瞬态泄漏；在 Proteus CPU 上实现，所测基准平均开销低于 1%，并配有静态验证 dfence 放置位置的类型系统",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense",
+  "formal-verification"
+ ],
+ "kw": [
+  "spectre",
+  "speculative load hardening",
+  "speculation barrier",
+  "type system",
+  "transient execution"
+ ]
+}

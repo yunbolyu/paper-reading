@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-145",
+ "tz": "可搜索加密中搜索模式与结果模式的高效单轮混淆",
+ "az": "",
+ "tl": "为可搜索加密设计一种单轮交互的高效方案，用来混淆搜索模式和结果模式。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "searchable encryption",
+  "search pattern",
+  "result pattern",
+  "leakage obfuscation"
+ ]
+}

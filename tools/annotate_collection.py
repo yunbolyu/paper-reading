@@ -32,17 +32,71 @@ TR_BATCH, EV_BATCH, RV_BATCH, WORKERS, ROUNDS = 5, 8, 3, 4, 3
 
 KEYS = ["id", "title_cn", "abstract_cn", "summary_cn", "topic", "tags", "objective_summary",
         "contribution_type", "evidence_strength", "evidence_note", "novelty", "novelty_note",
-        "scope", "limitations", "artifact"]
+        "scope", "limitations", "artifact", "venue"]
 TR_KEYS = ["title_cn", "abstract_cn"]
 EV_KEYS = [k for k in KEYS if k not in ("id", *TR_KEYS)]
+# 可以为空的字段：venue 是 comment 里写明的录用 / 投稿去向（页面上做成角标），多数论文没有。
+# 2026-10 以前的标注没有这个键，读旧标注时按空处理。
+OPTIONAL = {"venue"}
 CONTRIBUTION = ["新方法/新技术", "新工具/系统", "基准/数据集", "实证研究", "综述/系统性文献回顾",
                 "立场/展望", "理论/形式化", "复现/负面结果"]
 ARTIFACT = ["公开", "承诺公开", "未提及"]
 BANNED = re.compile(r"值得(一)?读|必读|推荐阅读|强烈推荐|对读者|建议阅读|不容错过")
 
-# 各分类的主题体系。cs.SE 走 vault 那条流水线，这里只管仓库自足的合集。
+# 各分类的主题体系。
 # cs.CR 的边界口径是对照已发布 323 篇（09-21~09-28）归纳出来的，改之前先看已发布的怎么归。
+# cs.SE 原先走 vault 里的流水线（arxiv_se_web.py / arxiv_objective.py），2026-11 起改为本脚本自足：
+# 13 个 topic 名与页面 TOPIC_RANK 一致，边界口径对照已发布的 783 篇（2026-09 / 10）归纳。
 TAXONOMY = {
+    "cs.SE": {
+        "name": "软件工程",
+        "topics": {
+            "AI Coding Agent": "以 LLM agent 为研究对象或主要手段的软工工作：SWE agent / coding agent 做代码生成、修复、迁移、"
+                               "评审、运维；agentic workflow、多 agent 系统、MCP 与工具调用、agent harness / skills / 记忆与上下文管理；"
+                               "agent 的评测基准与效度（SWE-bench 类、benchmark 作弊）、可靠性、成本、安全（对 coding agent 的提示注入、"
+                               "权限隔离）；人与 agent 协作的开发实践（vibe coding、Claude Code / Cursor 使用研究）。"
+                               "主体是「会自主多步行动的 agent」而不是单次调用的 LLM，就归这里",
+            "LLM4SE": "用 LLM（单次或流水线式调用、微调 / 后训练、RAG，非 agent 式）解决软工任务：代码生成与补全、代码翻译、"
+                      "Text-to-SQL、代码理解 / 摘要 / 搜索、issue 标注、代码 LLM 的训练与数据、幻觉检测、代码任务基准"
+                      "（HumanEval 类）、AI 生成代码检测。贡献落在测试生成 / 程序修复 / 漏洞检测上的，分别归 "
+                      "Software Testing / Bug & Defect / Security & Vulnerability",
+            "Software Testing": "测试生成（单元、GUI、模糊测试、基于模型或搜索的测试）、测试预言、变异测试、差分 / 蜕变测试、"
+                                "覆盖准则、测试选择与优先级、flaky test、测试异味；自动驾驶 / 量子 / 编译器 / 数据库等系统的测试方法；"
+                                "LLM 生成测试的质量研究",
+            "Bug & Defect": "缺陷预测、故障定位、根因分析、自动程序修复（APR，含 LLM 做修复）、bug 报告处理（分派、去重、标注）、"
+                            "非安全类缺陷的检测（参数交换、内核 bug）、bug 生命周期研究",
+            "Code Analysis": "静态 / 动态程序分析、程序表示与理解（克隆检测、类型推断、污点分析、数据竞争）、形式化验证与规约"
+                             "（模型检验、定理证明、反应式合成、autoformalization、认证编译）、编译器与程序语言工具、代码度量。"
+                             "以安全漏洞为对象的归 Security & Vulnerability",
+            "MSR & Empirical": "以软件仓库 / 生态 / 平台数据为对象的挖掘与测量：GitHub、Stack Overflow、包生态、PR 与代码评审数据、"
+                               "技术债、可移植性；MSR 方法论、复现与证据综合方法论、SE 研究方法论、文献综述工具。"
+                               "研究对象是人的实践 / 组织 / 教育的归 Human & Process",
+            "Maintenance & Evolution": "重构、代码变更与 commit 的理解与推荐、API 演化与迁移、遗留系统现代化（COBOL）、"
+                                       "代码评审工具与流程、技术债管理、日志与注释维护、依赖更新、代码变换规则",
+            "Requirements & Architecture": "需求获取 / 规格化 / 追踪 / 演化、软件架构设计与决策、架构模式、模型驱动工程"
+                                           "（MBSE、SysML、元模型、数字孪生）、领域特定建模、系统论与概念建模、架构决策挖掘",
+            "Security & Vulnerability": "以安全漏洞或安全机制为对象：漏洞检测 / 修复 / 可利用性评估、CVE 与补丁、供应链安全、"
+                                        "智能合约安全、恶意软件、错误配置安全、协议安全分析（A2A 等）、AI 生成代码的安全性、"
+                                        "安全测试实践与开发者安全行为研究",
+            "ML/AI Security & Quality": "把 ML / AI 系统当作被测对象的工程质量工作：模型与 agent 的安全 / 风险评测框架、"
+                                        "公平性测试、鲁棒性与漂移、神经网络验证、LLM 评测效度与基准效度（非代码任务）、"
+                                        "训练 / 推理管线的正确性（量化差异、差分验证）、AI 安全立场。"
+                                        "被测对象是「用 AI 写软件」的归 AI Coding Agent / LLM4SE",
+            "Human & Process": "开发者 / 团队 / 组织研究：访谈与问卷、开发者体验与认知、开源治理与贡献政策、SE 教育、"
+                               "开发流程与方法论（敏捷、DevOps 与 CI/CD 实践、发布门控）、职业 / 伦理 / 问责、人机协作的组织层面",
+            "Systems & Performance": "系统软件工程：云原生 / 微服务 / serverless 的性能、可靠性、可观测性与 AIOps（异常检测、"
+                                     "故障预测、运维自动化）、嵌入式 / 实时 / CPS / 汽车 / 机器人软件、能耗与绿色软件、"
+                                     "容器与部署、HPC 与科学计算软件工程、仿真可信度",
+            "Other": "主体不是软件工程问题：领域应用系统（医疗、金融、科学模拟、文化遗产）的实现报告、通用 ML 方法、"
+                     "数据科学与科研工具、会议论文集前言",
+        },
+        "terms": "agent=agent（保留英文，不译成「智能体」）、LLM=LLM（保留英文）、harness=harness（保留英文，不是「测试框架」）、"
+                 "flaky test=flaky test、pull request=PR、issue=issue、commit=commit、benchmark=基准、code review=代码评审、"
+                 "refactoring=重构、technical debt=技术债、fuzzing=模糊测试、program repair=程序修复、fault localization=故障定位、"
+                 "static analysis=静态分析、test oracle=测试预言、prompt injection=提示注入、workflow=工作流、pipeline=流水线、"
+                 "repository=仓库、open-weight=开放权重（不是「开源」）、vibe coding=vibe coding（保留英文）、"
+                 "N× / N-fold increase=增至原来的 N 倍（不是「增加了 N 倍」）",
+    },
     "cs.CR": {
         "name": "密码学与安全",
         "topics": {
@@ -195,19 +249,27 @@ def calibration(cat: str, per_topic: int = 2) -> str:
     from collections import Counter
     short = cat.split(".")[-1].lower()
     anns, titles = [], {}
-    for d in sorted((REPO / "annotations").glob(f"arxiv-{short}-*")):
-        src = REPO / ".cache/fetch" / f"{d.name}.raw.json"
-        src = src if src.exists() else REPO / "collections" / d.name / "data/papers.json"
+    for c in sorted((REPO / "collections").glob(f"arxiv-{short}-*")):
+        d = REPO / "annotations" / c.name
+        src = REPO / ".cache/fetch" / f"{c.name}.raw.json"
+        pub = c / "data/papers.json"
+        src = src if src.exists() else pub
         if src.exists():
             titles.update({p["id"].split("v")[0]: p["title"]
                            for p in json.loads(src.read_text(encoding="utf-8"))})
-        for f in sorted(d.glob("*.json")):
-            try:
-                anns.append(json.loads(f.read_text(encoding="utf-8")))
-            except json.JSONDecodeError:
-                continue
+        if d.is_dir():
+            for f in sorted(d.glob("*.json")):
+                try:
+                    anns.append(json.loads(f.read_text(encoding="utf-8")))
+                except json.JSONDecodeError:
+                    continue
+        elif pub.exists():
+            # 没有逐篇标注源（cs.SE 2026-09 / 10 的标注在 vault 里）：直接用已发布的公开数据做参照
+            anns += [p for p in json.loads(pub.read_text(encoding="utf-8")) if p.get("evidence_strength")]
     if not anns:
         return ""
+    for x in anns:   # 公开数据里的 id 可能带版本号（2610.01967v1），统一成基础 id
+        x["id"] = str(x.get("id", "")).split("v")[0]
     dist = lambda k: "、".join(f"{s} 分 {n} 篇" for s, n in sorted(Counter(x.get(k) for x in anns).items()))
     lines, seen = [], Counter()
     for x in anns:  # 按 id 顺序，每个主题取前几篇
@@ -268,6 +330,8 @@ topic 严格取其一（英文原样），按论文的**主要贡献**归类：
 - "limitations": 一句话写最主要的局限，20-50 字；规则见上面的硬规则，宁可写「摘要未讨论局限；仅在 X 上评估」也不要猜
 - "artifact": 严格取其一：公开（摘要或 comment 给了代码/数据链接——arXiv 会把链接显示成 this https URL——或明确说已公开）/
   承诺公开（will be released、upon acceptance 之类）/ 未提及。指向别的论文或 DOI 的链接不算。
+- "venue": comment 里写明的录用或投稿去向，缩写成「会议/期刊简称 年份」（如「ICSE 2027」「NeurIPS 2026 Workshop」「IEEE TSE」）；
+  只是投稿或在审的在末尾加「（投稿）」；comment 没提就给空字符串，不要从别处猜
 
 只输出一个 JSON 数组，长度必须是 {len(batch)}，顺序与输入一致，不要任何解释文字。
 中文用全角标点（，。；：），要用引号请用「」，不要在字符串里出现英文双引号、反斜杠或 LaTeX。"""
@@ -292,11 +356,13 @@ def normalize_ev(cat: str, x: dict) -> dict | None:
     for k, v in out.items():
         if isinstance(v, str):
             out[k] = v.strip()
+    if not isinstance(out.get("venue"), str):
+        out["venue"] = ""
     return out
 
 
 def ev_ok(cat: str, x: dict) -> str | None:
-    missing = [k for k in EV_KEYS if x.get(k) in (None, "", [])]
+    missing = [k for k in EV_KEYS if k not in OPTIONAL and x.get(k) in (None, "", [])]
     if missing:
         return f"缺 {missing}"
     if not isinstance(x["topic"], str) or not isinstance(x["contribution_type"], str):
@@ -319,7 +385,7 @@ def rv_prompt(cat: str, batch: list[dict]) -> str:
     tax = TAXONOMY[cat]
     topics = "\n".join(f'- "{k}"：{v}' for k, v in tax["topics"].items())
     items = [{"arxiv_id": p["id"], "title": p["title"], "abstract": p["abstract"],
-              "comment": p.get("comment") or "", "annotation": {k: p["_rec"][k] for k in KEYS if k != "id"}}
+              "comment": p.get("comment") or "", "annotation": {k: p["_rec"].get(k, "") for k in KEYS if k != "id"}}
              for p in batch]
     return f"""你在复核一个**公开的** arXiv {cat}（{tax['name']}）论文合集网页的中文标注。默认怀疑：逐篇对照英文原文找错。
 
@@ -359,12 +425,16 @@ def normalize_fix(fix) -> dict | None:
 
 
 def apply_fix(rec: dict, fix: dict) -> dict:
-    return {k: fix.get(k, rec[k]) for k in KEYS}
+    out = {k: fix.get(k, rec.get(k, "")) for k in KEYS}
+    for k in OPTIONAL:   # 可选字段为空就不落盘，保持标注文件干净
+        if not out.get(k):
+            out.pop(k, None)
+    return out
 
 
 def rv_ok(cat: str, p: dict, x: dict) -> str | None:
     new = apply_fix(p["_rec"], x["fix"])
-    return tr_ok(p, new) or ev_ok(cat, {k: new[k] for k in EV_KEYS})
+    return tr_ok(p, new) or ev_ok(cat, {k: new.get(k, "") for k in EV_KEYS})
 
 
 # ---------------------------------------------------------------- 调度
@@ -523,7 +593,7 @@ def main() -> None:
             continue
         if rv is not None:
             changed += bool(rv["fix"])
-            rec = apply_fix(rec, rv["fix"])
+        rec = apply_fix(rec, rv["fix"] if rv is not None else {})
         atomic_write(ann_dir / f"{p['id']}.json", json.dumps(rec, ensure_ascii=False, indent=1))
         written += 1
     print(f"  复核改动了 {changed}/{written} 篇" + ("（--no-review：只用了缓存里已有的复核）" if a.no_review else ""),

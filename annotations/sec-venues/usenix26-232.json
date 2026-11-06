@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-232",
+ "tz": "PVMark：为 LLM 水印方案实现公开可验证性",
+ "az": "已有研究提出了面向大语言模型（LLM）的水印方案，用于识别生成文本的来源。然而，现有水印方案很难解决信任问题：水印检测往往依赖秘密密钥，因而对公众是不透明的；反之，一旦秘密密钥暴露，任何攻击者都可能发起水印移除攻击。为解决这一两难困境，我们提出 PVMark，这是一个基于零知识证明（ZKP）的插件，使第三方无需获知任何秘密密钥即可公开验证水印检测过程。PVMark 新颖地以水印检测的「正确执行」证明为基础，在其上构建了一组约束，并根据检测过程的结构特点进行了优化。我们面向三种有代表性的水印方案开发了 PVMark，并用 Python、Rust 和 Circom 实现了多个变体，涵盖三种哈希函数与四种 ZKP 协议的组合，表明我们的方法在多种情形下均能有效工作。实验结果表明，PVMark 能够在最先进的 LLM 水印方案上高效地实现公开可验证性，且不损害水印性能，因而有望用于实际部署。",
+ "tl": "提出 PVMark，一个基于零知识证明的插件：通过证明水印检测「正确执行」，让第三方不知道密钥也能公开验证 LLM 水印检测结果。为三种代表性水印方案用 Python、Rust、Circom 实现了多个变体，覆盖三种哈希函数和四种 ZKP 协议；实验显示能在不损害水印性能的情况下高效实现公开可验证。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "zero-knowledge-proofs",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "llm watermarking",
+  "public verifiability",
+  "zero-knowledge proof",
+  "circom",
+  "watermark detection"
+ ]
+}

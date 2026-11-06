@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-151",
+ "tz": "MVPNalyzer：一个用于审计移动 VPN 安全与隐私的调查框架",
+ "az": "移动用户越来越依赖虚拟专用网络（VPN）来保护自己免受跟踪、监控和审查。VPN 应用需要拦截用户流量，因此处于特权位置。这虽然能保护终端用户的流量不受恶意网络中间方（例如监控用户的 ISP）侵害，却造成了信任从此类网络中间方向 VPN 提供商的关键「转移」。然而，尽管这一角色十分敏感，VPN 应用（尤其是移动平台上的）仍然缺乏充分的审计。在这项工作中，我们提出了 MVPNalyzer，一个用于系统分析 Android VPN 应用的可扩展框架。MVPNalyzer 针对 Android VPN 生态系统特有的挑战而设计，能够跨网络各层对 VPN 应用的行为进行细致调查。我们将该框架应用于 Google Play 商店中的 281 个热门 VPN 应用，发现了根本性的严重问题：61 个应用传输未加密数据，其中 5 个以明文发送敏感的 VPN 配置文件，使攻击者能够劫持 VPN 隧道连接；29 个应用将用户流量（包括 DNS）泄漏到隧道之外；169 个应用未对流量进行混淆，导致可被轻易封锁；76 个应用传输广告 ID（Advertising ID，一种被广泛用于设备和用户跟踪的设备唯一标识符）；107 个应用未能在其 VPN 配置文件中落实最佳安全实践。这些应用合计有数亿次安装，凸显了受影响用户的规模。我们的发现揭示了一种令人担忧的开发者疏忽模式，表明薄弱的执行监管、透明度和维护实践仍在不断损害哪怕是最基本的安全保障。",
+ "tl": "提出 Android VPN 应用分析框架 MVPNalyzer，审计了 Google Play 上 281 个热门 VPN 应用：61 个传输未加密数据，29 个在隧道外泄漏流量（含 DNS），169 个未做流量混淆，76 个发送广告 ID。",
+ "top": "mobile-app-ecosystems",
+ "alt": "anonymity-censorship",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "mobile vpn",
+  "android",
+  "traffic leakage",
+  "app auditing",
+  "advertising id"
+ ]
+}

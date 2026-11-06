@@ -1,0 +1,15 @@
+{
+ "id": "sp26-189",
+ "tz": "安全查找表：更快、更精简、更通用",
+ "az": "",
+ "tl": "提出更快、更精简、更通用的安全查找表。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "secure lookup tables",
+  "secure computation",
+  "table lookup protocol",
+  "efficiency"
+ ]
+}

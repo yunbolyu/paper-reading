@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-147",
+ "tz": "eMicro：基于 eBPF 的微服务实时多跳访问控制",
+ "az": "现代云应用通常由数千个微服务组成，它们之间的交互形成复杂的请求路径。传统的服务间访问控制只限制单个服务到服务的请求，无法防止多跳攻击：在这类攻击中，每一跳单独看起来都是合法的，但整条路径却违背了安全意图。这一缺口使系统暴露于未授权访问和数据外泄的风险之下。本文提出 eMicro，一个面向微服务的路径感知防御系统，在保持高效和可部署的同时防止此类攻击。eMicro 通过三项关键技术实现实时多跳访问控制：(1) 将基于历史的访问控制加以扩展，以捕获服务调用序列；(2) 将安全策略编码为高效的确定性有限自动机（DFA），支持常数时间的查找和紧凑的标签传播；(3) 基于 eBPF 的内核内请求追踪，无需修改代码即可实现透明、低开销的策略执行。在 DeathStarBench 以及来自 Uber、Alibaba 和 ByteDance 的生产云 trace 上进行的评估（涵盖 1200 万个请求工作流和数千个服务）证明了 eMicro 的可扩展性。eMicro 在 1 微秒内完成策略检查，仅用 100 MB 即可存储 5000 万条策略，并将传播开销降低 90%，且运行时影响可以忽略不计。这些结果表明，eMicro 能对多跳攻击提供可扩展且高效的防护，适用于大规模微服务环境的实际部署。",
+ "tl": "提出 eMicro，用 DFA 编码的基于历史的访问控制和 eBPF 内核内请求追踪，防御微服务的多跳攻击。在 DeathStarBench 与 Uber、Alibaba、ByteDance 生产 trace 上，策略检查约 1 微秒，5000 万条策略只占 100 MB，传播开销降低 90%。",
+ "top": "os-kernel-isolation",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "microservices",
+  "access control",
+  "ebpf",
+  "multi-hop attacks",
+  "deterministic finite automaton"
+ ]
+}

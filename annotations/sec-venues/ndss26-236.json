@@ -1,0 +1,16 @@
+{
+ "id": "ndss26-236",
+ "tz": "Token Time Bomb：评估 JWT 实现以发现漏洞",
+ "az": "JSON Web Tokens（JWT）已成为现代分布式 Web 应用中安全信息交换的广泛采用的标准，尤其用于认证与授权场景。然而，JWT 的实现引入了多种漏洞，例如签名验证绕过、令牌伪造和拒绝服务攻击。尽管已有研究报告过这类单个漏洞，但针对 JWT 实现的系统性研究仍然缺乏。本文提出 JWTeemo，一种新颖的测试方法，可有效发现 JWT 实现中的 JWT 漏洞。我们在 10 种主流编程语言的 43 个 JWT 实现上评估了 JWTeemo，发现了 31 个此前未知的安全漏洞，其中 20 个已被分配 CVE 编号。我们展示了这些漏洞的安全影响，例如在 Kubernetes 中实现认证绕过，以及对 Apache James 发起拒绝服务攻击。我们进一步将这些漏洞归为五类，并提出了若干缓解策略。我们与 IETF 讨论了这些缓解策略，IETF 已确认我们的发现，并表示将在新的 RFC 文档中采纳我们的缓解措施。我们还已将所发现的漏洞报告给受影响的厂商，并获得了 Apache、Connect2id、Kubernetes、Let's Encrypt 和 RedHat 的致谢与漏洞赏金。",
+ "tl": "提出 JWT 实现的测试方法 JWTeemo，对 10 种语言的 43 个 JWT 实现测试，发现 31 个此前未知的漏洞，其中 20 个获得 CVE，可导致 Kubernetes 认证绕过等后果；作者将漏洞归为五类并提出缓解措施，IETF 已认可相关发现。",
+ "top": "web-application-security",
+ "alt": "authentication-identity",
+ "tg": [],
+ "kw": [
+  "json web token",
+  "vulnerability discovery",
+  "signature verification bypass",
+  "authentication bypass",
+  "security testing"
+ ]
+}

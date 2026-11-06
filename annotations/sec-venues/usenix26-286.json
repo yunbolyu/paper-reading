@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-286",
+ "tz": "SONIC：面向低延迟与高吞吐的并发不经意 RAM 与数据结构",
+ "az": "在隐私保护计算中仅依赖加密容易遭受泄漏滥用/访问模式攻击。可信执行环境（TEE）虽然成本低廉，同样容易受到侧信道攻击。不经意原语，例如不经意内存（ORAM）和不经意数据结构（ODS），是缓解这些风险的有效构件，它们能够隐藏内存访问模式和侧信道信息。其应用范围包括私密联系人发现（Signal）、匿名密钥透明、加密邮件搜索、加密/不经意数据库、匿名通信（Sparta/SP'25）、隐私联邦学习、LLM 隐私（Compass/OSDI'25），以及更广泛的机密计算工作。基于树的 ORAM（EnigMap（USENIX'23）、GraphOS（PVLDB'23）、Oblix（SP'18））延迟较低但并行度有限，即使对于小数据集，吞吐量也难以超过 1K req/s。基于分区的方案如 Snoopy（SOSP'21）将数据划分到多个 subORAM 中，每个 subORAM 通过由到达请求构建的不经意哈希表并行扫描其分片，以大幅牺牲延迟为代价获得高吞吐，理论上可实现线性可扩展性。在实践中，Snoopy 的性能取决于每个 subORAM 能在超出延迟目标之前多快完成其顺序扫描，这限制了服务器利用率和吞吐量。虽然通过增加服务器在理论上可以支持 TB 级数据集，但实践中需要 1000 多台服务器。在这项工作中，我们调和了低延迟与高吞吐 ORAM 方案之间上述割裂的局面。我们提出 SONIC：首个面向硬件 enclave、用 RingORAM 取代 PathORAM（EnigMap、GraphOS 和 Oblix 所用）的 ORAM。我们的设计是首个最低吞吐量达到 150K req/s、使用一台服务器时最高可达 2M req/s 的低延迟 ORAM，解决了所有树形 ORAM 构造（包括 RingORAM）的核心挑战，例如克服顺序逐出瓶颈、支持高效的批量逐出，以及提供无锁的访问、重洗牌和 stash 操作。SONIC 的 ORAM 访问吞吐量比开源的 EnigMap 实现高 28-197 倍，比 GraphOS 高 158-1065 倍（针对 N=227 且块大小为 64 字节）。SONIC 提供了多种利用 ORAM 并发性来构建不经意数据结构（如 OMAP）的方法。最后，SONIC 可以作为 Snoopy 的 subORAM 的直接替代，提供更实用的可扩展性——现在仅需 32 台服务器而非数千台即可处理 1TB 数据。",
+ "tl": "SONIC 是面向硬件 enclave 的并发 ORAM，用 RingORAM 替换 PathORAM，并实现批量逐出与无锁的访问、重洗牌和 stash 操作。单服务器吞吐量最低 15 万、最高 200 万请求每秒，比 EnigMap 高 28-197 倍，比 GraphOS 高 158-1065 倍；作为 Snoopy 的 subORAM 时，处理 1TB 数据只需 32 台服务器。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "oblivious ram",
+  "ringoram",
+  "oblivious data structures",
+  "hardware enclaves",
+  "concurrency"
+ ]
+}

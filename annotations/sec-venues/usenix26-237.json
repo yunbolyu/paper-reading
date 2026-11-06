@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-237",
+ "tz": "RBOOT：通过在 Bootstrapping 中融合 ReLU 加速同态神经网络推理",
+ "az": "使用全同态加密（FHE）进行安全神经网络推理的一个主要瓶颈，是 ReLU 等非线性激活函数的求值，它们在 FHE 下计算效率低下。最先进的方案使用高次多项式来近似 ReLU，带来了显著的计算开销。我们提出 RBOOT，一个优化框架，将 ReLU 求值无缝集成到 CKKS bootstrapping 中，显著降低了乘法深度并提升了效率。我们的关键洞察是：CKKS bootstrapping 中的 EvalMod 步骤由三角函数构成，而三角函数本身就是非线性的。先前工作将 bootstrapping 与激活函数视为相互独立的流程，错失了利用这种非线性的机会。通过对这两个组件进行协同优化，我们可以利用这种非线性，在 bootstrapping 过程内部直接构造 ReLU（及其他非线性函数），从而大幅降低计算开销。在四个广泛使用的 CNN 模型上的结果表明，与先前的多项式近似工作相比，RBOOT 的端到端推理速度提升至 2.77 倍，内存占用降低 81%，同时保持了相当的精度。",
+ "tl": "提出 RBOOT，利用 CKKS bootstrapping 中 EvalMod 步骤本身的三角函数非线性，把 ReLU 计算融合进 bootstrapping 以降低乘法深度。在四个常用 CNN 上，与以往的多项式近似方案相比，端到端推理速度提升至 2.77 倍，内存占用降低 81%，精度相当。",
+ "top": "mpc-fhe",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "fully homomorphic encryption",
+  "ckks bootstrapping",
+  "relu",
+  "private inference",
+  "neural network"
+ ]
+}

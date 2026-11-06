@@ -1,0 +1,18 @@
+{
+ "id": "sp26-055",
+ "tz": "Cosseter：基于需求驱动静态分析的 GitHub Actions 权限缩减",
+ "az": "",
+ "tl": "提出 Cosseter，用需求驱动的静态分析为 GitHub Actions 缩减权限。",
+ "top": "supply-chain-patching",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "github actions",
+  "ci/cd",
+  "permission reduction",
+  "demand-driven static analysis",
+  "least privilege"
+ ]
+}

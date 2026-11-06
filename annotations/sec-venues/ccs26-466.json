@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-466",
+ "tz": "当语法引导攻击：利用结构化输出揭示 LLM 的控制平面漏洞",
+ "az": "内容警告：本文可能包含由 LLM 生成的不安全或有害内容，可能令读者感到冒犯。大语言模型（LLM）越来越多地通过结构化输出 API 充当工具平台，但支撑这一功能的语法引导解码打开了一个关键的控制平面攻击面，与传统的数据平面漏洞正交。我们提出约束解码攻击（Constrained Decoding Attack，CDA），这是一类针对 LLM 控制平面的新型越狱。CDA 最适合被刻画为一条从控制到语义的流水线：（1）由 schema 强制的 logit 掩码将恶意前缀注入生成轨迹；（2）模型自身完成有害意图。与依赖可见输入绕过对齐的数据平面越狱不同，CDA 作用于解码过程本身，因此仅靠内部安全对齐无法阻止它。我们用 EnumAttack 和更具隐蔽性的 DictAttack 实例化 CDA：EnumAttack 将恶意内容隐藏在 enum 字段中，DictAttack 则将有效载荷拆分到一段良性提示和一个基于字典的语法之中。在 13 个闭源/开放权重模型和五个标准基准上，DictAttack 在 gpt-5、gemini-2.5-pro、deepseek-r1 和 gpt-oss-120b 等旗舰模型上取得 94.3--99.5% 的攻击成功率（ASR）。基础的语法审计可以缓解 EnumAttack，但 DictAttack 面对最先进的越狱护栏仍能维持 75.8% 的 ASR，暴露出一道「语义鸿沟」，需要能够衔接数据平面与控制平面的跨平面防御。项目页面和代码见 https://ict-cda.github.io/。",
+ "tl": "提出针对结构化输出语法引导解码这一控制平面的越狱类别 CDA。其中 DictAttack 在 13 个闭源与开放权重模型上，对旗舰模型的攻击成功率为 94.3–99.5%，对 SOTA 越狱护栏仍有 75.8%。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "jailbreak",
+  "constrained decoding",
+  "structured output",
+  "control plane",
+  "guardrails"
+ ]
+}

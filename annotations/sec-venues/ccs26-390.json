@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-390",
+ "tz": "SpecStega：非对称资源场景下基于推测采样的可证明安全语言隐写",
+ "az": "",
+ "tl": "提出 SpecStega，一种面向非对称资源场景、基于推测采样的可证明安全语言隐写方案。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "linguistic steganography",
+  "speculative sampling",
+  "provable security",
+  "asymmetric resources"
+ ]
+}

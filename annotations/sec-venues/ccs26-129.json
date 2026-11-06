@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-129",
+ "tz": "双重可聚合签名",
+ "az": "",
+ "tl": "提出一种「双重可聚合」签名（Doubly Aggregatable Signatures）方案，具体构造与性质仅从标题无法得知。",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "aggregate signatures",
+  "signature scheme",
+  "signature aggregation"
+ ]
+}

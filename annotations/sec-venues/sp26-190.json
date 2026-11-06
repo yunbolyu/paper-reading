@@ -1,0 +1,17 @@
+{
+ "id": "sp26-190",
+ "tz": "SeqAss：使用顺序关联缓存缓解基于冲突的缓存攻击，同时减少缓存缺失与性能开销",
+ "az": "",
+ "tl": "提出 SeqAss，用顺序关联缓存缓解基于冲突的缓存攻击，同时减少缓存缺失并降低性能开销。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cache side channels",
+  "conflict-based cache attacks",
+  "sequential associative cache",
+  "cache design"
+ ]
+}

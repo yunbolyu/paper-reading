@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-186",
+ "tz": "MarkNull：通过流形上潜变量操控实现与模型无关的 AI 生成图像水印移除",
+ "az": "数字水印已成为 AI 生成图像溯源与版权归属的关键技术，但其对现实中与模型无关的移除攻击的鲁棒性仍缺乏深入研究。现有攻击要么只对特定生成模型有效，要么以严重的视觉质量下降为代价才能实现移除。本文提出 MarkNull，一种通过流形上潜变量操控实现的与模型无关的水印移除攻击。MarkNull 基于一个关键观察：带水印图像的生成潜变量表示与所嵌入的初始噪声之间存在很强的统计依赖。为量化这种依赖，我们提出噪声-潜变量对齐分数（Noise-Latent Alignment Score，NLAS），并构建一个优化目标，在保持语义保真度的同时，有选择地使潜变量表示与所嵌入的水印去相关。我们在不同类别的水印范式上进行了广泛评估，包括后处理式（post-hoc）、基于微调的和基于初始噪声的方案，结果表明 MarkNull 将平均比特准确率降至 53.14%，接近随机猜测（50%），且图像无可察觉的质量下降。为进一步提升可扩展性，我们提出 MarkNull-A，这是一种摊销式、无需优化的变体，将该攻击蒸馏为单次前向传播，在计算开销适中的情况下达到每张图像 0.50 秒。值得注意的是，我们的攻击成功攻破了 Google 的 SynthID-Image 系统，同时保持了较高的视觉质量，并能有效迁移到视频水印上。最后，我们提出一种攻击检测机制，作为 MarkNull 与 MarkNull-A 的防御对应方案，强调了设计能抵御与模型无关的潜空间攻击的水印方案的必要性。",
+ "tl": "提出模型无关的水印去除攻击 MarkNull。它基于噪声与潜变量的对齐分数，在流形上解除潜变量与水印的相关性，把平均比特准确率降到 53.14%，且图像无可察觉的质量下降，并攻破 Google SynthID-Image。免优化的摊销版 MarkNull-A 每张图约 0.50 秒。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "watermark removal",
+  "ai-generated images",
+  "latent manipulation",
+  "synthid",
+  "diffusion models"
+ ]
+}

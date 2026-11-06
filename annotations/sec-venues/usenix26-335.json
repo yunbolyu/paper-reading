@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-335",
+ "tz": "Vεrity：可验证的本地差分隐私",
+ "az": "本地差分隐私（LDP）使个人能够在保护隐私的同时上报敏感数据。遗憾的是，LDP 机制易受投毒攻击：控制一部分上报用户的攻击者可以显著扭曲聚合输出，其程度远超直接上报输入的非隐私方案。在本文中，我们提出两种新颖的方案，可在保持 LDP 隐私保证的同时防止 LDP 下的投毒攻击。我们的第一种方案 Vεrity-Auth 针对用户上报的输入存在可供第三方获得的真实值（ground truth）的场景。第二种方案 Vεrity 则处理更具挑战性的情形：用户在本地生成其输入，且不存在可用于引导可验证随机性生成的真实值。",
+ "tl": "作者提出两种在保持本地差分隐私保证的同时防止投毒攻击的方案：Vεrity-Auth 针对用户上报的输入存在第三方可获得的真实值的场景，Vεrity 针对用户在本地生成输入、没有真实值可用来引导可验证随机性生成的场景。",
+ "top": "differential-privacy",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "local differential privacy",
+  "poisoning attack",
+  "verifiable randomness",
+  "data aggregation"
+ ]
+}

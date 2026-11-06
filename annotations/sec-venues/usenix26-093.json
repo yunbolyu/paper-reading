@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-093",
+ "tz": "DMGuard：保护内核免受物理页 use-after-free 漏洞的威胁",
+ "az": "现代内核依赖页表的完整性来实施各种高级安全措施。尽管这些防御已有效缓解了包括内存破坏在内的各类攻击，攻击者已转而攻击页表本身以绕过现有保护。异构地址转换域（包括各自独立的 CPU、GPU 和 IOMMU 页表）的兴起加剧了此类威胁，因为它们对同步和一致性管理提出了很高的要求。当某个虚拟地址仍映射到已被释放或重新分配的物理页时，攻击者可以利用这一点访问任意物理内存。我们将其称为物理页 use-after-free，它有别于在虚拟地址上操作的传统堆 use-after-free。本文提出 DMGuard，这是首个能够全面应对各种转换域中物理页 use-after-free 漏洞的运行时缓解措施。DMGuard 利用一种轻量级、无锁的机制来管理物理页的状态机，以确保页表中不存在悬空映射。在 Android 设备上对 DMGuard 的评估表明，它能有效阻止所有已知的物理页 use-after-free 漏洞，性能开销可以忽略不计，证明了其面对新兴攻击时的实用性和有效性。",
+ "tl": "提出 DMGuard，以轻量无锁的物理页状态机确保 CPU、GPU、IOMMU 等多种地址转换域的页表中不存在悬挂映射，作为物理页 use-after-free 的运行时缓解；在 Android 设备上阻断了全部已知此类漏洞，性能开销可忽略。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "use-after-free",
+  "page table",
+  "physical memory",
+  "iommu",
+  "android kernel"
+ ]
+}

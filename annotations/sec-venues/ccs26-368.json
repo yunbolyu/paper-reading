@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-368",
+ "tz": "RT-MD：以主机为中心的多域名 DNS 数据外泄实时检测",
+ "az": "",
+ "tl": "提出以主机为中心的实时检测方法 RT-MD，检测跨多个域名的 DNS 数据外泄。",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "dns exfiltration",
+  "real-time detection",
+  "host-based detection",
+  "data exfiltration"
+ ]
+}

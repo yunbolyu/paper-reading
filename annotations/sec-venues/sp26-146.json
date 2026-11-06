@@ -1,0 +1,17 @@
+{
+ "id": "sp26-146",
+ "tz": "一键劫持所有设备：Google Fast Pair 协议的安全分析",
+ "az": "",
+ "tl": "对 Google Fast Pair 协议做安全分析，标题指向「一次点按」即可实现劫持的攻击。",
+ "top": "protocol-analysis-formal",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "google fast pair",
+  "pairing protocol",
+  "hijacking",
+  "protocol security analysis"
+ ]
+}

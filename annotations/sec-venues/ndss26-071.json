@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-071",
+ "tz": "CryptPEFT：基于参数高效微调的高效隐私神经网络推理",
+ "az": "公开可得的大型预训练模型（即 backbone）以及用于参数高效微调（PEFT）的轻量级 adapter，已成为现代机器学习流水线的标准组件。然而，在推理过程中同时保护用户输入和微调后的 adapter（它们往往是在敏感数据上训练的）的隐私，仍然是一项重大挑战。将多方计算（MPC）等密码学技术应用于 PEFT 场景，仍然会在 backbone 和 adapter 两部分带来大量的加密计算，主要原因在于二者之间固有的双向通信。为解决这一局限，我们提出了 CRYPTPEFT，这是首个专为隐私推理场景设计的 PEFT 方案。CRYPTPEFT 引入了一种新颖的单向通信（OWC）架构，将加密计算仅限制在 adapter 内部，从而显著降低了计算和通信开销。为了在这一约束下保持较强的模型效用，我们探索了与 OWC 兼容的 adapter 的设计空间，并采用自动化架构搜索算法，在隐私推理效率与模型效用之间优化权衡。我们在广泛使用的图像分类数据集上，使用 Vision Transformer backbone 对 CRYPTPEFT 进行了评估。结果表明，CRYPTPEFT 显著优于现有基线，在模拟的广域网（WAN）和局域网（LAN）环境下实现了 20.62× 至 291.48× 的加速。在 CIFAR-100 上，CRYPTPEFT 仅用 2.26 秒的推理延迟就达到了 85.47% 的准确率。这些发现表明，CRYPTPEFT 为基于 PEFT 的现代推理提供了一种高效且保护隐私的解决方案。",
+ "tl": "提出 CryptPEFT，称其为首个专为隐私推理设计的参数高效微调方案：单向通信架构把加密计算限制在 adapter 内，再用自动架构搜索权衡效率与效用；在 ViT backbone 与图像分类数据集上，模拟 WAN 与 LAN 环境下相对基线加速 20.62×–291.48×，CIFAR-100 上准确率 85.47%、推理延迟 2.26 秒",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "private inference",
+  "parameter-efficient fine-tuning",
+  "multi-party computation",
+  "adapter",
+  "vision transformer"
+ ]
+}

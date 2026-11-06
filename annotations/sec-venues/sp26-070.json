@@ -1,0 +1,15 @@
+{
+ "id": "sp26-070",
+ "tz": "Dory：小内存的流式 PCG",
+ "az": "",
+ "tl": "提出 Dory，以流式方式、在小内存条件下实现 PCG。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "pcg",
+  "streaming",
+  "memory efficiency",
+  "secure computation"
+ ]
+}

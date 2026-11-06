@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-122",
+ "tz": "FirmReBugger：面向单体固件模糊测试器的基准测试框架",
+ "az": "单体固件广泛存在。不出所料，固件模糊测试是一个活跃的研究领域，新的进展不断应对该领域特有的挑战。然而，通过代码覆盖率和唯一崩溃数等指标来理解和评估改进存在问题，因此人们希望有一个可靠的、基于漏洞的基准。为满足这一需求，我们设计并构建了 FirmReBugger，这是一个整体性框架，通过真实、多样、基于漏洞的基准来公平地评估单体固件模糊测试器。FirmReBugger 提出使用漏洞 oracle——以 C 语法表达式写成的漏洞描述符——配合解释器，自动完成分析并准确报告所发现的漏洞，区分已检测到、已触发、已到达和未到达这几种状态。重要的是，我们的基准测试思路不修改目标二进制文件，只是重放模糊测试种子，从而将基准实现与模糊测试器隔离，同时提供了用新漏洞 oracle 进行扩展的简单方式。此外，通过分析模糊测试的障碍，我们创建了 FirmBench，这是一组多样的真实二进制目标，包含 313 个软件漏洞 oracle。结合我们对单体固件模糊测试所面临障碍的分析，该基准可用于快速评估未来的进展。我们将 FirmReBugger 实现为一种类似 FuzzBench-for-Firmware 的服务，并使用 FirmBench，以复现性研究的方式评估了 9 个最先进的单体固件模糊测试器，总计耗费 10 个 CPU 年的算力，并报告我们的发现。",
+ "tl": "FirmReBugger 是面向单体固件 fuzzer、以漏洞为依据的评测框架。它用 C 语法表达式写成的 bug oracle 配合解释器，通过重放种子判定每个漏洞处于已检测、已触发、已到达还是未到达状态，不修改目标二进制。作者还构建了含 313 个 bug oracle 的 FirmBench，用 10 CPU 年评测了 9 个单体固件 fuzzer。",
+ "top": "firmware-embedded",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "monolithic firmware",
+  "fuzzer benchmarking",
+  "bug oracle",
+  "reproducibility study"
+ ]
+}

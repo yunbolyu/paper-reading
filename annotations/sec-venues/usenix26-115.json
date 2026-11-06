@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-115",
+ "tz": "FABRICKED：错误配置 Infinity Fabric 以攻破 AMD SEV-SNP",
+ "az": "机密计算在真实世界的云部署中日益普及。我们提出 FABRICKED，一种通过操纵 fabric 路由来破坏 AMD SEV-SNP 的新攻击。FABRICKED 表明，软件攻击者通过重定向互连事务，可以误导安全协处理器错误地初始化系统。我们的原语可在受害者地址空间内获得任意读写，从而破坏机密性和完整性保证。FABRICKED 还能伪造证明报告。",
+ "tl": "提出 FABRICKED 攻击：软件攻击者篡改 Infinity Fabric 路由、重定向互连事务，诱使安全协处理器错误地初始化系统，从而获得受害者地址空间内的任意读写，并能伪造证明报告，破坏 AMD SEV-SNP。",
+ "top": "tee-confidential-computing",
+ "alt": "hardware-design-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "amd sev-snp",
+  "infinity fabric",
+  "confidential computing",
+  "attestation forgery",
+  "interconnect"
+ ]
+}

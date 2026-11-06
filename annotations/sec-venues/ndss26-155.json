@@ -1,0 +1,17 @@
+{
+ "id": "ndss26-155",
+ "tz": "NEXUS：迈向漏洞与攻击技术之间准确且可扩展的映射",
+ "az": "通用漏洞披露（CVE）计划每年记录数千个已知漏洞，却没有给出这些漏洞可能如何被攻击者利用的可操作上下文。另一方面，MITRE ATT&CK 框架概述了攻击战术、技术和流程（TTP），却没有将它们与具体漏洞关联起来。尽管实现 CVE 描述到 TTP 的自动映射可以带来更准确、更高效的威胁检测与缓解，但现有工作面临若干挑战：（i）缺乏将 CVE 与 TTP 关联的大规模高质量数据集；（ii）现有数据集中数据分布不均且缺失关键 TTP；（iii）难以从非结构化的 CVE 描述中准确提取攻击行为；（iv）缺乏用于持续修正映射的自适应学习机制。本文用 NEXUS 应对这些挑战，这是一个将 CVE 自动映射到 TTP 的框架。我们的评估（在新构建的覆盖 208 个 TTP 和 92K+ 个 CVE 的数据集以及其他公开数据集上）表明，NEXUS 在 CVE 到 TTP 的映射中达到了最高 97.94% 的 F1 值，并能够处理新的 CVE 条目，而现有工作最高仅达到 67.68%。",
+ "tl": "提出把 CVE 描述自动映射到 ATT&CK 攻击技术（TTP）的框架 NEXUS。在新建数据集（覆盖 208 个 TTP、9.2 万余条 CVE）及其他公开数据集上，最高 F1 为 97.94%，已有工作最高为 67.68%。",
+ "top": "ai-security-operations-analysis",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "cve",
+  "mitre att&ck",
+  "ttp mapping",
+  "threat intelligence"
+ ]
+}

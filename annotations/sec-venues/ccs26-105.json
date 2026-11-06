@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-105",
+ "tz": "与噪声共舞：安全地以少量解密失败换取更紧凑的 KEM，并应用于 IKEv2",
+ "az": "",
+ "tl": "研究如何在保证安全的前提下，用少量解密失败换取更紧凑的 KEM，并把它应用到 IKEv2。",
+ "top": "post-quantum-crypto",
+ "alt": "protocol-analysis-formal",
+ "tg": [],
+ "kw": [
+  "key encapsulation mechanism",
+  "decryption failure",
+  "ikev2",
+  "ciphertext size"
+ ]
+}

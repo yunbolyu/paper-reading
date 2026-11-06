@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-164",
+ "tz": "FirmCred：从凭据初始化视角检测固件中的认证绕过漏洞",
+ "az": "",
+ "tl": "提出 FirmCred，从凭据初始化的角度检测固件中的认证绕过漏洞。",
+ "top": "firmware-embedded",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "firmware",
+  "authentication bypass",
+  "credential initialization",
+  "vulnerability detection"
+ ]
+}

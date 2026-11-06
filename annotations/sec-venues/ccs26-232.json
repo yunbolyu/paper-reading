@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-232",
+ "tz": "带随机性恢复陷门的变形加密（Anamorphic Encryption）的最小权限方法论",
+ "az": "",
+ "tl": "为带随机性恢复陷门的变形加密（anamorphic encryption）提出最小权限方法论",
+ "top": "signatures-credentials-primitives",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "anamorphic encryption",
+  "randomness recovery",
+  "trapdoor",
+  "least privilege"
+ ]
+}

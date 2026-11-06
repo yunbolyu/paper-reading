@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-331",
+ "tz": "VIPER Strike：通过结构化视觉–语言推理攻破视觉推理 CAPTCHA",
+ "az": "视觉推理 CAPTCHA（VRC）将视觉场景与自然语言问题相结合，要求对物体、属性和空间关系进行组合式推理。它们正越来越多地被部署为抵御自动化机器人的主要防线。现有的求解器分为两类范式：以视觉为中心的方法依赖针对特定模板的检测器，但在新颖布局上会失效；以推理为中心的方法借助 LLM，但在细粒度视觉感知上表现欠佳。两者都缺乏应对异构 VRC 部署所需的通用性。我们提出 VIPER，一个统一的攻击框架，将结构化的多物体视觉感知与自适应的、基于 LLM 的推理相结合。VIPER 在一个模块化流水线中解析视觉布局，将属性与问题语义对应起来，并推断目标坐标。在六家主流 VRC 提供商（VTT、Geetest、NetEase、Dingxiang、Shumei、Xiaodun）上的评估表明，VIPER 的成功率最高可达 93.2%，在大多数基准上超过人类准确率。与先前的求解器 GraphNet（83.2%）、Oedipus（65.8%）和 Holistic 方法（89.5%）相比，VIPER 始终优于所有基线。该框架在不同的 LLM 骨干（GPT、Grok、DeepSeek、Kimi）之间依然保持稳健，准确率维持在 90% 以上。为预先应对防御，我们进一步提出模板空间随机化（Template-Space Randomization，TSR），这是一种轻量级策略，在不改变任务语义的前提下扰动语言模板。TSR 可切实降低求解器（即攻击者）的性能。我们提出的设计为构建人类可解、机器难解的 CAPTCHA 提示了方向。",
+ "tl": "VIPER 是破解视觉推理验证码的统一攻击框架，把结构化多目标视觉感知与自适应 LLM 推理结合起来。在 VTT、Geetest 等六家验证码服务上成功率最高 93.2%，超过 GraphNet 等基线；作者还提出模板空间随机化 TSR 作为防御，可降低求解器的成功率。",
+ "top": "authentication-identity",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "captcha",
+  "visual reasoning",
+  "vision-language model",
+  "bot detection",
+  "captcha solver"
+ ]
+}

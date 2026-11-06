@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-044",
+ "tz": "评估反编译代码的语义等价性：我们的度量足够吗？",
+ "az": "",
+ "tl": "审视现有用于评估反编译代码语义等价性的度量指标，检验这些指标是否足够。",
+ "top": "program-binary-analysis",
+ "alt": "ai-security-operations-analysis",
+ "tg": [],
+ "kw": [
+  "decompilation",
+  "semantic equivalence",
+  "evaluation metrics",
+  "binary analysis"
+ ]
+}

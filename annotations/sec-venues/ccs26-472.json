@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-472",
+ "tz": "XSS-over-DoH：DoH 对 Web 安全的不利副作用",
+ "az": "",
+ "tl": "研究 DoH 对 Web 安全的不利副作用，涉及经 DoH 实现的 XSS（XSS-over-DoH）。",
+ "top": "web-application-security",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "dns over https",
+  "cross-site scripting",
+  "web security",
+  "dns"
+ ]
+}

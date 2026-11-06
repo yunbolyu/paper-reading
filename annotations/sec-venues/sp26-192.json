@@ -1,0 +1,15 @@
+{
+ "id": "sp26-192",
+ "tz": "SFA-Miner：通过符号有限自动机挖掘路径敏感的 API 使用模式",
+ "az": "",
+ "tl": "提出 SFA-Miner，用符号有限自动机挖掘路径敏感的 API 使用模式。",
+ "top": "program-binary-analysis",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "api usage patterns",
+  "symbolic finite automata",
+  "path sensitivity",
+  "specification mining"
+ ]
+}

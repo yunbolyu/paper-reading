@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-276",
+ "tz": "针对审计采集系统的系统调用泛洪攻击的多层防御",
+ "az": "",
+ "tl": "针对审计数据采集系统遭受的系统调用洪泛攻击，提出一套多层防御方案。",
+ "top": "intrusion-detection-dos",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "syscall flooding",
+  "audit logging",
+  "provenance collection",
+  "denial of service"
+ ]
+}

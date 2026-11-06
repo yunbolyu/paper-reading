@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-255",
+ "tz": "我的数据被用于训练了吗？基于神经元激活的开源 LLM 成员推断",
+ "az": "随着大语言模型（LLM）的快速发展，其应用已扩展到日常生活的各个方面。开源 LLM 尤其因其易获取性而广受欢迎，导致被广泛下载和再分发。LLM 令人印象深刻的能力源于在海量且往往未公开的数据集上的训练。这就引出了一个问题：其中是否包含版权数据或个人数据等敏感内容，这被称为成员推断问题。现有方法主要依赖模型输出，忽略了丰富的内部表示。对内部数据的访问受限导致结果欠佳，这表明针对开源白盒 LLM 的成员推断存在研究空白。本文致力于应对检测开源 LLM 训练数据这一挑战。为支持这项研究，我们引入了三个动态基准：WikiTection、NewsTection 和 ArXivTection。随后，我们提出一种白盒方法，通过分析 LLM 的神经元激活来检测训练数据。我们的关键洞见是：LLM 各层的神经元激活反映了 LLM 内部与输入数据相关知识的内部表示，能够有效区分 LLM 的训练数据与非训练数据。在这些基准上的大量实验证明了我们方法的强大有效性。例如，在 WikiTection 基准上，我们的方法在五个 LLM（GPT2-xl、LLaMA2-7B、LLaMA3-8B、Mistral-7B 和 LLaMA2-13B）上取得了约 0.98 的 AUC。此外，我们还对模型规模、输入长度和文本改写等因素进行了深入分析，进一步验证了我们方法的鲁棒性和适应性。",
+ "tl": "构建三个动态基准 WikiTection、NewsTection、ArXivTection，并利用 LLM 各层神经元激活做白盒训练数据检测；在 WikiTection 上对 GPT2-xl、LLaMA2-7B 等五个 LLM 的 AUC 约为 0.98。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "",
+ "tg": [
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "membership inference",
+  "training data detection",
+  "neural activations",
+  "white-box llm",
+  "open-source llms"
+ ]
+}

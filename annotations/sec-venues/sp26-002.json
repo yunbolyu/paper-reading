@@ -1,0 +1,17 @@
+{
+ "id": "sp26-002",
+ "tz": "2FiA：迈向基于 WiFi 感知、利用独特生物特征的认证",
+ "az": "",
+ "tl": "提出 2FiA，一种基于 WiFi 感知、利用独特生物特征的身份认证方法。",
+ "top": "authentication-identity",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "wifi sensing",
+  "biometric authentication",
+  "channel state information",
+  "user authentication"
+ ]
+}

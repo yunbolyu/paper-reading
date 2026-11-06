@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-338",
+ "tz": "PrivEscalate：度量并增强 LLM 自动化 Linux 提权的威胁",
+ "az": "随着大语言模型（LLM）agent 日益多地自动化网络杀伤链各阶段的攻击性操作，它们在复杂的本地后渗透任务中的效能仍缺乏充分量化。其中，Linux 提权是从初始访问到完全攻陷系统之间的关键一步。然而，现有针对该任务的评测受限于样本量小（不足 15 个场景），缺乏在可执行验证下比较模型能力所需的规模。为此，我们提出 PrivEscalate，一个大规模的 Linux 提权基准，包含覆盖 14 个子类别的 531 个 Docker 化场景。我们还额外派生出 329 个参数化变体，用以衡量对环境干扰因素的敏感性。对三种 agent 架构下的六个 LLM 进行评测，结果表明：（i）模型能力在不同漏洞类别间并不均衡，在高流行度类别中没有哪个模型占据全面优势，这促使需要进行多维度的风险评估；（ii）LLM 的成功对环境扰动敏感，因此配置轮换可以打断部分利用尝试，但并不能消除所度量到的风险；（iii）agent 架构可以实质性地改变成功率并重排模型排名，不过其幅度取决于具体模型。基于这些发现，我们开发了 PrivEscAgent，一个面向特定领域的封装层，它为通用 ReAct agent 增添了确定性枚举、类别匹配和步骤规划。PrivEscAgent 在不修改底层 LLM 的情况下，优于此前的 Linux 提权 agent 基线。我们将 PrivEscalate 作为开源的、Docker 化的度量工具发布，用于支持 LLM agent 评测、防御工具验证和红队训练。",
+ "tl": "构建 Linux 提权基准 PrivEscalate：531 个 Docker 化场景，覆盖 14 个子类，另有 329 个参数化变体。评测 6 个 LLM 与 3 种 agent 架构，发现能力随漏洞类别而异、对环境扰动敏感、架构会改变排名。在此基础上提出 PrivEscAgent，不修改底层模型即优于已有的提权 agent 基线。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "llm-agent-security",
+ "tg": [
+  "benchmark-dataset",
+  "llm-based"
+ ],
+ "kw": [
+  "privilege escalation",
+  "llm agents",
+  "penetration testing",
+  "benchmark",
+  "post-exploitation"
+ ]
+}

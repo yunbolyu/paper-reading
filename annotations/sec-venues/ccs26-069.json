@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-069",
+ "tz": "BitVM3：基于混淆电路的高效比特币桥",
+ "az": "",
+ "tl": "提出 BitVM3，用混淆电路构建高效的比特币跨链桥。",
+ "top": "defi-smart-contracts-mev",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "bitcoin",
+  "bridges",
+  "garbled circuits",
+  "bitvm"
+ ]
+}

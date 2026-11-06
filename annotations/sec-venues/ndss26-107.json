@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-107",
+ "tz": "GoldenFuzz：生成式黄金参考硬件模糊测试",
+ "az": "在高性能和应用特定功能需求的驱动下，现代硬件系统日益复杂，为缺陷和安全关键漏洞带来了大面积的暴露面。模糊测试已成为发现此类缺陷的可扩展方案。然而，现有的硬件模糊测试器存在语义感知有限、测试用例精化效率低下，以及因依赖缓慢的设备仿真而计算开销高的问题。本文提出 GoldenFuzz，一种新颖的两阶段硬件模糊测试框架，它将测试用例精化与覆盖率及漏洞探索部分解耦。GoldenFuzz 利用一个快速的、符合 ISA 的黄金参考模型（Golden Reference Model，GRM）作为被测设备（Device Under Test，DUT）的「数字孪生」。它先对 GRM 进行模糊测试，从而实现快速、低成本的测试用例精化，加速在 DUT 上的深层架构探索与漏洞发现。在模糊测试流水线中，GoldenFuzz 通过拼接精心挑选的指令块来迭代构造测试用例，这些指令块兼顾了指令间与指令内的细微质量。一种利用高覆盖率和低覆盖率样本双方洞见的反馈驱动机制，进一步增强了 GoldenFuzz 探索硬件状态的能力。我们在三款 RISC-V 处理器 RocketChip、BOOM 和 CVA6 上的评估表明，GoldenFuzz 显著优于现有模糊测试器，能以最短的测试用例长度和最低的计算开销达到最高的覆盖率。GoldenFuzz 发现了所有已知漏洞，并发现了五个新漏洞，其中四个被归类为高危，CVSS v3 严重性评分超过十分制中的七分。它还在商用的 BA51-H 核心扩展中发现了两个此前未知的漏洞。",
+ "tl": "GoldenFuzz 是两阶段硬件模糊测试框架：先在快速、符合 ISA 的黄金参考模型上精化测试用例，再去测被测设备。在 RocketChip、BOOM、CVA6 上以最短的测试用例和最低开销达到最高覆盖率；发现全部已知漏洞和 5 个新漏洞，其中 4 个 CVSS v3 评分超过 7；另在商用 BA51-H 核扩展中发现 2 个未知漏洞。",
+ "top": "hardware-design-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "hardware fuzzing",
+  "golden reference model",
+  "risc-v",
+  "processor verification",
+  "coverage-guided fuzzing"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-237",
+ "tz": "LightShark：基于轻量级认证分布式比较函数的主动安全机器学习推理",
+ "az": "",
+ "tl": "提出 LightShark，基于轻量级带认证的分布式比较函数，实现具备主动安全性的机器学习推理。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "secure inference",
+  "active security",
+  "distributed comparison function",
+  "function secret sharing",
+  "mpc"
+ ]
+}

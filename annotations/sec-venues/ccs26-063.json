@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-063",
+ "tz": "BeaverDam：基于一次性门限不经意随机函数的后量子门限密钥恢复协议",
+ "az": "",
+ "tl": "提出 BeaverDam，基于一次性门限不经意随机函数构造的后量子门限密钥恢复协议。",
+ "top": "threshold-distributed-keys",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "threshold key recovery",
+  "post-quantum",
+  "oblivious pseudorandom function",
+  "key backup"
+ ]
+}

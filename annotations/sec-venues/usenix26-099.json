@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-099",
+ "tz": "DRVFuzz：数据敏感的 RISC-V CPU 模糊测试",
+ "az": "RISC-V 在现代计算系统中的快速普及，使其实现的安全完整性成为头等关切。RISC-V 核中的逻辑缺陷可能导致严重故障，例如错误的特权级转换与体系结构状态损坏。尽管硬件模糊测试已成为自动化缺陷发现的有力技术，现有框架在很大程度上仍与数据无关。这些工具优先考虑指令序列的多样性，而把操作数当作偶然的随机值，因此往往无法触发只在精确的、依赖数据的条件下才会出现的受保护微架构状态。在这项工作中，我们提出 DRVFuzz，一个数据敏感的模糊测试框架，通过显式建模并遍历数据敏感语义来暴露硬件漏洞。首先，DRVFuzz 引入敏感数据模型（SDModel），分层编码 ISA 语义，以合成定制的操作数，包括边界值与异常触发值。其次，为了有效探索依赖数据的路径，DRVFuzz 采用转换引导的模糊测试，优先选择能触发由 SDModel 标注的、此前未见过的状态转换的测试用例。我们在六款微架构复杂度各异的真实 RISC-V CPU 上评估了 DRVFuzz，发现了 22 个此前未知的缺陷（19 个新 CVE）。",
+ "tl": "提出数据敏感的 RISC-V CPU 模糊测试框架 DRVFuzz：用分层编码 ISA 语义的 SDModel 生成边界值与异常触发操作数，并以状态转换引导测试；在六款真实 RISC-V CPU 上发现 22 个此前未知的缺陷（19 个新 CVE）。",
+ "top": "hardware-design-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "hardware fuzzing",
+  "risc-v",
+  "cpu verification",
+  "operand synthesis",
+  "microarchitectural state"
+ ]
+}

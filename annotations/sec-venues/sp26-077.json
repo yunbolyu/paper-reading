@@ -1,0 +1,17 @@
+{
+ "id": "sp26-077",
+ "tz": "集成共形预测器（Ensemble Conformal Predictor，EnCP）：一种对数据投毒攻击具有鲁棒性保证的新型共形预测器",
+ "az": "",
+ "tl": "提出集成共形预测器 EnCP，为抵御数据投毒攻击提供鲁棒性保证",
+ "top": "adversarial-examples-robustness",
+ "alt": "poisoning-backdoors-model-integrity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "conformal prediction",
+  "data poisoning",
+  "certified robustness",
+  "ensemble"
+ ]
+}

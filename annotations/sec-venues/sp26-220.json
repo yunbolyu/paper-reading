@@ -1,0 +1,19 @@
+{
+ "id": "sp26-220",
+ "tz": "秘密不得流动：将安全验证扩展到大型代码库",
+ "az": "现有的程序验证器能够证明安全协议实现的高级性质，但由于需要大量人工投入，难以扩展到大型代码库。我们提出了一种名为 *Diodon* 的新方法来应对这一挑战，它将代码库拆分为协议实现（*Core*）和其余部分（*Application*）。这种拆分使我们能够对安全关键的 Core 应用强大的半自动验证技术，同时由全自动静态分析确保 Application 不会破坏已对 Core 证明的安全性质，从而将验证扩展到整个代码库。这些静态分析通过证明 *I/O 独立性*来做到这一点，即 Application 中的 I/O 操作独立于 Core 的安全相关数据（如密钥），并且 Application 满足 Core 的要求。我们已经证明了 Diodon 的可靠性：首先证明可以安全地允许 Application 独立于安全协议执行 I/O，其次证明人工验证与静态分析能够可靠地组合。我们在两个案例研究上评估了 Diodon：一个是签名 Diffie-Hellman 密钥交换的实现，另一个是实现某密钥交换协议的大型（10 万行以上代码）生产级 Go 代码库；对后者，我们使用 auto-active 程序验证器 Gobra 验证了约占代码 1% 的 Core，在不到三人月的时间内获得了保密性和单射一致性保证。",
+ "tl": "提出 Diodon，把代码库拆成协议实现 Core 与其余的 Application：Core 用半自动技术验证，Application 由全自动静态分析证明 I/O 独立性，并证明了两者组合的可靠性。在 10 万行以上的生产级 Go 代码库上，用 Gobra 验证约占代码 1% 的 Core，不到三人月即获得保密性与单射一致性保证。",
+ "top": "protocol-analysis-formal",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "formal-verification",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "program verification",
+  "security protocol implementation",
+  "i/o independence",
+  "gobra",
+  "static analysis"
+ ]
+}

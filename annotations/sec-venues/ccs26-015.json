@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-015",
+ "tz": "Signal 稀疏后量子棘轮协议及其实现的形式化分析",
+ "az": "",
+ "tl": "对 Signal 的稀疏后量子棘轮协议及其实现做形式化分析。",
+ "top": "protocol-analysis-formal",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "signal protocol",
+  "post-quantum ratchet",
+  "formal analysis",
+  "secure messaging"
+ ]
+}

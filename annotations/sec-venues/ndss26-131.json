@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-131",
+ "tz": "拨云见日：揭示 MEV bot 全生命周期中的盈利策略",
+ "az": "由于无许可区块链具有透明性，机会主义交易者可以通过竞争盈利机会来提取最大可提取价值（Maximal Extractable Value），并通过创建 MEV bot 使这一过程永不停止。然而，这种行为会损害区块链系统的共识安全性与效率。因此，理解 MEV bot 的行为策略对于防范其危害至关重要。遗憾的是，现有工作集中于对 MEV 市场的宏观测量，MEV bot 策略的具体类型与分布仍不清楚。本文通过开发 APOLLO（一个用于分析 bot 全生命周期中细粒度策略的工具），对 MEV bot 的盈利策略开展了首个系统性研究。我们对 2,052 个 MEV bot 的大规模分析得到了许多新的发现。具体而言，我们首先提出了 bot 在真实环境中采用的 20 种代码层面的策略，朝着智能合约反混淆迈出了第一步，以发现隐藏在被混淆的 bot 代码中的策略，并发现了五种会为 MEV bot 带来盈利机会的特定交易类型。",
+ "tl": "开发工具 APOLLO，对 MEV 机器人整个生命周期的获利策略做首个系统性研究。分析了 2,052 个机器人，归纳出 20 种代码级策略，初步尝试对混淆合约做反混淆，并发现 5 类会带来获利机会的交易。",
+ "top": "defi-smart-contracts-mev",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "mev",
+  "mev bots",
+  "smart contracts",
+  "de-obfuscation",
+  "blockchain"
+ ]
+}

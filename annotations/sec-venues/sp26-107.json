@@ -1,0 +1,14 @@
+{
+ "id": "sp26-107",
+ "tz": "InsPIRe：带服务器端预处理的通信高效 PIR",
+ "az": "",
+ "tl": "提出 InsPIRe，一种依靠服务器端预处理、追求通信效率的私有信息检索（PIR）方案",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private information retrieval",
+  "server-side preprocessing",
+  "communication efficiency"
+ ]
+}

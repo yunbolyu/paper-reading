@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-196",
+ "tz": "Hello Again：利用重放保护单调计数器暴力破解 Windows Hello PIN",
+ "az": "",
+ "tl": "利用重放保护单调计数器暴力破解 Windows Hello PIN。",
+ "top": "authentication-identity",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "windows hello",
+  "pin brute-force",
+  "replay protected monotonic counter",
+  "authentication"
+ ]
+}

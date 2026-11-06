@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-096",
+ "tz": "覆盖幻象：度量 Android TLS 插桩的缺口",
+ "az": "",
+ "tl": "度量 Android 上 TLS 插桩存在的缺口，即标题所称的「覆盖幻象」。",
+ "top": "mobile-app-ecosystems",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "android",
+  "tls interception",
+  "dynamic instrumentation",
+  "coverage gaps"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-075",
+ "tz": "基于 LDPC 的伪随机纠错码的密码分析",
+ "az": "伪随机纠错码（PRC）是 CRYPTO 2024 上新近提出的一种密码学原语，主要应用于面向大型生成模型的不可检测水印方案。然而，PRC 的安全性尚未得到系统分析。为填补这一空白，我们给出了 PRC 的首次密码分析。具体而言，我们聚焦于 LDPC-PRC（目前已知唯一实用的 PRC 实例化），提出了三种新型攻击，对其不可检测性和鲁棒性发起挑战。为严格证明这一实际威胁，我们在现实参数下分析了具体的攻击复杂度，并在真实世界的大语言模型和生成式图像模型（包括 DeepSeek 和 Stable Diffusion）上验证了攻击的有效性。我们的分析表明，LDPC-PRC 所宣称的安全保证在所有实际可行的参数区间内均被削弱。例如，我们的攻击能够以压倒性的概率检测出水印的存在，代价为 222 次运算。除攻击之外，我们还进一步提出了三项防御措施：参数建议、实现建议以及一种修订后的密钥生成函数。然而，由于大型生成模型固有的限制（例如大语言模型的最大输出长度），基于 PRC 的水印方案仍无法达到 128 比特安全性。总体而言，我们的工作厘清了 PRC 在真实世界水印应用中的具体安全极限。",
+ "tl": "首次对伪随机纠错码做密码分析，针对 LDPC-PRC 提出三种破坏不可检测性与鲁棒性的攻击，在 DeepSeek 与 Stable Diffusion 上验证，并提出三项防御",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "pseudorandom error-correcting codes",
+  "ldpc",
+  "cryptanalysis",
+  "undetectable watermarking",
+  "generative models"
+ ]
+}

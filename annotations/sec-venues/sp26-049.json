@@ -1,0 +1,15 @@
+{
+ "id": "sp26-049",
+ "tz": "具体高效的多密钥同态秘密分享及其应用",
+ "az": "",
+ "tl": "提出具体高效的多密钥同态秘密分享方案，并给出其应用。",
+ "top": "mpc-fhe",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "homomorphic secret sharing",
+  "multi-key",
+  "secure computation",
+  "concrete efficiency"
+ ]
+}

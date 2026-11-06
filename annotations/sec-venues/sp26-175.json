@@ -1,0 +1,15 @@
+{
+ "id": "sp26-175",
+ "tz": "解决未解之题：面向 DNS 解析器的系统化工作量剖析",
+ "az": "",
+ "tl": "对 DNS 解析器做系统化的工作量剖析（仅有标题，无摘要）。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [],
+ "kw": [
+  "dns resolver",
+  "work profiling",
+  "dns",
+  "resource consumption"
+ ]
+}

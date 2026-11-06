@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-246",
+ "tz": "LR-DSTC：面向隐私保护物联网数据恢复的低秩驱动安全张量补全",
+ "az": "",
+ "tl": "提出 LR-DSTC，一种由低秩驱动的安全张量补全方法，用于保护隐私的 IoT 数据恢复。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "secure tensor completion",
+  "low-rank",
+  "iot data recovery",
+  "privacy-preserving computation"
+ ]
+}

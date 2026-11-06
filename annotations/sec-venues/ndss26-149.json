@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-149",
+ "tz": "MUTATO：通过自适应 API 选项变异增强模糊测试 driver",
+ "az": "模糊测试是发现漏洞和提升软件系统可靠性的基石技术。近期研究表明，现代覆盖率引导模糊测试的主要瓶颈不在于模糊测试器本身，而在于模糊测试 driver 的构造——尤其是它们在探索库 API 的选项参数方面灵活性有限。现有方法主要集中于变异输入数据，往往忽略了从根本上影响 API 行为并可能隐藏关键漏洞的配置选项。为弥补这一不足，我们提出 MUTATO，一种新的多维模糊测试 driver 增强方法，它使用覆盖率引导的 epsilon-greedy 策略，系统且自适应地同时变异输入数据和选项参数。与需要对模糊测试器进行侵入式修改、或只针对程序级选项的已有工作不同，MUTATO 在 driver 层面运作，保证了与具体模糊测试器无关的适用性，并可与手写及自动生成的 driver 无缝集成。我们还引入了一种选项参数模糊测试语言（OPFL）来指导 driver 的增强。在 10 个广泛使用的 C/C++ 库上的大量实验表明，经 MUTATO 增强的 driver 相比原始的 AFL++ 和 LibFuzzer driver，平均代码覆盖率分别高出 14% 和 13%，并发现了 12 个此前未知的漏洞，其中包括 3 个 CVE。值得注意的是，我们在 OSS-Fuzz 投入超过 18,060 小时模糊测试仍未能检出的 API 中，于 5 小时内发现了 4 个漏洞。",
+ "tl": "提出 MUTATO：在 fuzz driver 层面用 epsilon-greedy 策略自适应地同时变异输入数据与 API 选项参数，并设计了选项参数模糊测试语言 OPFL。在 10 个 C/C++ 库上，覆盖率比原始 AFL++ 和 LibFuzzer driver 平均分别高 14% 和 13%，发现 12 个未知漏洞（含 3 个 CVE）。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "fuzz driver",
+  "api option mutation",
+  "coverage-guided fuzzing",
+  "libfuzzer",
+  "afl++"
+ ]
+}

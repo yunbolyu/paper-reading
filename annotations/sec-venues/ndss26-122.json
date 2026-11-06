@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-122",
+ "tz": "Ipotane：平衡异步 BFT 的有利与不利情形",
+ "az": "最先进的异步拜占庭容错（Byzantine Fault Tolerance，BFT）协议集成了一条部分同步的乐观路径，其最终目标是在有利情形下达到部分同步协议的性能，在不利情形下达到纯异步协议的性能。已有工作在有利情形下表现出色，但在条件不利时有所不足。为解决这些不足，近期工作 Abraxas（CCS'23）在所有情形下都保持了稳定的吞吐量，但由于对乐观路径失败的检测较慢，在不利情形下的最坏情况延迟非常高。另一项近期工作 ParBFT（CCS'23）在所有情形下都保证了良好的延迟，但由于使用了额外的异步二元共识（Asynchronous Binary Agreement，ABA）实例，在不利情形下吞吐量下降。我们提出 Ipotane，该协议在吞吐量和延迟两方面，在有利情形下达到与部分同步协议相当的性能，在不利情形下达到与纯异步协议相当的性能。Ipotane 同样同时运行两条路径：以 2-chain HotStuff 作为乐观路径，并以一个新的原语——双功能拜占庭共识（Dual-functional Byzantine Agreement，DBA）——作为悲观路径。DBA 集成了有偏 ABA 与验证式异步拜占庭共识（Validated Asynchronous Byzantine Agreement，VABA）的功能。在 Ipotane 中，若某副本的乐观路径更快，则向 DBA 输入 0；若其悲观路径更快，则输入 1。DBA 的 ABA 功能通过输出 1 及时发出乐观路径失败的信号，从而保证 Ipotane 在不利情形下的低延迟。同时，Ipotane 执行 DBA 实例，通过其 VABA 功能持续产生悲观区块。一旦检测到失败，Ipotane 会提交最后两个悲观区块以维持高吞吐量。此外，Ipotane 利用 DBA 的有偏性质来确保提交悲观区块的安全性。大量实验验证了 Ipotane 在所有情形下的高吞吐量和低延迟。",
+ "tl": "提出异步 BFT 协议 Ipotane。乐观路径用 2-chain HotStuff，悲观路径用新原语 DBA（兼具 biased ABA 与 VABA 的功能），能较快发现乐观路径失效，并持续产出悲观区块。实验表明，它在各种情况下吞吐都较高、延迟都较低。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "asynchronous bft",
+  "byzantine agreement",
+  "hotstuff",
+  "optimistic path",
+  "vaba"
+ ]
+}

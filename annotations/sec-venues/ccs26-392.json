@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-392",
+ "tz": "SPFUZZ：通过补丁引导的模糊测试验证被秘密修复的漏洞",
+ "az": "",
+ "tl": "提出 SPFUZZ，用补丁引导的模糊测试来验证被悄悄修补的漏洞。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "supply-chain-patching",
+ "tg": [],
+ "kw": [
+  "patch-guided fuzzing",
+  "silent security patches",
+  "vulnerability validation",
+  "fuzzing"
+ ]
+}

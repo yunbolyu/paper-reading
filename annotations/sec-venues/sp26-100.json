@@ -1,0 +1,17 @@
+{
+ "id": "sp26-100",
+ "tz": "堆定位：基于缓存侧信道的 Linux 内核堆利用技术",
+ "az": "",
+ "tl": "研究利用缓存侧信道对 Linux 内核堆做定位，作为内核堆漏洞的利用技术（仅有标题，无摘要）。",
+ "top": "memory-safety-exploitation",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "linux kernel",
+  "heap exploitation",
+  "cache side channel",
+  "heap localization"
+ ]
+}

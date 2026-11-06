@@ -1,0 +1,17 @@
+{
+ "id": "sp26-171",
+ "tz": "QuickSafe：针对内存破坏的定向加固",
+ "az": "",
+ "tl": "提出 QuickSafe，一种针对内存破坏的定向加固方法（仅有标题，无摘要）。",
+ "top": "memory-safety-exploitation",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "memory corruption",
+  "targeted hardening",
+  "memory safety",
+  "mitigation"
+ ]
+}

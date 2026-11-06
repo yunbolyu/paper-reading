@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-120",
+ "tz": "利用溯源可观测性诊断可编程数据平面攻击",
+ "az": "",
+ "tl": "借助溯源可观测性诊断针对可编程数据面的攻击",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [],
+ "kw": [
+  "programmable data plane",
+  "provenance",
+  "attack diagnosis",
+  "network observability"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-133",
+ "tz": "DualMS 2.0：效率更优的实用基于格的两轮 Fiat-Shamir 多重签名",
+ "az": "",
+ "tl": "提出基于格的两轮 Fiat-Shamir 多重签名方案 DualMS 2.0，标题称它实用且效率更优，具体比较对象与开销仅从标题无法得知。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "lattice-based cryptography",
+  "multi-signature",
+  "fiat-shamir",
+  "two-round signing"
+ ]
+}

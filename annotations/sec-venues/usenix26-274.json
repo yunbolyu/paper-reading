@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-274",
+ "tz": "SoK：Agent 式 AI 系统的攻防格局",
+ "az": "将大语言模型与非 AI 工具组件相结合的 AI agent 正迅速出现在现实应用中，提供了前所未有的自动化能力和灵活性。然而，这种灵活性带来了不同于传统软件系统的复杂安全挑战。本文首次对 AI agent 安全进行了全面的知识系统化，分析了安全 AI agent 系统的设计空间、攻击格局和防御机制。此外，我们还指出了这一新兴领域中未来研究的开放挑战。我们的工作为理解 AI agent 的安全风险与防御策略提供了首个系统化框架，可作为构建安全的 agent 式系统以及推进这一关键领域研究的基础。",
+ "tl": "对 AI agent 安全做知识系统化（作者称为首个全面的此类工作），分析安全 agent 系统的设计空间、攻击格局与防御机制，并指出这一新兴领域的开放挑战。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "sok"
+ ],
+ "kw": [
+  "ai agents",
+  "agentic systems",
+  "tool integration",
+  "attack landscape",
+  "defense mechanisms"
+ ]
+}

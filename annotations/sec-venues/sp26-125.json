@@ -1,0 +1,18 @@
+{
+ "id": "sp26-125",
+ "tz": "LLMThief：评估商业 LLM 应用商店中的配置泄露风险",
+ "az": "",
+ "tl": "提出 LLMThief，评估商用 LLM 应用商店中应用配置被泄漏的风险",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "measurement",
+  "attack"
+ ],
+ "kw": [
+  "llm app store",
+  "configuration leakage",
+  "system prompt extraction",
+  "gpts"
+ ]
+}

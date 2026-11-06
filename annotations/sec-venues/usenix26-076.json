@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-076",
+ "tz": "安全通信中的加密战争：即使密钥泄露，Signal 中仍存在隐蔽信道",
+ "az": "端到端加密（E2EE）是现代安全通信的基础，Signal 协议是 Signal、WhatsApp、Facebook Messenger 和 Google Messages 等应用中事实上的标准。与此同时，E2EE 的部署也使得执法部门要求解密用户流量的压力不断增大。这就引出了一个关键问题：如果攻击者能够例行地解密 Signal 消息（例如通过强制性的访问机制或泄露的密钥），用户是否仍能安全且隐蔽地通信？我们借助 anamorphic 加密来回答这一问题，它能够在看似合法的密文中实现隐藏通信，即使面对能够解密这些密文的攻击者也同样有效。我们设计了两种构造，将隐蔽信道嵌入现有的 Signal Double Ratchet 协议。具体而言，我们展示了如何将隐蔽消息 (i) 嵌入非对称棘轮所使用的 Diffie-Hellman 密钥中，或 (ii) 嵌入对称棘轮产生的认证标签中。我们的技术与现有的 Signal 式部署兼容，且不需要服务提供方做出任何改动。我们在威胁模型中形式化了安全性，这些模型刻画了通过合法访问机制获得解密能力的攻击者，并证明所得到的协议转录与标准 Signal 的协议转录不可区分。我们在官方 Signal 库和 Android 客户端中实现了这些构造，并表明它们开销较低，在真实场景中切实可行。我们的结果表明，即使传统 E2EE 的保证已被破坏，隐蔽通信信道依然可以持续存在。",
+ "tl": "基于变形加密在 Signal 双棘轮协议的 DH 密钥或认证标签中嵌入隐蔽信道，证明协议记录与标准 Signal 不可区分，并在官方库与安卓客户端中实现，开销低",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "anamorphic encryption",
+  "signal protocol",
+  "double ratchet",
+  "covert channel",
+  "lawful access"
+ ]
+}

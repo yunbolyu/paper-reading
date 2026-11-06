@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-320",
+ "tz": "可信且保密的 SBOM 交换",
+ "az": "软件物料清单（SBOM）通过提高软件制品所含组件的透明度，已成为提升软件供应链安全与信任的一项监管要求。然而，由于涉及知识产权或安全漏洞信息，企业级和受监管行业的软件供应商通常希望限制谁能查看其 SBOM 中记录的保密软件元数据。为了解决透明性与保密性之间的这一矛盾，我们提出了 Petra，这是一个 SBOM 交换系统，使软件供应商能够借助选择性加密，以可互操作的方式组合并分发经过脱敏的 SBOM 数据。Petra 使软件使用方能够在脱敏的 SBOM 中检索特定安全问题的答案，而不会泄露其无权访问的信息。Petra 利用一种与格式无关、篡改可察觉（tamper-evident）的 SBOM 表示，生成高效且保护保密性的完整性证明，使相关方能够以密码学方式审计脱敏 SBOM 并建立对它们的信任。在我们的 Petra 原型中，交换脱敏 SBOM 时每个 SBOM 额外所需不到 1 KB，而在一次 SBOM 查询中，SBOM 解密至多占性能开销的 1%。",
+ "tl": "提出 SBOM 交换系统 Petra，用选择性加密分发脱敏的 SBOM，使用方能在不接触无权访问信息的前提下检索，并用篡改可察觉的 SBOM 表示生成保护保密性的完整性证明。原型中每份 SBOM 额外不到 1 KB，查询时解密最多占 1% 的性能开销。",
+ "top": "supply-chain-patching",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "sbom",
+  "software supply chain",
+  "selective encryption",
+  "integrity proof"
+ ]
+}

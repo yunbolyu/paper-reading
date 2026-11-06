@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-336",
+ "tz": "抵御主动攻陷服务器的私密信令",
+ "az": "",
+ "tl": "研究私密信令，要求在服务器被主动攻陷的情况下仍保持安全。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "private signaling",
+  "malicious servers",
+  "active security",
+  "oblivious message retrieval"
+ ]
+}

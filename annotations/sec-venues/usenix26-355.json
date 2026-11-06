@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-355",
+ "tz": "XCFI：面向 Arm TrustZone-M 的全面控制流完整性",
+ "az": "Arm TrustZone-M（TZ-M）通过将执行划分为安全与非安全状态，为微型嵌入式系统提供基于硬件的隔离。然而，尽管有这种隔离，运行在任一状态中的软件里的内存漏洞仍可被利用来实施控制流劫持攻击。为缓解这些威胁，已有大量针对嵌入式系统的控制流完整性（CFI）研究被提出，但它们存在若干局限：许多忽略了安全状态，未能保护 TZ-M 安全状态转换期间的控制流事件，或带来过高的性能开销。本文提出 XCFI，一种面向 TZ-M 的全面 CFI 机制。XCFI 采用基于 32 位控制流标识符（CID）的保护，在安全与非安全状态下统一实施细粒度 CFI，覆盖所有控制流事件，包括间接分支、返回和异常。关键的是，XCFI 将 CFI 的实施扩展到 TZ-M 中跨状态的控制流事件，而这类事件此前的工作并未予以保护。总体而言，XCFI 在所有 TZ-M 执行上下文中提供全面的控制流保护，同时只带来适度的运行时开销。",
+ "tl": "提出 XCFI，用 32 位控制流标识符在 Arm TrustZone-M 的安全态与非安全态统一实施细粒度 CFI，覆盖间接跳转、返回与异常，并把保护扩展到此前工作未覆盖的跨状态控制流事件，运行时开销适中",
+ "top": "memory-safety-exploitation",
+ "alt": "firmware-embedded",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "control-flow integrity",
+  "trustzone-m",
+  "embedded systems",
+  "control-flow hijacking",
+  "cross-state transitions"
+ ]
+}

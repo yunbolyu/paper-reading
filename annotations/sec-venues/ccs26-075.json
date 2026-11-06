@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-075",
+ "tz": "分支目标复用：通过陈旧分支预测条目在 JIT 引擎中实现实用的 Spectre-v2 攻击",
+ "az": "",
+ "tl": "提出 Branch Target Reuse，利用残留的分支预测条目，在 JIT 引擎中实施实用的 Spectre-v2 攻击。",
+ "top": "transient-execution-side-channels",
+ "alt": "browser-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "spectre-v2",
+  "branch target buffer",
+  "jit engine",
+  "transient execution"
+ ]
+}

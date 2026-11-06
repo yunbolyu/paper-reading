@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-318",
+ "tz": "PhantomSeal：兼顾身份/上下文保护与取证溯源的主动式深度伪造防御",
+ "az": "深度伪造（deepfake），尤其是换脸攻击，对科学、工程和社会各领域的真实性、安全性与伦理构成了重大挑战。现有的检测/溯源方法大多是事后进行的，而旨在深度伪造生成之前就加以干预的主动式防御，在真实场景中的有效性仍然有限。本文提出 PhantomSeal，这是首个能够同时保护用户图像的身份和上下文不被用于换脸攻击、并支持取证溯源的主动式防御。我们提出了一种新颖的隐身（cloaking）技术，将选定的身份作为隐蔽标识符嵌入图像。该机制引导深度伪造生成过程产出与所选 cloak 身份相似的内容，从而既阻止换脸成功，又能支持有效的基于特征的取证分析。PhantomSeal 的有效性与鲁棒性在跨多种换脸架构和模型的大量实验中得到了验证。例如，它将先进深度伪造模型 SimSwap 的攻击成功率降至 0.30%，并能正确识别 97.97% 的被篡改内容。源代码发布于 https://github.com/LiangqinRen/PhantomSeal。",
+ "tl": "提出主动式深伪防御 PhantomSeal，将选定身份作为隐蔽标识嵌入图像以同时保护身份与上下文并支持取证溯源，使 SimSwap 攻击成功率降至 0.30%，正确识别 97.97% 的篡改内容",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "deepfake",
+  "face swapping",
+  "proactive defense",
+  "cloaking",
+  "forensic tracing"
+ ]
+}

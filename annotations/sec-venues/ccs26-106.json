@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-106",
+ "tz": "Data-strophy：当你的完整性失控，你的数据也随之失控！",
+ "az": "",
+ "tl": "从标题看，这篇讨论完整性（integrity）失控时数据也随之失控的问题。没有摘要，具体研究对象和方法不明。",
+ "top": "crypto-implementation-security",
+ "alt": "tee-confidential-computing",
+ "tg": [],
+ "kw": [
+  "data integrity",
+  "integrity protection",
+  "data corruption"
+ ]
+}

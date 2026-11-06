@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-129",
+ "tz": "从长度到内容：针对 LLM API 合并输出的 token 长度侧信道攻击",
+ "az": "大语言模型（LLM）越来越多地通过加密信道经由远程 API 访问。尽管先前研究表明，在逐 token 处理时，细粒度侧信道可能泄露信息，但现代 LLM 服务通常以多 token 块的形式流式输出，这似乎缓解了此类 token 级泄露。然而，本文证明，token 聚合并不能消除隐私风险，反而引入了一种合并 token 长度侧信道。在该信道中，加密响应块的大小会无意中暴露合并 token 组的字符长度模式。为研究这种泄露的实际影响，我们提出 PromptEcho，这是一种被动窃听攻击，能够根据对合并 token 长度的观测，重建自然语言响应中具有语义意义的部分。PromptEcho 将重建任务建模为带约束的序列恢复问题，利用语义感知推理来消解合并 token 传输造成的歧义。具体而言，PromptEcho 首先应用语义感知推理对合并 token 长度观测进行分解，然后利用微调语言模型的语言先验进行概率语义对齐，以推断最可能的底层 token。我们在来自多个商业 LLM 服务的真实 API 交互流量上评估 PromptEcho，在 OpenAI 的 GPT-4o 和 DeepSeek-V3 上，正确推断出 42.5% 会话的主题，并以高于 0.9 的余弦相似度重建了 25.5% 的响应。这些发现表明，合并 token 传输仍然易受 token 长度侧信道攻击，说明在所评估的基于 API 的 LLM 场景下，从加密流量观测中存在实际的隐私风险。",
+ "tl": "提出被动窃听攻击 PromptEcho，利用多 token 合并分块后加密响应块的大小，重建 LLM 回复中有语义意义的部分；在 GPT-4o 与 DeepSeek-V3 上为 42.5% 的会话正确推断出主题，25.5% 的回复重建余弦相似度超过 0.9。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "token-length side channel",
+  "encrypted traffic",
+  "llm api",
+  "response reconstruction",
+  "passive eavesdropping"
+ ]
+}

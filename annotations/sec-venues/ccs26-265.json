@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-265",
+ "tz": "MirrorGuard：通过从模拟到真实的推理纠正实现安全的计算机使用 agent",
+ "az": "大型基础模型被集成到计算机使用 agent（Computer Use Agents，CUA）中，使其能够通过图形用户界面（GUI）与操作系统自主交互以完成复杂任务。这种自主性带来了严重的安全风险：恶意指令或视觉提示注入可能触发不安全的推理，并导致有害的系统级操作。现有防御（如基于检测的拦截）能够阻止损害，但往往过早中止任务，降低了 agent 的效用。本文提出 MirrorGuard，这是一个即插即用的防御框架，利用基于模拟的训练来提升 CUA 在真实世界中的安全性。为降低在操作系统中进行大规模训练的成本，我们提出了一种新颖的神经符号模拟流水线，它完全在基于文本的模拟环境中生成真实的高风险 GUI 交互轨迹，在不执行真实操作的情况下捕获不安全的推理模式和潜在的系统危害。在模拟环境中，MirrorGuard 学会在 CUA 产生并执行不安全操作之前，拦截并纠正其不安全的推理链。在真实世界测试中，跨多种基准和 CUA 架构的大量评估表明，MirrorGuard 显著降低了安全风险。例如，在字节跳动 UI-TARS 系统上，它将不安全率从 66.5% 降至 13.0%，同时保持了极低的误拒率（FRR）。相比之下，最先进的 GuardAgent 仅能降至 53.9%，且 FRR 高出 15.4%。我们的工作证明，源自模拟的防御能够提供稳健的真实世界保护，同时保持 agent 的基本效用。我们的代码和模型已公开，见 https://bmz-q-q.github.io/MirrorGuard/。",
+ "tl": "提出即插即用防御框架 MirrorGuard：用神经符号模拟管线在纯文本环境中生成高风险 GUI 交互轨迹，训练其在计算机使用 agent 执行不安全动作前拦截并纠正不安全推理链；在 UI-TARS 上把不安全率从 66.5% 降到 13.0%，误拒率保持在很低水平，所对比的 GuardAgent 只降到 53.9%，且误拒率高出 15.4%。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "computer-use agent",
+  "gui agent",
+  "visual prompt injection",
+  "simulation-based training",
+  "reasoning correction"
+ ]
+}

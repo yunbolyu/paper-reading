@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-092",
+ "tz": "EXIA：通过外部输入证明实现 enclave 的可信状态转换",
+ "az": "可信执行环境（TEE）已被用于保护外包给不可信云的计算，其配套的远程证明机制使用户能够在启动时验证外包计算的完整性。然而，内存破坏攻击会在启动时证明之后破坏 TEE 的安全保证，且不会被检测到。控制流证明（CFA）方案旨在检测运行时的攻陷，但现有的大多数 CFA 方案缺乏具体的验证方法，并且可能被纯数据攻击绕过。本文提出外部输入证明（External-Input Attestation）的概念，用于证明对受 TEE 保护的应用的所有写入，其依据的观察是：内存破坏攻击通常始于非预期的写入。该方法通过验证所有写入均符合预期来确保 enclave 处于可信状态，从而将控制流劫持等安全问题转化为因意外输入导致软件崩溃之类的可靠性问题。为了高效地推导和验证参考度量值，External-Input Attestation 的当前版本仅限于输入对验证者已知的 enclave 化应用。该设计通过在 AMD SEV-SNP 和 Penglai 上实现并评估原型得到了验证，安全性与性能评估表明，在包括安全模型训练、模型推理、数据库负载和密钥管理在内的案例研究中，性能开销极小。",
+ "tl": "提出外部输入证明（External-Input Attestation），对受 TEE 保护应用的所有写入做证明，把控制流劫持等安全问题转成因意外输入导致崩溃之类的可靠性问题；目前只适用于输入对验证者已知的 enclave 应用，在 AMD SEV-SNP 与 Penglai 原型的案例研究中性能开销很小。",
+ "top": "tee-confidential-computing",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "trusted execution environment",
+  "remote attestation",
+  "control-flow attestation",
+  "sev-snp",
+  "data-only attack"
+ ]
+}

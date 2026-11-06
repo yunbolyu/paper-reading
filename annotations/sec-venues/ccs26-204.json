@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-204",
+ "tz": "Hydra：基于自动伸缩有限状态机的 TCP 安全分析框架",
+ "az": "",
+ "tl": "提出 Hydra：一个基于自动扩展有限状态机的 TCP 安全分析框架。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "protocol-analysis-formal",
+ "tg": [],
+ "kw": [
+  "tcp",
+  "finite state machine",
+  "protocol security analysis",
+  "state machine inference"
+ ]
+}

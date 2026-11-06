@@ -1,0 +1,17 @@
+{
+ "id": "sp26-115",
+ "tz": "KeyTAR：实用的击键时序攻击与输入重构",
+ "az": "",
+ "tl": "提出 KeyTAR，一种实用的击键时序攻击，可依据按键时间信息重建用户输入。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "keystroke timing",
+  "side channel",
+  "input reconstruction",
+  "keystroke inference"
+ ]
+}

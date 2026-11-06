@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-436",
+ "tz": "TruePix：面向图像与视频的快速且内存高效的零知识认证",
+ "az": "",
+ "tl": "提出 TruePix，一种快速且省内存的零知识认证方案，用于图像和视频。",
+ "top": "zero-knowledge-proofs",
+ "alt": "generative-content-deepfakes-watermarking",
+ "tg": [],
+ "kw": [
+  "zero-knowledge proofs",
+  "image authentication",
+  "video authentication",
+  "media provenance"
+ ]
+}

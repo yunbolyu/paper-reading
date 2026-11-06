@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-085",
+ "tz": "多提议者 BFT 协议中的抗审查性与吞吐量",
+ "az": "",
+ "tl": "研究多提议者 BFT 协议中抗审查性与吞吐量之间的权衡。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "bft",
+  "multi-proposer",
+  "censorship resistance",
+  "throughput",
+  "consensus"
+ ]
+}

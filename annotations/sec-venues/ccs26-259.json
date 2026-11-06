@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-259",
+ "tz": "注意安全公告缺口：比较 IoT 与非 IoT 厂商的安全公告与补丁管理实践",
+ "az": "",
+ "tl": "比较 IoT 与非 IoT 厂商在安全公告与补丁管理实践上的差异。",
+ "top": "supply-chain-patching",
+ "alt": "firmware-embedded",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "security advisories",
+  "patch management",
+  "iot vendors",
+  "vulnerability disclosure"
+ ]
+}

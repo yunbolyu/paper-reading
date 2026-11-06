@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-079",
+ "tz": "CuSafe：捕获 NVIDIA GPU 上的内存破坏",
+ "az": "现代 GPU 应用，尤其是机器学习和科学计算领域的应用，由于依赖 C/C++ 等内存不安全语言，正日益受到内存破坏漏洞的影响。然而，现有方案要么依赖商用 GPU 上不具备的硬件/软件，要么带来高得难以接受的性能开销，导致其无法在真实环境中部署。我们提出 CuSafe，一种可直接部署在商用 NVIDIA GPU 上的新型 GPU sanitizer。CuSafe 采用混合元数据方案，将指针标记与带内缓冲区边界相结合，以实现准确且高效的内存安全验证。CuSafe 还引入了栈 epoch 跟踪和虚拟地址随机化等机制，以缓解由时间性破坏引起的元数据混淆。我们在 33 个程序上的安全性评估表明，CuSafe 在现有 GPU sanitizer 中独一无二地同时取得了空间性和时间性漏洞的最佳覆盖率。此外，我们在 44 个程序（包括 LLaMA2-7B 和 LLaMA3-8B 等大语言模型）上的性能基准测试表明，CuSafe 的平均减速为 13%，内存开销仅为 0.3%，可以忽略不计。",
+ "tl": "提出可部署于商用 NVIDIA GPU 的内存安全检测器 CuSafe，结合指针标记与带内边界元数据，在 44 个程序上平均减速 13%、内存开销 0.3%",
+ "top": "memory-safety-exploitation",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "gpu sanitizer",
+  "memory corruption",
+  "pointer tagging",
+  "cuda",
+  "temporal safety"
+ ]
+}

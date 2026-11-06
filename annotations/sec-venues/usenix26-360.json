@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-360",
+ "tz": "ZipPIR：无需客户端存储的高吞吐单服务器 PIR",
+ "az": "私有信息检索（PIR）允许客户端私密地访问数据库，而不泄露所访问的是哪个元素。最初基于环上带误差学习（RLWE）的 PIR 协议证明了 PIR 的实用性，但吞吐量有限。另一类高吞吐协议则利用离线阶段，但这需要大量的客户端存储（例如 SimplePIR 中的 hint），或在离线阶段产生高昂的通信开销（例如 Piano）。这些局限与资源受限客户端的实际约束相冲突，而在动态数据库中情况进一步恶化，因为更新需要代价高昂地重新生成并重新传输 hint。为应对这些挑战，我们提出 ZipPIR，一种高吞吐 PIR 协议，它将 LWE 密文压缩为小得多的 Paillier 密文。ZipPIR 利用离线阶段获得这一尺寸缩减，而不会在在线阶段引入相应的计算代价。此外，在计算假设下，ZipPIR 具有近乎静默的离线阶段，除初始公钥外不需要任何通信，使服务器能够在空闲时间独立生成并更新 hint，而无需客户端交互。ZipPIR 实现了超过 2 GB/s 的吞吐量——与 SimplePIR 等最先进协议相当——且无需客户端存储大型 hint。对于 1 GB 数据库上的 PIR，ZipPIR 的吞吐量最高可达现有无客户端存储协议的 10 倍，同时每个客户端所需的服务器端存储不到 200 KB，显著增强了实际部署的可扩展性。虽然此前使用 Paillier 的 PIR 协议效率很低，但 ZipPIR 是第一个使用 Paillier 且吞吐量可与最先进 PIR 协议相竞争的 PIR 协议。",
+ "tl": "提出单服务器 PIR 协议 ZipPIR，把 LWE 密文压缩成更小的 Paillier 密文，客户端无需存储大型 hint，在计算假设下离线阶段除初始公钥外无需通信；吞吐超过 2 GB/s，1 GB 数据库上吞吐最高可达无客户端存储的现有协议的 10 倍，每客户端服务端存储不到 200 KB",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "private information retrieval",
+  "paillier",
+  "learning with errors",
+  "single-server pir",
+  "hint compression"
+ ]
+}

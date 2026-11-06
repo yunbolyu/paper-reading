@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-018",
+ "tz": "分析 WebRTC 生态并攻破 DTLS-SRTP 中的认证",
+ "az": "DTLS-SRTP 旨在保护实时媒体通信的安全,并见于包括 Zoom、Teams 和 Google Meet 在内的主流音视频通话平台。值得注意的是,它是 Web Real-Time Communication(Web-RTC)的一部分,后者是一项支持在浏览器中进行实时通信的 Web 标准。为此,WebRTC 使用了多种技术,包括 HTTP、TLS、SDP、ICE、STUN、TURN、UDP、TCP、DTLS、(S)RTP、(S)RTCP 和 SCTP。这种技术的混合使系统过于复杂,很难对其进行系统化、自动化的审计。因此,这一核心现代通信技术的部署安全性在很大程度上仍未被探索。在这项工作中,我们旨在通过开发一个自动化的中间人(MitM)测试框架(DTLS-MitM-Scanner(DMS))来测试 DTLS-SRTP 连接的 DTLS 信道,从而弥合这一差距。我们使用该框架,在一项涵盖 24 家服务提供商的浏览器与移动应用的案例研究中,考察该生态的现状。我们的分析特别着重于 DTLS-SRTP 中的认证机制,在其中测试了 19 种可能导致客户端和服务器端认证绕过的潜在漏洞。我们发现,在 33 个受测的媒体服务器实现中,有 19 个存在允许攻击者在 DTLS 层破坏认证的漏洞。对于其中 9 个受影响的系统(它们服务于数亿用户),我们还证明了攻击者仅需具备中间人能力,即可利用这些漏洞获取媒体数据。我们通过构建一个概念验证(Proof-of-Concept)利用程序来监听 Webex 视频会议通话,凸显了这些漏洞的影响。",
+ "tl": "开发自动化中间人测试框架 DMS，检测 DTLS-SRTP 连接中 DTLS 通道的认证。研究覆盖 24 家服务商的浏览器与移动端应用，所测 33 个媒体服务器实现中有 19 个存在可在 DTLS 层破坏认证的漏洞，其中 9 个系统在攻击者仅具中间人能力的假设下可被利用获取媒体数据，并构造了窃听 Webex 视频会议的 PoC。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "measurement",
+  "attack",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "webrtc",
+  "dtls-srtp",
+  "man-in-the-middle",
+  "authentication bypass",
+  "protocol testing"
+ ]
+}

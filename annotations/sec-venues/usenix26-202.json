@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-202",
+ "tz": "MUZZLE：针对间接提示注入攻击的 Web agent 自适应 agent 式红队测试",
+ "az": "基于大语言模型（LLM）的 Web agent 正越来越多地被部署，通过直接与网站交互并代表用户执行操作来自动化复杂的在线任务。这些 agent 虽然能力强大，但其设计使其暴露于嵌入在不可信网页内容中的间接提示注入攻击之下，使攻击者能够劫持 agent 的行为并违背用户意图。尽管人们对这一威胁的认识日益增强，现有评估仍依赖固定的攻击模板、人工选定的注入面或范围狭窄的场景，限制了其刻画实践中遇到的真实、自适应攻击的能力。我们提出 MUZZLE，一个用于评估 Web agent 抵御间接提示注入攻击安全性的自动化 agent 式框架。MUZZLE 利用 agent 的执行轨迹自动识别高显著性的注入面，并自适应地生成上下文感知的恶意指令，这些指令以破坏机密性、完整性和可用性为目标。与以往方法不同，MUZZLE 会根据观察到的 agent 执行轨迹调整其攻击策略，并利用失败执行的反馈迭代地改进攻击。我们在多样的 Web 应用、用户任务和 agent 配置上评估了 MUZZLE，证明其能够在极少人工干预的情况下自动且自适应地评估 Web agent 的安全性。结果表明，MUZZLE 在 4 个 Web 应用上有效发现了 44 种新攻击，涉及 10 个对抗目标，在不同 LLM 和 agent 脚手架上破坏机密性、可用性或隐私属性。MUZZLE 还发现了新的攻击策略，包括 3 种跨应用提示注入攻击和一种针对 agent 定制的钓鱼场景。",
+ "tl": "提出 MUZZLE，一个自动化 agentic 红队框架。它根据 Web agent 的执行轨迹找出注入面，自适应生成间接提示注入攻击，并利用失败反馈迭代改进。在 4 个 Web 应用上发现 44 个新攻击，还发现了包括 3 种跨应用提示注入攻击在内的新攻击策略。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "indirect prompt injection",
+  "web agents",
+  "red-teaming",
+  "adaptive attack",
+  "agent trajectory"
+ ]
+}

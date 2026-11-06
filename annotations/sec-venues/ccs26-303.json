@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-303",
+ "tz": "一个资源攻破全部:利用畸形资源在 Android 中实现永久拒绝服务",
+ "az": "",
+ "tl": "利用畸形资源在 Android 上造成永久性拒绝服务。",
+ "top": "os-kernel-isolation",
+ "alt": "mobile-app-ecosystems",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "android",
+  "malformed resources",
+  "permanent denial of service"
+ ]
+}

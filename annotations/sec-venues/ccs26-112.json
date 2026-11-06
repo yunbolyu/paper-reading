@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-112",
+ "tz": "揭秘 GhostTap：利用状态不一致突破 Android 点击劫持防御",
+ "az": "",
+ "tl": "剖析 GhostTap：利用状态不一致绕过 Android 的点击劫持防御。",
+ "top": "mobile-app-ecosystems",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "tapjacking",
+  "android",
+  "state inconsistency",
+  "ui security"
+ ]
+}

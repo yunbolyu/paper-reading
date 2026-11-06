@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-310",
+ "tz": "Parade：面向 BGP 异常检测的统一、数据驱动的前缀-AS 语义",
+ "az": "",
+ "tl": "Parade 以数据驱动的方式统一刻画前缀与 AS 之间的语义，用于检测 BGP 异常。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "bgp",
+  "anomaly detection",
+  "prefix-as semantics",
+  "routing security"
+ ]
+}

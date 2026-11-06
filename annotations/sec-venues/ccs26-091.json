@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-091",
+ "tz": "Comment and Control：通过上下文锚定演化劫持 Agent 式工作流",
+ "az": "GitHub Actions 和 n8n 等自动化平台正越来越多地采用所谓的 agent 式工作流，将大语言模型（LLM）agent 集成进来，用于代码审查和数据同步等任务。这种集成在为开发者带来便利的同时，也暴露出一种新的风险：攻击者可以控制并精心构造某些输入（例如 GitHub issue 评论），以操纵 LLM agent 执行非预期的操作，例如凭据外泄和任意命令执行。据我们所知，此前尚无学术工作研究过 agent 式工作流中的这类风险。本文设计了首个检测与利用框架 JAW，通过一种名为上下文锚定演化（Context-Grounded Evolution）的新方法，劫持托管在自动化平台上的 agent 式工作流。我们的核心思想是：在由混合程序分析得到的上下文之下，对 agent 式工作流的输入进行演化，以达到劫持的目的。具体而言，JAW 通过三项分析生成 agent 式工作流的上下文：（i）静态路径可行性分析，用于识别可行的 agent 调用路径及触发这些路径所需的输入约束；（ii）动态提示来源分析，用于确定该输入如何被转换并嵌入到 LLM 上下文中；（iii）能力分析，用于识别 agent 在运行时可用的操作及其受到的限制。我们在 GitHub 工作流和 n8n 模板上对 JAW 进行了评估，结果表明 4714 个 GitHub 工作流和 8 个 n8n 模板可被成功劫持，例如用于泄露用户凭据。我们的发现涵盖 15 个广泛使用的 GitHub Actions，包括面向 Claude Code、Gemini CLI、Qwen CLI 和 Cursor CLI 的官方 GitHub Actions，以及两个官方 n8n 节点。我们已向受影响的厂商负责任地披露了所有发现，并收到了许多致谢、修复和漏洞赏金，其中包括来自 GitHub、Google 和 Anthropic 的回应。",
+ "tl": "提出 JAW 框架，在混合程序分析得到的上下文下演化输入，以劫持 agent 式工作流。在所评估的 GitHub 工作流和 n8n 模板中，4714 个 GitHub 工作流和 8 个 n8n 模板可被成功劫持，例如用于泄露用户凭据。",
+ "top": "llm-agent-security",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "attack",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "agentic workflow",
+  "github actions",
+  "prompt injection",
+  "hybrid program analysis",
+  "credential exfiltration"
+ ]
+}

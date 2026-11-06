@@ -1,0 +1,15 @@
+{
+ "id": "sp26-159",
+ "tz": "实用的异步分布式密钥重配置及其应用",
+ "az": "",
+ "tl": "提出一种实用的异步分布式密钥重配置方案，并给出其应用。",
+ "top": "threshold-distributed-keys",
+ "alt": "consensus-bft",
+ "tg": [],
+ "kw": [
+  "distributed key reconfiguration",
+  "asynchronous protocols",
+  "threshold cryptography",
+  "dynamic committees"
+ ]
+}

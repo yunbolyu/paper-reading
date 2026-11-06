@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-043",
+ "tz": "提升面向算术化的哈希在零知识证明系统中的效率与安全性",
+ "az": "密码学压缩函数是向量承诺方案的核心组成部分，包括 Merkle 树承诺，这类方案被广泛用于现代 ZK-SNARK 和 STARK 框架。面向算术化（Arithmetization-Oriented，AO）的压缩函数在框架的原生域 F_p 上最小化乘法复杂度，使其在代数电路中比面向比特的设计高效得多。迄今为止，AO 压缩函数几乎全部是通过对 AO 置换应用 Sponge 模式构造的。在这项工作中，我们提出两种构造基于置换的 AO 压缩模式的新方法：基于带前馈加法的置换（Permutation with feedforward Addition）的 PA 家族，以及作为 PA 家族扩展（eXtension）的 PAX。我们形式化地证明，与 Sponge 构造相比，我们的模式达到了最优的抗碰撞性与抗原像性。我们还证明 PAX 与随机预言机不可区分，进一步增强了其安全性与可组合性保证。我们进一步表明，通过应用适当的域扩展器，可以由 PA(X) 模式安全地实例化变长输入哈希函数。除了强安全性保证之外，我们的模式还提供了一个框架，统一并扩展了对若干近期提出的模式的描述，这些模式已通过密码分析得到研究，但没有可证明安全性保证，包括 Anemoi 和 Poseidon2 这两个 AO 设计中所使用的 Jive 和 Trunc。最后，通过大量实验评估，我们在两种流行的 AO 置换设计 Poseidon 置换和 Rescue 上，比较了我们的模式相对于 Sponge 方法所能带来的具体效率提升。在 128 比特抗碰撞性下，对于等价的压缩率，我们的模式在软件实现中相对 Sponge 最高可实现 2 倍加速。在 Groth16 框架下考虑 R1CS 算术化时，PA(X) 原像验证电路可比 Sponge 快 10%。在 Plonky2 框架中，PA(X) 最高可实现 60% 的加速。",
+ "tl": "提出基于置换的面向算术化压缩模式 PA 与 PAX，证明其达到最优的抗碰撞性与抗原像性，PAX 还与随机预言机不可区分。在 128 比特抗碰撞性、等价压缩率下，软件实现最高可达 Sponge 的 2 倍速度，在 Plonky2 中最高提速 60%。",
+ "top": "signatures-credentials-primitives",
+ "alt": "zero-knowledge-proofs",
+ "tg": [],
+ "kw": [
+  "arithmetization-oriented hashing",
+  "sponge construction",
+  "poseidon",
+  "merkle tree",
+  "indifferentiability"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-236",
+ "tz": "Rarus：面向基于多项式的向量承诺的简洁高效范围证明",
+ "az": "范围证明使证明者能够在不泄露任何额外信息的前提下，向验证者证明某个已承诺的值位于特定区间内。它们是包括匿名凭证、电子投票、电子现金以及 Monero 和 Grin 等加密货币在内的隐私保护系统的基础。一个关键挑战是，如何高效地证明多个已承诺的值同时满足范围约束，并尽量降低通信开销。向量承诺方案为该问题提供了一条有前景的途径。Missileproof（CCS'24）最近提出了一种面向向量承诺的范围证明，其证明大小和验证者时间为 O(1)，但在证明 ℒ 个取值于 [0,2^N) 的值时，证明者复杂度为 O(Nℒlog(Nℒ))。我们提出 Rarus，一种面向基于多项式的向量承诺的高效范围证明，在所有指标上均达到最优渐近复杂度。我们的关键创新是用优化的 b-ary 分解取代二进制分解，并结合 Bi-variate Zero-Test 协议和加速的 Uni-variate Sum-Check 协议。Rarus 实现了 O(1) 的证明大小和验证者时间，同时将证明者时间降至 O(Nℒ / log(Nℒ)) G + O(Nℒ) F，其中 G 和 F 分别表示群运算和域运算。此外，我们的协议支持 2 的幂以外的任意范围 [0,R)。实验结果表明，在证明 [0,2^64) 内的 16,384 个值时，Rarus 相比 Bulletproofs 和 Missileproof 均实现了 20 倍的加速。",
+ "tl": "提出面向多项式向量承诺的范围证明 Rarus：用 b 进制分解取代二进制分解，并结合双变量零测试与加速的单变量 sum-check。证明大小与验证时间为常数，支持任意范围；证明 16,384 个值时比 Bulletproofs 与 Missileproof 快 20 倍。",
+ "top": "zero-knowledge-proofs",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "range proof",
+  "vector commitment",
+  "sum-check",
+  "zero-knowledge",
+  "bulletproofs"
+ ]
+}

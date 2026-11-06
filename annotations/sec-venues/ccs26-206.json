@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-206",
+ "tz": "HysterAuth：基于扩散增强与迟滞决策的鲁棒无感持续认证框架",
+ "az": "",
+ "tl": "提出 HysterAuth：结合扩散模型数据增强与迟滞决策的持续认证框架，目标是既鲁棒又无感。",
+ "top": "authentication-identity",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "continuous authentication",
+  "diffusion augmentation",
+  "hysteresis decision",
+  "behavioral biometrics"
+ ]
+}

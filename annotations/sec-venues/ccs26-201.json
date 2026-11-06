@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-201",
+ "tz": "Hoss：基于异构 GPU-CPU-TEE 架构的快速不经意语义搜索",
+ "az": "语义搜索已广泛部署于现代 AI 系统中，但同时保护数据内容和访问模式依然具有挑战性。当前最先进的系统 Compass 通过在 HNSW 图上构建优化的 ORAM 来实现不经意语义搜索。然而，即便做了激进的优化，它仍然带来很大的开销。弥合这一性能差距在根本上十分困难：Compass 已经消除了大部分密码学开销，使 ORAM 访问成为主要代价，而这部分受制于众所周知的 Omega(log N) 带宽下界。我们的关键洞察是：传统 ORAM 的开销源于对私有内存有限的假设，而现代 GPU 可信执行环境（TEE）提供了大容量私有内存（Pmem），可以遮蔽内部访问模式（Hunt 等，NSDI '23）。这一转变开辟了新的设计空间。因此我们提出 Hoss，这是首个同类系统：一个采用异构 CPU-GPU TEE 架构的不经意语义搜索系统，能够以较低的拥有成本支持快速、可扩展的搜索。在 Hoss 中，GPU TEE 的大容量 Pmem 承载热路径上的 HNSW 遍历，而图的较低层如果超出 GPU 容量，则卸载到 CPU TEE 上。系统仅在访问这些较低层时才调用不经意原语。大容量 Pmem 的可用性还带来了新的优化机会。例如，Hoss 采用了一种 host-access ORAM 机制，突破了传统的性能限制，并纳入了若干依赖数据的优化，这些优化在以往的设计中无法实现。我们实现了 Hoss 的原型，并与 Compass 进行了对比评测。结果表明，Hoss 在保持高召回率的同时实现了最高 67 倍的加速，且规模越大收益越大。",
+ "tl": "提出 Hoss：把 HNSW 的热路径遍历放进 GPU TEE 的大块私有内存，只在访问卸载到 CPU TEE 的下层图时才调用不经意原语，实现不经意语义搜索。原型对比 Compass 最高提速 67 倍，召回率保持较高，规模越大加速越明显。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "oram",
+  "oblivious semantic search",
+  "hnsw",
+  "gpu tee",
+  "access pattern leakage"
+ ]
+}

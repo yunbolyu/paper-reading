@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-111",
+ "tz": "将邮件加密委托给网关：为何 Johnny 不应如此",
+ "az": "",
+ "tl": "分析把邮件加密委托给网关的做法，并指出用户不应这样委托。",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [],
+ "kw": [
+  "email encryption",
+  "encryption gateway",
+  "end-to-end encryption"
+ ]
+}

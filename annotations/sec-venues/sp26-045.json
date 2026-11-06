@@ -1,0 +1,15 @@
+{
+ "id": "sp26-045",
+ "tz": "Chorus：基于临时客户端委员会的秘密恢复",
+ "az": "",
+ "tl": "提出 Chorus：借助临时组成的客户端委员会恢复秘密。",
+ "top": "threshold-distributed-keys",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "secret recovery",
+  "ephemeral committees",
+  "secret sharing",
+  "key backup"
+ ]
+}

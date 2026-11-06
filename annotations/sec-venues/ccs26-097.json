@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-097",
+ "tz": "有贷无借：银行支付系统的形式化验证",
+ "az": "",
+ "tl": "对银行支付系统做形式化验证。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "formal verification",
+  "payment systems",
+  "banking",
+  "protocol analysis"
+ ]
+}

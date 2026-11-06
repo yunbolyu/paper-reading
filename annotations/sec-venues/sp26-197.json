@@ -1,0 +1,15 @@
+{
+ "id": "sp26-197",
+ "tz": "SmuFuzz：在功能完整的 UEFI 运行时环境中实现深度系统管理模式（SMM）模糊测试",
+ "az": "",
+ "tl": "提出SmuFuzz，在功能完整的UEFI运行时环境中对系统管理模式（SMM）做深度模糊测试。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "firmware-embedded",
+ "tg": [],
+ "kw": [
+  "fuzzing",
+  "system management mode",
+  "uefi",
+  "firmware"
+ ]
+}

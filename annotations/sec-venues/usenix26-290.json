@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-290",
+ "tz": "StackWarp：通过 CPU 栈引擎对栈指针进行确定性操纵以破坏 AMD SEV-SNP 完整性",
+ "az": "机密虚拟机（CVM），例如 AMD SEV-SNP，旨在通过加密状态并约束特权控制，保护客户机操作系统免受不可信宿主机的威胁。即使在同时多线程（SMT）仍处于启用状态的多租户云环境中，这些平台也承诺提供隔离。此前的攻击集中于内存层次结构或执行单元，而在很大程度上忽略了前端配置。本文提出 StackWarp，这是一种软件式的架构攻击，利用 AMD Zen CPU 上的栈引擎修改 SEV-SNP 客户机内的栈指针，从而完全破坏完整性。StackWarp 依赖于 AMD Zen 1–5 CPU 上可用的共享模型特定寄存器（MSR）中的一个未公开比特位，该比特位用于启用或禁用栈引擎。我们的逆向工程表明，栈引擎的状态在各逻辑核之间没有被正确同步，使攻击者能够跨 Zen 各代（包括已完全打补丁的 Zen 5）确定性地调整同级逻辑核上的栈指针。我们通过对 MSR 空间（包括未公开的 MSR）的系统性探索发现了 StackWarp。通过翻转 MSR 比特位，我们发现了会影响运行在同级逻辑核上的 SEV-SNP 客户机的比特位。为展示其安全影响，我们在 SEV-SNP 客户机上演示了 StackWarp 的四个端到端攻击：RSA-CRT 私钥恢复、OpenSSH 密码认证绕过，以及使用 sudo 或内核态 ROP 链的权限提升。最后，我们给出软件加固指导，并主张通过微码或硬件改动，在 CVM 处于活动状态时阻止对栈引擎的跨核控制。我们的结果表明，保持 SMT 启用会在当下削弱 SEV-SNP 的完整性保证。",
+ "tl": "提出 StackWarp 攻击。AMD Zen 1–5 上有一个共享 MSR 的未公开位控制栈引擎，它的状态在逻辑核之间没有正确同步，攻击者可借此确定性地修改兄弟逻辑核上 SEV-SNP 客户机的栈指针，在已完整打补丁的 Zen 5 上同样成立。论文演示了 RSA-CRT 私钥恢复、OpenSSH 口令认证绕过和两种提权，共四个端到端攻击。",
+ "top": "tee-confidential-computing",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "amd sev-snp",
+  "stack engine",
+  "model-specific register",
+  "smt",
+  "confidential vm"
+ ]
+}

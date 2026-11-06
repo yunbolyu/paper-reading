@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-211",
+ "tz": "通过混淆归并（Garbled Merge）改进混淆 RAM",
+ "az": "",
+ "tl": "利用「混淆归并」（garbled merge）改进混淆 RAM。",
+ "top": "mpc-fhe",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "garbled ram",
+  "garbled circuits",
+  "garbled merge",
+  "secure computation"
+ ]
+}

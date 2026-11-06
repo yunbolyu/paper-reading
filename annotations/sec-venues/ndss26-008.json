@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-008",
+ "tz": "通过恶意载荷定位实现可解释的基于深度学习的 Web 攻击检测",
+ "az": "Web 攻击对 Web 应用构成严重威胁。尽管基于深度学习的系统已成为检测 Web 攻击的有前景的方案，但可解释性的缺乏阻碍了它们在生产环境中的部署。现有的可解释性方法无法解释 Web 攻击，因为它们忽略了 HTTP 请求的结构信息。它们仅仅识别出一些重要特征，而这些特征对安全运维人员而言难以理解，也无法指导他们采取有效的响应。本文提出 WebSpotter，通过定位 HTTP 请求中的恶意载荷来实现可解释的 Web 攻击检测，从而增强现有基于深度学习的检测方法。其灵感来自这样一个观察：恶意载荷往往对检测模型的预测有显著影响。WebSpotter 识别 HTTP 请求各字段的重要性，然后利用机器学习模型学习该重要性与恶意载荷之间的相关性。此外，我们展示了 WebSpotter 如何通过自动生成 WAF 规则来协助安全运维人员缓解攻击。在两个公开数据集和我们新构建的数据集上的大量评估表明，WebSpotter 显著优于现有方法，与基线相比定位准确率至少提升 22%。我们还对从 CVE 和真实世界 Web 应用中收集的真实攻击进行了评估，以说明 WebSpotter 在实际场景中的有效性。",
+ "tl": "提出 WebSpotter，按 HTTP 请求字段算重要度并学习其与恶意载荷的关联，为基于深度学习的 Web 攻击检测定位恶意载荷，并可自动生成 WAF 规则；定位准确率相比基线至少提升 22%",
+ "top": "web-application-security",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "web attack detection",
+  "interpretability",
+  "payload localization",
+  "waf rules",
+  "http requests"
+ ]
+}

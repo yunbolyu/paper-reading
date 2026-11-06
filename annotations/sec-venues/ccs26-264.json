@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-264",
+ "tz": "MIRAGE：通过黑盒且与查询无关的投毒攻击误导检索增强生成",
+ "az": "检索增强生成（RAG）系统以外部知识增强 LLM，但引入了一个关键攻击面：语料库投毒。尽管近期研究已展示了此类攻击的潜力，但它们通常依赖不切实际的假设，例如白盒访问或已知的用户查询，从而低估了真实世界利用的难度。本文通过提出 MIRAGE 来弥合这一差距，这是一个面向严格黑盒且与查询无关环境的新型多阶段投毒流水线。MIRAGE 基于代理模型的反馈运行，是一个自动化优化框架，整合了三项关键机制：利用基于 persona 的查询合成来近似潜在的用户搜索分布，采用语义锚定将这些意图以难以察觉的方式嵌入以获得较高的检索可见性，并利用测试时偏好优化（Test-Time Preference Optimization，TPO）的对抗变体来最大化说服力。为严格评估这一威胁，我们基于三个长文本、特定领域的数据集构建了一个新基准。大量实验表明，MIRAGE 在攻击效果和隐蔽性上均显著优于现有基线，在不同的检索器—LLM 配置之间表现出出色的可迁移性，并凸显了对强健防御策略的迫切需求。",
+ "tl": "提出 MIRAGE，一种在黑盒且不知道用户查询的条件下对 RAG 语料投毒的多阶段流水线，并为此构建了新的基准。实验显示其攻击效果和隐蔽性均优于已有基线，并能在不同的检索器与 LLM 组合之间迁移。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack",
+  "benchmark-dataset",
+  "llm-based"
+ ],
+ "kw": [
+  "retrieval-augmented generation",
+  "corpus poisoning",
+  "black-box attack",
+  "test-time preference optimization"
+ ]
+}

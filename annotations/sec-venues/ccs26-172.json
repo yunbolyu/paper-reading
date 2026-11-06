@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-172",
+ "tz": "从故障到 Oracle：通过可信反序列化故障突破 Google Pixel TPU 硬件内存隔离",
+ "az": "",
+ "tl": "针对 Google Pixel 的 TPU，利用可信反序列化过程中的故障构造 oracle，以突破其硬件内存隔离。",
+ "top": "gpu-accelerator-security",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "tpu",
+  "hardware memory isolation",
+  "deserialization fault",
+  "google pixel"
+ ]
+}

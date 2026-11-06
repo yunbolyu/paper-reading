@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-442",
+ "tz": "通过语义感知的黑盒扫描发现 Web 应用中隐藏的攻击面",
+ "az": "",
+ "tl": "提出一种语义感知的黑盒扫描方法，用于发现 Web 应用中隐藏的攻击面。",
+ "top": "web-application-security",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "black-box scanning",
+  "web application",
+  "attack surface",
+  "semantic analysis"
+ ]
+}

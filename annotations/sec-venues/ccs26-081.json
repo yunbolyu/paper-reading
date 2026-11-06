@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-081",
+ "tz": "砸烂洗牌！带多服务器混合网络的投票协议的形式化隐私分析",
+ "az": "",
+ "tl": "对采用多服务器混合网络（mix net）的投票协议做形式化隐私分析。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "mix net",
+  "e-voting",
+  "ballot privacy",
+  "formal analysis",
+  "shuffle"
+ ]
+}

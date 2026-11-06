@@ -1,0 +1,15 @@
+{
+ "id": "sp26-048",
+ "tz": "基于编码的可扩展协作式 SNARK",
+ "az": "",
+ "tl": "提出一种基于编码的可扩展协作式 SNARK 构造。",
+ "top": "zero-knowledge-proofs",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "collaborative snark",
+  "zero-knowledge proofs",
+  "code-based",
+  "scalability"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-121",
+ "tz": "Firmenstein：通过以 API 为中心的干预代码合成扩展基于 Linux 的固件服务动态分析",
+ "az": "基于 Linux 的物联网设备迅速普及，亟需严格的安全分析。为实现可扩展、无需硬件的分析，固件重托管已成为构建忠实仿真环境的关键。然而，现有方法依赖僵化的启发式规则来执行与语义无关的干预，无法泛化到多样化的目标，导致许多固件样本无法被分析。本文提出 FIRMENSTEIN，一种新颖的以 API 为中心的框架，将复杂而繁琐的重托管过程统一为系统化的程序分析与合成任务。具体而言，我们引入了一种基于 API 依赖图（API Dependency Graph）的 agent 式跨程序分析，用于自动诊断重托管中的障碍。在这些诊断的指引下，FIRMENSTEIN 进一步引入了由障碍驱动的工作流，合成能够解决环境依赖的高保真干预代码，从而使固件得以成功执行。在基于 LFwC 的数据集上的评估表明，与最先进的重托管工具 Greenhouse、FirmAE 和 Penguin 相比，FIRMENSTEIN 使到达交互状态的固件样本数分别增至原来的 2.5 倍、3.1 倍和 2.1 倍。即使重托管不完整，FIRMENSTEIN 执行的基本块也比 Greenhouse 多 29%。此外，在交互式测试中，FIRMENSTEIN 执行的基本块比 Greenhouse 多 5.2%，验证了 31 个已知 N-day 漏洞中的 29 个，并助力发现了 43 个此前未知的漏洞，其中已分配 19 个 CVE 编号。",
+ "tl": "FIRMENSTEIN 在 API 依赖图上做 agentic 跨程序分析，诊断固件重托管的障碍，并合成干预代码。能进入交互状态的固件样本数分别是 Greenhouse、FirmAE、Penguin 的 2.5×、3.1×、2.1×，验证了 31 个已知 N-day 中的 29 个，发现 43 个未知漏洞，已获 19 个 CVE。",
+ "top": "firmware-embedded",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "firmware rehosting",
+  "dynamic analysis",
+  "api dependency graph",
+  "linux-based iot",
+  "intervention code synthesis"
+ ]
+}

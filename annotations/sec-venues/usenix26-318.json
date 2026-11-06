@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-318",
+ "tz": "不信任任何组件：没有运行时软件 TCB 的 RTOS 安全",
+ "az": "嵌入式设备面临不断扩大的威胁态势：应用软件、操作系统内核和外设中的漏洞都威胁着嵌入式设备的完整性。现有的计算机体系结构防御在其安全模型中最多只能完整考虑其中两种威胁向量。本文旨在通过一种新颖的 capability 体系结构来弥补这一空白。为此，我们将一种适合构建不可信操作系统的 token capability 方法，与针对恶意设备的防护相结合，且无需对外设做硬件改动。首先，我们围绕遗留硬件组件开发并评估了该 capability 体系结构的完整 FPGA 实现。此外，我们提出了一个基于 Zephyr 的软实时操作系统，它不含运行时软件 TCB。为此，我们将 Zephyr 的各子系统拆分为相互隔离的小型组件。运行时存在的所有子系统（包括调度器、分配器和 DMA 驱动）以及所有外设都是完全不可信的。我们相信，我们的工作为未来安全攸关的嵌入式设备中更严格的「设计即安全」（security-by-design）奠定了基础。",
+ "tl": "提出一种能力架构，把 token 能力与不需改外设硬件的恶意设备防护结合起来，并在 FPGA 上完整实现。基于 Zephyr 构建运行时没有软件 TCB 的软实时操作系统：调度器、分配器、DMA 驱动和所有外设都不受信任。",
+ "top": "os-kernel-isolation",
+ "alt": "firmware-embedded",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "capability architecture",
+  "rtos",
+  "zephyr",
+  "trusted computing base",
+  "embedded security"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-197",
+ "tz": "microSCALE：用于微架构侧信道泄露评估的静态分析",
+ "az": "在现代 CPU 上开发能抵御侧信道攻击的密码实现十分困难。依赖数据的开关活动会在微架构深处引发细微的状态转换，使敏感信息通过 CPU 的功耗泄露出去。现有的泄露检测工具大多依赖基于仿真的测试，不仅耗时，而且局限于已探索的执行场景。我们提出 microSCALE，一个全自动框架，用于检测因 CPU 微架构中的状态转换而产生的功耗侧信道泄露。通过对 CPU 的 RTL 进行静态分析，microSCALE 能在数秒内系统地探索微架构泄露源。它能精确定位泄露在硬件中的来源，并将其追溯到对应的软件指令。我们在运行于开源 RISC-V 处理器上的多个受保护密码实现（包括 GIFT、ASCON、PRESENT 和 AES）上评估了 microSCALE，并发现了若干泄露源。例如，我们发现受保护的 GIFT 密码实现在 Rocket Core 上约有 80% 的指令存在泄露。我们展示了 microSCALE 如何帮助加固该实现，使侧信道泄露降低约 90.3%。",
+ "tl": "提出 microSCALE，通过静态分析 CPU 的 RTL，自动检测由微架构状态转换引起的功耗侧信道泄露，并追溯到对应的软件指令。在开源 RISC-V 处理器上评估了 GIFT、ASCON、PRESENT、AES 等受保护实现，发现 GIFT 实现在 Rocket Core 上约 80% 的指令存在泄露；据此加固后，侧信道泄露降低约 90.3%。",
+ "top": "hardware-design-security",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "power side channel",
+  "rtl static analysis",
+  "microarchitectural leakage",
+  "risc-v",
+  "masked cryptography"
+ ]
+}

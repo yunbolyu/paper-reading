@@ -1,0 +1,17 @@
+{
+ "id": "sp26-084",
+ "tz": "Fizzle:面向确定性与可复现网络模糊测试的框架",
+ "az": "",
+ "tl": "提出 Fizzle，一个面向网络模糊测试的框架，目标是让测试过程可确定、可复现。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "network fuzzing",
+  "deterministic execution",
+  "reproducibility",
+  "protocol testing"
+ ]
+}

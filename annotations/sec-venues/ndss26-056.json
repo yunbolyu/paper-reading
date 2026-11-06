@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-056",
+ "tz": "Cirrus：高性能且可问责的分布式 SNARK",
+ "az": "简洁非交互式知识论证（SNARK）可以在许多应用中实现对计算的高效验证。然而，为可验证机器学习或虚拟机等大规模任务生成 SNARK 证明，计算开销仍然很大。一种很有前景的做法是把证明生成的工作负载分配给多个 worker。一个实用的分布式 SNARK 协议应当具备三个性质：低开销的水平可扩展性（每个 worker 的计算量为线性、通信量为对数）、可问责性（能够高效检测恶意 worker），以及独立于电路和 worker 数量的通用可信设置。现有协议无法同时实现这些性质。本文提出 Cirrus，这是第一个同时实现这三个理想性质的分布式 SNARK 生成协议。我们的协议建立在 HyperPlonk（EUROCRYPT'23）之上，继承了其通用可信设置。它使 worker 和协调者的计算复杂度均为线性，同时通信开销较低。为实现可问责性，我们引入了一个极为高效的可问责协议来定位恶意 worker。此外，我们提出一种分层聚合技术，以进一步降低协调者的工作负载。我们在硬件配置一般的机器上实现并评估了 Cirrus。实验表明 Cirrus 具有很高的可扩展性：使用 32 台 8 核机器，它能在 40 秒内为含 33M 个门的电路生成证明。与最先进的可问责协议 Hekaton（CCS'24）相比，对于 Pedersen 哈希等对 PLONK 友好的电路，Cirrus 的证明生成速度快 7 倍以上。我们的可问责协议还能在仅 4 秒内高效识别出故障 worker，使 Cirrus 特别适合去中心化和外包计算场景。",
+ "tl": "提出基于 HyperPlonk 的分布式 SNARK 生成协议 Cirrus，论文称首个同时做到低开销水平扩展、可问责和通用可信设置；用 32 台 8 核机器在 40 秒内为 3,300 万门电路生成证明，在 Pedersen 哈希等对 PLONK 友好的电路上比 Hekaton 快 7 倍以上，4 秒内识别出故障 worker。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "snark",
+  "distributed proof generation",
+  "hyperplonk",
+  "accountability",
+  "zero-knowledge proofs"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-479",
+ "tz": "梯度提升决策树的零知识证明",
+ "az": "",
+ "tl": "为梯度提升决策树模型构造零知识证明。",
+ "top": "zero-knowledge-proofs",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "zero-knowledge proofs",
+  "gradient boosted decision trees",
+  "zkml",
+  "verifiable machine learning"
+ ]
+}

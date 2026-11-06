@@ -1,0 +1,15 @@
+{
+ "id": "sp26-047",
+ "tz": "CiRCLE：突破碎片化的二进制复杂数据结构恢复",
+ "az": "",
+ "tl": "提出 CiRCLE：突破碎片化，恢复二进制程序中的复杂数据结构。",
+ "top": "program-binary-analysis",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "binary analysis",
+  "data structure recovery",
+  "reverse engineering",
+  "type inference"
+ ]
+}

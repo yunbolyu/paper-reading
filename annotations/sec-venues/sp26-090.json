@@ -1,0 +1,18 @@
+{
+ "id": "sp26-090",
+ "tz": "GeForge：锤击 GDDR 内存以伪造 GPU 页表，兼谈其用途与收益",
+ "az": "",
+ "tl": "提出 GeForge：对 GDDR 显存做 Rowhammer，借此伪造 GPU 页表。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "rowhammer",
+  "gddr",
+  "gpu page tables",
+  "bit flips",
+  "memory corruption"
+ ]
+}

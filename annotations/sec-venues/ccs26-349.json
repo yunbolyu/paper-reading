@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-349",
+ "tz": "通过上下文感知的程序综合重新定义灰盒反混淆，及其在 MBA 上的应用",
+ "az": "",
+ "tl": "通过上下文感知的程序综合重新定义灰盒反混淆，并应用于混合布尔算术（MBA）表达式。",
+ "top": "program-binary-analysis",
+ "alt": "malware-analysis-obfuscation",
+ "tg": [],
+ "kw": [
+  "deobfuscation",
+  "program synthesis",
+  "mixed boolean-arithmetic",
+  "grey-box analysis"
+ ]
+}

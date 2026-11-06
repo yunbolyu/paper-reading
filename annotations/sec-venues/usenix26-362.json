@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-362",
+ "tz": "「也许只有一个 passkey?」:调查与处置敌手 passkey 的挑战",
+ "az": "Passkey 正被数百家 Web 服务积极推出,这些服务将其宣传为一种有前景的无口令认证方式。然而,人们是否懂得如何把 passkey 作为其更广泛的账户安全管理的一部分来管理,尤其是在账户被入侵之后,目前仍不清楚。我们开展了一项基于实验室的定性研究,探讨当 passkey 被用作非法访问账户的途径时,人们如何调查并处置可疑活动,涉及三个支持 passkey 的主流服务:Google、PayPal 和 LinkedIn。我们招募了 31 名具有不同技术背景的参与者,让他们完成:(1)调查一起涉及 passkey 的潜在入侵事件,以及(2)采取必要步骤重新保护该账户。即使有服务方提供的邮件通知、账户安全界面(ASI)和简化向导的辅助,参与者在账户安全设置中和设备上管理 passkey 时仍然困难重重。通知和 ASI 的设计与内容往往令人困惑或不清晰,而服务方提供的向导则不完整或具有误导性。这导致参与者遗漏了发现敌手 passkey、并彻底保护账户以防止敌手持续访问所需的关键步骤。我们讨论了设计层面的启示以及未来工作的机会,以便改进 passkey 管理工具,更好地支持遭遇账户入侵的人。",
+ "tl": "通过 31 名参与者的实验室定性研究，考察 Google、PayPal、LinkedIn 上 passkey 被用于非法访问后，用户如何调查与补救。参与者难以发现对手的 passkey，常漏掉恢复账户安全的关键步骤。服务提供的通知与账户安全界面常令人困惑，向导则不完整或有误导。",
+ "top": "usable-security",
+ "alt": "authentication-identity",
+ "tg": [
+  "human-study"
+ ],
+ "kw": [
+  "passkeys",
+  "account compromise",
+  "account remediation",
+  "account security interfaces",
+  "fido"
+ ]
+}

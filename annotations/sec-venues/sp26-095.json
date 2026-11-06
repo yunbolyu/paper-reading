@@ -1,0 +1,18 @@
+{
+ "id": "sp26-095",
+ "tz": "GPUBreach：利用 Rowhammer 对 GPU 的权限提升攻击",
+ "az": "已有研究表明，采用 GDDR 内存的 NVIDIA GPU 与 CPU 类似，同样易受基于 Rowhammer 的比特翻转影响。然而，针对 GPU 的 Rowhammer 利用此前仅限于向受害者数据（如机器学习模型的权重）注入非定向的比特翻转以降低模型精度，而 CPU 上的利用已被证明能够实现权限提升。在本文中，我们证明 GPU Rowhammer 利用可以与 CPU Rowhammer 攻击一样强大。通过利用 GPU 页表管理来识别新页表在何时何处被分配，我们使一个进程中的非特权用户 CUDA kernel 能够借助 RowHammer 比特翻转，对驻留在 GPU 内存中的此类页表进行定向篡改，从而获得对其他进程或同租户 GPU 内存的访问权限。利用这一新发现的原语，我们演示了首个 GPU 侧权限提升攻击：泄露来自 cuPQC 库的密码学密钥等机密数据，甚至篡改模型的 GPU 汇编代码，以比以往攻击更隐蔽的方式降低模型性能。我们进一步证明，GPU 侧权限提升可导致 CPU 侧权限提升，从而突破 IOMMU 提供的保护，使具有 GPU 访问权限的恶意用户级程序即使在非多租户设定下也能获得 root shell 和系统级控制权。",
+ "tl": "提出 GPUBreach：利用 GPU 页表管理，让无特权的 CUDA kernel 通过 Rowhammer 定向篡改显存中的页表，实现首个 GPU 侧提权。可窃取 cuPQC 库中的密钥、篡改模型 GPU 汇编，并能进一步绕过 IOMMU 获得 CPU 侧 root shell。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "rowhammer",
+  "gpu page tables",
+  "privilege escalation",
+  "gddr",
+  "iommu"
+ ]
+}

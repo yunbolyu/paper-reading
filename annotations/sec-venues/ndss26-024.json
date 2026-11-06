@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-024",
+ "tz": "利用 LLM 自动进行代码标注以确定 TEE 边界",
+ "az": "现代系统越来越多地依赖可信执行环境（TEE），如 Intel SGX 和 ARM TrustZone，来安全地隔离敏感代码并缩小可信计算基（TCB）。然而，要精确确定哪些代码区域（尤其是涉及密码学逻辑的代码）应当放入 TEE 中仍然很困难，因为这需要深入的人工检查，且目前尚无自动化工具支持。为解决这一开放问题，我们提出了 LLM based Code Annotation Logic（LLM-CAL），这是一个借助最新、先进的大语言模型（LLM）自动识别安全敏感代码区域的工具，重点针对密码学实现。我们的方法基于基础 LLM（Gemma-2B、CodeGemma-2B 和 LLaMA7B），并使用新收集、人工标注的、包含 4,000 多个 C 源文件的数据集对其进行微调。我们把局部上下文特征、全局语义信息和结构化元数据编码为紧凑的输入序列，引导模型捕捉代码中安全敏感性的细微模式。微调过程基于量化 LoRA——一种参数高效的技术，会在 LLM 架构中引入轻量、可训练的适配器。为支持实际部署，我们开发了可扩展的数据预处理与推理流水线。LLM-CAL 在识别敏感与非敏感代码时取得了 98.40% 的 F1 分数和 97.50% 的召回率。这是首个针对支持 TEE 的平台自动标注密码学安全敏感代码的工作，旨在最小化可信计算基（TCB），并优化 TEE 的使用，以提升整体系统安全性。",
+ "tl": "提出 LLM-CAL，用 QLoRA 微调 Gemma-2B 等模型、基于 4000 多个人工标注 C 文件，自动识别应放入 TEE 的密码相关敏感代码，F1 达 98.40%、召回率 97.50%",
+ "top": "tee-confidential-computing",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "trusted execution environment",
+  "trusted computing base",
+  "code annotation",
+  "qlora",
+  "cryptographic code"
+ ]
+}

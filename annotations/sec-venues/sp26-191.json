@@ -1,0 +1,19 @@
+{
+ "id": "sp26-191",
+ "tz": "定下航向，却忘了掌舵：分析 Instagram、TikTok 和 YouTube 对 GDPR 数据访问权的合规情况",
+ "az": "GDPR 的数据访问权（Right of Access）旨在通过数据下载包（Data Download Packages，DDP）让用户掌控自己的个人数据。然而，由于各平台的实现不一致、数据可靠性存疑以及用户难以理解，其有效性往往大打折扣。本文对三个社交媒体平台（TikTok、Instagram 和 YouTube）的 DDP 进行了全面审计，以系统地评估这些关键缺陷。尽管提供的服务相似，我们发现这些平台在落实数据访问权方面存在显著不一致，体现在所共享数据的程度各不相同。尤为关键的是，未披露处理目的、保留期限以及其他第三方数据接收方，进一步表明其不合规。我们使用 bot 和用户捐赠的数据进行可靠性评估，结果显示，TikTok 的 DDP 提供的数据更一致、更完整，而其他平台则存在明显不足。同样，我们基于 400 名参与者的调查对可理解性进行评估，结果表明当前的 DDP 远未达到 GDPR 的标准。为提升可理解性，我们提出并演示了一种两层方法：（1）利用利益相关方的解读来改进数据表示本身；（2）加入一个用户友好的扩展（Know Your Data），用于直观的数据可视化，用户可以在其中控制自己偏好的透明度水平。我们的研究结果强调，要实现 GDPR 数据访问权的目标，需要更清晰且互不冲突的监管指引、更严格的执法以及平台的切实投入。",
+ "tl": "审计 TikTok、Instagram、YouTube 依 GDPR 访问权提供的数据下载包。三家平台实现不一致，也未披露处理目的、保留期限与第三方接收方。可靠性评估中 TikTok 的数据更一致、更完整。400 人问卷显示数据包的可理解性远未达到 GDPR 标准。作者提出双层改进方案，并做了 Know Your Data 扩展。",
+ "top": "privacy-compliance-regulation",
+ "alt": "usable-security",
+ "tg": [
+  "measurement",
+  "human-study"
+ ],
+ "kw": [
+  "gdpr",
+  "right of access",
+  "data download packages",
+  "social media platforms",
+  "transparency"
+ ]
+}

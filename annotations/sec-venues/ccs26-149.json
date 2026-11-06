@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-149",
+ "tz": "通过严格的代码与数据分离在 x86-64 上强制执行 XoM",
+ "az": "",
+ "tl": "通过严格分离代码与数据，在 x86-64 上实现仅执行内存（XoM）保护。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "execute-only memory",
+  "x86-64",
+  "code-data separation",
+  "code reuse mitigation"
+ ]
+}

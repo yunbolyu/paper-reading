@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-080",
+ "tz": "BTX 与 SimpleBTE：高效的批量门限加密",
+ "az": "",
+ "tl": "提出 BTX 和 SimpleBTE 两种高效的批量门限加密方案。",
+ "top": "threshold-distributed-keys",
+ "alt": "private-payments-decentralized-identity",
+ "tg": [],
+ "kw": [
+  "batched threshold encryption",
+  "threshold cryptography",
+  "encrypted mempool",
+  "decryption efficiency"
+ ]
+}

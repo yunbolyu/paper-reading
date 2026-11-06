@@ -1,0 +1,15 @@
+{
+ "id": "sp26-185",
+ "tz": "基于格的可扩展注册式加密",
+ "az": "",
+ "tl": "提出一种基于格的可扩展注册式加密方案。",
+ "top": "signatures-credentials-primitives",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "registration-based encryption",
+  "lattice cryptography",
+  "scalability",
+  "public-key encryption"
+ ]
+}

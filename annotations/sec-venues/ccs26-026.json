@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-026",
+ "tz": "Accio：通过最小权限集计算检测 DBMS 中的权限提升漏洞",
+ "az": "",
+ "tl": "提出 Accio，通过计算最小权限集来检测数据库管理系统（DBMS）中的权限提升漏洞。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "dbms",
+  "privilege escalation",
+  "minimum privilege set",
+  "vulnerability detection"
+ ]
+}

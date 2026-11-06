@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-269",
+ "tz": "MnemonicHack：通过侧信道攻击从比特币硬件钱包中恢复主种子",
+ "az": "",
+ "tl": "提出 MnemonicHack，用侧信道攻击从比特币硬件钱包中恢复主种子。",
+ "top": "crypto-implementation-security",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "hardware wallet",
+  "side-channel attack",
+  "bitcoin",
+  "master seed recovery",
+  "mnemonic"
+ ]
+}

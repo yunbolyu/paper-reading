@@ -17,8 +17,11 @@ collections/
     data/meta.json                      统计与筛选项
   arxiv-cr-<YYYY-MM>/                   arXiv cs.CR（密码学与安全）日榜，结构同上
   se-venues/                            ICSE/FSE/ASE/ISSTA 2026 研究轨道 1,005 篇
-    index.html                          页面（自 Conference Paper Atlas artifact 迁入）
+    index.html                          页面（自 Conference Paper Atlas artifact 迁入；也是 sec-venues 页面的模板）
     data/ledger.js                      数据 3.4MB，外置
+  sec-venues/                           IEEE S&P / USENIX Security / CCS / NDSS 2026 全部录用论文
+    index.html                          页面（tools/make_sec_venues_page.py 从 se-venues 页面生成，勿手改）
+    data/ledger.js                      数据，外置，结构与 se-venues 相同
   ai-venues/                            ICLR/ICML/NeurIPS 九届主会 36,237 篇
     index.html                          页面（自 AI Venue Ledger artifact 迁入）
     data/ledger.js                      数据 14.8MB，外置以便浏览器单独缓存
@@ -26,9 +29,11 @@ collections/
   <以后的合集>/                          同样结构
 annotations/
   arxiv-cr-<YYYY-MM>/                   cs.CR 逐篇标注的源文件（进仓库，可复核、可增量）
+  arxiv-se-<YYYY-MM>/                   cs.SE 逐篇标注（2026-11 起；更早月份的标注在原作者的 vault 里，没进仓库）
+  sec-venues/                           安全四大会：_papers.json 原始数据 + 逐篇翻译与归类
   days/<slug>.json                      每个公告日的完整成员名单（换机器也能还原日榜归属）
   institutions/<slug>.json              一作机构（另抓论文首页标的，不来自 vault）
-tools/build_site.py                     从本地 Obsidian vault 导出公开数据（cs.SE 用）
+tools/build_site.py                     从本地 Obsidian vault 导出公开数据（cs.SE 2026-09 / 10 用过的旧链路，仅存档）
 tools/fetch_arxiv.py                    抓 arXiv 某分类 recent 列表 + abs 页（增量），标公告日
 tools/annotate_collection.py            新论文的中文翻译（sonnet）+ 客观评价（opus）+ 对照原文复核（opus），写 annotations/
 tools/fetch_institutions.py             抓论文首页作者块，模型抽一作机构，写 annotations/institutions/
@@ -36,6 +41,12 @@ tools/build_collection.py               原始抓取 + 标注源 → 公开数�
 tools/make_cr_page.py                   从 cs.SE 页面模板生成 cs.CR 合集页（2026-09）
 tools/make_month_page.py                生成新月份的 cs.SE / cs.CR 合集页（同一份模板）
 tools/build_se_venues.py                从 Atlas 原始数据导出 SE 四大会公开数据（挡掉个人相关度字段）
+tools/sec_taxonomy.py                   安全四大会的主题树（11 主题 / 56 子题）与标签
+tools/fetch_sec_venues.py               把浏览器里抓的四个会官网录用列表清洗合并成 annotations/sec-venues/_papers.json
+tools/match_arxiv.py                    按标题在 arXiv 搜预印本补摘要（S&P / CCS 官网没有摘要）
+tools/annotate_sec_venues.py            安全四大会的中译（sonnet）+ 主题归类（opus）+ 复核（opus）
+tools/build_sec_venues.py               原始数据 + 标注 → collections/sec-venues/data/
+tools/make_sec_venues_page.py           从 se-venues 页面生成 sec-venues 页面
 .github/workflows/deploy.yml            只负责部署
 ```
 
@@ -74,41 +85,43 @@ arXiv 的元数据里**没有**机构字段（提交时可选，几乎没人填�
 ## 日常更新
 
 抓取和 AI 标注在本地跑（不需要往 GitHub 放任何 API key），推上来后 Actions 自动部署。
-
-```bash
-# 1. 在 Obsidian vault 里抓当天论文 + 翻译分类
-python3 "Scripts/arxiv_se_web.py" --weekly
-
-# 2. 给新论文补客观评价（只跑还没评过的）
-python3 "Scripts/arxiv_objective.py" --month 2026-09
-
-# 3. 在本仓库导出公开数据，给新的日榜标一作机构，再导出一次把机构并进去
-python3 tools/build_site.py --month 2026-09
-python3 tools/fetch_institutions.py --slug arxiv-se-2026-09 --since 2026-09-22
-python3 tools/build_site.py --month 2026-09
-
-# 4. 推上去，Actions 自动部署
-git add -A && git commit -m "update 2026-09" && git push
-```
-
-cs.CR（安全）合集的链路不依赖本地 vault，仓库内自足：
+cs.SE 与 cs.CR 自 2026-11 起走同一条仓库自足的链路（cs.SE 更早的月份用的是原作者 vault 里的脚本，见 CLAUDE.md）：
 
 ```bash
 # 1. 增量抓 recent 窗口里的新论文（已抓的不重抓；本机没有原始缓存时从已发布数据还原）
-python3 tools/fetch_arxiv.py --category cs.CR --month 2026-09
+#    只跟 recent、不回头补旧月时加 --ignore-other-months（窗口里别的月份没收齐只警告不报错）
+python3 tools/fetch_arxiv.py --category cs.SE --month 2026-11 --ignore-other-months
+python3 tools/fetch_arxiv.py --category cs.CR --month 2026-11 --ignore-other-months
 
 # 2. 新论文的翻译（sonnet）+ 分类评级（opus）+ 复核（opus），只做日榜上还没标的；断了重跑只补缺的
-python3 tools/annotate_collection.py --category cs.CR --month 2026-09
+python3 tools/annotate_collection.py --category cs.SE --month 2026-11
+python3 tools/annotate_collection.py --category cs.CR --month 2026-11
 
 # 3. 一作机构
-python3 tools/fetch_institutions.py --slug arxiv-cr-2026-09
+python3 tools/fetch_institutions.py --slug arxiv-se-2026-11
+python3 tools/fetch_institutions.py --slug arxiv-cr-2026-11
 
 # 4. 合成公开数据（某个公告日全部标完，这个日榜才会出现），推上去
-python3 tools/build_collection.py --category cs.CR --month 2026-09
-git add -A && git commit -m "update cs.CR" && git push
+python3 tools/build_collection.py --category cs.SE --month 2026-11
+python3 tools/build_collection.py --category cs.CR --month 2026-11
+git add -A && git commit -m "update 2026-11" && git push
 ```
 
-两条链路都会打 arxiv.org，**不要同时跑**（各自限速 3.5s/请求，并发就翻倍了）。
+两个分类的抓取都会打 arxiv.org，**不要同时跑**（各自限速 3.5s/请求，并发就翻倍了）。
+
+### 安全四大会合集（sec-venues）
+
+会议官网的录用列表在云端环境里抓不到（出口策略拦），是在浏览器里抓下来存到 `.cache/sec-venues/` 的
+（格式见 `tools/fetch_sec_venues.py` 开头）。之后：
+
+```bash
+python3 tools/match_arxiv.py --titles .cache/sec-venues/sp2026.titles.txt --out .cache/sec-venues/sp2026.arxiv.json
+python3 tools/match_arxiv.py --titles .cache/sec-venues/ccs2026.titles.txt --out .cache/sec-venues/ccs2026.arxiv.json
+python3 tools/fetch_sec_venues.py          # → annotations/sec-venues/_papers.json
+python3 tools/annotate_sec_venues.py       # 中译 + 归类 + 复核，逐篇写 annotations/sec-venues/
+python3 tools/build_sec_venues.py          # → collections/sec-venues/data/
+python3 tools/make_sec_venues_page.py      # 页面从 se-venues 模板生成（改页面改模板）
+```
 
 ### 换月
 
@@ -119,7 +132,8 @@ python3 tools/make_month_page.py --month 2026-10     # 生成两个合集页，�
 ```
 
 之后日常命令里的 `--month` / `--slug` 换成新月份。recent 窗口会同时含上个月最后几天和本月头几天：
-**上个月的先按上个月跑完**（`fetch_arxiv.py` 发现窗口里别的月份没收齐会报错提醒；已滚出窗口的用 `--catchup` 补）。
+**上个月的先按上个月跑完**（`fetch_arxiv.py` 发现窗口里别的月份没收齐会报错提醒；已滚出窗口的用 `--catchup` 补；
+决定不补了就加 `--ignore-other-months`，并在首页 `ARXIV_NOTES` 里给那个月标「不完整」——2026-10 就是这样处理的）。
 
 本地预览：
 

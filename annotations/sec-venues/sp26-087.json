@@ -1,0 +1,18 @@
+{
+ "id": "sp26-087",
+ "tz": "从完美提示到近似提示：利用低汉明重量高效恢复 LWE 秘密",
+ "az": "",
+ "tl": "利用低汉明重量，在从完美提示到近似提示的设定下高效恢复 LWE 秘密。",
+ "top": "post-quantum-crypto",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "learning with errors",
+  "secret recovery",
+  "hints",
+  "low hamming weight",
+  "lattice cryptanalysis"
+ ]
+}

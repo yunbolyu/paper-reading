@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-124",
+ "tz": "Janus：在高速 RDMA 云中实现表达力强且高效的 ACL",
+ "az": "RDMA 云正日益普及，ACL（访问控制列表）对于规范 RDMA 应用、服务和租户的未授权网络访问至关重要。然而，RDMA 独特的 QP 语义和高速传输特性，使得现有的 ACL 表达方式和执行机制无法以用户友好的方式全面、高效地管控 RDMA 流量。本文提出 Janus，一个面向 RDMA 云的定制化 ACL 系统。Janus 设计了带有 QP 语义的专用 ACL 表达式来识别 RDMA 连接，并提供一种高层策略语言来表达复杂的 ACL 意图，以管控 RDMA 流量。JANUS 进一步利用 DPU，结合流量感知和体系结构相关的优化来执行 ACL 策略，实现线速 RDMA 检查和稳健的策略更新。我们基于 NVIDIA BlueField-3 DPU 实现了 JANUS 的开源原型。实验表明，JANUS 为管控未授权 RDMA 访问提供了足够的表达力，并在 200Gbps 的真实 RDMA 测试床上以 <5µs 的延迟实现了线速吞吐量。",
+ "tl": "提出面向 RDMA 云的 ACL 系统 Janus。它设计了带 QP 语义的 ACL 表达式和高层策略语言，并在 BlueField-3 DPU 上执行策略。在 200Gbps 的真实 RDMA 测试床上，Janus 达到线速吞吐，延迟低于 5 微秒。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "rdma",
+  "access control list",
+  "dpu",
+  "policy language",
+  "cloud networking"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-179",
+ "tz": "PortRush：通过硬件模糊测试检测写端口争用侧信道漏洞",
+ "az": "CPU 漏洞对现代 CPU 架构持续构成安全挑战。在各类 CPU 漏洞中，写端口争用——由多个功能模块同时竞争有限数量的共享写端口所引起——仍然研究不足。本文研究 CPU 中的写端口争用侧信道漏洞，并提出 PortRush，一种新颖的模糊测试框架，用于在寄存器传输级（RTL）检测并验证此类漏洞。首先，PortRush 构建一个写请求图（Write Request Graph，WRG），通过对以共享存储元件为目标的各功能模块之间的写路径和优先级关系进行建模，静态识别潜在的写端口争用实例。其次，在 WRG 之内，PortRush 实现了一种层次化聚合与解码（Hierarchical Aggregation and Decoding）方法，通过监控跨设计层次的相关硬件信号来高效检测写端口争用。第三，PortRush 采用一种争用引导的硬件模糊测试（Contention-guided Hardware Fuzzing）方法来触发写端口争用，并自动将触发争用的指令序列与瞬态执行攻击模式相结合，从而实现对写端口争用侧信道漏洞的验证。我们在三款 RISC-V CPU（BOOM、NutShell 和 Rocket Core）上评估了 PortRush，并展示了其在识别和触发写端口争用方面的有效性。此外，我们验证了所发现的漏洞可在现实的写端口争用攻击场景中被利用。基于这些漏洞，我们提出两种新颖的攻击向量：Birgus-variant，它利用重排序缓冲区（Reorder Buffer）中物理寄存器堆的争用；以及 MSHRush，它利用 L1 数据缓存中加载/存储单元（Load/Store Unit，LSU）与缺失状态处理寄存器（Miss Status Handling Register，MSHR）之间的争用，来引发依赖于秘密的执行延迟。我们还为 CPU 开发者提出了缓解策略，以防止此类漏洞。",
+ "tl": "提出 RTL 级硬件模糊测试框架 PortRush，先用写请求图静态定位潜在的写端口争用，再用争用引导的模糊测试去触发。在 BOOM、NutShell、Rocket Core 三款 RISC-V CPU 上做了评估，基于发现的漏洞提出 Birgus-variant 和 MSHRush 两种新攻击向量，并给出缓解策略。",
+ "top": "hardware-design-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "hardware fuzzing",
+  "write port contention",
+  "rtl",
+  "risc-v",
+  "side channel"
+ ]
+}

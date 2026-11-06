@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-371",
+ "tz": "SCHERI：面向 CHERI 的、在 constant-time 策略下可证明安全的推测执行",
+ "az": "以 CHERI 为代表的基于 capability 的体系结构为软件组件的体系结构级隔离提供了强有力的支持。为了进一步防范微架构泄漏，软件可以按 constant-time 的方式编写。然而，现代处理器严重依赖推测执行，而推测执行可能使 constant-time 保证失效，并以瞬态方式泄漏被隔离的秘密。在这项工作中，我们表明为 CHERI 提供安全的推测执行并非易事，并且现有方案无法保持其机密性保证。我们建立了一个形式化框架，用于对 capability 安全、推测执行和信息流安全进行联合推理，并用它演示了潜在的泄漏。随后，我们在该框架内提出了一种新的处理器设计 SCHERI，并形式化证明它能够针对 constant-time 策略提供端到端的安全推测保证。我们的结果为构建未来基于 capability 的处理器提供了形式化基础和实践指导，这类处理器对 constant-time 程序而言能够抵御 Spectre 攻击。",
+ "tl": "建立一个形式化框架，把 capability 安全、推测执行和信息流安全放在一起推理。用它说明为 CHERI 提供安全的推测执行并非易事、现有方案无法保持机密性保证，并演示了潜在的泄漏。在此基础上提出处理器设计 SCHERI，并形式化证明它针对 constant-time 策略提供端到端的安全推测保证。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "formal-verification",
+  "defense"
+ ],
+ "kw": [
+  "cheri",
+  "speculative execution",
+  "constant-time",
+  "spectre",
+  "capability architecture"
+ ]
+}

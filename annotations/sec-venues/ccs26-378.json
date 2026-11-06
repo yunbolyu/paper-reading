@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-378",
+ "tz": "射击蜜罐，隐匿玩家：面向视觉游戏作弊的零运行时开销主动防御与检测",
+ "az": "视觉 aimbot（自瞄外挂）已成为第一人称射击（FPS）游戏中的严重作弊威胁，因为它们只处理渲染后的画面而不读取游戏内存，从而规避了现有的反作弊防御。然而，现有防御未能提供端到端的解决方案：事后行为检测器无法实时保护对局完整性，且面对模仿人类的 aimbot 日益脆弱；而主动式运行时防御往往缺乏可追责性、开销很大，或需要侵入式的系统集成。我们提出 AimTrap，这是首个端到端的视觉 aimbot 防御，通过两种对抗纹理机制将运行时保护与赛后检测结合起来。对抗伪装纹理（Adversarial Camouflage Textures，ACT）使真实玩家对 aimbot 隐身，而对抗蜜罐纹理（Adversarial Honeypot Textures，AHT）则诱使 aimbot 锁定虚假目标，从而产生强有力的作弊证据。AimTrap 将可微渲染与渲染期望（Expectation over Renderings）相结合，以实现鲁棒的 3D 纹理合成，并分析与蜜罐的交互轨迹以辅助作弊归因。在针对一款视觉 aimbot 的真实游戏评估中，ACT 达到 85.1% 的防御成功率，AHT 达到 96.9%。与已有基线相比，AimTrap 还实现了极低的误报率，运行时开销可忽略不计，展示了一种实用的端到端防御。",
+ "tl": "提出 AimTrap，称为首个端到端视觉自瞄外挂防御：用对抗伪装纹理隐藏真实玩家，用对抗蜜罐纹理诱导外挂锁定假目标并据此归因作弊。在真实游戏中对一款视觉自瞄外挂测试，两者的防御成功率分别为 85.1% 和 96.9%；与已有基线相比误报率极低，运行时开销可忽略。",
+ "top": "scams-fraud-cybercrime",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "game cheating",
+  "visual aimbot",
+  "adversarial texture",
+  "honeypot",
+  "differentiable rendering"
+ ]
+}

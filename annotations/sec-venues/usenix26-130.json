@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-130",
+ "tz": "从 Mirai 到 Gorilla：深入剖析一个长期存在的 DDoS 租用僵尸网络",
+ "az": "2016 年，Mirai 僵尸网络席卷互联网，开启了 DDoS 攻击的新时代。在随后的十年里，Mirai 僵尸网络的衍生变种从简单的攻击工具转变为商业平台，提供 DDoS 租用（DDoS for Hire）服务。此类平台使用户只需极少的技术专长即可发起大规模 DDoS 攻击。Gorilla 僵尸网络就是一个著名的例子，它在 2024 年秋季至 2025 年夏季期间持续运行，与同类基于 Mirai 的僵尸网络相比，其生命周期异常之长。本文对基于 Mirai 的 Gorilla 僵尸网络进行逆向工程，旨在理解其用以增强韧性与成功的设计、工程决策和营销策略。我们考察了它的运行特征，包括其支持的攻击类型、底层基础设施以及 bot 的行为。我们发现，Gorilla 的长寿源于有针对性的改进，包括两个软件开发阶段以及从先前版本中吸取经验，这使其有别于典型的基于 Mirai 的僵尸网络。在此过程中，我们分析了 Gorilla 僵尸网络的攻击火力和攻击向量，并刻画了其攻击目标的业务类型。",
+ "tl": "逆向分析基于 Mirai 的 DDoS 租用僵尸网络 Gorilla（2024 年秋至 2025 年夏活跃），刻画其攻击类型、基础设施、bot 行为与目标业务类型，发现其存活时间长源于有针对性的改进，包括两个软件开发阶段以及从先前版本中吸取经验。",
+ "top": "attack-campaign-measurement",
+ "alt": "malware-analysis-obfuscation",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "botnet",
+  "mirai",
+  "ddos-for-hire",
+  "reverse engineering"
+ ]
+}

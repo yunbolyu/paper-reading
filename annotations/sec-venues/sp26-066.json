@@ -1,0 +1,15 @@
+{
+ "id": "sp26-066",
+ "tz": "解析连接器生态系统中基于 OAuth 的账户链接的（不）安全性",
+ "az": "",
+ "tl": "剖析 connector 生态中基于 OAuth 的账户关联机制，研究其安全性与不安全之处。",
+ "top": "authentication-identity",
+ "alt": "web-application-security",
+ "tg": [],
+ "kw": [
+  "oauth",
+  "account linking",
+  "connector ecosystem",
+  "authorization"
+ ]
+}

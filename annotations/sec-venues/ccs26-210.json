@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-210",
+ "tz": "实现缺陷即攻击：对抗式神经元模糊测试与供应链后门",
+ "az": "",
+ "tl": "把实现缺陷当作攻击手段，研究对抗式神经元模糊测试与供应链后门。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "implementation bugs",
+  "neuron fuzzing",
+  "backdoor",
+  "supply chain"
+ ]
+}

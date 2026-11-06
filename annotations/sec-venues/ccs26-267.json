@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-267",
+ "tz": "缓解针对现代 GPU 的代码注入攻击",
+ "az": "",
+ "tl": "研究如何缓解现代 GPU 上的代码注入攻击。",
+ "top": "gpu-accelerator-security",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "gpu",
+  "code injection",
+  "mitigation",
+  "accelerator security"
+ ]
+}

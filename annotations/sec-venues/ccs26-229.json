@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-229",
+ "tz": "LDBF：通过 LLM 驱动的程序生成与自适应上下文编排对 eBPF 运行时进行深度探索",
+ "az": "",
+ "tl": "提出 LDBF，借助 LLM 驱动的程序生成与自适应上下文编排，深入探索 eBPF 运行时",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "ebpf",
+  "llm-driven program generation",
+  "kernel runtime",
+  "context orchestration"
+ ]
+}

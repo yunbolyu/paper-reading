@@ -1,0 +1,17 @@
+{
+ "id": "sp26-186",
+ "tz": "封住窗口：面向溯源日志的高效防篡改保护",
+ "az": "",
+ "tl": "为溯源日志提出一种高效的防篡改保护机制。",
+ "top": "intrusion-detection-dos",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "provenance logs",
+  "tamper protection",
+  "audit logging",
+  "log integrity"
+ ]
+}

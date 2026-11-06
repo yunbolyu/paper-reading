@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-063",
+ "tz": "CombiSan：统一软件 sanitizer 以实现全面的模糊测试",
+ "az": "现代 C/C++ 缺陷检测工作在很大程度上依赖于结合软件 sanitizer 的模糊测试。然而，最流行的 sanitizer 之间互操作性有限。因此，开发者往往各自单独启用每个 sanitizer（如果启用的话），需要多次运行。这种顺序执行会损害性能，并以不统一的方式测试代码。本文提出 CombiSan，一种面向模糊测试优化的 sanitizer，可同时检测三种最流行的 sanitizer（ASan、MSan 和 UBSan）所覆盖的全部可寻址性、未初始化内存及其他未定义行为问题。CombiSan 采用统一的影子内存设计，高效地跟踪程序内存中每个字节的可寻址性和初始化状态。此外，CombiSan 的插桩与最先进的其他未定义行为类别检测无缝集成。由于不同 sanitizer 发现的缺陷可能因提前终止执行而相互掩盖，CombiSan 将对所有汇总问题的分析推迟到测试用例结束时进行。在我们的评估中，CombiSan 在 OSS-Fuzz 每日测试的 10 个程序中检测到 81 个新缺陷。平均而言，使用 CombiSan 进行模糊测试的速度是依次使用 ASan+UBSan 和 MSan 测试的 1.7 倍。此外，我们的结果表明，尽管运行的 CPU 时数显著更少，CombiSan 的缺陷检测准确度与这些 sanitizer 相同。",
+ "tl": "提出面向模糊测试的统一sanitizer CombiSan，用统一影子内存同时覆盖ASan、MSan、UBSan的检测范围；在OSS-Fuzz每日测试的10个程序中发现81个新缺陷，平均速度是依次运行ASan+UBSan与MSan的1.7倍。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "sanitizer",
+  "fuzzing",
+  "shadow memory",
+  "addresssanitizer",
+  "undefined behavior"
+ ]
+}

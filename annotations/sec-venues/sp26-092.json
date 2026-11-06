@@ -1,0 +1,19 @@
+{
+ "id": "sp26-092",
+ "tz": "GHost in the SHELL：一种 GPU 到主机内存的攻击及其缓解",
+ "az": "",
+ "tl": "提出一种从 GPU 攻击主机内存的攻击，并给出相应的缓解措施。",
+ "top": "gpu-accelerator-security",
+ "alt": "",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "gpu",
+  "host memory",
+  "memory attack",
+  "mitigation",
+  "cpu-gpu isolation"
+ ]
+}

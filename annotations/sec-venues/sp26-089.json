@@ -1,0 +1,18 @@
+{
+ "id": "sp26-089",
+ "tz": "GDDR：大幅扰动 DRAM 行——来自现代 GPU 的跨组件 Rowhammer 攻击",
+ "az": "",
+ "tl": "展示从现代 GPU 发起的跨组件 Rowhammer 攻击。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "rowhammer",
+  "gddr",
+  "gpu",
+  "cross-component attack",
+  "dram"
+ ]
+}

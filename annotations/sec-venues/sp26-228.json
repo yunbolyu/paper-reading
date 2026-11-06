@@ -1,0 +1,17 @@
+{
+ "id": "sp26-228",
+ "tz": "TREVEX：面向数据流瞬态执行漏洞的黑盒检测框架",
+ "az": "",
+ "tl": "提出 TREVEX，一个用于检测数据流类瞬态执行漏洞的黑盒框架。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "transient execution",
+  "data-flow vulnerabilities",
+  "black-box detection",
+  "cpu fuzzing"
+ ]
+}

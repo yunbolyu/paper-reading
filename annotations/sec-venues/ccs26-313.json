@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-313",
+ "tz": "PBFuzz：面向 PoV 生成的 agent 式定向模糊测试",
+ "az": "漏洞证明（Proof-of-Vulnerability，PoV）输入生成是软件安全中的一项关键任务，并支撑漏洞复现和补丁验证等下游应用。生成 PoV 输入需要求解两组约束：(1) 到达漏洞代码位置的可达性约束，以及 (2) 激活目标漏洞的触发约束。现有方法，包括定向灰盒模糊测试和 LLM 辅助的模糊测试，难以高效地满足这些约束。本工作提出一种模仿人类专家的 agent 式方法。人类分析人员会迭代地研读代码以提取语义层面的可达性约束和触发约束，对 PoV 触发策略形成假设，将其编码为测试输入，并借助调试反馈完善自己的理解。我们用名为 PBFuzz 的 agent 式定向模糊测试框架将这一过程自动化。PBFuzz 应对 agent 式 PoV 生成中的四个挑战：用于语义约束提取的自主代码推理、用于定向推断的定制程序分析工具、避免假设漂移的持久记忆，以及在保持输入结构的同时高效求解约束的基于性质的测试。在 Magma 基准上的实验取得了很好的结果。PBFuzz 触发了 57 个漏洞，超过所有 baseline，并且独有地触发了 17 个现有模糊测试器未能暴露的漏洞。PBFuzz 在每个目标 30 分钟的预算内完成了这些工作，而传统方法被分配了 24 小时。PBFuzz 的触发时间（time-to-exposure）中位数为 339 秒，而带 CmpLog 的 AFL++ 为 8,680 秒，效率提升至 25.6 倍，每个漏洞的 API 成本为 1.83 美元。在真实应用中，PBFuzz 复现了三个没有公开 PoV 的 FFmpeg 1-day CVE，并发现了三个此前未知的 Bento4 漏洞。",
+ "tl": "提出 agent 式定向模糊测试框架 PBFuzz 生成 PoV 输入，在 Magma 上以每目标 30 分钟预算触发 57 个漏洞，其中 17 个现有模糊测试器未触发，并复现 3 个无公开 PoV 的 FFmpeg 1-day CVE",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "directed fuzzing",
+  "proof-of-vulnerability",
+  "agentic",
+  "property-based testing",
+  "magma"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-027",
+ "tz": "证书透明及其变体中的可问责性",
+ "az": "证书透明（Certificate Transparency，CT）旨在降低 TLS 证书生态系统中对证书颁发机构（CA）的信任需求，所有主流浏览器均已支持。该协议要求所有 CA 将其签发的证书记录到公开日志中，而日志本身由第三方监控其合规性与一致性。CA、日志服务器、监控者以及终端用户客户端这四种角色之间存在一套复杂的检查，因此很难精确说明 CT 是如何以复杂的基础设施换取对信任假设的消除的。以往在 Dolev-Yao 范式和计算范式下的分析都只考虑了非常简化的模型，且所用的特性定义专门针对 CA 设计，本质上刻画的是设计特征而非目标性质。本文将可问责性视为 CT 的主要目标，并在 Dolev-Yao 模型下给出了完整的分析。我们从原始的 PKI 出发，逐步过渡到 CT，最后分析为 SCT Auditing 和 Gossiping 提出的扩展。我们证明，普通的 CT 依赖于诚实的日志，但在这一假设下可提供可问责性。此外，我们证明 SCT Auditing 扩展可以消除这一假设，而 Gossiping 扩展则不能。",
+ "tl": "把可问责性作为证书透明（CT）的主要目标，在 Dolev-Yao 模型中从原始 PKI 逐步分析到 CT 及其扩展：普通 CT 依赖诚实的日志，在此假设下可提供可问责性；SCT Auditing 扩展能消除该假设，Gossiping 扩展不能。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "certificate transparency",
+  "accountability",
+  "dolev-yao model",
+  "pki",
+  "sct auditing"
+ ]
+}

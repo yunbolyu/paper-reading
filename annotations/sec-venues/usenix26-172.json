@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-172",
+ "tz": "基于 LLM 的大规模在线去匿名化",
+ "az": "我们证明大语言模型可用于进行大规模去匿名化。在拥有完整互联网访问权限的情况下，我们的 agent 仅凭化名的在线资料和对话，就能以高精度重新识别 Hacker News 用户和 Anthropic Interviewer 参与者，其效果相当于专职人类调查员需要数小时才能完成的工作。随后，我们为封闭世界设定设计了攻击。给定两个化名个体的数据库，每个数据库都包含由该个体撰写或与其相关的非结构化文本，我们实现了一条可扩展的攻击流水线，利用 LLM 完成：(1) 提取与身份相关的特征，(2) 通过语义嵌入搜索候选匹配，(3) 对排名靠前的候选进行推理，以验证匹配并减少误报。与需要结构化数据的经典去匿名化工作（例如针对 Netflix prize 的工作）相比，我们的方法可直接作用于跨任意平台的原始用户内容。我们构建了三个带有已知真实标签数据的数据集来评估我们的攻击。第一个将 Hacker News 与 LinkedIn 资料关联起来，使用的是资料中出现的跨平台引用。第二个数据集在 Reddit 电影讨论社区之间匹配用户；第三个将单个用户的 Reddit 历史按时间拆分，构造出两个需要匹配的化名资料。在每种设定下，基于 LLM 的方法都显著优于经典基线，在 90% 精确率下最高达到 55% 的召回率，而最好的非 LLM 方法接近 0%。我们的结果表明，对在线化名用户进行去匿名化的成本已大幅下降，在线隐私的威胁模型应当考虑这一转变。",
+ "tl": "用 LLM 仅凭化名资料与原始文本大规模去匿名化。联网 agent 能高精度重识别 Hacker News 用户与 Anthropic Interviewer 参与者；在三个封闭场景数据集上，90% 精度时召回最高 55%，最佳非 LLM 方法接近 0%。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "web-tracking-fingerprinting",
+ "tg": [
+  "attack",
+  "llm-based",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "deanonymization",
+  "re-identification",
+  "pseudonymity",
+  "llm agent",
+  "semantic embeddings"
+ ]
+}

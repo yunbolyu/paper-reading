@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-230",
+ "tz": "LeakyTree：利用 Linux 内核 Samepage Merging 内部机制实现跨虚拟机逐比特的去重页面泄露",
+ "az": "",
+ "tl": "提出 LeakyTree，利用 Linux 内核同页合并（KSM）的内部机制，跨虚拟机逐比特泄漏被去重的页面内容",
+ "top": "os-kernel-isolation",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "kernel samepage merging",
+  "memory deduplication",
+  "cross-vm leakage",
+  "side channel",
+  "linux kernel"
+ ]
+}

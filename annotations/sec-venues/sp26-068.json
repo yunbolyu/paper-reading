@@ -1,0 +1,18 @@
+{
+ "id": "sp26-068",
+ "tz": "为数据中心网络设计传输层加密",
+ "az": "云应用需要网络数据加密，以便与其他租户相隔离，并保护其数据免遭网络基础设施中潜在窃听者的窥探。本文提出了 SMT，这是一种面向 NDP 和 Homa 等新兴数据中心传输协议的协议设计，用于集成数据加密。SMT 将基于 TLS 的加密与基于消息的传输协议相结合，该传输协议支持高效的远程过程调用（RPC），而 RPC 是数据中心中常见的工作负载。这一架构使得在一个安全会话中可以使用按消息划分的记录序列号空间，同时确保消息标识唯一，以防止重放攻击。它还使得为 TCP 上的 TLS 所设计的现有网卡卸载功能得以使用，同时作为一种原生传输协议与 TCP 和 UDP 并列存在。我们通过扩展 Homa/Linux 在 Linux 内核中实现了 SMT，与 TLS/TCP 相比，RPC 吞吐量最多提升 41%，延迟最多降低 35%。",
+ "tl": "提出 SMT，把基于 TLS 的加密集成进 Homa 等面向 RPC 的消息式数据中心传输协议，用逐消息序号空间防重放、复用 TLS 网卡卸载。在 Linux 内核中实现，相比 TLS/TCP，RPC 吞吐最多提高 41%，延迟最多降低 35%。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "transport encryption",
+  "datacenter transport",
+  "homa",
+  "tls",
+  "rpc"
+ ]
+}

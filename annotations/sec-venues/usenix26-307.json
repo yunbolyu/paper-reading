@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-307",
+ "tz": "Passkey 现状:Web 上 Passkey 的采用与安全性研究",
+ "az": "Passkey 提供了一种基于 FIDO2 和 WebAuthn 的安全且抗钓鱼的认证方式。它们近来日益流行,越来越多的网站开始采用。然而,对此类网站进行大规模评估的全面安全分析尚未得到充分解决。我们提出 PASSKEYS-RADAR,这是一个持续更新的数据集,自 2021 年起追踪 Passkey 在互联网上的部署情况。为构建该数据集,我们汇集了多种来源,包括社区目录、Tranco 1M、CrUX 18M 以及历史互联网档案数据。我们分析了所收集的 872 个支持 Passkey 的网站的数据,揭示了 Passkey 是如何实现与管理的。我们发现各网站在允许用户添加或删除 Passkey 的方式上存在重大差异,并发现网站会要求认证器使用已弃用的密码学算法。为对支持 Passkey 的网站进行全面的安全评估,我们开发了 PASSKEYS-ATTACKER。该工具允许在协议的每一步对 WebAuthn 消息进行精确操纵,并集成了 15 种攻击类型,其中 10 种未被已有工作涵盖。其中 2 种攻击类型具有严重级别的 CVSS 分数。我们在所评估的 103 个网站中的 18 个上发现了它们。这些攻击可接管用户账户、删除其 Passkey,或将其锁在账户之外。近半数受测网站(53 个)至少易受一种高 CVSS 分数攻击的影响,使用户面临钓鱼和会话固定等威胁。",
+ "tl": "构建持续更新的 passkey 部署数据集 PASSKEYS-RADAR，分析了 872 个启用 passkey 的网站，发现部分网站要求认证器使用已弃用的密码算法。作者还开发了集成 15 类攻击的 PASSKEYS-ATTACKER。在所测的 103 个网站中，18 个存在严重级攻击，53 个至少有一项高危漏洞。",
+ "top": "authentication-identity",
+ "alt": "web-application-security",
+ "tg": [
+  "measurement",
+  "attack",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "passkeys",
+  "webauthn",
+  "fido2",
+  "account takeover",
+  "web measurement"
+ ]
+}

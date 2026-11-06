@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-482",
+ "tz": "zkTransformer：基于 Einsum 算术化与结构化指数查找表的可扩展 LLM 推理零知识证明",
+ "az": "",
+ "tl": "提出 zkTransformer，靠 einsum 算术化和结构化求幂查找表，为 LLM 推理构造可扩展的零知识证明。",
+ "top": "zero-knowledge-proofs",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "zero-knowledge proofs",
+  "zkml",
+  "llm inference",
+  "einsum arithmetization",
+  "lookup arguments"
+ ]
+}

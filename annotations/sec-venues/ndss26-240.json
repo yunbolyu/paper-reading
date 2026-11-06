@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-240",
+ "tz": "UIEE：面向嵌入式 TEE 系统的安全高效的用户态隔离执行环境",
+ "az": "可信执行环境（TEE）已被广泛探索用于增强嵌入式系统的安全性。现有的嵌入式 TEE 系统以较小的内存占用运行，且仅提供安全关键功能，以保持最小的可信计算基（TCB）。然而，这种设计选择导致了一个两难：这些 TEE 系统缺乏软件资源，难以在嵌入式 TEE 内部执行代码库庞大的复杂应用。本文提出用户态隔离执行环境（UIEE），通过在 TEE 内部直接运行未经修改的数据处理应用且不增加 TCB 规模，来增强 TEE 的能力。UIEE 通过为应用动态分配足够的内存区域来构建沙箱环境，并将其同时与富执行环境（REE）和 TEE 隔离，既保护 UIEE 免受 REE 攻击，又保护 TEE 免受可能被攻陷的 UIEE 应用的影响。此外，我们提出一种基于库操作系统（即 Linux 内核库 LKL）的 UIEE 运行时环境，可为 UIEE 应用提供标准 C 运行时 API。为解决 LKL 的并发问题，我们提出一种 LKL 线程同步机制，使多线程的 LKL 能够在采用单线程执行模型的 UIEE 内运行。此外，我们设计了一种新颖的按需线程迁移机制，以在 UIEE 内部实现 LKL 上下文切换。我们在 NXP IMX6Q SABRE-SD 评估板上实现并部署了 UIEE 原型，并在 UIEE 内成功运行了 8 个基于 libc 的真实应用，无需任何修改。实验结果表明，UIEE 的性能开销可以忽略不计。我们是首个提出面向 TrustZone 的 LibOS 并评估其可行性及安全特性的工作。",
+ "tl": "提出 UIEE：在嵌入式 TEE 中构建同时与 REE 和 TEE 隔离的用户态执行环境，基于 LKL 库操作系统提供 C 运行时，并设计线程同步与按需线程迁移机制，从而在不增大 TCB 的前提下运行未修改的应用；在 NXP 开发板上运行了 8 个真实应用，性能开销可忽略。",
+ "top": "tee-confidential-computing",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "trustzone",
+  "embedded tee",
+  "library os",
+  "isolated execution",
+  "trusted computing base"
+ ]
+}

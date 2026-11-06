@@ -1,0 +1,19 @@
+{
+ "id": "sp26-132",
+ "tz": "MetaBreak：通过特殊 token 操纵越狱在线 LLM 服务",
+ "az": "与源自现有文本语料的常规 token 不同，特殊 token 是在大语言模型（LLM）微调过程中为标注结构化对话而人为创建的。这些 token 作为训练数据的元数据，在指示 LLM 生成连贯且具备上下文感知的回复方面起着关键作用。我们证明，特殊 token 可被利用来构造四种攻击原语，恶意用户借助这些原语，可以可靠地绕过在线 LLM 服务内部的安全对齐，并同时规避最先进（SOTA）的外部内容审核系统。此外，我们发现应对这一威胁颇具挑战：学术界所建议的激进防御机制（例如通过完全移除特殊 token 来进行输入净化）效果不及预期。这是因为，当特殊 token 被替换为在 tokenizer 嵌入空间中语义高度相似的常规 token 时，这类防御可被规避。我们在实验室环境和商业 LLM 平台上对名为 MetaBreak 的方法进行了系统评估。在未部署内容审核时，我们的方法取得了与基于提示工程的 SOTA 方案相当的越狱成功率。然而，在存在内容审核时，MetaBreak 分别比 SOTA 方案 PAP 和 GPTFuzzer 高出 11.6% 和 34.8%。最后，由于 MetaBreak 采用了与提示工程根本不同的策略，这两类方法可以协同工作。值得注意的是，将 MetaBreak 叠加到 PAP 和 GPTFuzzer 上，可使越狱成功率分别提升 24.3% 和 20.2%。",
+ "tl": "MetaBreak 利用微调时引入的特殊 token 构造 4 种攻击原语，能同时绕过在线 LLM 服务的内部安全对齐和外部内容审核。直接删除特殊 token 的防御可以用嵌入空间里语义相近的普通 token 规避。部署内容审核时，越狱率比 PAP 和 GPTFuzzer 分别高 11.6% 和 34.8%。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "jailbreak",
+  "special tokens",
+  "content moderation",
+  "safety alignment",
+  "llm services"
+ ]
+}

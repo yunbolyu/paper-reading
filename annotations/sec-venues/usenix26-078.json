@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-078",
+ "tz": "CULPA：从安全要求视角通用检测 unsafe Rust 中的内存安全漏洞",
+ "az": "Rust 通过提供强有力的编译期内存安全保证，已成为一门领先的系统编程语言。然而，这些保证并不适用于 unsafe Rust，开发者可以在其中绕过编译器检查，从而无意间引入内存安全漏洞。尽管已有的静态分析器在检测此类漏洞方面取得了进展，但现有方法往往较为零散：它们针对特定的编码模式或漏洞类别，而没有对不安全性的根本成因进行建模。本文提出 CULPA，一种面向 Rust 程序内存安全漏洞的通用检测器。CULPA 的关键洞见是检测此类漏洞的根本原因：在 unsafe Rust 上下文中对安全要求的违反。为此，CULPA 首先将标准库文档中的安全要求转换为机器可执行的谓词；然后构造不同的内存段以满足安全要求；最后，CULPA 收集所有与安全相关的保障措施，构建要求图（Requirement Graph）。基于对要求图的遍历，我们可以判断 unsafe 块内的违反是否可以被触发。CULPA 覆盖了四个已有静态分析器所处理的现有漏洞类别，并发现了超出它们范围的额外内存安全漏洞。我们在排名前 1,000 的 Rust 包上评估 CULPA。CULPA 发现了 55 个此前未知（零日）的内存安全漏洞，其中 29 个已获开发者确认。这些漏洞大多未被四个最先进的 Rust 静态分析器和一个基于 LLM 的工具检出。截至目前，我们已获得五个 RustSec ID 和一个 CVE ID。",
+ "tl": "提出 CULPA，将标准库文档中的安全要求转为可执行谓词并构建要求图，检测 unsafe Rust 内存安全漏洞，在排名前 1,000 的 Rust 包中发现 55 个此前未知的内存安全漏洞、29 个获开发者确认",
+ "top": "program-binary-analysis",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "unsafe rust",
+  "memory safety",
+  "static analysis",
+  "safety requirements",
+  "requirement graph"
+ ]
+}

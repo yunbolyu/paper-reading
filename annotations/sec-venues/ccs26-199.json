@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-199",
+ "tz": "搭乘固有随机性的便车：差分隐私下基于扩散的图生成",
+ "az": "",
+ "tl": "借助固有随机性，在差分隐私下实现基于扩散模型的图生成。",
+ "top": "differential-privacy",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "differential privacy",
+  "graph generation",
+  "diffusion model",
+  "synthetic graph"
+ ]
+}

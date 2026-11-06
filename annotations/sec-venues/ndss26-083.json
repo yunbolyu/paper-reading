@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-083",
+ "tz": "通过网页交互模糊测试与 URL 组件合成检测 DOM-XSS",
+ "az": "基于 DOM 的跨站脚本（DOM-XSS）是一种普遍存在的 Web 漏洞。以往针对此类漏洞的大规模自动化检测与确认工作存在若干局限。第一，以往工作不与页面交互，因而会漏掉那些执行取决于用户操作的事件处理程序中的漏洞。第二，以往工作无法找到 URL 组件，例如在以特定键/值实例化后能够执行更多代码路径的 GET 参数和片段（fragment）值。为此，我们提出 SWIPE，这是一个 DOM-XSS 分析基础设施，它使用模糊测试生成用户交互以触发事件处理程序，并利用动态符号执行（DSE）自动合成 URL 参数和片段。我们在来自 Tranco 前 30,000 个热门域名页面中发现的 44,480 个 URL 上运行了 SWIPE。与以往工作相比，SWIPE 的模糊测试器多发现了 15% 的漏洞。此外，我们发现 URL 中缺少参数和片段会显著妨碍 DOM-XSS 的检测，并表明 SWIPE 的 DSE 引擎能够合成此前未见过的 URL 参数和片段，从而触发 20 个新漏洞。",
+ "tl": "提出 DOM-XSS 分析框架 SWIPE：用模糊测试生成用户交互来触发事件处理器，并用动态符号执行合成 URL 参数与片段。在 Tranco 前 3 万域名页面中的 44,480 个 URL 上，其模糊测试器比已有工作多发现 15% 的漏洞；DSE 引擎合成的此前未见过的 URL 参数与片段还触发了 20 个新漏洞。",
+ "top": "web-application-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense",
+  "measurement"
+ ],
+ "kw": [
+  "dom-xss",
+  "interaction fuzzing",
+  "dynamic symbolic execution",
+  "url synthesis",
+  "web vulnerability"
+ ]
+}

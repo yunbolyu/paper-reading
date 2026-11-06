@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-220",
+ "tz": "PatchWeaver:变更管理策略下风险有界的自主漏洞修复",
+ "az": "安全团队越来越依赖自动化来跟上漏洞披露和补丁部署的节奏,然而真实的修复工作流受到变更管理策略的约束:维护窗口、分阶段发布规则、爆炸半径限制、审批关卡和最小权限要求。如今,「自主」修复十分脆弱。脚本化的 playbook 安全但僵化,而 LLM 驱动的 agent 灵活但经常违反运维策略(例如在维护窗口之外打补丁、下线过多副本,或跳过必需的验证),从而造成故障和合规风险。我们提出 PatchWeaver,一个提供策略有界自主性的修复系统。PatchWeaver 结合了:(i)一个显式的、持续刷新的图,涵盖 Kubernetes 资产、依赖、身份、漏洞、审批和证据;(ii)一个类型化的策略接口(ChangeSpec),将各组织特有的变更规则编码为可执行谓词;(iii)一个基于 rollout 的决策层,在执行任何动作之前,通过预测进展和策略违规风险,为候选修复计划打分。其核心洞见在于,短视的策略执行无法避免约束陷阱——即局部可接受的动作会导向死胡同、迫使后续出现违规的状态。PatchWeaver 通过短视野模拟检测陷阱,并在现实偏离预测时重新规划。我们在显式治理约束下的四种 Kubernetes 修复工作负载上评估 PatchWeaver。与强大的工具链基线(Gatekeeper + Argo Rollouts + Cosign)相比,PatchWeaver 将步骤级策略违规减少 52.5%(4.73% 对 9.95%,p<0.01),将 episode 级违规减少 52.2%(5.82% 对 12.18%)。与 LLM-agent 基线相比,PatchWeaver 将步骤违规减少 79.1%,并将最坏情况(p99)episode 违规降至原来的 1/3.1(16.8% 对 51.3%)。在涵盖 10 类攻击的安全压力测试中,PatchWeaver 的总体漏报率为 0.33%,平均驻留时间为 0.84 秒,其中 88.7% 为即时拦截、11.0% 为升级处理;而工具链的漏报率为 28.5%,驻留时间为 96.4 秒。控制平面开销保持在可用水平:在 32 个策略谓词下,p99 准入延迟为 31 毫秒,总资源占用低于 1 个 CPU 核心和 1 GB 内存。",
+ "tl": "PatchWeaver 在变更管理策略约束下做 Kubernetes 漏洞修复，结合资产依赖图、类型化策略接口 ChangeSpec 和短视野模拟来检测约束陷阱。在四种 Kubernetes 修复工作负载上，与 Gatekeeper + Argo Rollouts + Cosign 工具链相比，步骤级策略违规下降 52.5%（4.73% 对 9.95%）；与 LLM agent 基线相比，步骤级违规下降 79.1%；32 个策略谓词下 p99 准入延迟为 31 ms。",
+ "top": "supply-chain-patching",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "vulnerability remediation",
+  "change management",
+  "kubernetes",
+  "policy enforcement",
+  "patch deployment"
+ ]
+}

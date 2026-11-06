@@ -1,0 +1,15 @@
+{
+ "id": "sp26-193",
+ "tz": "Shared Spotlight Meridian：面向可扩展联邦学习的分布式稀疏伪随机函数",
+ "az": "",
+ "tl": "提出 Shared Spotlight Meridian，用分布式稀疏伪随机函数支持可扩展的联邦学习。",
+ "top": "mpc-fhe",
+ "alt": "private-verifiable-ml",
+ "tg": [],
+ "kw": [
+  "distributed sparse pseudorandom function",
+  "federated learning",
+  "secure aggregation",
+  "scalability"
+ ]
+}

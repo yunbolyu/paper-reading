@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-330",
+ "tz": "面向抗审查 BFT 的 Prefix Consensus",
+ "az": "尽管 BFT 共识在区块链中被广泛采用，其抗审查能力仍然薄弱：现有设计提供的纳入保证有限，并允许 leader 排除交易。我们通过一种新的抽象和协议栈来解决这一问题。我们定义了 Prefix Consensus：各参与方输入向量，并输出两个一致的向量 (v^low, v^high)，它们扩展诚实输入的最大公共前缀，并且对所有诚实参与方 i、j 满足 v_i^low ⪯ v_j^high。我们证明 Prefix Consensus 在异步环境下可解，并给出紧的轮复杂度界。随后我们定义 Strong Prefix Consensus，它额外要求对 high 输出达成一致，并给出一个无 leader 的部分同步协议。利用其可问责变体，我们构建了一个无 leader、多提议者、抗审查的 BFT SMR 协议：在同步启动条件下摊还提交延迟为四轮，同时保证在 GST 之后至多有 f 个 slot 可被审查。最后，我们将 Prefix Consensus 与分级共识（graded consensus）联系起来，得到一个匹配的下界和一个 3 轮协议，并推导出具有更优最坏情况复杂度的无 leader 二元共识。",
+ "tl": "提出 Prefix Consensus 抽象，证明它可异步求解并给出紧的轮复杂度界；再用可问责的 Strong Prefix Consensus 构建无领导者、多提议者的抗审查 BFT SMR，GST 之后至多 f 个槽位可被审查。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "prefix consensus",
+  "censorship resistance",
+  "bft",
+  "state machine replication",
+  "graded consensus"
+ ]
+}

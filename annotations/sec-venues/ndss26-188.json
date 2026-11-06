@@ -1,0 +1,17 @@
+{
+ "id": "ndss26-188",
+ "tz": "Prεεmpt：为 LLM 净化敏感提示",
+ "az": "大语言模型（LLM）的兴起带来了新的隐私挑战，尤其是在推理阶段，提示中的敏感信息可能暴露给专有的 LLM API。本文研究在保持响应质量的同时，对提示中所含敏感信息进行形式化保护的问题。为此，首先，我们引入了一个受密码学启发的提示净化器（prompt sanitizer）概念，它对输入提示进行变换以保护其中的敏感 token。其次，我们提出 Prεεmpt，一个实现提示净化器的新系统，聚焦于仅凭单个 token 即可推导出的敏感信息。Prεεmpt 将敏感 token 分为两类：（1）LLM 的响应仅取决于格式的 token（如社会安全号码 SSN、信用卡号），对其我们使用保格式加密（FPE）；（2）响应取决于具体取值的 token（如年龄、薪资），对其我们应用度量差分隐私（mDP）。我们的评估表明，Prεεmpt 是一种能实现有意义隐私保证的实用方法，同时与未净化的提示相比保持了较高的效用，并且优于已有方法。",
+ "tl": "提出受密码学启发的提示净化器定义，并实现 Prεεmpt：只依赖格式的敏感 token（如 SSN、信用卡号）用保格式加密处理，依赖具体取值的 token（如年龄、薪资）用度量差分隐私处理。评估显示其在提供隐私保证的同时，相对未净化的提示保持了较高效用，并优于已有方法。",
+ "top": "private-verifiable-ml",
+ "alt": "differential-privacy",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "prompt sanitization",
+  "format-preserving encryption",
+  "metric differential privacy",
+  "llm inference privacy"
+ ]
+}

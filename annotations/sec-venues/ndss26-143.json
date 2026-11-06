@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-143",
+ "tz": "Memory Band-Aid:一种有原则的 Rowhammer 纵深防御",
+ "az": "DRAM 中的 Rowhammer 位翻转使软件攻击者能够完全攻陷各种各样的系统。硬件缓解措施可以做到精确而高效,但它们部署周期长,且更新能力非常有限甚至没有。因此,经过改进的攻击方法一再绕过已部署的硬件防护,使商用系统仍然易受 Rowhammer 攻击。在本文中,我们提出 Memory Band-Aid,一种有原则的 Rowhammer 纵深防御。Memory Band-Aid 并不取代长期、高效的硬件缓解措施,而是一种纵深防御,在硬件缓解措施对特定系统世代不足以应对时被激活。为此,Memory Band-Aid 在内存控制器中为 DRAM 访问引入按线程和按 bank 的速率限制,确保无法达到引发 Rowhammer 位翻转所需的最小行激活次数。我们在 Ubuntu Linux 上实现了 Memory Band-Aid 的概念验证,并在 2 台 Intel 和 2 台 AMD 系统上进行了测试;由于当前硬件缺少按 bank 的限制,该实现建立在全局带宽限制之上。利用这一概念验证,我们发现,包含少量硬件改动的完整实现在一组真实的 Phoronix 宏基准测试上的开销较低,为 0% 到 9.4%。在为制造 DRAM 压力而设计的微基准测试中,我们观察到的减速系数为 1 到 5.1(即耗时为原来的 1 到 5.1 倍)。这两种开销都只适用于不可信的、被限速的工作负载,例如所有用户态程序,或仅限被选中的沙箱(如浏览器中的沙箱)。尤其是 Memory Band-Aid 可以按需启用,因此我们得出结论:Memory Band-Aid 是一种重要的纵深防御,应当在实践中作为第二道防御层部署。",
+ "tl": "Memory Band-Aid 在内存控制器中按线程、按 bank 限制 DRAM 访问速率，作为 Rowhammer 的纵深防御。它在 2 台 Intel、2 台 AMD 系统上用全局带宽限制实现了概念验证。据此估计，完整实现在 Phoronix 宏基准上的开销为 0% 至 9.4%，在制造 DRAM 压力的微基准上耗时为原来的 1 至 5.1 倍。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "rowhammer",
+  "dram",
+  "rate limiting",
+  "memory controller",
+  "defense-in-depth"
+ ]
+}

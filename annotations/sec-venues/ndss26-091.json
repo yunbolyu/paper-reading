@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-091",
+ "tz": "Eviction Notice：复兴并推进页缓存攻击",
+ "az": "页缓存攻击与硬件无关，并且可以具有很高的时间和空间分辨率。自 2019 年起部署缓解措施之后，只剩下 Evict+Reload 式的计时测量仍然可行，但其时间分辨率很低，并且由于驱逐（eviction）而对系统性能影响很大。本文表明，页缓存攻击的问题比预想的要严重得多。我们首先提出一种基于四种原语的页缓存攻击系统化方法：flush、reload、evict 和 monitor。基于这些原语，我们推导出五种针对页缓存的通用攻击技术：Flush+Monitor、Flush+Reload、Flush+Flush、Evict+Monitor 和 Evict+Reload。我们给出了所有原语在完全更新的 Linux 内核上均可运行的机制，从而绕过了现有的缓解措施。我们在三个场景中展示了复兴的页缓存攻击的实用性，表明我们在空间和时间攻击分辨率方面将现有技术水平提升了几个数量级：第一，我们最快的攻击（Flush+Monitor）在跨进程隐蔽信道中达到平均 37.7 kB/s 的信道容量。第二，对于低频攻击，我们演示了跨进程的击键间隔计时攻击和事件检测攻击，其空间分辨率为 4 kB，时间分辨率为 0.8 μs，将现有技术水平提升了 6 个数量级。第三，在网站指纹攻击中，我们在 top-100 封闭世界场景下取得了 90.54% 的 F1 分数。我们的结论是，针对页缓存侧信道还需要进一步的缓解措施。",
+ "tl": "以 flush、reload、evict、monitor 四个原语系统化页缓存攻击，导出五种攻击技术，可在完全更新的 Linux 内核上绕过现有缓解；跨进程隐蔽信道平均 37.7 kB/s，跨进程击键间隔计时攻击空间分辨率 4 kB、时间分辨率 0.8 μs，top-100 封闭世界网站指纹 F1 为 90.54%。",
+ "top": "transient-execution-side-channels",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "page cache attack",
+  "side channel",
+  "covert channel",
+  "linux kernel",
+  "keystroke timing"
+ ]
+}

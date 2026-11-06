@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-126",
+ "tz": "FRAGJAM：利用 IP 重组拥塞的 DoS 攻击",
+ "az": "UDP 是 DNS 和视频会议等多种流行服务所采用的主要传输协议之一，是当今网络的重要组成部分。众所周知，它对 IP 分片的依赖会引发安全性和可靠性问题。因此，为避免分片，基于 UDP 的应用通常会限制负载大小。目前，Linux 的 IP 分片重组算法依赖于每个网络命名空间的缓冲区大小限制。也就是说，针对依赖 IP 分片的 UDP 服务，可以发起经典的资源耗尽型 DoS 攻击。然而，现实世界中现有服务的脆弱性尚未得到充分研究。本文考察了针对包括 VPN、视频会议和 RADIUS 在内的、基于 UDP 的真实流行服务提供商发起此类基于 IP 分片的 DoS 攻击的可行性。我们从客户端和服务提供商两个角度评估该攻击。在服务器端，我们观察到，许多真实世界的服务提供商在收到攻击者伪造的 ICMP Fragmentation Needed 消息后，会针对被人为调小的路径 MTU 对服务器到客户端的流量进行分片。在客户端，我们展示了通过向基于 Linux 的 NAT 网关发送大量伪造分片，有可能导致服务器到客户端的分片流量被丢弃。通过模拟攻击，我们证明了这种基于分片的 DoS 攻击是现实可行的，影响 Zoom 和 ExpressVPN 等多家服务提供商。我们向受影响方进行了全面披露，并提出了可能的缓解措施。",
+ "tl": "论文检验了一种 DoS 攻击的可行性：耗尽 Linux 的 IP 分片重组缓冲区，打断依赖 IP 分片的 UDP 服务。服务端方面，许多服务商收到伪造的 ICMP Fragmentation Needed 消息后，会按被人为调小的路径 MTU 对流量分片。客户端方面，用伪造分片淹没基于 Linux 的 NAT 网关，可能使服务器到客户端的分片流量被丢弃。模拟攻击表明 Zoom、ExpressVPN 等服务商受影响。",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "attack",
+  "measurement"
+ ],
+ "kw": [
+  "ip fragmentation",
+  "denial of service",
+  "udp",
+  "path mtu",
+  "nat gateway"
+ ]
+}

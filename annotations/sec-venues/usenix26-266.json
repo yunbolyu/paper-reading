@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-266",
+ "tz": "sigma-rs：面向 Keyed-Verification 匿名凭证的模块化方法",
+ "az": "我们提出了一个新的 Rust 软件栈，旨在简化基于现代匿名凭证系统的协议的构造与部署。该软件栈名为 sigma-rs，通过分层设计抽象掉密码学的复杂性，同时保持足够的灵活性，以支持多种凭证方案、证明和访问策略。它强调通过类型安全、域分离和 prover 状态规范来抵御误用，并支持具备侧信道意识的常数时间策略。我们通过重新实现 Tor 的 Lox 网桥分发协议以及 Open Observatory for Network Interference 中的用户认证，来评估其实用性。",
+ "tl": "提出 Rust 软件栈 sigma-rs，以分层设计封装 keyed-verification 匿名凭证的密码学复杂性，借类型安全、域分离和 prover 状态规范等手段抵御误用，支持具备侧信道意识的常数时间策略，并通过重新实现 Tor 的 Lox 网桥分发协议与 Open Observatory for Network Interference 的用户认证来评估实用性。",
+ "top": "signatures-credentials-primitives",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "anonymous credentials",
+  "keyed-verification",
+  "sigma protocols",
+  "rust",
+  "tor lox"
+ ]
+}

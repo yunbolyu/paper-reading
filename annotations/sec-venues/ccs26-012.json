@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-012",
+ "tz": "3PaaS：隐私保护的入侵后安全即服务",
+ "az": "",
+ "tl": "提出 3PaaS，把入侵后安全做成一项服务来提供，同时保护隐私。",
+ "top": "secure-messaging-e2ee",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "post-compromise security",
+  "privacy-preserving",
+  "security as a service",
+  "key update"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-007",
+ "tz": "基于 Crypto Dark Matter 的恶意安全后量子 OPRF",
+ "az": "",
+ "tl": "基于 Crypto Dark Matter 构造一个在恶意敌手模型下安全的后量子不经意伪随机函数（OPRF）。",
+ "top": "mpc-fhe",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "oblivious pseudorandom function",
+  "post-quantum",
+  "malicious security",
+  "crypto dark matter"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-281",
+ "tz": "NetSynergy：通过自适应的接入网—骨干网协同缓解应用层 DDoS",
+ "az": "",
+ "tl": "提出 NetSynergy，通过接入网与骨干网之间的自适应协作来缓解应用层 DDoS 攻击。",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "application-layer ddos",
+  "ddos mitigation",
+  "access network",
+  "backbone network",
+  "network collaboration"
+ ]
+}

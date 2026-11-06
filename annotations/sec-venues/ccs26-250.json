@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-250",
+ "tz": "MamaBearZKP：面向现代 CPU 上高吞吐 ZKP 的素数域与证明栈整体协同设计",
+ "az": "",
+ "tl": "提出 MamaBearZKP，对素数域与证明栈做整体协同设计，面向现代 CPU 上的高吞吐零知识证明。",
+ "top": "zero-knowledge-proofs",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "zero-knowledge proofs",
+  "prime fields",
+  "proving stack",
+  "cpu acceleration",
+  "hardware-software co-design"
+ ]
+}

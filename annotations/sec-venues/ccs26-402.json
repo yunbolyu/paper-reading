@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-402",
+ "tz": "ProVerif 中模 XOR 的符号化协议验证",
+ "az": "",
+ "tl": "在 ProVerif 中支持带 XOR 等式理论的符号协议验证，扩展该工具对异或运算协议的分析能力。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "proverif",
+  "symbolic verification",
+  "xor",
+  "equational theory",
+  "protocol analysis"
+ ]
+}

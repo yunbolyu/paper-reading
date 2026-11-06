@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-059",
+ "tz": "勾勒缓存侧信道前沿：Apple Silicon 上驱逐集构造的系统性研究",
+ "az": "驱逐集是基于冲突的缓存侧信道攻击的基本原语，使无特权的攻击者能够确定性地制造争用。然而，由于构造这些集合存在困难，Apple Silicon 的安全状况在很大程度上仍未得到充分研究。我们在 Apple M4 上开展了系统性的逆向工程研究，以揭示这些限制的根本原因，即若干关键的微架构障碍：一个掩盖基于延迟的验证的 SLC victim buffer，一个违反严格 LRU 替换的 DRAM-to-Cache Prefetcher（DCP），以及一个由 L2 Insertion/Promotion Vectors（IPV）调制的不透明 SLC 分配策略。在这些发现的指导下，我们优化了构造策略以克服这些障碍。我们改进的 Prime-Prune-Probe（PPP）对 L2 驱逐集达到了 88.2% 的成功率。此外，我们采用分层过滤策略，在 Apple Silicon 上构造出首个实用的细粒度 SLC 驱逐集。我们的 SLC 最优方法达到了 90% 的成功率，解锁了此前被认为不可行的细粒度跨 cluster 攻击原语。",
+ "tl": "逆向分析Apple M4上构造驱逐集的障碍（SLC victim buffer、DCP预取器、IPV调制的SLC分配策略），改进后的PPP构造L2驱逐集成功率为88.2%，并在Apple Silicon上构造出首个实用的细粒度SLC驱逐集，成功率为90%。",
+ "top": "transient-execution-side-channels",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "eviction set",
+  "cache side channel",
+  "apple silicon",
+  "system level cache",
+  "prime-prune-probe"
+ ]
+}

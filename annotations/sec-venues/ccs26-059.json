@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-059",
+ "tz": "BACAgent：基于 LLM 的 Web 应用失效访问控制漏洞检测",
+ "az": "",
+ "tl": "提出 BACAgent，用 LLM 检测 Web 应用中的失效访问控制漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "web-application-security",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "broken access control",
+  "web application",
+  "llm agent",
+  "vulnerability detection"
+ ]
+}

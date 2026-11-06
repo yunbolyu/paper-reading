@@ -1,0 +1,16 @@
+{
+ "id": "sp26-020",
+ "tz": "审计 Apple 的 DifferentialPrivacy.framework：实现缺陷、错误配置与实际风险",
+ "az": "",
+ "tl": "审计 Apple 的 DifferentialPrivacy.framework，分析其中的实现缺陷、错误配置及其带来的实际风险。",
+ "top": "differential-privacy",
+ "alt": "mobile-app-ecosystems",
+ "tg": [],
+ "kw": [
+  "differential privacy",
+  "apple",
+  "implementation bugs",
+  "misconfiguration",
+  "privacy auditing"
+ ]
+}

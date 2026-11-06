@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-022",
+ "tz": "Arguzz：测试 zkVM 的可靠性与完备性漏洞",
+ "az": "零知识虚拟机（zkVM）能够实现可验证的链下计算，因此越来越多地被部署于去中心化应用和区块链 rollup 中。这些虚拟机执行通常以 Rust 编写的通用程序，并生成简洁的密码学证明。然而，zkVM 十分复杂，其约束系统或执行逻辑中的漏洞可能导致严重的可靠性（接受无效执行）或完备性（拒绝有效执行）问题。我们提出 ARGUZZ，这是首个用于测试 zkVM 可靠性与完备性漏洞的自动化工具。为检测此类漏洞，ARGUZZ 将一种新型的蜕变测试变体与故障注入相结合。具体而言，它生成语义等价的程序对，将其合并为一个输出已知的 Rust 程序，并在 zkVM 内部运行。通过向虚拟机注入故障，ARGUZZ 模拟恶意或有缺陷的证明者，从而发现过弱的约束。我们使用 ARGUZZ 测试了六个真实世界的 zkVM——RISC Zero、Nexus、Jolt、SP1、OpenVM 和 Pico——并在其中三个中发现了十一个漏洞。其中一个 RISC Zero 漏洞获得了 50,000 美元的赏金，尽管此前已经过审计，这表明对 zkVM 进行系统化测试十分必要。",
+ "tl": "提出 Arguzz，即首个自动测试 zkVM 可靠性与完备性缺陷的工具。它将一种新型蜕变测试变体与故障注入结合：生成语义等价的程序对并合并为输出已知的 Rust 程序，再向虚拟机注入故障，模拟恶意或有缺陷的证明者。在 6 个真实 zkVM 中，Arguzz 在其中 3 个发现 11 个缺陷，其中一个 RISC Zero 缺陷获得 5 万美元赏金。",
+ "top": "zero-knowledge-proofs",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "zkvm",
+  "metamorphic testing",
+  "fault injection",
+  "soundness bugs",
+  "zero-knowledge proofs"
+ ]
+}

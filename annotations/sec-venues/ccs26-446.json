@@ -1,0 +1,19 @@
+{
+ "id": "ccs26-446",
+ "tz": "理解基于混淆的端侧 LLM 保护的安全边界",
+ "az": "可信执行环境（TEE）为保护端侧大语言模型（LLM）的知识产权提供了一种有前景的机制。为克服 TEE 固有的计算瓶颈，现有的 TEE 屏蔽 LLM 划分（TEE-Shielded LLM Partition，TSLP）方法对计算密集的层施加高效的混淆方案，将其卸载到外部 GPU 上，而仅在 TEE 内保留轻量级操作。尽管基于 TSLP 的方法日益增多，这些防御机制在很大程度上仍是启发式的。因此，一些方法被证明易受某些专门针对其特定架构实现而设计的对抗攻击。为克服这些启发式设计的局限，本文探讨一个根本性的研究问题：我们能否建立通用的基元来统一具有代表性的已有方法，刻画其组合的安全边界，并系统地加以扩展？为此，我们形式化了一组混淆基元，将其定义为满足特定代数性质的线性计算的二元组。我们证明，若干具有代表性的高效 TSLP 框架的矩阵级权重变换都可以表示为这些基元的组合；因此，这些基元组合的规范形式（记为 \\priorboundary）界定了该基元族的安全边界。随后，我们通过一种新颖的基元引导攻击方法 \\sysattack 揭示了 \\priorboundary 的脆弱性，并证明发表于顶级会议的若干主流 TSLP 方法（如 ArrowCloak（Security'25）、TSQP（S&P'25）和 LoRO（NeurIPS'25））存在共同的脆弱性。最后，我们提出两种新的混淆基元，并将其与现有构造相结合，形成 \\sysdefense，从而扩展了先前的安全边界 \\priorboundary。",
+ "tl": "把多种 TEE 屏蔽的 LLM 划分（TSLP）方法的权重变换形式化为混淆原语的组合，以此刻画安全边界。作者提出原语引导的攻击，揭示 ArrowCloak、TSQP、LoRO 的共同漏洞，并引入两个新原语来扩展这一边界。",
+ "top": "private-verifiable-ml",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "on-device llm",
+  "trusted execution environment",
+  "model obfuscation",
+  "model partition",
+  "intellectual property"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "ndss26-001",
+ "tz": "从因果视角增强越狱攻击与防御",
+ "az": "揭示大语言模型（LLM）中「越狱」背后的机制，对于提升其安全性与可靠性至关重要，但这些机制至今仍未被充分理解。现有研究主要通过探测潜在表示来分析越狱提示，往往忽视了可解释的提示特征与越狱发生之间的因果关系。在这项工作中，我们提出 Causal Analyst，一个将 LLM 融入数据驱动的因果发现的框架，用于识别越狱的直接原因，并将其同时用于攻击与防御。我们引入了一个全面的数据集，包含跨 7 个 LLM 的 3.5 万次越狱尝试，由 100 个攻击模板和 50 个有害查询系统地构建而成，并标注了 37 个精心设计的、人类可读的提示特征。通过联合训练基于 LLM 的提示编码与基于 GNN 的因果图学习，我们重建了将提示特征与越狱响应联系起来的因果路径。我们的分析表明，「Positive Character」和「Number of Task Steps」等特定特征是越狱的直接因果驱动因素。我们通过两个应用展示了这些发现的实际价值：（1）Jailbreaking Enhancer，针对已识别的因果特征，在公开基准上显著提高攻击成功率；（2）Guardrail Advisor，利用学到的因果图从经过混淆的查询中提取真实的恶意意图。大量实验，包括基线对比与因果结构验证，证实了我们因果分析的稳健性及其相对于非因果方法的优越性。我们的结果表明，从因果视角分析越狱特征是提升 LLM 可靠性的一种有效且可解释的方法。我们的代码发布于 https://github.com/Master-PLC/Causal-Analyst。",
+ "tl": "提出 Causal Analyst，用 LLM 结合 GNN 因果图学习找出越狱的直接成因特征，构建覆盖 7 个 LLM 的 3.5 万次越狱尝试数据集，并据此做攻击增强器与护栏顾问",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "benchmark-dataset",
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "jailbreak",
+  "causal discovery",
+  "graph neural network",
+  "guardrail",
+  "prompt features"
+ ]
+}

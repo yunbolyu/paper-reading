@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-101",
+ "tz": "DuetORAM：具有常数轮数与 O(log N) 通信量的双服务器分布式 ORAM",
+ "az": "分布式不经意 RAM（DORAM）是构建隐私保护云数据库和外包存储系统的一种有前景的基础组件。然而，现有的双服务器设计往往依赖缓慢的线性扫描或沉重的密码学原语，难以在效率与带宽之间取得平衡，从而阻碍了其实际部署。我们提出 DuetORAM，一种双服务器 DORAM，能够以常数轮数完成访问，通信量为 O(log N)，同时避开了这些计算瓶颈。我们的核心思想是一种「复制到分享」（replicated-to-shared）的块编码：它允许两个服务器保存相同的密文，以便进行高效的基于 PIR 的检索，同时在本地将这些密文解释为秘密分享，从而借助轻量级洗牌实现不经意驱逐。我们进一步设计了一种带有离线-在线分解的秘密分享洗牌，将大部分带宽密集型工作转移到预处理阶段，从而显著降低在线通信量。我们实现了 DuetORAM 的原型，并在多种网络条件下对其进行评估。结果表明，DuetORAM 优于最先进的双服务器方案 DUORAM（在 LAN 环境下检索延迟最多降低 170 倍），也优于三服务器设计 S^3ORAM（在 LAN 下检索延迟降低 1.7 倍，驱逐在 LAN 和 WAN 下分别加速 7 倍和 5 倍）。",
+ "tl": "提出双服务器分布式 ORAM DuetORAM，借助复制到秘密分享的块编码与离线-在线分解的秘密分享洗牌，实现常数轮访问与 O(log N) 通信；LAN 下检索延迟比 DUORAM 最多降低 170 倍，比三服务器的 S^3ORAM 降低 1.7 倍。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "distributed oram",
+  "two-server",
+  "pir",
+  "secret-shared shuffle",
+  "oblivious eviction"
+ ]
+}

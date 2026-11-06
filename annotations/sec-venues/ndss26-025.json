@@ -1,0 +1,20 @@
+{
+ "id": "ndss26-025",
+ "tz": "面向汽车全生命周期安全的功能级 TARA 自动化",
+ "az": "随着现代车辆演变为智能网联系统，其日益增长的复杂性带来了显著的网络安全风险。因此，威胁分析与风险评估（TARA）已成为在强制性法规下管理这些风险所必需的手段。然而，现有的 TARA 自动化方法依赖静态威胁库，限制了其在行业所要求的详细功能级分析中的实用性。本文介绍了 DefenseWeaver，这是首个利用组件特定细节和大语言模型（LLM）自动化功能级 TARA 的系统。DefenseWeaver 根据以扩展的 OpenXSAM++ 格式描述的系统配置，动态生成攻击树和风险评估，然后采用多 agent 框架协调各专门化的 LLM 角色，以实现更稳健的分析。为进一步适应不断演变的威胁和多样的标准，DefenseWeaver 引入了低秩适配（LoRA）微调，以及结合专家整理的 TARA 报告的检索增强生成（RAG）。我们通过在四个汽车安全项目中部署来验证 DefenseWeaver，它识别出 11 条关键攻击路径，这些路径经渗透测试验证，随后被报告给相关汽车制造商和供应商并由其修复。此外，DefenseWeaver 展现了跨领域适应性，成功应用于无人机（UAV）和海上导航系统。与人类专家相比，DefenseWeaver 在六个评估场景中优于人工攻击树生成。DefenseWeaver 已集成到 UAES 和小米等商业网络安全平台中，生成了 8,200 多棵攻击树。这些结果凸显了它显著缩短处理时间的能力，以及其可扩展性和对各行业网络安全的变革性影响。",
+ "tl": "提出 DefenseWeaver，以 LLM 多 agent 框架结合 LoRA 微调与 RAG 自动做功能级汽车 TARA。在四个汽车安全项目中识别出 11 条经渗透测试验证的关键攻击路径，在商用平台上已生成逾 8,200 棵攻击树。",
+ "top": "ai-security-operations-analysis",
+ "alt": "automotive-vehicle-systems",
+ "tg": [
+  "llm-based",
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "threat analysis and risk assessment",
+  "attack tree",
+  "automotive security",
+  "multi-agent llm",
+  "retrieval-augmented generation"
+ ]
+}

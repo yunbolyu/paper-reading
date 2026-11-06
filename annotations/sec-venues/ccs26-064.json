@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-064",
+ "tz": "在风险、认可与必要性之间：开源项目维护者如何通过报告和修复漏洞来看待并应对 CVE",
+ "az": "",
+ "tl": "研究开源项目维护者在报告与修复漏洞的过程中如何看待和应对 CVE，标题以风险、认可与必要性概括其考察角度。",
+ "top": "developers-organizations-practice",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "human-study"
+ ],
+ "kw": [
+  "cve",
+  "open-source maintainers",
+  "vulnerability disclosure",
+  "vulnerability management"
+ ]
+}

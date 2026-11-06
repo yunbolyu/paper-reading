@@ -34,7 +34,7 @@ jobs:
           # se-venues 另外不许带 rel / rn：那是 Atlas 源数据里的个人相关度字段，
           # 在 SE 这半 rel 恒为 core（没有信息量），rn 与 tl 重复。
           # ai-venues 的 rel / rn 不在此列——那是有意发布的「AI 论文对软工的相关度」标注。
-          EXTRA = {"se-venues": {"rel", "rn"}}
+          EXTRA = {"se-venues": {"rel", "rn"}, "sec-venues": {"rel", "rn"}}
           bad = []
 
           def blocked_for(path):

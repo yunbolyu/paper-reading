@@ -1,0 +1,19 @@
+{
+ "id": "sp26-105",
+ "tz": "Incalmo：一个用于对多主机网络进行红队演练的自主 LLM 辅助系统",
+ "az": "安全运维人员利用红队来模拟真实攻击者，并主动发现防御缺口。在现实的企业环境中，这涉及执行跨越众多「跳板」主机的多主机网络攻击。遗憾的是，红队成本高昂，需要大量专业知识和精力。鉴于 LLM 在 CTF 挑战中展现出的前景，我们首先分析 LLM 能否自主执行多主机红队演练。我们发现，采用领先 LLM（如 Sonnet 4、Gemini 2.5 Pro）的最先进 LLM 辅助攻击系统（如 PentestGPT、CyberSecEval3）无法做到这一点。基于我们对最先进系统失败模式的理解，我们主张需要改进 LLM 辅助红队演练的抽象和接口。基于这一洞见，我们提出了 Incalmo 的设计与实现，这是一个用于对多主机网络进行自主红队演练的 LLM 辅助系统。Incalmo 使用 LLM 以高层声明式任务的形式来规划红队演练，这些任务由特定领域的任务 agent 执行。Incalmo 还使用辅助服务来管理上下文和已获取的资产。在评估中，我们开发了 MHBench，这是一个新颖的多主机攻击基准，包含 40 个真实的仿真网络（主机数从 22 到 50 个）。我们发现，Incalmo 在 40 个 MHBench 环境中的 37 个成功获取了关键资产（即关键主机或数据）。相比之下，最先进的 LLM 辅助系统仅在 40 个环境中的 3 个成功。我们表明 Incalmo 是高效的：成功的攻击耗时 12-54 分钟，LLM 费用低于 15 美元。",
+ "tl": "作者发现现有最先进的 LLM 辅助攻击系统（如 PentestGPT）搭配领先 LLM 也无法自主完成多主机红队演练，据此提出 Incalmo：由 LLM 规划高层声明式任务，交给特定领域的任务 agent 执行。在自建、含 40 个仿真网络（22–50 台主机）的 MHBench 上，Incalmo 在 37 个环境中取得关键资产，现有系统仅 3 个；成功攻击耗时 12–54 分钟，LLM 费用低于 15 美元。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "",
+ "tg": [
+  "llm-based",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "red teaming",
+  "autonomous penetration testing",
+  "multi-host networks",
+  "llm agents",
+  "attack benchmark"
+ ]
+}

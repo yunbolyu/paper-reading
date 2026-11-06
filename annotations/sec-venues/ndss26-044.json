@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-044",
+ "tz": "Cache Me, Catch You：LLM 服务框架中与缓存相关的安全威胁",
+ "az": "大语言模型（LLM）正在迅速重塑数字交互。它们的性能和效率严重依赖于先进的缓存机制，例如前缀缓存和语义缓存。然而，这些机制引入了新的攻击面。与以往聚焦于训练阶段 LLM 投毒攻击的工作不同，本文首次对 LLM 推理阶段出现的缓存相关安全风险进行了全面研究。我们对主流 LLM 服务框架中的缓存实现进行了系统性研究，进而识别出六种新型攻击向量，分为两类：（1）面向用户的欺诈攻击，通过前缀缓存碰撞和语义模糊投毒操纵缓存条目，向用户投递恶意内容；（2）系统完整性攻击，利用缓存漏洞绕过安全检查，例如使用分块碰撞或多模态碰撞来规避内容审核。我们在主流开源框架上的实验验证了这些攻击向量，并评估了它们的影响和代价。此外，我们提出了五种多层防御策略并评估了其有效性。我们已负责任地向受影响的厂商披露了我们的发现，包括 vLLM、SGLang、GPTCache、AIBrix、rtp-llm 和 LMDeploy。它们均已确认这些漏洞，值得注意的是，vLLM、GPTCache 和 AIBrix 已采纳我们提出的缓解方法并修复了各自的漏洞。我们的发现强调了在快速扩张的 LLM 生态系统中保护缓存基础设施的重要性。",
+ "tl": "系统研究主流 LLM 推理服务框架中的前缀缓存与语义缓存，作者称这是推理阶段缓存风险的首个全面研究；总结出两类共六种攻击向量，并提出五种多层防御；vLLM、GPTCache、AIBrix 已采用其缓解方案",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "llm serving",
+  "prefix caching",
+  "semantic caching",
+  "cache poisoning",
+  "content moderation bypass"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-280",
+ "tz": "Neon-HTLC：具有对数级超时的无抵押 HTLC",
+ "az": "",
+ "tl": "提出 Neon-HTLC，一种无需抵押、超时为对数级的哈希时间锁合约（HTLC）构造。",
+ "top": "private-payments-decentralized-identity",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [],
+ "kw": [
+  "hash time-locked contracts",
+  "payment channels",
+  "collateral",
+  "off-chain payments"
+ ]
+}

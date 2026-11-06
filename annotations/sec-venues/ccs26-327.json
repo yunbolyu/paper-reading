@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-327",
+ "tz": "面向小集合的后量子 PSI",
+ "az": "",
+ "tl": "研究面向小集合的后量子私有集合求交（PSI）协议。",
+ "top": "mpc-fhe",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "private set intersection",
+  "post-quantum",
+  "small sets",
+  "secure computation"
+ ]
+}

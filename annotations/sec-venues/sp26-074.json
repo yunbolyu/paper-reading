@@ -1,0 +1,17 @@
+{
+ "id": "sp26-074",
+ "tz": "基于增强参考行为分析与虚拟化选择性追踪的高效细粒度内核审计",
+ "az": "",
+ "tl": "提出一种细粒度内核审计方法，结合增强的参考行为分析和虚拟化选择性追踪来提高效率",
+ "top": "os-kernel-isolation",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "kernel auditing",
+  "selective tracing",
+  "virtualization",
+  "reference behavior analysis"
+ ]
+}

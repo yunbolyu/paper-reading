@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-387",
+ "tz": "Snatcher：Apple Find My 网络将你丢失的设备暴露给陌生人",
+ "az": "Apple 的 Find My 网络连接了近十亿台设备，通过低功耗蓝牙（BLE）定位丢失的物品。本文揭示，不安全的 BLE 广播与设计上的权衡使得未经授权的人可以发现并实际窃取丢失的 Apple 设备。我们开发了 Snatcher，这是一个完全在 Android 智能手机上实现、无需专用硬件的攻击与分析框架。Snatcher 识别出未加密的 BLE 广播、未经认证的声音触发以及缓慢的 MAC 地址随机化中存在的漏洞。通过三个层次——基于声音的方向查找、RSSI-IMU 传感器融合导航以及时空聚类——我们这个基于 Android 的平台在真实环境测试中能够对丢失的 Apple 配件和设备进行物理追踪与定位。我们的结果凸显了隐私保护、反跟踪设计与物理安全之间的关键冲突，并敦促 Apple 加强 Find My 的防御。",
+ "tl": "指出 Apple Find My 网络有三个问题：BLE 广播不加密、声学触发无需认证、MAC 地址随机化慢。作者在无专用硬件的 Android 手机上实现了 Snatcher 框架，用声音测向、RSSI-IMU 融合导航和时空聚类三级手段，在真实场景测试中追踪并定位了丢失的 Apple 设备和配件。",
+ "top": "mobile-app-ecosystems",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "find my network",
+  "bluetooth low energy",
+  "mac address randomization",
+  "device tracking",
+  "anti-stalking"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-074",
+ "tz": "Braid：抗女巫攻击、支持无需可信方的密钥恢复与不可转让匿名凭证的去中心化身份",
+ "az": "",
+ "tl": "提出 Braid，一种抗女巫的去中心化身份方案，支持无需可信方的密钥恢复和不可转让的匿名凭证。",
+ "top": "private-payments-decentralized-identity",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "decentralized identity",
+  "sybil resistance",
+  "key recovery",
+  "anonymous credentials"
+ ]
+}

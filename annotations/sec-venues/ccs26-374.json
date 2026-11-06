@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-374",
+ "tz": "Squirrel 中的保密性与一种棘轮（ratchet）的泄露后安全性",
+ "az": "",
+ "tl": "从标题看，论文讨论 Squirrel 中的保密性，以及一种棘轮（ratchet）的泄露后安全性（只有标题，无摘要）。",
+ "top": "protocol-analysis-formal",
+ "alt": "secure-messaging-e2ee",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "squirrel prover",
+  "post-compromise security",
+  "ratchet",
+  "secrecy",
+  "computational model"
+ ]
+}

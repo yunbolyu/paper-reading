@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-019",
+ "tz": "变形消息传递:分析 Double Ratchet、Triple Ratchet、PQ3 与 MLS",
+ "az": "变形(anamorphic)密码学针对这样一种场景:独裁者并不禁止使用密码学,但要求所有用户向其交出自己的私钥,因此独裁者可以解密所有诚实生成的密文。绕过这一限制的方法,是在现有密码协议中找出若干位置(例如随机 nonce),利用一把额外的秘密双重密钥(double key)在其中隐藏秘密消息。迄今为止,文献大多集中于在公钥加密或签名等简单原语中寻找这类位置;直到最近才有一项初步工作在 Signal 的 Double Ratchet 算法中找出了有限的位置。我们首次利用密码通信协议的有状态性,采用持续更新的双重状态(double state),从而实现前向安全性:即使敌手 (i) 观察到所有流量,(ii) 在协议执行的任何阶段都知道所有用户的常规秘密密钥材料,并且 (iii) 在某一时刻获知了秘密双重状态,整个协议执行看起来仍然是无害的,尽管此前已有隐蔽消息以变形方式隐藏在流量之中。我们将这一概念形式化,并涵盖了鲁棒性和真实性,这两者在消息传递场景中看来尤为相关。在这一新模型下,我们研究了四个最相关的消息传递协议并识别其中的隐藏位置:Signal 的 Double Ratchet、Signal 的 Triple Ratchet、Apple 的 PQ3,以及 Messaging Layer Security 标准的双方核心部分。我们聚焦于这些协议的密码学部分,尽管它们十分复杂,却只找出了出人意料地少的变形隐藏位置。我们证明了所有这些协议都提供前向安全、经认证的变形信道,并评估了它们的带宽:Double Ratchet 的每个 epoch 可嵌入 16 比特,而 Triple Ratchet 和 PQ3 每个后量子 epoch 分别提供 176 比特和 256 比特的带宽,MLS 每个 epoch 提供 688 比特。",
+ "tl": "利用有状态消息协议持续更新的双重状态构造具备前向安全的变形（anamorphic）信道，形式化该概念并覆盖鲁棒性与真实性。论文证明 Double Ratchet、Triple Ratchet、PQ3 与 MLS 两方核心均可提供此类信道：Double Ratchet 每个 epoch 可嵌入 16 比特，Triple Ratchet 与 PQ3 每个后量子 epoch 分别为 176 和 256 比特，MLS 每个 epoch 为 688 比特。",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [],
+ "kw": [
+  "anamorphic cryptography",
+  "double ratchet",
+  "mls",
+  "forward security",
+  "covert channels"
+ ]
+}

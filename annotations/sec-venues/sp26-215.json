@@ -1,0 +1,18 @@
+{
+ "id": "sp26-215",
+ "tz": "草案之误：RPKI 规范与软件中的漏洞",
+ "az": "资源公钥基础设施（Resource Public Key Infrastructure，RPKI）通过为证书、路由起源授权（Route Origin Authorizations，ROA）、清单（manifest）和证书吊销列表（Certificate Revocation Lists，CRL）定义一套复杂的信任与验证框架，来保护互联网的路由系统。这些机制分散在数十份 RFC 中。本文首次全面分析了 RPKI 征求意见稿（RFC）中的缺陷与实现及真实部署中的漏洞之间的因果联系。我们揭示了 50 份 RPKI RFC 中含糊、相互冲突或规定不足的要求，如何传导为不一致的实现行为和运行故障。我们对 RPKI 规范开展了首次大规模、以影响为导向的评估。我们的方法将对主要 RPKI 实现的差分模糊测试与全互联网范围的爬取及验证日志分析相结合，使我们能够将实际漏洞追溯到有缺陷的 RFC 要求。我们发现了 61 处此前未被记录的验证行为不一致，其中 23 处可直接追溯到 RFC 缺陷，并识别出两个被分配了 CVE 的新型漏洞。我们的发现表明，这些并非孤立的编码错误，而是 RPKI 标准在撰写、解读和实现方式上固有的系统性问题。为缓解这些威胁，我们提出了具体建议，并引入一项新颖的告警服务，用于监测并报告 RPKI 部署中实时出现的不一致。我们开源的数据集、代码和工具支持可复现性与进一步研究。",
+ "tl": "结合对主流 RPKI 实现的差分模糊测试和互联网范围的爬取与日志分析，研究 50 份 RFC 中的缺陷如何传导到实现。共发现 61 处未见记载的验证行为不一致，其中 23 处可直接追溯到 RFC 缺陷，另有 2 个新漏洞获分配 CVE。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "rpki",
+  "bgp",
+  "differential fuzzing",
+  "rfc specification",
+  "route origin authorization"
+ ]
+}

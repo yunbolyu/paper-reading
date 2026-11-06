@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-239",
+ "tz": "LockSnoop：通过电磁侧信道窃听明文键盘智能锁的密码",
+ "az": "",
+ "tl": "提出 LockSnoop，通过电磁侧信道窃听明文键盘智能锁的密码。",
+ "top": "sensor-signal-attacks",
+ "alt": "device-sensor-privacy-leaks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "electromagnetic side channel",
+  "smart lock",
+  "passcode eavesdropping",
+  "keypad"
+ ]
+}

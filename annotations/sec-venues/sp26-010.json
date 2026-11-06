@@ -1,0 +1,18 @@
+{
+ "id": "sp26-010",
+ "tz": "AEX-NStep：针对 Intel SGX 的概率性中断计数攻击",
+ "az": "为缓解基于中断的步进攻击（尤其是使用 SGX-Step 的攻击），Intel 引入了 AEX-Notify，这是 Intel SGX 的一个 ISA 扩展，旨在阻止确定性的单步执行。在这项工作中，我们提出了 AEX-NStep，这是首个针对启用了 AEX-Notify 的 enclave 的中断计数攻击。我们表明，中断计数攻击要变得实用并不需要确定性的单步执行，因此 AEX-Notify 并不能完全阻止此类攻击。我们具体表明，AEX-Notify 的安全保证之一——混淆的前向推进（obfuscated forward progress）——并不成立，并提出了两种新的概率性中断计数攻击。我们利用这些攻击构造了针对启用了 AEX-Notify 的 SGX enclave 的实用 ECDSA 密钥泄露攻击。我们的结果扩展了对 AEX-Notify 的原有安全分析，并为未来缓解措施的设计提供了参考。",
+ "tl": "提出 AEX-NStep，作者称是首个针对启用 AEX-Notify 的 SGX enclave 的中断计数攻击。论文表明不必确定性单步也能实用地实施中断计数攻击，指出 AEX-Notify 的「混淆的前向推进」保证不成立，提出两种新的概率性中断计数攻击，并据此构造了实用的 ECDSA 密钥泄露攻击。",
+ "top": "tee-confidential-computing",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intel sgx",
+  "aex-notify",
+  "interrupt counting",
+  "single-stepping",
+  "ecdsa key leakage"
+ ]
+}

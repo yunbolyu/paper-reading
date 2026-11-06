@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-077",
+ "tz": "突破关卡：检测 NGINX 反向代理中不可见的认证绕过",
+ "az": "",
+ "tl": "研究 NGINX 反向代理中不易察觉的认证绕过（authentication slip-through）问题，并提出检测方法。",
+ "top": "web-application-security",
+ "alt": "authentication-identity",
+ "tg": [],
+ "kw": [
+  "nginx",
+  "reverse proxy",
+  "authentication bypass",
+  "web security"
+ ]
+}

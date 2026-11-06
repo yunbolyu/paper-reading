@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-044",
+ "tz": "突破边界：用 QUIC-Attacker 分析 QUIC 帧与数据包的交互",
+ "az": "QUIC 是一种基于 UDP 的新型网络协议，用一个集成协议取代了 TCP 和 TLS。它在单个加密且经过认证的连接上提供流的多路复用。QUIC 标准允许 UDP 数据报、QUIC 数据包、帧和流以多种不同的组合来传输相同的信息。这意味着测试 QUIC 的接收端十分困难。我们开发了探针，用于探究不同的 QUIC 服务器实现如何处理有效载荷的合并与分片，涵盖数据报、数据包和帧的有效与无效组合。仅在这一基本层面上，我们就观察到各实现之间存在显著差异，其中一些指向可被利用的漏洞。以往的 QUIC 研究工具并非为实现此类探针而设计。为弥补这一局限，我们提出 QUIC-Attacker，一个在 QUIC 发送端允许最大自由度的测试框架。我们给出这些探针应用于 15 个 QUIC 服务器库的结果，发现了八个由未处理异常导致的拒绝服务（DoS）漏洞，以及 Kwik 和阿里巴巴 XQUIC 中可被利用的注入漏洞。",
+ "tl": "开发发送端高度自由的测试框架 QUIC-Attacker，探测服务端如何处理数据报、包和帧的合并与分片。在 15 个 QUIC 服务端库中发现 8 个 DoS 漏洞，并在 Kwik 与 XQUIC 中发现可利用的注入漏洞。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "quic",
+  "protocol testing",
+  "packet coalescence",
+  "denial of service",
+  "injection"
+ ]
+}

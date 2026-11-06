@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-247",
+ "tz": "LUNA+：基于计算隐私的更简洁后量子 ZK-SNARK",
+ "az": "",
+ "tl": "提出 LUNA+，借助计算隐私构造更简洁的后量子 ZK-SNARK。",
+ "top": "zero-knowledge-proofs",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "zk-snark",
+  "post-quantum",
+  "succinct proofs",
+  "computational privacy"
+ ]
+}

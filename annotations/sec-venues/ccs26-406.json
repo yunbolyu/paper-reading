@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-406",
+ "tz": "TANTRUM：通过保护域模糊测试突破 JavaScript 引擎中的堆沙箱",
+ "az": "",
+ "tl": "提出 TANTRUM，通过保护域模糊测试突破 JavaScript 引擎中的堆沙箱。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "browser-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "fuzzing",
+  "javascript engine",
+  "heap sandbox",
+  "protection domain"
+ ]
+}

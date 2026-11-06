@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-107",
+ "tz": "DDRop：通过丢弃 DDR5 写操作对机密虚拟机实施主动式内存 interposer 攻击",
+ "az": "",
+ "tl": "提出 DDRop：一种主动式内存 interposer 攻击，通过丢弃 DDR5 写操作来攻击机密虚拟机。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "memory interposer",
+  "ddr5",
+  "confidential vm",
+  "write dropping"
+ ]
+}

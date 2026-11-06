@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-177",
+ "tz": "从规约到应用：Signal 与 WhatsApp 模型的验证与监控",
+ "az": "Signal 协议是一个著名的消息协议，为数十亿用户的通信提供安全保护。它为全球使用最广泛的消息应用 WhatsApp 提供支持，也用于在注重隐私的用户中广受欢迎的 Signal 应用。在计算模型和 Dolev-Yao 模型下已有大量研究，为该协议本身提供了强有力的形式化安全保证。然而，协议规约所提供的保证与实现在运行时的实际行为之间仍存在差距。在这项工作中，我们应用最近提出的运行时监控器 SpecMon 来检查观察到的执行是否符合形式化协议模型，以此弥合这一差距。为此，我们对两个应用（WhatsApp Web 和 Signal Desktop）进行插桩，以捕获它们与网络以及密码学组件之间的交互。利用这一插桩，我们构建了两个与 Tamarin 兼容的多重集重写模型，从而支持验证。我们给出了 WhatsApp Web 对 Signal 协议实现的首个模型，以及迄今为止 Signal 原始协议最详细的模型。监控结果表明，相对于可信的事件提取和符号抽象而言，观察到的执行符合这些模型。对于 Signal 协议的核心组件，我们验证了认证性和保密性性质。最后，监控揭示了原始 libsignal 库与 WhatsApp 的分支之间此前未被记录的差异。我们评估了我们的方法并证明了其可复现性。构建 WhatsApp Web 模型、对应用插桩、加入模糊测试以及运行实验共耗时三人周。我们还展示了对真实世界应用的高效监控，以及对故意注入的安全故障的检测，在我们测量的设置下开销较低。",
+ "tl": "给 WhatsApp Web 和 Signal Desktop 做插桩，用运行时监控器 SpecMon 检查实际执行是否符合 Tamarin 兼容的协议模型。文中给出 WhatsApp Web 对 Signal 协议实现的首个模型，验证了核心组件的认证与保密性质，并发现 libsignal 与 WhatsApp 分支之间此前未见记载的差异。",
+ "top": "protocol-analysis-formal",
+ "alt": "secure-messaging-e2ee",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "signal protocol",
+  "tamarin",
+  "runtime monitoring",
+  "whatsapp",
+  "multiset rewriting"
+ ]
+}

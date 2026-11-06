@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-423",
+ "tz": "标准化 FALCON 签名的门限化",
+ "az": "",
+ "tl": "研究如何把已标准化的 FALCON 签名门限化。",
+ "top": "threshold-distributed-keys",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "threshold signature",
+  "falcon",
+  "post-quantum",
+  "lattice-based signature"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-181",
+ "tz": "PriSrv+：基于快速且表达力强的匹配加密的、增强隐私与可用性的无线服务发现",
+ "az": "服务发现是无线网络中的基础过程，使设备能够动态地发现服务并与之通信，对 5G 和 IoT 等现代系统的无缝运行至关重要。本文提出 PriSrv+，一种面向现代无线网络和资源受限环境的、增强隐私与可用性的先进服务发现协议。PriSrv+ 在 PriSrv（NDSS'24）的基础上，解决了其在表达力、隐私、可扩展性和效率方面的关键局限，同时保持与 mDNS、BLE 和 Wi-Fi 等广泛使用的无线协议的兼容性。PriSrv+ 的一项关键创新是提出了快速且表达力强的匹配加密（Fast and Expressive Matchmaking Encryption，FEME），这是首个能够支持带有无界属性全集的表达性访问控制策略的匹配加密方案，允许任意字符串用作属性。FEME 显著提升了服务发现的灵活性，同时确保了稳健的消息隐私与属性隐私。与 PriSrv 相比，PriSrv+ 优化了密码学运算，加密速度提升至原来的 7.62 倍，解密速度提升至原来的 6.23 倍，并将密文大小大幅减少 87.33%。此外，与 PriSrv 相比，PriSrv+ 将服务广播的通信开销降低了 87.33%，将匿名双向认证的通信开销降低了 86.64%。形式化安全性证明确认了 FEME 和 PriSrv+ 的安全性。在多个平台上的大量评估表明，与现有最先进的协议相比，PriSrv+ 在性能、可扩展性和效率方面表现更优。",
+ "tl": "在 PriSrv 基础上提出无线服务发现协议 PriSrv+，核心是支持表达性访问控制策略与无界属性全集的匹配加密方案 FEME。与 PriSrv 相比，加密速度提升至原来的 7.62 倍，解密速度提升至原来的 6.23 倍，密文缩小 87.33%。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "service discovery",
+  "matchmaking encryption",
+  "attribute-based access control",
+  "ble",
+  "mdns"
+ ]
+}

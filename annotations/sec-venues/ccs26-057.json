@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-057",
+ "tz": "Azkaban：面向神经网络的零知识抽象分析",
+ "az": "",
+ "tl": "提出 Azkaban，以零知识方式对神经网络做抽象分析。",
+ "top": "zero-knowledge-proofs",
+ "alt": "private-verifiable-ml",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "zero-knowledge proof",
+  "abstract interpretation",
+  "neural network verification",
+  "zkml"
+ ]
+}

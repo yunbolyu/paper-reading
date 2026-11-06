@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-062",
+ "tz": "BEAST-MEV：面向 MEV 防范的、支持静默初始化的批量门限加密",
+ "az": "",
+ "tl": "提出 BEAST-MEV，一种支持静默初始化（silent setup）的批量门限加密方案，用于防范 MEV。",
+ "top": "private-payments-decentralized-identity",
+ "alt": "threshold-distributed-keys",
+ "tg": [],
+ "kw": [
+  "batched threshold encryption",
+  "silent setup",
+  "mev",
+  "mempool privacy"
+ ]
+}

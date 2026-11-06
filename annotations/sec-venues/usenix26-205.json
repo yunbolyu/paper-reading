@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-205",
+ "tz": "标准模型下基于格的非交互式密钥交换",
+ "az": "现有的、处于 CKS-heavy 安全模型下的非交互式密钥交换（NIKE）构造，要么带来松散的安全归约，要么由于缺乏合适的哈希证明系统（HPS）而没有格上的实例化。为克服这一局限，我们引入了一种新的密码学原语，称为解耦密钥封装机制（decoupled KEM），它将与接收方无关的密文生成同与接收方相关的密钥派生分离开来。此外，我们将解耦 KEM 的安全性形式化为 MU-IND-wCCA^Corr+，这是一种多用户安全概念。在此基础上，我们给出了一个新框架：任何满足 MU-IND-wCCA^Corr+ 的解耦 KEM 都可推出一个在 CKS-heavy 安全模型下具有紧得多的安全性的 NIKE 协议。在具体实例化方面，我们首先在标准模型下基于 Modulus-LWE 构造了一个特定的 HPS，进而得到具有所需安全概念的解耦 KEM。应用我们的框架，我们得到了一个在标准模型下安全的基于格的 NIKE，记为 NIKEHPS。NIKEHPS 的安全归约损失相对于用户数是线性的，并接近已知最优，改进了 SWOOSH（USENIX Security' 24）在 CKS-heavy 安全下的二次损失。实验表明，我们的协议在密钥生成和共享密钥派生方面相对于 SWOOSH 实现了显著加速。",
+ "tl": "提出解耦 KEM 原语及其多用户安全定义 MU-IND-wCCA^Corr+，并据此在标准模型下构造基于 Modulus-LWE 的格 NIKE。CKS-heavy 模型下的安全归约损失与用户数呈线性，优于 SWOOSH 的二次损失；密钥生成与共享密钥导出比 SWOOSH 明显更快。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "non-interactive key exchange",
+  "lattice",
+  "module-lwe",
+  "hash proof system",
+  "tight security"
+ ]
+}

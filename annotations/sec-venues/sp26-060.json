@@ -1,0 +1,18 @@
+{
+ "id": "sp26-060",
+ "tz": "死亡并非终点：自动更新对容器漏洞生命周期影响的纵向研究",
+ "az": "",
+ "tl": "一项纵向研究：分析自动更新对容器漏洞存续时长的影响。",
+ "top": "supply-chain-patching",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "container",
+  "automatic updates",
+  "vulnerability lifespan",
+  "longitudinal study",
+  "container image"
+ ]
+}

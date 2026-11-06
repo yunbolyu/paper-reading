@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-376",
+ "tz": "面向定向且鲁棒概念遗忘的选择性微调",
+ "az": "文本引导的扩散模型有数百万用户在使用，但很容易被利用来生成有害内容。概念遗忘方法旨在降低模型生成有害内容的可能性。传统上，这一问题是在单个概念层面处理的，仅有少数近期工作考虑了更现实的概念组合。然而，最先进的方法依赖全量微调，计算开销很大。概念定位方法可以促成选择性微调，但现有技术是静态的，导致效用欠佳。为应对这些挑战，我们提出 TRUST（Targeted Robust Selective fine Tuning），这是一种新方法，通过动态估计目标概念神经元，并借助基于 Hessian 的正则化，通过选择性微调对其进行遗忘。我们针对多个 SOTA 基线进行了实验，结果表明 TRUST 对对抗性提示具有鲁棒性，在很大程度上保持了生成质量，并且显著快于 SOTA。我们的方法不仅能够遗忘单个概念，还能遗忘概念组合和条件概念，且无需任何特定的正则化。",
+ "tl": "提出 TRUST，用于文生图扩散模型的概念遗忘。它动态估计目标概念对应的神经元，再结合基于 Hessian 的正则化对这些神经元做选择性微调。与多个 SOTA 基线相比，实验表明它能抵御对抗提示，在较大程度上保住生成质量，速度也明显更快。它还能遗忘概念组合与条件概念。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "generative-content-deepfakes-watermarking",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "concept unlearning",
+  "diffusion models",
+  "selective fine-tuning",
+  "hessian regularization",
+  "adversarial prompts"
+ ]
+}

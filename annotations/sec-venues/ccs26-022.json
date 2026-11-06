@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-022",
+ "tz": "从 Tamarin 到 ProVerif 的可靠翻译：支持对比分析",
+ "az": "Tamarin 和 ProVerif 是安全协议形式化验证中两个著名的工具。它们的高层目标相同，但底层形式化体系与验证技术差异显著，使得系统性比较颇具挑战：Tamarin 使用多重集重写规则，验证是可靠且完备的；而 ProVerif 采用 applied-pi 演算的一种扩展，结果快速但可能不完备。我们提出一种从 Tamarin 到 ProVerif 的可靠翻译，使这两个工具能够进行严格的比较。该翻译引入了公式重写、多重集重写语义编码以及同时事件处理等技术，支持 Tamarin 特性中相当大的一个子集，包括多重集重写规则、引理（lemma）和限制（restriction），同时精确刻画了无法进行忠实翻译的情形。我们给出了形式化证明：在忠实片段内，可靠性保证任何在 ProVerif 中验证成立的性质在原 Tamarin 模型中同样成立，完备性保证不涉及攻击者知识的存在迹（exists-trace）性质得以保留。尽力而为（best-effort）的编码，尤其是 XOR，单独报告，不在上述保证范围之内。最后，我们在 121 个 Tamarin 模型上评估了该翻译。ProVerif 前端对 566 个引理任务中的 523 个接受了可执行的翻译。在两个工具都给出确定结果的非 XOR 任务中，238 个里有 237 个结果一致，其余一个结论被明确标注为使用了不完备模型。在 Tamarin 返回布尔结果且 ProVerif 以逻辑结果完成的 344 个任务中，ProVerif 在 316 个（91.9%）中更快，每个任务的运行时间与峰值内存比值的中位数分别为 6.74x 和 6.13x。",
+ "tl": "提出从 Tamarin 到 ProVerif 的可靠翻译并给出形式化证明。在 121 个模型上，566 个引理任务中有 523 个被 ProVerif 前端接受为可执行翻译。非 XOR 且两工具结果都确定的 238 个任务中，237 个结论一致。在两工具都给出结果的 344 个任务中，ProVerif 有 316 个更快。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "tamarin",
+  "proverif",
+  "protocol verification",
+  "multiset rewriting",
+  "applied pi calculus"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "sp26-226",
+ "tz": "瞬态架构执行：从 Weird Gates 到 Weird Programs",
+ "az": "",
+ "tl": "研究瞬态架构执行，从「怪异门」（weird gates）走向「怪异程序」（weird programs）。",
+ "top": "transient-execution-side-channels",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "transient execution",
+  "weird gates",
+  "weird machines",
+  "microarchitecture"
+ ]
+}

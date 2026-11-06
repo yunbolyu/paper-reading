@@ -1,0 +1,17 @@
+{
+ "id": "sp26-003",
+ "tz": "一个上下文抵得上千个谎言：通过智能上下文扭曲规避入侵检测器",
+ "az": "",
+ "tl": "提出一种智能扭曲上下文的方法，用来规避入侵检测系统。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intrusion detection",
+  "evasion attack",
+  "context distortion",
+  "adversarial evasion"
+ ]
+}

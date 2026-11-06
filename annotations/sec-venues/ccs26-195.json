@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-195",
+ "tz": "HEGIDE：面向 CKKS 上私有函数求值的 MIMD 不经意处理器",
+ "az": "",
+ "tl": "提出 HEGIDE，一种 MIMD 不经意处理器，用于在 CKKS 上做私有函数求值。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "ckks",
+  "homomorphic encryption",
+  "private function evaluation",
+  "oblivious processor",
+  "mimd"
+ ]
+}

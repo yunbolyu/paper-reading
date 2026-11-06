@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-079",
+ "tz": "跨越密码学过渡期：后量子密钥交换的统一框架",
+ "az": "",
+ "tl": "面向密码迁移阶段，提出统一的后量子密钥交换框架。",
+ "top": "post-quantum-crypto",
+ "alt": "protocol-analysis-formal",
+ "tg": [],
+ "kw": [
+  "post-quantum cryptography",
+  "key exchange",
+  "cryptographic transition",
+  "hybrid kem"
+ ]
+}

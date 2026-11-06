@@ -1,0 +1,15 @@
+{
+ "id": "sp26-148",
+ "tz": "Oxidizer：迈向简洁且高保真的 Rust 反编译",
+ "az": "",
+ "tl": "提出 Oxidizer，面向 Rust 二进制的反编译方法，目标是输出简洁且高保真的反编译代码。",
+ "top": "program-binary-analysis",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "decompilation",
+  "rust",
+  "binary analysis",
+  "reverse engineering"
+ ]
+}

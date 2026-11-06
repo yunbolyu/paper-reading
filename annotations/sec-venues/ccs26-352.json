@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-352",
+ "tz": "Relect：通过 FHE 实现计算与通信开销更低、且采用透明设置的单一秘密领导者选举",
+ "az": "",
+ "tl": "提出 Relect，基于全同态加密实现单一秘密领导者选举，降低计算与通信开销并采用透明设置。",
+ "top": "consensus-bft",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "single secret leader election",
+  "fully homomorphic encryption",
+  "transparent setup",
+  "consensus"
+ ]
+}

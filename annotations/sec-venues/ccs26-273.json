@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-273",
+ "tz": "MOSAIC：安全 AI 计算的掩码外包",
+ "az": "我们研究如何把 AI 计算安全且高效地从可信但算力薄弱的客户端外包给不可信但算力强大的服务器，场景是客户端同时持有输入和模型，且服务器两者都不能获知。我们提出 MOSAIC，其核心是一种新颖的矩阵乘法掩码协议，可扩展到比先前工作大得多的矩阵，从而使大型 transformer 推理等现代工作负载得以安全外包。通过向乘法结果引入少量噪声、从而放宽正确性，MOSAIC 实现了渐近最优的客户端开销，具体运行时间比先前工作快几个数量级。其安全性可归约到判定性 LWE 与 LPN 假设。由于这种噪声会在 transformer 的众多层之间累积，一个关键的技术挑战是约束误差增长；MOSAIC 通过基于随机 Hadamard 旋转的误差缩放机制来解决这一问题。在大型 70B transformer 模型上，MOSAIC 的困惑度与流行的量化方法相当，在 HumanEval 上甚至与全精度 BF16 推理持平。最后，我们给出一个端到端实现，展示 MOSAIC 这类思路如何有望为现代数据中心中的大规模机密 AI 指明道路。非机密推理目前已按阶段（prefill/decode）、层和时间进行分布，以最大化异构硬件的利用率，并使用类 RDMA 网络在节点之间传输激活值、缓存的 KV 值和权重。MOSAIC 通过保持可信计算基（TCB）较小、并把 AI 计算的绝大部分外包给不可信加速器，使机密计算得以扩展。",
+ "tl": "提出 MOSAIC，核心是一种矩阵乘法掩码协议，把输入和模型都在客户端的 AI 计算外包给不可信服务器，服务器两者都学不到。它放宽正确性、在结果中加入少量噪声，并用随机 Hadamard 旋转控制误差累积。安全性归约到判定性 LWE 与 LPN 假设。在 70B Transformer 上，困惑度与常用量化方法相当，在 HumanEval 上与全精度 BF16 推理持平。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "secure outsourcing",
+  "matrix multiplication masking",
+  "learning with errors",
+  "transformer inference",
+  "confidential computing"
+ ]
+}

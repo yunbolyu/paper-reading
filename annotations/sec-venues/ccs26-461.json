@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-461",
+ "tz": "内含何种概念？检测并抑制 Diffusion Transformer 中的风险内容",
+ "az": "文生图（T2I）模型的兴起，使人们日益担忧其生成风险内容（如色情、暴力和受版权保护的图像），这凸显了在模型自身内部设置有效防护的必要性。尽管已有方法被提出用于从 T2I 模型中消除风险概念，但它们主要针对早期的 U-Net 架构开发，使得基于 Diffusion Transformer 的最先进 T2I 模型未能得到充分保护。这一差距源于架构上的根本转变：Diffusion Transformer（DiT）通过联合注意力将语义注入与视觉合成纠缠在一起，使得在生成过程中难以隔离并擦除风险内容。为弥补这一差距，我们研究了语义概念在 DiT 中是如何表示的，并发现注意力头表现出针对特定概念的敏感性。这一性质使得风险内容的检测与抑制都成为可能。基于这一发现，我们提出 AHV-D&S，一种面向 DiT 图像生成的、无需训练的推理时防护方法。具体而言，AHV-D&S 将每个文本 token 在所有注意力头上的敏感性量化为一个注意力头向量（Attention Head Vector，AHV），它可作为检测风险生成倾向的判别性特征。在推理阶段，我们提出一种基于动量的策略，以在各去噪步骤间动态追踪逐 token 的 AHV，并提出一种敏感性引导的自适应抑制策略，根据各注意力头特有的风险分数，抑制已识别风险 token 的注意力权重。大量实验表明，AHV-D&S 能有效抑制色情、受版权保护的风格以及各类有害内容，同时保持视觉质量，并且对对抗性提示表现出很强的鲁棒性，在不同的基于 DiT 的 T2I 模型之间也具有良好的可迁移性。",
+ "tl": "发现 Diffusion Transformer 的注意力头对概念有特异的敏感性，据此提出免训练的推理期防护 AHV-D&S，用注意力头向量检测风险 token 并自适应抑制它们的注意力权重；实验中能抑制色情、版权风格等有害内容，同时保持画质，对对抗提示也鲁棒。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "diffusion transformer",
+  "text-to-image safety",
+  "concept suppression",
+  "attention heads",
+  "unsafe content"
+ ]
+}

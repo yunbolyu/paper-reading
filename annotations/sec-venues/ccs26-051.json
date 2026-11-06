@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-051",
+ "tz": "CCSA 中不可区分性的自动化推理",
+ "az": "",
+ "tl": "研究在 CCSA（计算完备符号攻击者）框架下对不可区分性性质做自动化推理",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "ccsa",
+  "indistinguishability",
+  "automated reasoning",
+  "computational soundness",
+  "protocol verification"
+ ]
+}

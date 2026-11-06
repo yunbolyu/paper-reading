@@ -1,0 +1,17 @@
+{
+ "id": "sp26-065",
+ "tz": "揭秘并利用 NVIDIA GPU 上的 ASLR",
+ "az": "",
+ "tl": "剖析 NVIDIA GPU 上 ASLR 的实现机制，并研究如何对其加以利用。",
+ "top": "gpu-accelerator-security",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "aslr",
+  "nvidia gpu",
+  "address space layout randomization",
+  "gpu memory"
+ ]
+}

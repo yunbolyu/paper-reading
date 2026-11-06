@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-007",
+ "tz": "巢中的杜鹃：BACnet/SC 中的多阶段、多标识符劫持",
+ "az": "为解决传统楼宇自动化与控制网络（BACnet）众所周知的安全局限，BACnet Secure Connect（BACnet/SC）引入了双向认证的 WebSocket Secure（WSS）通道，并强制要求基于 PKI 的证书管理。尽管有这些保护，我们发现 BACnet/SC 的安全模型中存在一个根本性的标识符绑定缺陷：X.509 证书认证与用于连接管理的逻辑标识符（UUID）和用于消息转发的逻辑标识符（VMAC）之间没有密码学绑定。通过对 BACnet/SC 连接状态机的系统分析，我们表明这种解耦使得多阶段、多标识符的劫持攻击成为可能：恶意角色可以逐步取代合法设备已认证的连接状态，并持续截获其流量。我们将这一攻击称为 Cuckoo Attack，并在官方 BACnet/SC Reference Stack、开源的 BACnet-Stack，以及来自西门子（Siemens）、江森自控（Johnson Controls）、霍尼韦尔（Honeywell）和开利（Carrier）等主要厂商的商用楼宇自动化平台上对其进行了验证。我们还提出了缓解该漏洞的措施。我们的发现首次系统地刻画了 BACnet/SC 中认证与标识符解耦的缺陷，凸显了有状态安全协议中一类更广泛的标识符绑定风险，并已向负责 BACnet 的标准委员会 ASHRAE SSPC 135 报告并获其确认。",
+ "tl": "发现 BACnet/SC 的 X.509 证书认证没有与 UUID、VMAC 逻辑标识做密码学绑定，据此提出多阶段、多标识劫持的 Cuckoo 攻击。攻击在官方参考栈、开源 BACnet-Stack 及 Siemens、Honeywell 等厂商平台上得到验证。",
+ "top": "ics-critical-infrastructure",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "bacnet/sc",
+  "building automation",
+  "identifier binding",
+  "connection hijacking",
+  "websocket secure"
+ ]
+}

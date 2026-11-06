@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-037",
+ "tz": "Angelfish：Leader、DAG，或介于两者之间的任意形态",
+ "az": "为了最大化性能，许多现代区块链系统依赖最终同步（eventually-synchronous）的拜占庭容错（BFT）共识协议。该领域已出现两类协议设计：一类利用 leader 同时驱动数据传播与共识，以最小化延迟；另一类使用独立的异步数据传播层，以最大化吞吐量。近期的协议，如 Partially-Synchronous Bullshark 和 Sailfish，结合了两种方法的要素：利用 DAG 实现并行数据传播，并由 leader 控制 DAG 的构建节奏。这在取得最先进吞吐量的同时改善了延迟。然而，在实践中常见的中等负载下，基于 leader 的协议的延迟仍然更优。我们提出 Angelfish，这是一种混合协议，能够在这一设计空间中平滑地自适应调整，从基于 leader 的共识一直过渡到类 Sailfish 的基于 DAG 的共识。Angelfish 让一个动态调整的参与方子集使用尽力而为广播（best-effort broadcast）发出轻量级投票，而不是可靠广播开销更大的 DAG 顶点。与以往基于 DAG 的协议相比，这减少了通信量，帮助落后节点追赶进度，并在实践中降低了延迟。我们的实证评估表明，Angelfish 达到了最先进的峰值吞吐量，同时在中等吞吐量下显著降低了延迟，实现了两全其美。",
+ "tl": "提出混合 BFT 共识协议 Angelfish，可在基于领导者与 Sailfish 式 DAG 共识之间平滑切换；实验显示峰值吞吐达到当前最优水平，中等吞吐下延迟显著降低。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "bft consensus",
+  "dag-based consensus",
+  "leader-based consensus",
+  "blockchain",
+  "partial synchrony"
+ ]
+}

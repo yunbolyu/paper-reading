@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-198",
+ "tz": "基于 Gold PRF 的高吞吐可验证分布式 OPRF",
+ "az": "",
+ "tl": "基于 Gold PRF 构造高吞吐的可验证分布式 OPRF。",
+ "top": "mpc-fhe",
+ "alt": "threshold-distributed-keys",
+ "tg": [],
+ "kw": [
+  "oprf",
+  "distributed oprf",
+  "verifiable oprf",
+  "gold prf"
+ ]
+}

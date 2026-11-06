@@ -1,0 +1,19 @@
+{
+ "id": "sp26-116",
+ "tz": "叩响前门：LLM 引导的 DNS 查询处理漏洞系统化分析",
+ "az": "",
+ "tl": "用 LLM 引导的方法，系统化分析 DNS 查询处理中的漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "llm-based",
+  "attack"
+ ],
+ "kw": [
+  "dns",
+  "query processing",
+  "llm-guided analysis",
+  "vulnerability discovery",
+  "dns resolver"
+ ]
+}

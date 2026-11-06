@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-330",
+ "tz": "VidLeaks：针对文生视频模型的成员推断攻击",
+ "az": "在海量网络规模数据集上训练的强大文生视频（Text-to-Video，T2V）模型不断涌现，引发了对版权和隐私侵犯的迫切担忧。成员推断攻击（MIA）为审计此类风险提供了一种有原则的工具，然而现有技术是为图像或文本等静态数据设计的，无法捕捉视频生成的时空复杂性。具体而言，它们忽视了关键帧中记忆信号的稀疏性，以及随机时间动态所带来的不稳定性。本文对针对 T2V 模型的 MIA 开展了首次系统性研究，并提出了一种新框架 VidLeaks，它通过两种互补信号来探测稀疏—时间记忆：1) 空间重建保真度（Spatial Reconstruction Fidelity，SRF），利用 Top-K 相似度来放大来自稀疏记忆关键帧的空间记忆信号；2) 时间生成稳定性（Temporal Generative Stability，TGS），通过度量多次查询之间的语义一致性来捕捉时间维度的泄漏。我们在三种限制逐步增强的黑盒设置——有监督、基于参考和仅查询——下评估 VidLeaks。在三个有代表性的 T2V 模型上的实验揭示了严重的脆弱性：即使在严格的仅查询设置下，VidLeaks 在 AnimateDiff 上的 AUC 也达到 82.92%，在 InstructVideo 上达到 97.01%，构成了现实且可被利用的隐私风险。我们的工作首次提供了确凿证据，表明 T2V 模型通过稀疏记忆和时间记忆泄漏了大量成员信息，为审计视频生成系统奠定了基础，并推动了新防御手段的研发。代码见：https://zenodo.org/records/17972831。",
+ "tl": "作者首次系统研究针对文生视频模型的成员推断攻击，提出 VidLeaks 框架，结合关键帧空间重建保真度与多次查询的时序生成稳定性两种信号。在最严格的仅查询黑盒设置下，对 AnimateDiff 的 AUC 为 82.92%，对 InstructVideo 为 97.01%。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "generative-content-deepfakes-watermarking",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "membership inference",
+  "text-to-video",
+  "memorization",
+  "black-box attack",
+  "privacy auditing"
+ ]
+}

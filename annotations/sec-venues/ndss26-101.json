@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-101",
+ "tz": "FlyTrap：针对基于摄像头的自主目标跟踪系统的物理距离拉近攻击",
+ "az": "自主目标跟踪（ATT）系统，尤其是 ATT 无人机，被广泛应用于监控、边境管控和执法等场景，同时也被滥用于跟踪骚扰和破坏行为。因此，ATT 的安全性对现实应用至关重要。在此范围内，我们提出了一类新型攻击：距离拉近攻击（DPA），并对其进行了系统研究。该攻击利用 ATT 系统的漏洞，危险地缩短跟踪距离，从而导致无人机被捕获、更易受到传感器攻击，甚至发生物理碰撞。为实现这些目标，我们提出了 FlyTrap，一种新型的物理世界攻击框架，采用对抗性雨伞作为可部署且面向特定领域的攻击载体。FlyTrap 专为满足攻击 ATT 无人机的关键期望目标而设计：物理可部署性、闭环有效性以及时空一致性。通过新颖的渐进式距离拉近策略和可控的时空一致性设计，FlyTrap 在真实场景设置中操纵 ATT 无人机，实现了显著的系统级影响。我们的评估包括新的数据集、指标，以及在真实世界的白盒乃至商用 ATT 无人机（包括 DJI 和 HoverAir）上进行的闭环实验。结果表明，FlyTrap 能够将跟踪距离缩短到可被捕获、遭受传感器攻击，甚至直接坠毁的范围内，凸显了 ATT 系统安全部署所面临的紧迫安全风险及其现实意义。视频演示和代码见 https://sites.google.com/view/av-ioat-sec/flytrap。",
+ "tl": "提出针对自主目标跟踪无人机的距离拉近攻击 FlyTrap，以对抗雨伞为物理攻击载体。在白盒及 DJI、HoverAir 商用无人机的闭环实验中，能把跟踪距离拉近到可被捕获、遭传感器攻击乃至直接撞毁的范围。",
+ "top": "autonomous-driving-robotics",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "autonomous target tracking",
+  "drone",
+  "physical adversarial attack",
+  "adversarial umbrella",
+  "distance-pulling attack"
+ ]
+}

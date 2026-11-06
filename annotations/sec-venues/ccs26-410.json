@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-410",
+ "tz": "TENNOR：通过不经意性与检索实现神经网络的可信执行",
+ "az": "在不可信的云环境中基于敏感数据训练神经网络，需要同时实现计算效率与严格的隐私保证。稀疏化技术对于宽层的可扩展训练至关重要，但它会暴露依赖于输入的内存访问模式；即使计算由可信执行环境保护，这些模式仍可被宿主操作系统 / 虚拟机监控器观察并加以利用。我们提出 TENNOR，这一系统通过将神经网络训练流水线与双重不经意原语协同设计来化解这一矛盾，在利用自适应稀疏化的同时，消除依赖于数值的神经网络访问模式泄露。TENNOR 将稀疏神经元激活重新表述为局部敏感哈希（LSH）检索问题，把安全稀疏化归约为在 LSH 数据结构上的双重不经意访问。为了消除「多表」LSH 高昂的存储代价，我们提出 Multi-Probe Winner-Take-All（MP-WTA）：首个面向基于排序的 LSH 的多探测方案，在保持模型精度的同时，将（哈希表）内存降至原来的 1/50。我们在多标签分类基准上评估 TENNOR，输出层最多包含数十万个神经元，在 Intel TDX Trusted Domain 内使用不同批大小，相比 Path ORAM 基线实现了 13 倍至 470 倍的每批训练加速，并将一次 208 小时的运行缩短至约 26 分钟。",
+ "tl": "TENNOR 把稀疏神经元激活转成 LSH 检索，用双重不经意访问消除 TEE 内训练中依赖数值的访问模式泄露；MP-WTA 让哈希表内存降至原来的 1/50，在 Intel TDX 中每批训练比 Path ORAM 基线快 13–470 倍。",
+ "top": "private-verifiable-ml",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "oblivious training",
+  "locality-sensitive hashing",
+  "intel tdx",
+  "access-pattern leakage",
+  "sparsification"
+ ]
+}

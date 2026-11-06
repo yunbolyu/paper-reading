@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-245",
+ "tz": "同态加密下的低复杂度隐私决策树评估",
+ "az": "",
+ "tl": "提出一种基于同态加密的低复杂度隐私决策树评估方法。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "private decision tree evaluation",
+  "homomorphic encryption",
+  "privacy-preserving inference"
+ ]
+}

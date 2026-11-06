@@ -1,0 +1,19 @@
+{
+ "id": "sp26-093",
+ "tz": "Goldilocks and the Three P-States：以形式化泄露保证缓解 Hertzbleed",
+ "az": "",
+ "tl": "针对 Hertzbleed 提出缓解方案，并给出形式化的泄漏保证。",
+ "top": "transient-execution-side-channels",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense",
+  "formal-verification"
+ ],
+ "kw": [
+  "hertzbleed",
+  "dvfs",
+  "frequency side channel",
+  "p-states",
+  "leakage guarantees"
+ ]
+}

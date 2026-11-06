@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-082",
+ "tz": "DaLens：大规模勾勒 DNS 自放大威胁全貌",
+ "az": "新兴的自放大攻击（self-amplification attacks，SAA）对域名系统（DNS）构成严重的拒绝服务（DoS）风险。这类攻击可以大幅放大递归服务器与权威服务器之间的交互，以与之极不相称的低成本耗尽资源。评估此类攻击对全球域名解析基础设施的影响，对 DNS 运营者有效地对威胁分级并部署防御至关重要，但这仍是一片尚未探索、令人望而生畏的领域。我们开展了首个针对 SAA 的大规模测量研究，借助我们设计并开发的通用框架 DaLens 完成。这项工作包括理清错综复杂的基础设施以识别有效的放大器，并以模块化、可扩展且可靠的方式量化其放大能力。在 30.7 万个持续存在的公共解析器中，我们发现了 2.9 万个可被并行用于 SAA 的独立解析器集群，其中相当数量的集群即使在这些漏洞已于先前工作中披露的情况下，仍能产生很大的放大效果。",
+ "tl": "设计 DaLens 框架，对 DNS 自放大攻击做首次大规模测量。在 30.7 万个持续存在的公共解析器中，找出 2.9 万个可被并行利用的独立解析器集群；其中相当数量在漏洞已被既往工作披露后，仍能产生很大的放大效果。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "dns",
+  "self-amplification attack",
+  "recursive resolver",
+  "denial of service",
+  "internet measurement"
+ ]
+}

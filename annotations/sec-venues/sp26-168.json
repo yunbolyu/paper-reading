@@ -1,0 +1,18 @@
+{
+ "id": "sp26-168",
+ "tz": "PromptLocate：定位提示注入攻击",
+ "az": "提示注入攻击通过在输入数据中混入注入提示（由注入指令和数据组成）来污染输入数据，从而欺骗大语言模型去完成攻击者指定的任务，而非其原本的任务。在被污染的数据中定位注入提示，对于攻击后的取证分析和数据恢复至关重要。尽管其重要性日益增长，提示注入定位在很大程度上仍未被探索。在这项工作中，我们提出了 PromptLocate，这是首个用于定位注入提示的方法，以填补这一空白。PromptLocate 包含三个步骤：（1）将被污染的数据切分为语义连贯的片段，（2）识别被注入指令污染的片段，以及（3）精确定位被注入数据污染的片段。我们表明，PromptLocate 能在八种现有攻击和八种自适应攻击上准确定位注入提示。",
+ "tl": "提出 PromptLocate，首个用于在被污染数据中定位注入提示的方法：先切分语义段，再识别被注入指令和注入数据污染的段落。该方法在 8 种已有攻击和 8 种自适应攻击上都能准确定位。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "llm-agent-security",
+ "tg": [
+  "defense",
+  "llm-based"
+ ],
+ "kw": [
+  "prompt injection",
+  "localization",
+  "forensic analysis",
+  "llm security"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-039",
+ "tz": "打破舱壁:揭秘 Kubernetes Operator 中的跨命名空间引用漏洞",
+ "az": "Kubernetes Operator 是用于管理 Kubernetes 集群内应用生命周期的自动化工具,它扩展了 Kubernetes 的功能,并减轻了运维工程师的操作负担。尽管 Operator 显著简化了 DevOps 工作流,它们也带来了新的安全风险。具体而言,Kubernetes 通过命名空间隔离来分隔工作负载并限制用户访问,确保用户只能与其被授权的命名空间内的资源交互。然而,Kubernetes Operator 往往需要提升的权限,并且可能跨多个命名空间与资源交互。这引入了一类新的漏洞,即跨命名空间引用漏洞(Cross-Namespace Reference Vulnerability)。其根本原因在于资源声明的作用域与 Operator 逻辑实际实现的作用域不匹配,导致 Kubernetes 无法正确隔离命名空间。利用这种漏洞,仅对单个被授权命名空间拥有有限访问权限的攻击者,可以借助 Operator 执行影响其他未授权命名空间的操作,造成权限提升及进一步的影响。据我们所知,本文是首个系统性研究 Kubernetes Operator 攻击的工作。我们提出了包含两种策略的跨命名空间引用漏洞,展示了攻击者如何绕过命名空间隔离。通过大规模测量,我们发现在野外有超过 14% 的 Operator 可能存在漏洞。我们的发现已报告给相关开发者,截至投稿时获得 8 项确认和 7 个 CVE,影响的厂商包括 Kubernetes 的发明者 Google 和 Operator 的发明者 Red Hat,凸显了加强 Kubernetes Operator 安全实践的迫切需要。为缓解该问题,我们开源了静态分析套件,并提出具体的缓解措施,以惠及整个生态。",
+ "tl": "提出 Kubernetes Operator 的跨命名空间引用漏洞：资源的声明作用域与 Operator 实现作用域不一致，可绕过命名空间隔离提权。大规模测量发现超过 14% 的 Operator 可能存在该漏洞，提交时已获 8 个确认、7 个 CVE；静态分析套件已开源",
+ "top": "os-kernel-isolation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "attack",
+  "measurement"
+ ],
+ "kw": [
+  "kubernetes operator",
+  "namespace isolation",
+  "privilege escalation",
+  "static analysis",
+  "cloud native"
+ ]
+}

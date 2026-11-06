@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-103",
+ "tz": "CV2F*：结合 CryptoVerif 与 F* 证明协议实现的安全性",
+ "az": "",
+ "tl": "把 CryptoVerif 与 F* 结合起来，用于证明协议实现的安全性。",
+ "top": "protocol-analysis-formal",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "cryptoverif",
+  "f*",
+  "protocol implementation",
+  "computational security proof"
+ ]
+}

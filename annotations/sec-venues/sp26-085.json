@@ -1,0 +1,17 @@
+{
+ "id": "sp26-085",
+ "tz": "Fractal:专为微架构逆向工程设计的操作系统",
+ "az": "",
+ "tl": "提出 Fractal，一个专为微架构逆向工程设计的操作系统。",
+ "top": "transient-execution-side-channels",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "microarchitecture",
+  "reverse engineering",
+  "operating system",
+  "side channels"
+ ]
+}

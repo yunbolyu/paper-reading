@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-156",
+ "tz": "ObliInjection：针对多源数据 LLM agent 的与顺序无关的提示注入攻击",
+ "az": "提示注入攻击旨在污染 LLM 的输入数据，误导其完成攻击者选定的任务，而不是原本预期的任务。在许多应用和 agent 中，输入数据来自多个来源，每个来源提供整体输入中的一个片段。在这些多源场景中，攻击者可能只控制其中一部分来源并污染相应的片段，但通常不知道这些片段在输入中的排列顺序。现有的提示注入攻击要么假设整个输入数据都来自攻击者控制的单一来源，要么忽略了不同来源片段排列顺序的不确定性。因此，它们在涉及多源数据的领域中成功率有限。在本文中，我们提出 ObliInjection，这是首个针对多源输入数据的 LLM 应用和 agent 的提示注入攻击。ObliInjection 引入了两项关键技术创新：一是与顺序无关的损失（order-oblivious loss），用于量化无论干净片段与被污染片段如何排列，LLM 完成攻击者选定任务的可能性；二是 orderGCG 算法，专门用于最小化该与顺序无关的损失并优化被污染的片段。我们在覆盖不同应用领域的三个数据集和十二个 LLM 上进行了全面实验，结果表明 ObliInjection 非常有效，即使输入数据的 6–100 个片段中只有一个被污染也是如此。我们的代码和数据可在以下地址获取：https://github.com/ReachalWang/ObliInjection。",
+ "tl": "提出首个针对多源输入数据的 LLM 应用与 agent 的提示注入攻击 ObliInjection，核心是顺序无关损失与 orderGCG 算法。在三个数据集、十二个 LLM 上，即使 6–100 段输入中只污染一段也高度有效。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "llm-agent-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "prompt injection",
+  "multi-source data",
+  "order-oblivious loss",
+  "gcg",
+  "llm agents"
+ ]
+}

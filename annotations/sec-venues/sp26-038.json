@@ -1,0 +1,17 @@
+{
+ "id": "sp26-038",
+ "tz": "基础 LLM 能否准确估计口令强度并给出恰当的口令反馈？",
+ "az": "",
+ "tl": "评估基础 LLM 能否准确估计口令强度，以及能否给出恰当的口令反馈。",
+ "top": "authentication-identity",
+ "alt": "usable-security",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "password strength",
+  "password feedback",
+  "large language models",
+  "password meters"
+ ]
+}

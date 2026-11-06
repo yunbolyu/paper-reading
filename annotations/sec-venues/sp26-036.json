@@ -1,0 +1,15 @@
+{
+ "id": "sp26-036",
+ "tz": "Bridge：基于 Linux 的 IoT 固件中的高阶污点漏洞检测",
+ "az": "",
+ "tl": "提出 Bridge，检测基于 Linux 的 IoT 固件中的高阶污点漏洞。",
+ "top": "firmware-embedded",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "iot firmware",
+  "taint analysis",
+  "high-order taint",
+  "linux-based firmware"
+ ]
+}

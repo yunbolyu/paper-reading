@@ -1,0 +1,15 @@
+{
+ "id": "sp26-054",
+ "tz": "Coral：快速、简洁的非交互式零知识 CFG 证明",
+ "az": "",
+ "tl": "提出 Coral，一种快速、简洁的非交互式零知识 CFG 证明系统。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "zero-knowledge proofs",
+  "succinct non-interactive",
+  "cfg",
+  "zk-snark"
+ ]
+}

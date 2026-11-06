@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-173",
+ "tz": "从修复到缺陷：理解并揭示链接跟随漏洞的不完整补丁",
+ "az": "",
+ "tl": "研究链接跟随（link following）漏洞的补丁为何修复不完整，并揭示这类不完整的补丁。",
+ "top": "supply-chain-patching",
+ "alt": "os-kernel-isolation",
+ "tg": [],
+ "kw": [
+  "incomplete patch",
+  "link following",
+  "symlink",
+  "patch analysis"
+ ]
+}

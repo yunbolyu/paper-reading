@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-294",
+ "tz": "论 Sleepy 共识的通信复杂度",
+ "az": "",
+ "tl": "研究 Sleepy 共识的通信复杂度。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "sleepy consensus",
+  "communication complexity",
+  "dynamic participation",
+  "consensus protocols"
+ ]
+}

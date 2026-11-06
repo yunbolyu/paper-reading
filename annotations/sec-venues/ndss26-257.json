@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-257",
+ "tz": "WCDCAnalyzer：Wi-Fi 认证设备连接协议的可扩展安全分析",
+ "az": "Wi-Fi 联盟制定了多种设备连接协议，如 Wi-Fi Direct、Wi-Fi EasyConnect 和 Wi-Fi EasyMesh，它们是全球数十亿设备不可或缺的组成部分。鉴于这些协议的广泛采用，确保其安全与隐私至关重要。然而，现有研究尚未全面考察这些协议设计中的安全与隐私问题。为填补这一空白，我们提出了 WCDCAnalyzer（Wi-Fi Certified Device Connectivity Analyzer），这是一个形式化分析框架，用于评估这些被广泛使用的 Wi-Fi 认证设备连接协议的安全与隐私。形式化验证 Wi-Fi Direct 协议的一大挑战是可扩展性问题：协议规模大、复杂度高，导致状态爆炸，进而使内存使用呈指数级增长。为应对这一挑战，我们遵循组合式推理范式开发了一种系统化的分解方法，并将其集成到 WCDCAnalyzer 中。这使得 WCDCAnalyzer 能够自动将给定协议分解为若干子协议，分别验证每个子协议，再合并结果。我们的设计是基于严格理论基础的组合式推理的一次实际应用，并且我们给出了详细的算法，说明如何将这种推理方法应用于密码协议验证。借助 WCDCAnalyzer，我们分析了这些协议，新发现了 10 个漏洞，包括认证绕过、隐私泄露和 DoS 攻击。这些漏洞及相应的实际攻击已在商用设备上得到验证，并获得 Wi-Fi 联盟确认。",
+ "tl": "提出形式化分析框架 WCDCAnalyzer，用组合推理把协议自动分解成子协议分别验证，以缓解状态爆炸；分析 Wi-Fi Direct、EasyConnect、EasyMesh 等协议，新发现 10 个漏洞，包括认证绕过、隐私泄漏与 DoS，已在商用设备上验证并获 Wi-Fi 联盟确认。",
+ "top": "protocol-analysis-formal",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "formal-verification",
+  "attack"
+ ],
+ "kw": [
+  "wi-fi direct",
+  "compositional reasoning",
+  "formal verification",
+  "state explosion",
+  "authentication bypass"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-035",
+ "tz": "BadGraph：针对图检索增强生成的结构化知识隔离攻击",
+ "az": "图检索增强生成（GraphRAG）通过在检索中引入图结构来改进跨文档推理。然而，这些图结构也暴露出一个研究不足的拓扑攻击面。现有关于 GraphRAG 攻击的研究主要集中于基于文本或关系操纵的定向攻击，即通过注入事实错误来诱使模型生成特定的错误答案。这些攻击往往依赖显式的虚假答案载荷、被投毒的关系或语料改写，其文档在内容审计中可能更容易被标记。本文提出一种针对 GraphRAG 的定向可用性攻击：结构化知识隔离（Structural Knowledge Isolation）。与传统的错误答案操纵攻击不同，该攻击以系统的可用性为目标，通过拓扑操纵降低关键证据的检索效果。由此得到的上下文可能缺乏生成有依据答案所需的证据。我们首先从数学上分析了 GraphRAG 系统中所用图算法在遭受拓扑扰动时的三种拓扑脆弱性。基于这一分析，我们提出 BadGraph 攻击框架。通过注入少量语义中性的文本，它在知识图谱中生成对抗性子图，并降低目标证据在排名靠前的检索上下文中的可见度。实验表明，在文档注入预算很小的情况下（HotpotQA 上为 49 篇文档，2WikiMultiHopQA 上为 30 篇），BadGraph 在三个主流 GraphRAG 系统（MS-GraphRAG、LightRAG 和 FastGraphRAG）上持续降低来源召回率和端到端问答 F1，同时使用的是中性的连接文档。",
+ "tl": "提出针对 GraphRAG 的定向可用性攻击「结构知识隔离」及 BadGraph 框架：注入少量语义中性文本，构造对抗子图，降低关键证据在检索中的可见度。在 HotpotQA 上注入 49 篇、在 2WikiMultiHopQA 上注入 30 篇文档，即可持续降低三个主流 GraphRAG 系统的来源召回与问答 F1。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "graphrag",
+  "knowledge graph poisoning",
+  "availability attack",
+  "retrieval-augmented generation",
+  "topological perturbation"
+ ]
+}

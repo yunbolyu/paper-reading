@@ -1,0 +1,15 @@
+{
+ "id": "sp26-037",
+ "tz": "Camveil：通过多协议协同模糊测试揭示安防摄像头漏洞",
+ "az": "",
+ "tl": "提出 Camveil，用多协议协同模糊测试挖掘安防摄像头的漏洞。",
+ "top": "firmware-embedded",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "security camera",
+  "fuzzing",
+  "multi-protocol",
+  "iot vulnerabilities"
+ ]
+}

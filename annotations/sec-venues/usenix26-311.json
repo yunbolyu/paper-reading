@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-311",
+ "tz": "迈向理解 Python 配置文件中的安全影响",
+ "az": "近年来针对开源软件的安全事件大幅增加，但现有防御主要集中于分析源代码，在很大程度上忽视了定义软件如何构建、安装和执行的配置文件。本文对 Python 配置文件中的安全风险开展了深入研究，分析了贯穿项目生命周期的五种广泛使用的格式。我们重点关注那些利用配置文件将依赖解析悄无声息地重定向到攻击者控制的基础设施、或劫持良性命令的风险。我们设计了一个自动化框架，识别出 39 个在现实使用场景下可被利用的配置字段。我们进一步证明，现有恶意软件检测工具无法检测其中的大多数风险。作为缓解措施，我们开发了 ConfigScoper，它不仅检查与安全相关的字段，还采用多个漏洞检测器来识别潜在的恶意行为。我们将 ConfigScoper 应用于一项测量研究，分析了 GitHub 上数百万个开源 Python 项目，实证结果表明，可被利用的风险在真实项目中已经存在。最后，我们已向相关方负责任地披露了所发现的漏洞。",
+ "tl": "研究五种常用 Python 配置文件格式在项目生命周期中的安全风险，用自动化框架找出 39 个在现实使用场景下可被利用的配置字段，并发现现有恶意软件检测工具检测不出其中大多数风险。作者开发了检测工具 ConfigScoper，在 GitHub 上数百万个 Python 项目的测量中发现，可利用的风险已经存在于真实项目里。",
+ "top": "supply-chain-patching",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "measurement",
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "python configuration files",
+  "dependency resolution hijacking",
+  "software supply chain",
+  "malware detection",
+  "pypi"
+ ]
+}

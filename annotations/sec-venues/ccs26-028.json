@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-028",
+ "tz": "ACOFuzz：由地址计算操作数感知反馈机制驱动的内存错误敏感模糊测试",
+ "az": "",
+ "tl": "提出 ACOFuzz，用感知地址计算操作数的反馈机制驱动模糊测试，使其对内存错误更敏感。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "memory-safety-exploitation",
+ "tg": [],
+ "kw": [
+  "fuzzing",
+  "memory errors",
+  "feedback mechanism",
+  "address computation"
+ ]
+}

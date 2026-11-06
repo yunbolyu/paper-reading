@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-055",
+ "tz": "AutoSOUP：面向安全性的单元证明生成，用于内存安全验证",
+ "az": "",
+ "tl": "提出 AutoSOUP，为内存安全验证生成以安全性为导向的单元证明（unit proof）",
+ "top": "memory-safety-exploitation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "unit proofs",
+  "memory safety",
+  "verification",
+  "proof generation"
+ ]
+}

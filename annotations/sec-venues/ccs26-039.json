@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-039",
+ "tz": "不可达节点真的安全吗？完全日蚀 Monero 的 P2P 网络！",
+ "az": "",
+ "tl": "研究 Monero P2P 网络中不可达节点是否真正安全，提出可完全日蚀 Monero P2P 网络的攻击。",
+ "top": "consensus-bft",
+ "alt": "private-payments-decentralized-identity",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "eclipse attack",
+  "monero",
+  "p2p network",
+  "unreachable nodes"
+ ]
+}

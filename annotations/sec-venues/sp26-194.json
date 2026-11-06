@@ -1,0 +1,15 @@
+{
+ "id": "sp26-194",
+ "tz": "zk-SNARK 的单服务器隐私外包",
+ "az": "",
+ "tl": "研究在单服务器场景下对 zk-SNARK 进行隐私外包。",
+ "top": "zero-knowledge-proofs",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "zk-snark",
+  "proof outsourcing",
+  "single server",
+  "witness privacy"
+ ]
+}

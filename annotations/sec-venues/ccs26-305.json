@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-305",
+ "tz": "使广告拦截器过载：利用过滤逻辑实现选择性拒绝服务",
+ "az": "",
+ "tl": "利用广告拦截器的过滤逻辑使其过载，实现选择性拒绝服务。",
+ "top": "browser-security",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "ad blocker",
+  "filter lists",
+  "denial of service",
+  "browser extension"
+ ]
+}

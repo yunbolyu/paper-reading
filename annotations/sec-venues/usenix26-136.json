@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-136",
+ "tz": "Garuda 与 Pari：基于 Equifficient 多项式承诺的更快、更小的 SNARK",
+ "az": "SNARK 是强大的密码学原语，允许证明者为一次计算生成简洁的证明。SNARK 研究的两个关键目标是尽量减小证明的大小，以及尽量缩短生成证明所需的时间。在这项工作中，我们提出了在这两个目标上都推进前沿的新 SNARK 构造。我们的第一个构造 Pari 是一种 SNARK，在所有已知 SNARK 中达到了最小的证明大小。具体而言，Pari 的证明大小仅为两个群元素和两个域元素，在使用 BLS12-381 曲线实例化时，总计仅 160 字节。这小于 Groth16 [Groth, EUROCRYPT '16] 和 Polymath [Lipmaa, CRYPTO '24] 的大小。Pari 还达到了已知最低的链上 SNARK 验证 gas 成本，与 Groth16 相比将 gas 成本降低 6%，与 FFLONK 相比降低 17%。我们的第二个构造 Garuda 是一种 SNARK，它首次支持任意「自定义」门和（就密码学开销而言）免费的线性门，从而缩短了证明生成时间。与最先进的 SNARK 相比，这些优势使证明者的时间显著节省。这两个构造都依赖于一种新的密码学原语：「equifficient」多项式承诺（EPC）方案，它强制要求被承诺的多项式在特定基下具有相同的表示。我们既给出了该原语的严格安全性定义，也给出了单变量多项式和多线性多项式的高效构造。我们的构造通过一种新的编译器获得，该编译器将多项式 IOP 与我们的 EPC 方案相结合，得到简洁论证。",
+ "tl": "基于新原语「equifficient」多项式承诺（EPC）提出两种 SNARK。Pari 的证明只有两个群元素加两个域元素，在 BLS12-381 上共 160 字节，链上验证 gas 比 Groth16 低 6%；Garuda 首次支持任意自定义门和免费线性门，缩短证明生成时间。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "snark",
+  "polynomial commitment",
+  "proof size",
+  "custom gates",
+  "polynomial iop"
+ ]
+}

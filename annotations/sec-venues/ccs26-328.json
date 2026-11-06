@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-328",
+ "tz": "面向动态委员会的实用静默门限签名与静默门限加密",
+ "az": "",
+ "tl": "为动态委员会构造实用的静默门限签名与静默门限加密方案。",
+ "top": "threshold-distributed-keys",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "threshold signatures",
+  "threshold encryption",
+  "silent setup",
+  "dynamic committees"
+ ]
+}

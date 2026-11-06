@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-434",
+ "tz": "Tricycle：基于 Tricyclic 编码的隐私 Transformer 推理",
+ "az": "",
+ "tl": "提出 Tricycle，一种基于三环编码（tricyclic encodings）的 Transformer 隐私保护推理方案。",
+ "top": "private-verifiable-ml",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "private inference",
+  "transformer",
+  "tricyclic encoding",
+  "privacy-preserving ml"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-112",
+ "tz": "通过重锚定与分叉利用 Solana 中的 PoH 时间语义",
+ "az": "历史证明（Proof of History，PoH）是 Solana 的核心组件，它通过顺序哈希链实现了一种可公开验证的逻辑时间概念。它使 Solana 能够运行基于 slot 的领导者调度，由指定的领导者在每个 slot 中提出一个区块。然而，由 PoH 驱动的逻辑时间所带来的安全影响仍未得到充分理解。在本文中，我们在 Solana 的 PoH 时间语义中发现了一个新的、符合协议规则的攻击面：被调度的恶意领导者可以扣留并随后释放符合协议规则的区块，这些区块所承诺的 PoH 逻辑时间早于验证者当前的本地视图，从而在诚实验证者处触发 PoH 重锚定（re-anchoring）。基于这一原语，我们设计了两种攻击。第一种是时间膨胀攻击（Time Inflation Attack，TI），它将恶意领导者有效的区块生产时间预算延长多个 slot 间隔，使其得以纳入更多交易，而不必然使诚实区块失效。第二种是分叉辅助的时间膨胀攻击（Fork-Assisted Time Inflation Attack，FTI），它在前者的基础上利用分叉选择进一步增加时间预算，同时压制诚实领导者的提案。我们给出了形式化分析，刻画了 PoH 重锚定发生的条件，并在现实的网络与权益假设下界定了攻击者的影响上限。我们在测试床中实现了这些攻击，并将发现报告给了 Solana 开发团队。我们还分析了链上数据，报告了与 TI 所利用的激励渠道相符的时间与纳入模式。最后，我们讨论了加固 PoH 时间语义并降低利用 PoH 重锚定动机的防御措施。",
+ "tl": "发现 Solana 历史证明时间语义中的重锚定攻击面，提出时间膨胀攻击 TI 与借助分叉的 FTI，给出形式化分析与测试床实现，已报告给 Solana 团队并讨论防御",
+ "top": "consensus-bft",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "solana",
+  "proof of history",
+  "leader schedule",
+  "fork choice",
+  "blockchain consensus"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-076",
+ "tz": "突破维度诅咒：无需 O((logδ)^d) 开销的模糊 PSI",
+ "az": "",
+ "tl": "提出模糊私有集合求交（Fuzzy PSI）的新构造，针对维度灾难问题，避免随维度 d 增长的 O((log δ)^d) 开销。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "fuzzy psi",
+  "private set intersection",
+  "curse of dimensionality",
+  "secure computation"
+ ]
+}

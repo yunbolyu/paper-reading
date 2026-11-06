@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-333",
+ "tz": "PRISM：面向基于 RNS 的同态加密的高效 zkSNARK",
+ "az": "",
+ "tl": "提出 PRISM，为基于 RNS 的同态加密构造高效的 zkSNARK。",
+ "top": "zero-knowledge-proofs",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "zksnark",
+  "homomorphic encryption",
+  "residue number system",
+  "verifiable computation"
+ ]
+}

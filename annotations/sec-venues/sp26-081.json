@@ -1,0 +1,17 @@
+{
+ "id": "sp26-081",
+ "tz": "利用排行榜大规模分发投毒模型",
+ "az": "",
+ "tl": "研究如何利用模型排行榜，大规模分发被投毒的模型。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "model poisoning",
+  "leaderboards",
+  "model hubs",
+  "ml supply chain"
+ ]
+}

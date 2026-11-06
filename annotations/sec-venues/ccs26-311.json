@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-311",
+ "tz": "PatchAudit：大规模发现有缺陷的安全补丁与遗留的零日漏洞",
+ "az": "",
+ "tl": "PatchAudit 大规模找出有缺陷的安全补丁，以及遗留的零日漏洞。",
+ "top": "supply-chain-patching",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "security patches",
+  "patch audit",
+  "zero-day",
+  "incomplete fix"
+ ]
+}

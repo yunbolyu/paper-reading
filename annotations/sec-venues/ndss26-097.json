@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-097",
+ "tz": "FidelityGPT：利用检索增强生成修正反编译失真",
+ "az": "反编译是一项关键技术，它将机器码转换为人类可读的形式，在没有源代码的情况下便于分析与调试。然而，这一过程受到保真度问题的阻碍，这些问题会显著损害反编译输出的可读性和准确性。现有方法对这些问题有部分处理，例如变量重命名和结构简化，但通常无法提供足够的检测与修正，尤其是在复杂但实际存在的闭源二进制场景中。为此，我们提出了 FidelityGPT，这是一个新颖的框架，通过系统地检测并修正反编译代码与其原始源代码之间的差异，来提升反编译代码的准确性和可读性。FidelityGPT 定义了面向闭源环境的失真提示模板，并将检索增强生成（Retrieval-Augmented Generation，RAG）与动态语义强度算法相结合。该算法基于语义强度识别失真的代码行，并从数据库中检索相似代码。此外，我们还设计了一种变量依赖算法，通过分析冗余变量之间的依赖关系，并将冗余变量名整合进提示上下文，来克服长上下文输入的限制。这些技术相结合，使 FidelityGPT 成为首个能够在基于 LLM 的反编译优化中有效处理反编译失真问题的框架。我们在一个二进制相似性基准的 620 个函数对上评估了 FidelityGPT，取得了 89% 的平均检测准确率和 83% 的精确率。当前最先进的模型 DeGPT 取得了 83% 的平均修复率（Fix Rate，FR）和 37% 的平均修正修复率（Corrected Fix Rate，CFR），与之相比，FidelityGPT 表现更优。FidelityGPT 的平均 FR 为 94%，平均 CFR 为 64%，显著提升了准确性和可读性，凸显了其在增强反编译方面的有效性，以及推动逆向工程进步的潜力。",
+ "tl": "FidelityGPT 结合检索增强生成、动态语义强度算法和变量依赖算法，检测并修正反编译代码失真。在 620 个函数对上平均检测准确率 89%、精确率 83%，平均修复率 94%、平均修正修复率 64%，均高于 DeGPT。",
+ "top": "ai-security-operations-analysis",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "decompilation",
+  "retrieval-augmented generation",
+  "reverse engineering",
+  "binary analysis",
+  "large language model"
+ ]
+}

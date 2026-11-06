@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-118",
+ "tz": "Fence2Pwn：利用 KFENCE 的内核利用，绕过 slab 加固与内存标记",
+ "az": "尽管 Linux 内核因其特权执行模型仍然是首要攻击目标，但近年来对它的利用已变得困难得多。内核加固工作越来越多地聚焦于 slab 分配器，旨在缓解整类漏洞（例如通过内存标记）或破坏利用技术（例如通过堆对象隔离）。然而，这些保护是否在所有分配路径上都得到一致的实施仍不清楚。本文发现，有一条分配路径被排除在所有最先进的 slab 防御之外：即用于 KFENCE 分配的路径。KFENCE 被设计为面向生产内核的、低开销的、基于采样的内存安全错误检测器。它默认启用，并在数十亿台系统上处于活动状态，包括 Android、Red Hat Enterprise Linux 以及大多数 Linux 发行版。我们表明，它无意中使一种新的利用技术 Fence2Pwn 成为可能。具体而言，Fence2Pwn 利用了若干 KFENCE 特有的行为，其中三点尤为值得注意：(i) 利用计时侧信道，我们能检测内核何时回退到 KFENCE 分配；(ii) KFENCE 分配由 KFENCE 管理的缓存提供，而非按大小和类型隔离的 slab 缓存，因而可以绕过堆隔离；(iii) KFENCE 分配是未标记的，因而可以绕过内存标记。我们通过剖析我们的计时侧信道、KFENCE 的对象槽位动态，以及不同环境和噪声基底来评估 Fence2Pwn。最后，我们证明 Fence2Pwn 利用了这一 slab 防御缺口：Fence2Pwn 借助 KFENCE 来利用一个现有的基于 UAF 的内存重用漏洞，从而使其能够叠盖不同类型和大小的安全相关对象。",
+ "tl": "发现 KFENCE 分配路径被所有最先进的 slab 防御排除在外，据此提出 Fence2Pwn：用计时侧信道判断内核何时回退到 KFENCE 分配，从而绕过堆隔离与内存标记，并借助 KFENCE 利用一个已有的基于 UAF 的内存重用漏洞，使不同类型、不同大小的安全相关对象相互叠盖。",
+ "top": "memory-safety-exploitation",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "kfence",
+  "linux kernel",
+  "slab allocator",
+  "memory tagging",
+  "use-after-free"
+ ]
+}

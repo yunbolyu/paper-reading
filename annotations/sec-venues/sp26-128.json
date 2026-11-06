@@ -1,0 +1,17 @@
+{
+ "id": "sp26-128",
+ "tz": "MadeYouReset：利用 HTTP/2 服务端重置实施大规模 DoS",
+ "az": "",
+ "tl": "提出 MadeYouReset，利用 HTTP/2 服务端重置机制发起大规模拒绝服务攻击",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "http/2",
+  "denial of service",
+  "stream reset",
+  "rapid reset"
+ ]
+}

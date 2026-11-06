@@ -1,0 +1,17 @@
+{
+ "id": "usenix26-231",
+ "tz": "基于自适应动态采样的可证明安全隐写",
+ "az": "私密通信的安全正日益受到广泛监控的威胁。隐写术是一种将秘密消息嵌入无害载体的技术，可在受监控的信道上实现隐蔽通信。可证明安全隐写（Provably Secure Steganography，PSS）保证正常模型输出与隐写输出在计算上不可区分，是该领域的最先进水平。然而，现有的 PSS 方法通常需要获取模型的显式分布。本文提出一种可证明安全的隐写方案，它只需要一个接受种子（seed）作为输入的模型 API。我们的核心机制是：先采样一个候选 token 集合，并构造一个从可能的消息比特串到这些 token 的映射；再将该映射作用于真实的秘密消息来选出输出 token，这在可证明意义上保持了原模型的分布。为保证正确解码，我们处理了多个候选消息映射到同一 token 的碰撞情形，做法是在一个有界的大小范围内维护并有策略地扩展一个动态碰撞集。我们在三个真实世界数据集和三个大语言模型上进行了大量评估，结果表明，我们这种基于采样的方法在效率和容量上与现有 PSS 方法相当。",
+ "tl": "提出一种可证明安全的隐写方案，只需模型提供接受随机种子的 API、不需要显式分布：采样候选 token 集并把消息比特串映射到 token，通过动态维护有界碰撞集保证正确解码。在三个数据集、三个大模型上，效率与容量与现有可证明安全隐写方法相当。",
+ "top": "anonymity-censorship",
+ "alt": "generative-content-deepfakes-watermarking",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "provably secure steganography",
+  "covert communication",
+  "llm sampling",
+  "computational indistinguishability"
+ ]
+}

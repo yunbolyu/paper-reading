@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-104",
+ "tz": "CVE-Genie：基于 LLM 的多 agent CVE 复现框架",
+ "az": "",
+ "tl": "提出 CVE-Genie，一个基于 LLM 的多 agent 框架，用于复现 CVE。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "cve reproduction",
+  "multi-agent",
+  "large language models",
+  "vulnerability reproduction"
+ ]
+}

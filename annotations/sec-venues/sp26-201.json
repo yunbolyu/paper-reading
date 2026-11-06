@@ -1,0 +1,18 @@
+{
+ "id": "sp26-201",
+ "tz": "SoK：大语言模型越狱防护栏的评估",
+ "az": "大语言模型（LLM）已取得显著进展，但其部署暴露出严重的脆弱性，尤其是绕过安全对齐的越狱攻击。防护栏（guardrail）——监控并控制 LLM 交互的外部防御机制——已成为一种有前景的解决方案。然而，当前 LLM 防护栏的格局较为碎片化，缺乏统一的分类体系和全面的评估框架。在这篇知识系统化（SoK）论文中，我们首次对 LLM 越狱防护栏进行了整体性分析。我们提出了一种新颖的多维分类体系，沿六个关键维度对防护栏进行归类，并引入了安全性-效率-效用（Security-Efficiency-Utility）评估框架，以评估其实际有效性。通过大量分析与实验，我们找出了现有防护栏方法的优势与局限，为优化其防御机制提供了见解，并探究了它们在不同攻击类型上的通用性。我们的工作为未来的研究与开发提供了结构化的基础，旨在指导稳健 LLM 防护栏的有原则的发展与部署。代码见 https://github.com/xunguangwang/SoK4JailbreakGuardrails。",
+ "tl": "对 LLM 越狱防护栏做系统化梳理，提出六个维度的分类体系和「安全-效率-效用」评估框架，用实验分析现有防护栏的优势与局限，以及它们能否通用于不同攻击类型。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "sok"
+ ],
+ "kw": [
+  "jailbreak",
+  "guardrails",
+  "large language models",
+  "llm safety",
+  "evaluation framework"
+ ]
+}

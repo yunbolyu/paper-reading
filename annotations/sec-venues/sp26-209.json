@@ -1,0 +1,15 @@
+{
+ "id": "sp26-209",
+ "tz": "浏览器进程隔离现状：同站（Same-Site）弱点",
+ "az": "",
+ "tl": "按标题，考察浏览器进程隔离的现状，聚焦同站（same-site）弱点",
+ "top": "browser-security",
+ "alt": "os-kernel-isolation",
+ "tg": [],
+ "kw": [
+  "browser",
+  "process isolation",
+  "site isolation",
+  "same-site"
+ ]
+}

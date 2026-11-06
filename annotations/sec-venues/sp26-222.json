@@ -1,0 +1,18 @@
+{
+ "id": "sp26-222",
+ "tz": "迈向针对联邦大语言模型的高效成员推断攻击：一种投影残差方法",
+ "az": "联邦大语言模型（FedLLMs）使多方能够在不共享原始数据的情况下协作微调 LLM，从而应对资源有限和隐私顾虑的挑战。尽管数据保留在本地，共享的梯度仍可能通过成员推断攻击（MIA）暴露敏感信息。然而，FedLLMs 的独特性质，即参数规模巨大、收敛迅速以及梯度稀疏且非正交，使得现有的 MIA 失效。为填补这一空白，我们提出 ProjRes，这是首个面向 FedLLMs 的、基于投影残差的被动式 MIA。ProjRes 利用隐藏嵌入向量作为样本表示，并分析它们在梯度子空间上的投影残差，以揭示梯度与输入之间的内在联系。它不需要影子模型、辅助分类器或历史更新，从而保证了效率与鲁棒性。在四个基准和四个 LLM 上的实验表明，ProjRes 达到接近 100% 的准确率，比已有方法最多高出 75.75%，并且即使在强差分隐私防御下依然有效。我们的发现揭示了 FedLLMs 中一个此前被忽视的隐私漏洞，并呼吁重新审视其安全假设。我们的代码和数据可在 link（https://anonymous.4open.science/r/Passive-MIA-5268）获取。",
+ "tl": "提出 ProjRes，作者称其为首个针对联邦大模型、基于投影残差的被动成员推断攻击，不需要影子模型。在四个基准与四个 LLM 上准确率接近 100%，比已有方法最多高 75.75%，在强差分隐私防御下仍然有效。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "membership inference attack",
+  "federated learning",
+  "large language models",
+  "gradient leakage",
+  "projection residual"
+ ]
+}

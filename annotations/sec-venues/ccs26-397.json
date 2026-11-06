@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-397",
+ "tz": "StOMR：有状态的不经意消息检索",
+ "az": "",
+ "tl": "提出 StOMR，一种有状态的不经意消息检索方案。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "secure-messaging-e2ee",
+ "tg": [],
+ "kw": [
+  "oblivious message retrieval",
+  "stateful protocol",
+  "private retrieval",
+  "metadata privacy"
+ ]
+}

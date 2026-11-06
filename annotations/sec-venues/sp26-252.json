@@ -1,0 +1,17 @@
+{
+ "id": "sp26-252",
+ "tz": "你的眼睛不会说谎：通过用户摄像头窥探在线投票隐私",
+ "az": "",
+ "tl": "研究借助用户摄像头捕捉眼部信息来窥探在线投票隐私的攻击。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "webcam",
+  "eye tracking",
+  "online voting",
+  "privacy inference"
+ ]
+}

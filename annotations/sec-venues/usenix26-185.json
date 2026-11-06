@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-185",
+ "tz": "M-Step:面向 TrustZone-M 侧信道分析的单步执行框架",
+ "az": "可信执行环境（TEE）已成为将敏感 enclave 应用与不可信操作系统隔离的关键技术。针对 Intel SGX 和 TDX、AMD SEV 以及 Arm TrustZone-A 等高端平台的大量研究，已暴露出它们在基于软件的侧信道分析方面的局限，而专门的单步执行攻击框架利用特权定时器中断每次只执行 enclave 的一条指令，进一步放大了这些局限。与此同时，TEE 正越来越多地部署在资源受限的 IoT 设备上，其中 Arm TrustZone-M 正成为主流方案，然而它在高分辨率、基于软件的侧信道方面在很大程度上仍未被探索。本文提出 M-Step，一个面向 TrustZone-M 的开放且可扩展的单步执行攻击框架。虽然 Cortex-M 微控制器具有精确的定时器和确定性的行为，但要实现精确的指令级单步执行仍然具有挑战性，原因在于：（i）缺少高端框架所使用的虚拟内存和页表；（ii）Cortex-M 独特的中断行为，即某些多周期指令会被放弃或暂停以降低延迟。为克服这些挑战，我们对中断处理时的 CPU 行为进行了大量剖析，并提出一种新方法，利用此前被忽视的中断延迟泄露来动态调整定时器中断。我们通过在最新的 Arm Mbed TLS 库中发现此前未知的漏洞，展示了 M-Step 更高的分辨率和实用性；这些漏洞使得单次迹线的确定性攻击得以从 TrustZone enclave 中恢复完整的 RSA 密钥。",
+ "tl": "提出面向 TrustZone-M 的开放单步执行侧信道攻击框架 M-Step。它利用以往被忽视的中断延迟泄漏来动态调整定时器中断，并借此在最新 Arm Mbed TLS 中发现此前未知的漏洞，可用单条迹线确定性地恢复完整 RSA 密钥。",
+ "top": "tee-confidential-computing",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "trustzone-m",
+  "single-stepping",
+  "side channel",
+  "interrupt latency",
+  "rsa key recovery"
+ ]
+}

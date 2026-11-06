@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-377",
+ "tz": "Shadow Tokens:揭示智能网联汽车中的权限撤销失效漏洞",
+ "az": "",
+ "tl": "揭示智能网联汽车中的权限撤销失效漏洞（Shadow Tokens）。",
+ "top": "automotive-vehicle-systems",
+ "alt": "authentication-identity",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intelligent connected vehicles",
+  "permission revocation",
+  "access tokens",
+  "access control"
+ ]
+}

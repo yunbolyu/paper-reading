@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-438",
+ "tz": "Tsuikami：语音转换下稳健的跨信道源说话人追踪",
+ "az": "",
+ "tl": "提出 Tsuikami，在语音转换下做跨信道的源说话人溯源，目标是鲁棒追踪。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "voice conversion",
+  "source speaker tracing",
+  "cross-channel",
+  "speaker attribution"
+ ]
+}

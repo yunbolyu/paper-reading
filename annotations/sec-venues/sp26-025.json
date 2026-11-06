@@ -1,0 +1,17 @@
+{
+ "id": "sp26-025",
+ "tz": "Battering RAM：通过动态内存别名对机密计算实施的低成本插入器（interposer）攻击",
+ "az": "",
+ "tl": "提出 Battering RAM，一种利用动态内存别名、针对机密计算的低成本插入器（interposer）攻击。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "memory interposer",
+  "memory aliasing",
+  "confidential computing",
+  "physical attack"
+ ]
+}

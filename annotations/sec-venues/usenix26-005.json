@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-005",
+ "tz": "不「碰」也能「碰」：针对 Android NFC 的标签发现伪造攻击",
+ "az": "诸如碰触支付（tap-to-pay）之类的 Tap-to-X 通过一次 NFC 标签碰触来触发逻辑流程，如今已被广泛使用。Tap-to-X 应用把这次碰触视为用户邻近和意图的证明，即假定碰触是有意的且用户知情的。在 Android 上，操作系统从标签读取数据，并最终将数据分发给预期的应用，然而这一发现之后的分发过程的安全性仍然缺乏研究。本文分析了 Android 碰触之后的标签分发，识别出两个操作系统层面的设计弱点，它们造成了语义来源鸿沟，使本地恶意应用无需任何 NFC 交互即可模拟一次物理碰触。利用这些弱点，我们开发了标签分发伪造攻击（TDFA），并证明 TDFA 影响多个真实世界的应用，包括 Alipay、Huawei AI Life 和 Samsung Galaxy Wearable。为在生态系统规模上衡量 TDFA 的影响，我们对 76,333 个 Google Play 应用进行了大规模分析，识别出 601 个具有可被外部启动的 RW handler 的潜在受影响应用，并通过设备上验证，在 597 个可安装且可测试的应用中确认 498 个成功接收到伪造投递。我们提出了一种操作系统层面的修复方案以从根本上缓解 TDFA，并在操作系统层面的缓解措施尚不可用时为应用开发者提供建议。我们已向相关方负责任地报告了我们的发现，包括 Android 安全团队、Alipay 和 Huawei。他们确认并认可了相应的发现，并分别奖励了我们 7,000、¥2,000（约 300）和 ¥4,000（约 $600）的漏洞赏金。Google 为该 Android 漏洞分配了 CVE-2026-0081。",
+ "tl": "发现 Android NFC 标签分发流程的两处 OS 级设计缺陷，并提出 TDFA 攻击：本地恶意 app 无需 NFC 交互即可伪造一次「碰一碰」。在 597 个可测 app 中有 498 个伪造投递成功，该漏洞获分配 CVE-2026-0081。",
+ "top": "mobile-app-ecosystems",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "attack",
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "android nfc",
+  "tag dispatch",
+  "forgery attack",
+  "tap-to-pay",
+  "intent handling"
+ ]
+}

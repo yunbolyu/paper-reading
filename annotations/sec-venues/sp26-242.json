@@ -1,0 +1,17 @@
+{
+ "id": "sp26-242",
+ "tz": "通过上下文感知的故障定位与定向差分模糊测试修复 Web 应用漏洞",
+ "az": "",
+ "tl": "结合上下文感知的故障定位与定向差分模糊测试来修复 Web 应用漏洞。",
+ "top": "web-application-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "web vulnerability repair",
+  "fault localization",
+  "directed fuzzing",
+  "differential fuzzing"
+ ]
+}

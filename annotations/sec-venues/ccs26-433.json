@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-433",
+ "tz": "TriChord：面向 Chromium 的以扩展为导向的浏览器模糊测试",
+ "az": "",
+ "tl": "提出 TriChord，一种面向浏览器扩展的 Chromium 模糊测试方法。",
+ "top": "browser-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "browser fuzzing",
+  "chromium",
+  "browser extensions",
+  "vulnerability discovery"
+ ]
+}

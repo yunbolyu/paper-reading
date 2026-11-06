@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-025",
+ "tz": "利用查表加速多方噪声生成",
+ "az": "",
+ "tl": "用查表（lookup）方法加速多方噪声生成。",
+ "top": "mpc-fhe",
+ "alt": "differential-privacy",
+ "tg": [],
+ "kw": [
+  "secure multiparty computation",
+  "distributed noise generation",
+  "lookup tables"
+ ]
+}

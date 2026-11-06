@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-167",
+ "tz": "Olvid Messenger 的形式化安全分析",
+ "az": "",
+ "tl": "对 Olvid 即时通讯应用做形式化安全分析。",
+ "top": "secure-messaging-e2ee",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "olvid",
+  "secure messaging",
+  "formal analysis",
+  "end-to-end encryption"
+ ]
+}

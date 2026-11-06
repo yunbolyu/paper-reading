@@ -1,0 +1,18 @@
+{
+ "id": "sp26-004",
+ "tz": "面向联邦公钥基础设施中分布式信任的、符合 NIST PQC 标准的完全门限框架",
+ "az": "",
+ "tl": "为联邦公钥基础设施提出一个完全门限、符合 NIST 后量子密码标准的框架，用于实现分布式信任。",
+ "top": "threshold-distributed-keys",
+ "alt": "post-quantum-crypto",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "threshold cryptography",
+  "post-quantum cryptography",
+  "public key infrastructure",
+  "distributed trust",
+  "nist pqc"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-097",
+ "tz": "下载更多内存：用恶意内存瓦解 Windows 操作系统防御",
+ "az": "基于虚拟化的安全（Virtualisation-Based Security，VBS）是现代 Windows 桌面防御的基石，操作系统和第三方软件都依赖它，其虚拟化的安全内核即使面对特权攻击者也能提供强安全保证。本文提出 Download More RAM，一种纯软件的内存别名攻击，无需物理接触即可打破这些保证。在使用最常见消费级 DIMM 的系统上，我们的攻击可实现任意内存读写，使特权用户能够在各个层面攻陷操作系统，包括安全内核、Hypervisor 强制代码完整性（Hypervisor Enforced Code Integrity，HVCI）及其提供的所有防御。借助这一访问能力，我们开发了一系列案例研究攻击，目标包括受 VBS 保护的进程、Windows Defender、杀毒与 EDR 软件以及游戏反作弊。我们的工作打破了 Windows 操作系统提供的最强安全保证，对此类系统的关键信任假设提出了质疑。Microsoft 已为我们的发现分配了 CVE-2026-23670，并发布了补丁，该补丁仅部分缓解了我们的攻击。",
+ "tl": "提出纯软件的内存别名攻击 Download More RAM，无需物理接触；在搭载最常见消费级 DIMM 的系统上可任意读写内存，使特权用户攻破安全内核与 HVCI，并对 VBS 保护进程、Defender、杀毒与 EDR、反作弊做了案例攻击，获 CVE-2026-23670，补丁仅部分缓解。",
+ "top": "rowhammer-memory-attacks",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "memory aliasing",
+  "virtualization-based security",
+  "hvci",
+  "windows secure kernel",
+  "dimm"
+ ]
+}

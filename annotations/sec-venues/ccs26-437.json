@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-437",
+ "tz": "Truffle：恶意安全的三方洗牌及其在解析中的应用",
+ "az": "",
+ "tl": "提出 Truffle，一种抗恶意敌手的三方洗牌协议，并把它用于解析（parsing）任务。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "secure multi-party computation",
+  "oblivious shuffle",
+  "malicious security",
+  "three-party computation"
+ ]
+}

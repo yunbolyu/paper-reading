@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-084",
+ "tz": "DUALBREACH：通过目标驱动初始化与多目标优化实现高效的双重越狱",
+ "az": "近期研究聚焦于探索大语言模型（LLM）的脆弱性，旨在诱导 LLM 输出有害和/或敏感内容。然而，由于对双重越狱（dual-jailbreaking，即同时针对 LLM 与护栏 Guardrail 的攻击）的研究不足，现有攻击在试图绕过受护栏保护的安全对齐 LLM 时效果有限。为此，本文提出 DUALBREACH，一个目标驱动的双重越狱框架。DUALBREACH 采用目标驱动初始化（Target-driven Initialization，TDI）策略动态构造初始提示，并结合多目标优化（Multi-Target Optimization，MTO）方法，利用近似梯度在护栏与 LLM 之间联合调整提示，从而在节省查询次数的同时取得较高的双重越狱成功率。对于黑盒护栏，DUALBREACH 或者使用一个强大的开源护栏，或者通过训练代理模型来模仿目标黑盒护栏，从而将护栏纳入 MTO 过程。我们在多个广泛使用的数据集上通过大量评估，证明了 DUALBREACH 在双重越狱场景中的有效性。实验结果表明，DUALBREACH 以更少的查询次数优于最先进的方法，在所有设置下都取得了显著更高的成功率。更具体地说，DUALBREACH 针对受 LlamaGuard-3 保护的 GPT-4 取得了 93.67% 的平均双重越狱成功率，而其他方法取得的最佳成功率为 88.33%。此外，DUALBREACH 每次成功的双重越狱平均只需 1.77 次查询，优于其他最先进的方法。在防御方面，我们提出了一种基于 XGBoost 的集成防御机制 EGUARD，它整合了多个护栏的优势，性能优于 Llama-Guard-3。",
+ "tl": "提出同时绕过 LLM 与护栏的双重越狱框架 DUALBREACH：先由目标驱动初始化构造提示，再用近似梯度做多目标联合优化。对有 LlamaGuard-3 防护的 GPT-4，平均成功率 93.67%，已有方法最好为 88.33%；每次成功平均只用 1.77 次查询。文中另提出基于 XGBoost 的集成防御 EGUARD。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "jailbreak",
+  "guardrail",
+  "multi-target optimization",
+  "llamaguard",
+  "ensemble defense"
+ ]
+}

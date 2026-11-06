@@ -1,0 +1,15 @@
+{
+ "id": "sp26-219",
+ "tz": "用于延迟与吞吐量分析的 Pipes 模型",
+ "az": "",
+ "tl": "提出名为 Pipes 的模型，用于分析延迟与吞吐量。",
+ "top": "transient-execution-side-channels",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "pipes model",
+  "latency",
+  "throughput",
+  "performance modeling"
+ ]
+}

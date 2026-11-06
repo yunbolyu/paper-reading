@@ -1,0 +1,18 @@
+{
+ "id": "sp26-072",
+ "tz": "DY* Unchained：现支持可组合的安全性证明与精确的攻陷场景",
+ "az": "",
+ "tl": "让 DY* 支持可组合的安全性证明，并能刻画精确的攻陷场景。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "dy*",
+  "f*",
+  "composable proofs",
+  "compromise scenarios",
+  "protocol verification"
+ ]
+}

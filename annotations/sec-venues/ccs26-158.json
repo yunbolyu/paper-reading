@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-158",
+ "tz": "EXRPOSE：WebXR 中基于 UI 的运行时攻击检测",
+ "az": "",
+ "tl": "提出 EXRPOSE，在运行时检测 WebXR 中基于 UI 的攻击。",
+ "top": "browser-security",
+ "alt": "web-application-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "webxr",
+  "ui attacks",
+  "runtime detection",
+  "extended reality"
+ ]
+}

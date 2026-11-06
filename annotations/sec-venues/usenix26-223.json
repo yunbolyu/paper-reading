@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-223",
+ "tz": "PICASSO：利用着色 capability 将 CHERI 的释放后使用防护扩展到数百万次分配",
+ "az": "虽然 CHERI 指令集架构的 capability 扩展能够提供强大的空间内存安全，但 CHERI 缺乏内置的时间安全，尤其是针对堆分配。此前为 CHERI 增加时间安全的尝试，由于需要周期性地扫描系统内存以逐个撤销失效的 capability，在可扩展性、内存开销和安全保证的完整性方面均存在不足。我们通过引入着色 capability（colored capabilities）来解决这些局限，它为 CHERI 的 capability 模型增加了一种受控形式的间接层。这使得可以通过一张由硬件管理的来源有效性表（provenance-validity table），将 capability 的来源追踪到其对应的分配，从而无需隔离已释放内存即可批量撤回悬空指针。着色 capability 显著降低了 capability 撤销扫描的频率，同时提升了安全性。我们在 PICASSO 中实现了着色 capability，它是在一个推测式乱序 FPGA 软核（CHERI-Toooba）上对 CHERI-RISC-V 架构的扩展。我们还将着色 capability 支持集成进了 CheriBSD 操作系统和支持 CHERI 的 Clang/LLVM 工具链。我们的评估表明，对于 NIST Juliet 测试用例和真实世界 CVE 中所有基于堆的时间内存安全漏洞，该方案都能有效缓解释放后使用和双重释放缺陷；在 SPEC CPU 基准测试上仅有很小的性能开销（几何平均约 5%）；与已有工作相比，在长时间运行的 SQLite、PostgreSQL 和 gRPC 工作负载中延迟更低、性能更稳定。",
+ "tl": "PICASSO 给 CHERI 的 capability 模型加入着色 capability，通过一张由硬件管理的来源有效性表批量撤回悬空指针，无需隔离已释放内存，从而降低 capability 撤销扫描的频率。系统实现在 CHERI-Toooba FPGA 软核、CheriBSD 和 Clang/LLVM 上，在 NIST Juliet 测试用例与真实 CVE 上缓解了释放后使用与双重释放，SPEC CPU 几何平均开销约 5%。",
+ "top": "memory-safety-exploitation",
+ "alt": "hardware-design-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "cheri",
+  "use-after-free",
+  "temporal memory safety",
+  "capability revocation",
+  "risc-v"
+ ]
+}

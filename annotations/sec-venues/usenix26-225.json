@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-225",
+ "tz": "明文即风险：大规模测量 Android WebView 中的 HTTP 内容引入",
+ "az": "虽然 HTTPS 的广泛采用以及浏览器对 HTTP 内容的可视化警告在很大程度上缓解了传统 Web 上的中间人（MitM）攻击，但移动生态面临的是另一番局面。通过 Android WebView 组件嵌入的 Web 内容通常缺少这些内置的可视化安全指示，并且赋予应用对传输层安全的细粒度控制。这种灵活性引出了一个关键问题：移动 Web 生态是否跟上了现代 Web 的进步？在本文中，我们对 189,779 个 Google Play 应用中 WebView 的 HTTP 内容引入进行了首次大规模分析。尽管 Android 默认策略是阻止 HTTP 流量，我们发现 33.74% 的应用显式选择退出该策略。对 35,000 个应用的动态分析显示，选择退出的应用中有 69.96% 还放宽了混合内容策略，并且我们在 2,790 个应用中观察到了活跃的 HTTP 流量。这些配置带来的安全影响十分严重。我们识别出安装量超过 1000 万的知名应用，它们易受从网络钓鱼到整个应用被接管等各类攻击。此外，我们还发现一个主要的广告库以明文传输广告，使数十亿用户暴露于中间人攻击之下。最后，我们开展了一项定性的开发者研究，结果表明不安全的做法往往是由第三方广告库的要求以及对 WebView 安全配置模式的误解所驱动的。",
+ "tl": "对 189,779 个 Google Play 应用中 WebView 加载 HTTP 内容的情况做大规模分析：33.74% 的应用显式关闭了默认的 HTTP 拦截；对 35,000 个应用的动态分析显示，关闭拦截的应用有 69.96% 同时放宽了混合内容策略，并在 2,790 个应用中观察到实际 HTTP 流量。另发现某主流广告库以明文传输广告。",
+ "top": "mobile-app-ecosystems",
+ "alt": "web-application-security",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale",
+  "human-study"
+ ],
+ "kw": [
+  "android webview",
+  "mixed content",
+  "cleartext http",
+  "machine-in-the-middle",
+  "ad library"
+ ]
+}

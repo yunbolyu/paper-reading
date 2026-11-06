@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-026",
+ "tz": "BACnet 还是「BADnet」？论 BACnet 中隐式保留字段的（不）安全性",
+ "az": "楼宇自动化系统（BAS）对于管理现代建筑中的供暖、通风、空调和制冷（HVAC&R）等关键功能以及照明和安防至关重要。BACnet 是一种被广泛采用的 BAS 开放标准，可实现异构设备之间的集成与互操作。然而，传统的 BACnet 实现仍然易受各种安全威胁。尽管已有模糊测试工具被应用于 BACnet，但其效率有限，尤其是由于基于总线的通信介质速度慢、吞吐量低。为应对这些挑战，我们提出了 BACsFuzz，一种旨在发现 BACnet 系统中漏洞的行为驱动模糊测试工具。与专注于输入多样性和执行路径覆盖的传统模糊测试方法不同，BACsFuzz 引入了 token-seize 辅助模糊测试技术，该技术利用 BACnet 的令牌传递机制来提高模糊测试效率。事实证明，token-seize 辅助模糊测试技术在发现由隐式保留字段被滥用所导致的漏洞方面非常有效。我们指出，这一问题是同时影响 BACnet 和 KNX（另一种主要的 BAS 协议）的常见漏洞。值得注意的是，BACnet 协会（ASHRAE）已确认存在协议层面的 token-seize 漏洞，进一步印证了这一发现的重要性。我们在来自 Siemens、Honeywell 和 Johnson Controls 等领先厂商的 15 个 BACnet 实现和 5 个 KNX 实现上评估了 BACSFUZZ。BACS-FUZZ 相比最先进（SOTA）方法，将模糊测试吞吐量提高了 272.49% 至 776.01%。总计发现 26 个漏洞——其中 BACnet 18 个、KNX 8 个——每一个都与隐式保留字段有关。其中 24 个漏洞已获厂商确认，9 个被分配了 CVE。",
+ "tl": "提出 BACsFuzz，利用 BACnet 的令牌传递机制做 token-seize 辅助模糊测试，吞吐量比 SOTA 方法高 272.49%–776.01%。在 15 个 BACnet 与 5 个 KNX 实现中发现 26 个与隐式保留字段相关的漏洞，其中 24 个获厂商确认，9 个分配了 CVE。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "ics-critical-infrastructure",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "bacnet",
+  "protocol fuzzing",
+  "building automation systems",
+  "knx",
+  "token passing"
+ ]
+}

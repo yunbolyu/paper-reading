@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-244",
+ "tz": "LoTRS：基于格的实用后量子结构化门限环签名",
+ "az": "",
+ "tl": "提出 LoTRS，一种基于格的实用后量子结构化门限环签名方案。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "lattice-based cryptography",
+  "threshold ring signature",
+  "post-quantum signature",
+  "anonymity"
+ ]
+}

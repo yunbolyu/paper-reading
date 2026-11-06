@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-161",
+ "tz": "Invariant-Guided Logical Testing of Open RAN Controllers:基于不变式引导的 Open RAN 控制器逻辑测试",
+ "az": "Open RAN（O-RAN）代表了移动网络架构的一次根本性转变，它通过开放接口和软件驱动的组件来提升互操作性与灵活性。这一转变在带来可编程性与创新的同时，也使得 O-RAN 组件的逻辑正确性对网络的安全可靠运行至关重要。然而，由于系统复杂、实现多样，且缺乏明确的正确性判定依据（oracle），验证 O-RAN 的语义正确性依然困难。我们提出 InvaRAN，这是一个系统化的测试框架，利用动态推断出的程序不变式作为预期行为的代理，来检测 O-RAN 实现中的逻辑缺陷。为减少误报并聚焦于具有语义意义的行为，InvaRAN 依据不变式对程序逻辑的影响，将其分为关键与非关键两类。传统的基于模板的不变式推断方法只能推断有限的语义关系，与之不同，InvaRAN 通过跨执行轨迹捕获变量间的相关性，从而发现表达能力更强的语义关联。我们在两个生产级 O-RAN 控制器的平台组件和 xApp 上评估了 InvaRAN。InvaRAN 发现了九个此前未知的问题，其中包括七个逻辑漏洞和两个内存漏洞，证明了不变式引导的测试在暴露 O-RAN 系统中细微的、规约未涉及的缺陷方面的有效性。",
+ "tl": "提出 InvaRAN，用动态推断的程序不变式作为预期行为的代理，测试 O-RAN 实现中的逻辑缺陷。不变式分为关键与非关键两类，以减少误报。在两个生产级 O-RAN 控制器上发现 9 个此前未知的问题，其中 7 个逻辑漏洞、2 个内存漏洞。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "wireless-cellular-iot-networks",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "open ran",
+  "program invariants",
+  "logic bugs",
+  "xapp",
+  "testing oracle"
+ ]
+}

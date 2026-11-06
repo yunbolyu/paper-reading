@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-235",
+ "tz": "举起旗帜：检测小程序 API 中缺失的权限控制",
+ "az": "嵌入在微信等超级 App 中的小程序因其灵活性和便利性而迅速流行，并通过底层 API 提供丰富的功能。然而，这种紧密集成带来了严重的安全风险：小程序往往继承其宿主超级 App 被授予的移动操作系统权限，可能绕过关键的安全检查。在本文中，我们应对小程序亟需更细粒度访问控制的问题。我们提出 PERMSCOPE，一个系统化框架，用于检测和分析小程序 API 中缺失的范围检查（scope check），揭示 Android 权限在小程序 API 中被隐式继承并被行使的情形，即缺少「询问并检查」（ask and check）原语的情形。我们对四个主要超级 App 的实证分析表明，有 183 个（8.85%）API 在小程序 API 层没有得到恰当的保护。我们讨论了这一问题背后的挑战，并呼吁超级 App 开发者在 API 边界处实施细粒度的访问控制机制，从而增强移动超级 App 生态的可信度。",
+ "tl": "提出 PERMSCOPE 框架，检测小程序 API 中缺失的范围检查，揭示宿主超级应用的 Android 权限在小程序 API 中被隐式继承并行使的情形；在四个主流超级应用中发现 183 个（8.85%）API 在小程序 API 层缺少应有的保护。",
+ "top": "mobile-app-ecosystems",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "mini-program",
+  "super-app",
+  "permission check",
+  "android permissions",
+  "access control"
+ ]
+}

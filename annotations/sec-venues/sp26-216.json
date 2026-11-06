@@ -1,0 +1,17 @@
+{
+ "id": "sp26-216",
+ "tz": "首个针对 Python 类污染漏洞的大规模系统性研究",
+ "az": "",
+ "tl": "对 Python 类污染（class pollution）漏洞做大规模系统研究。",
+ "top": "program-binary-analysis",
+ "alt": "web-application-security",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "python",
+  "class pollution",
+  "vulnerability study",
+  "prototype pollution"
+ ]
+}

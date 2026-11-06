@@ -1,0 +1,15 @@
+{
+ "id": "sp26-088",
+ "tz": "对物理空间做模糊测试：面向黑盒工业控制系统的物理感知测试",
+ "az": "",
+ "tl": "提出物理感知的模糊测试方法，在物理空间中测试黑盒工业控制系统。",
+ "top": "ics-critical-infrastructure",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "industrial control systems",
+  "fuzzing",
+  "physics-aware testing",
+  "black-box testing"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-260",
+ "tz": "当聚焦提升效用：目标范围 LDP 频率估计与未知项发现",
+ "az": "本地差分隐私（LDP）协议使得无需可信数据管理者即可收集随机化的客户端消息用于数据分析。此类协议已被 Google、Apple 和 Microsoft 等大型科技公司成功部署于实际场景。在本文中，我们提出了广义 Count Mean Sketch（GCMS）协议，它涵盖了许多现有的频率估计协议。我们的方法显著改善了通信、隐私和准确性之间的三方权衡。我们还提出了一个通用的效用分析框架，可用于优化参数设计。在此基础上，我们提出了最优 Count Mean Sketch（OCMS）框架，用于在收集目标频率项时最小化方差。此外，由于我们的频率估计协议只在已知数据域上才能有效工作，我们提出了一种在未知域内收集数据的新协议。该协议结合基于稳定性的直方图技术与 Encryption-Shuffling-Analysis（ESA）框架，采用一台辅助服务器在不访问原始数据消息的情况下构建直方图。该协议达到了与中心化差分隐私模型相当的准确性，同时提供类似本地的隐私保证，并大幅降低了计算成本。",
+ "tl": "提出广义 Count Mean Sketch 协议 GCMS，以及面向目标频率区间、方差最优的 OCMS，改进本地差分隐私中通信、隐私与精度三者的权衡；另结合基于稳定性的直方图技术与 ESA 框架，借助辅助服务器收集未知域数据。",
+ "top": "differential-privacy",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "local differential privacy",
+  "frequency estimation",
+  "count mean sketch",
+  "shuffle model",
+  "unknown domain"
+ ]
+}

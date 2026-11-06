@@ -1,0 +1,16 @@
+{
+ "id": "sp26-083",
+ "tz": "快速且具有确定性安全性的工作量证明共识",
+ "az": "无许可区块链在允许未知节点随时加入和离开系统的同时达成共识。它们通常分为两类:工作量证明(proof of work,PoW)和权益证明(proof of stake,PoS),二者都易受攻击。PoS 协议受长程攻击之害,攻击者能以很小的代价篡改执行历史;PoW 协议则易受算力足够强的攻击者的威胁,这类攻击者可以颠覆执行历史。PoS 协议的应对方式是依赖社会共识等外部机制;PoW 协议要么退回到概率性保证,要么速度很慢。我们提出 Sieve-MMR,这是第一个不依赖外部机制、同时具有确定性安全性和常数期望延迟的完全无许可协议。我们通过将一个 PoS 协议(MMR)移植到 PoW 设定下得到 Sieve-MMR。从 MMR 我们继承了常数期望延迟和确定性安全性,而工作量证明则使我们能够抵御长程攻击。把 MMR 移植到 PoW 设定下的主要挑战是我们所称的时间旅行攻击,即攻击者利用遥远过去生成的工作量证明,来提升自己在当下被感知到的 PoW 算力。我们的应对方法是提出 Sieve,这是一种新颖的算法,实现了一种我们称为抗时间旅行广播(time-travel-resilient broadcast,TTRB)的新广播原语。Sieve 依赖一个黑盒的确定性 PoW 原语来实现 TTRB,我们将其用作 MMR 的消息传递层。",
+ "tl": "把 PoS 协议 MMR 移植到 PoW 场景，并提出 Sieve 算法来实现抗时间旅行攻击的广播原语 TTRB，由此得到 Sieve-MMR。作者称它是首个不依赖外部机制、同时具备确定性安全与常数期望延迟的完全无许可协议。",
+ "top": "consensus-bft",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "proof of work",
+  "permissionless consensus",
+  "deterministic safety",
+  "time-travel attacks",
+  "broadcast primitive"
+ ]
+}

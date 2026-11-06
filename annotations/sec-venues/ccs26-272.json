@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-272",
+ "tz": "Mosaic：面向隐私保护模糊高频项统计的模块化框架",
+ "az": "",
+ "tl": "提出模块化框架 Mosaic，用于隐私保护的模糊高频项统计。",
+ "top": "mpc-fhe",
+ "alt": "differential-privacy",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "private heavy hitters",
+  "fuzzy matching",
+  "private aggregation",
+  "modular framework"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-206",
+ "tz": "并非所有分享者都已迷失：通过自动发现分析 25 年网络安全 artifact 分享实践",
+ "az": "网络安全领域的论文常常附带 artifact（代码和数据），用以支撑论文的结论。近年来，所有顶级网络安全会议都已采用了关于 artifact 的政策，并引入了 artifact 评估。然而，artifact 可获得性的大规模趋势以及会议政策的影响在很大程度上仍未被探索，而元科学研究（通常聚焦于可复现性）由于需要大量人工投入，往往只覆盖少量论文。在本文中，我们通过引入 ArtiFinder 来实现更大规模的分析，这是一个能够从论文 PDF 中准确识别 artifact URL 的自动化工具。借助 ArtiFinder，我们对 2000 年以来发表于四大网络安全顶级会议的近 9,000 篇论文中的 artifact 可获得性及相关影响进行了迄今最大规模的定量分析。我们的纵向分析显示，artifact 分享随时间稳步增长，且不同网络安全子领域之间差异显著。我们发现，近期的政策变化并不总是伴随着 artifact 分享的增加，但它们与向稳定托管服务的明显转变同时出现。我们还在自己的数据集上复现了先前的分析，考察了引用次数和代码仓库热度的趋势。我们的发现凸显了 artifact 分享中值得注意的趋势以及会议组织者的引导作用，同时我们开源的工具和数据集可支持未来的大规模研究。",
+ "tl": "开发 ArtiFinder，从论文 PDF 中自动识别 artifact 链接，并分析了 2000 年以来安全四大会近 9000 篇论文的 artifact 共享情况。发现共享比例稳步上升且各子领域差异大；政策变化并未一致带来共享增加，但与转向稳定托管服务的时间相吻合。",
+ "top": "developers-organizations-practice",
+ "alt": "",
+ "tg": [
+  "measurement",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "artifact sharing",
+  "artifact evaluation",
+  "meta-science",
+  "reproducibility",
+  "longitudinal analysis"
+ ]
+}

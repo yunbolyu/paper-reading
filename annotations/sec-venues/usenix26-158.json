@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-158",
+ "tz": "InstantOMR：低延迟且具最优并行性的不经意消息检索",
+ "az": "不经意消息检索（OMR）解决了匿名消息系统和隐私区块链中开销高昂的消息检索过程。它使资源受限的接收方能够外包其消息的检测与检索，同时保护隐私。本文提出 InstantOMR，一种新颖的 OMR 方案，在混合设计中将 TFHE 函数式自举与标准 RLWE 运算相结合。InstantOMR 专门针对低延迟和高并行性进行了优化。我们使用 Primus-fhe 库实现（并基于 TFHE-rs 进行估算），结果表明 InstantOMR 具有以下关键优势：低延迟：InstantOMR 的延迟比最先进的单服务器 OMR 方案 SophOMR 低约 600×。这直接转化为流式场景下接收方等待时间的缩短（缩短倍数相同）：在该场景中，检测方即时处理收到的消息，并在接收方上线时立即返回摘要。最优并行性：InstantOMR 随可用 CPU 核数近乎最优地扩展（通过独立处理各条消息），因此在核数较多时比 SophOMR 更快（SophOMR 的并行性受其对 BFV 的依赖所限制）。",
+ "tl": "InstantOMR 是一种混合设计的不经意消息检索方案，结合了 TFHE 函数式自举与标准 RLWE 运算。其延迟比最先进的单服务器方案 SophOMR 低约 600 倍，且能随 CPU 核数近乎最优地扩展。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "oblivious message retrieval",
+  "tfhe",
+  "functional bootstrapping",
+  "rlwe",
+  "anonymous messaging"
+ ]
+}

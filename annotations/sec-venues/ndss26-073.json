@@ -1,0 +1,20 @@
+{
+ "id": "ndss26-073",
+ "tz": "CtPhishCapture：揭示针对加密货币钱包的凭据窃取式钓鱼骗局",
+ "az": "由于涉及巨额经济利益，基于凭据窃取的加密货币钱包钓鱼（CtPhish）骗局已成为加密货币生态中最为普遍的恶意活动之一。在这类攻击中，受害者被诱骗访问 CtPhish 网站或应用，并被欺骗披露其凭据，从而使攻击者窃取其加密货币资产。尽管已有若干钓鱼检测方法，它们要么不适用于 CtPhish，要么存在显著局限。为填补这一空白，我们提出了 CtPhishCapture，这是一个面向 CtPhish 网站和应用的大规模检测系统。CtPhishCapture 访问可疑网站，采用基于大语言模型（LLM）的检测方法识别 CtPhish 网站，并尝试下载和分析潜在的 CtPhish 应用以做进一步检测。在为期六个月的部署中，CtPhishCapture 识别出 5,138 个 CtPhish 网站和 10,612 个 CtPhish 应用。值得注意的是，其中只有 17% 的网站和 21% 的应用此前被社区报告过，这表明 CtPhishCapture 新发现了 83% 的网站和 79% 的应用，使其成为迄今已知最大的 CtPhish 检测系统。利用收集到的数据集，我们对 CtPhish 生态进行了全面的端到端测量与分析。我们的分析考察了攻击者如何吸引受害者访问 CtPhish 网站和应用、如何获取用户信任，以及最终如何窃取受害者的加密货币资产。此外，我们还对相关网站和应用进行了深入测量，包括其特征、规避技术和估计的经济损失。最后，我们与一家领先的搜索引擎提供商合作部署了 CtPhishCapture。通过整合 CtPhishCapture 的检测结果，用户每周针对 CtPhish 的投诉量降低至原来的 1/5.8。",
+ "tl": "提出 CtPhishCapture，访问可疑网站并用基于 LLM 的方法识别窃取加密钱包凭据的钓鱼网站，再下载分析潜在的钓鱼应用。六个月部署中识别 5,138 个网站与 10,612 个应用，其中网站 83%、应用 79% 此前未被社区报告；并对该生态做端到端测量。与一家搜索引擎提供商合作部署后，每周用户投诉减至原来的 1/5.8。",
+ "top": "ml-detection-malware-phishing",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "measurement",
+  "llm-based",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "phishing detection",
+  "cryptocurrency wallet",
+  "credential theft",
+  "large language model",
+  "ecosystem measurement"
+ ]
+}

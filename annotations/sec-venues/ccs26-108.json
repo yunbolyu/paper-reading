@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-108",
+ "tz": "解耦的 TFHE 类函数自举",
+ "az": "",
+ "tl": "提出解耦式的 TFHE 类函数自举（functional bootstrapping）方案。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "tfhe",
+  "functional bootstrapping",
+  "fully homomorphic encryption"
+ ]
+}

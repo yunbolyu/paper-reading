@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-163",
+ "tz": "OSAVRoute：以非合作式测量推进出站源地址验证部署检测",
+ "az": "源 IP 地址欺骗助长了各类恶意攻击，而出站源地址验证（Outbound Source Address Validation，OSAV）仍是阻止伪造数据包离开网络的当前最佳实践。准确测量 OSAV 的部署情况，对于研究互联网在 IP 欺骗面前的脆弱性至关重要。然而，此类测量通常需要从被测网络内部发送伪造数据包，因而需要网络运营者的配合。本文提出 OSAVRoute，这是首个能够捕获 OSAV 部署细粒度特征的非合作式系统。与只能识别 OSAV 缺失的现有非合作式方法不同，OSAVRoute 既能识别 OSAV 的存在，也能识别其缺失，并进一步测量其拦截粒度和拦截深度，实现了此前仅合作式方法才具备的能力。OSAVRoute 通过显式追踪伪造数据包的转发路径来实现这一点，从而能够识别其生成与传播行为。OSAVRoute 的准确率为 99.4%，覆盖的 AS 数量是 CAIDA Spoofer 的 3.1 倍，并揭示被测 AS 中有 84.2% 未部署 OSAV，ISP 网络尤其如此。在部署了 OSAV 的网络中，95.5% 在前两跳 IP 内拦截伪造数据包，但拦截粒度各异，其中 /22 到 /24 最为常见。此外，我们首次揭示了 MANRS 参与度与 OSAV 部署之间存在正相关关系。",
+ "tl": "提出 OSAVRoute，一个无需网络运营方配合的出站源地址验证部署检测系统。它追踪伪造包的转发路径，准确率 99.4%，覆盖的 AS 数是 CAIDA Spoofer 的 3.1 倍。测得 84.2% 的受测 AS 未部署 OSAV，并发现 MANRS 参与度与 OSAV 部署呈正相关。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "measurement",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "ip spoofing",
+  "source address validation",
+  "non-cooperative measurement",
+  "traceroute",
+  "manrs"
+ ]
+}

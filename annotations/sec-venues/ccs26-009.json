@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-009",
+ "tz": "「我们只是选了看起来支持最好的那个」：从嵌入式 CTF 看微控制器安全中的密码学实践经验",
+ "az": "",
+ "tl": "以嵌入式 CTF 为素材，总结在微控制器安全防护中采用密码学的实践与经验教训。",
+ "top": "developers-organizations-practice",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "human-study"
+ ],
+ "kw": [
+  "embedded ctf",
+  "microcontroller",
+  "cryptographic practices",
+  "embedded security"
+ ]
+}

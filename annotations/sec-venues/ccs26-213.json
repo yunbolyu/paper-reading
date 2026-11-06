@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-213",
+ "tz": "InnerChecker：发现 IoT 固件中未被充分探索的内部服务中的漏洞",
+ "az": "",
+ "tl": "提出 InnerChecker，用于发现 IoT 固件中研究较少的内部服务里的漏洞。",
+ "top": "firmware-embedded",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [],
+ "kw": [
+  "iot firmware",
+  "internal services",
+  "vulnerability discovery",
+  "embedded systems"
+ ]
+}

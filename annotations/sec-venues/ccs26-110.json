@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-110",
+ "tz": "DeepProve：可验证的端到端大语言模型推理",
+ "az": "",
+ "tl": "提出 DeepProve：面向大语言模型端到端推理的可验证推理方案。",
+ "top": "private-verifiable-ml",
+ "alt": "zero-knowledge-proofs",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "verifiable inference",
+  "large language model",
+  "end-to-end inference",
+  "zkml"
+ ]
+}

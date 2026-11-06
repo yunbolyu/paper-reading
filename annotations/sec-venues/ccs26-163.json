@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-163",
+ "tz": "在架构后门中发现 FAULT：为何触发器检测在真实场景下失效",
+ "az": "",
+ "tl": "研究架构后门，分析触发器检测为什么在真实条件下失效。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "architectural backdoor",
+  "trigger detection",
+  "backdoor detection",
+  "neural network"
+ ]
+}

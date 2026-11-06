@@ -1,0 +1,18 @@
+{
+ "id": "sp26-179",
+ "tz": "RIS-CLA：利用可重构智能表面重振基于 CSI 的持续位置认证",
+ "az": "",
+ "tl": "提出 RIS-CLA，借助可重构智能表面重新启用基于信道状态信息的持续位置认证。",
+ "top": "wireless-cellular-iot-networks",
+ "alt": "authentication-identity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "reconfigurable intelligent surface",
+  "channel state information",
+  "location authentication",
+  "continuous authentication",
+  "wireless security"
+ ]
+}

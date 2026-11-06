@@ -1,0 +1,19 @@
+{
+ "id": "sp26-110",
+ "tz": "研究暗黑模式对基于 LLM 的 Web agent 的影响",
+ "az": "随着用户越来越多地转向使用基于大语言模型（LLM）的 Web agent 来自动完成在线任务，agent 可能会遇到暗黑模式：即通过欺骗性的用户界面设计操纵用户做出非本意决定的做法。尽管暗黑模式主要针对人类用户，但其对基于 LLM 的通用 Web agent 可能造成的有害影响仍未得到探索。本文首次研究了暗黑模式对基于 LLM 的通用 Web agent 决策过程的影响。为此，我们提出了 LiteAgent，这是一个轻量级框架，能够自动提示 agent 执行任务，同时捕获其交互的完整日志和屏幕录像。我们还提出了 TrickyArena，这是一个受控环境，包含来自电子商务、流媒体服务和新闻平台等领域的 Web 应用，每个应用都包含多样且逼真的暗黑模式，这些暗黑模式可以被选择性地启用或禁用。借助 LiteAgent 和 TrickyArena，我们开展了多项实验，评估单个暗黑模式和组合暗黑模式对 Web agent 行为的影响。我们评估了跨三种 LLM 的六个流行的基于 LLM 的通用 Web agent，发现当存在单个暗黑模式时，agent 平均有 41% 的时间会受其影响。我们还发现，通过视觉设计更改或 HTML 代码调整来修改暗黑模式的 UI 属性，以及同时引入多个暗黑模式，都会影响 agent 的易受影响程度。本研究强调了对 Web agent 采取整体性防御机制的必要性，这既包括针对 agent 的专门保护，也包括更广泛的 Web 安全措施。",
+ "tl": "首个研究暗黑模式如何影响基于 LLM 的通用 Web agent 决策的工作，构建了 LiteAgent 框架与 TrickyArena 环境；在三种 LLM 上评测六个 agent，只有单一暗黑模式时 agent 平均 41% 的情况下会中招",
+ "top": "llm-agent-security",
+ "alt": "",
+ "tg": [
+  "measurement",
+  "benchmark-dataset"
+ ],
+ "kw": [
+  "dark patterns",
+  "web agents",
+  "llm agents",
+  "deceptive ui",
+  "agent susceptibility"
+ ]
+}

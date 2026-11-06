@@ -1,0 +1,17 @@
+{
+ "id": "sp26-234",
+ "tz": "URLcoat：利用网页搜索能力对大语言模型进行越狱",
+ "az": "",
+ "tl": "提出 URLcoat：利用大模型的网页搜索能力对其实施越狱攻击。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "llm-agent-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "jailbreak",
+  "large language models",
+  "web search",
+  "url"
+ ]
+}

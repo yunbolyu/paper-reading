@@ -1,0 +1,17 @@
+{
+ "id": "sp26-145",
+ "tz": "一个字符统领一切：系统性探索并利用域名解析中的 DNS 静默漏洞",
+ "az": "",
+ "tl": "系统性地探索并利用域名解析过程中的 DNS「静默漏洞」，标题以「一个字符」作为切入点。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "dns",
+  "domain name resolution",
+  "silent vulnerabilities",
+  "resolver"
+ ]
+}

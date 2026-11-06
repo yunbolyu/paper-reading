@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-162",
+ "tz": "发现并利用二维码载荷处理中的不一致性",
+ "az": "",
+ "tl": "寻找 QR 码载荷处理中的不一致性，并研究如何利用这些不一致性。",
+ "top": "mobile-app-ecosystems",
+ "alt": "web-application-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "qr code",
+  "parser differential",
+  "payload processing",
+  "discrepancy"
+ ]
+}

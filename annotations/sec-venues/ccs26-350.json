@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-350",
+ "tz": "基于精化的带定量值密码协议验证",
+ "az": "",
+ "tl": "提出基于精化的方法，对涉及定量值的密码协议进行验证。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "refinement",
+  "cryptographic protocols",
+  "formal verification",
+  "quantitative values"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sp26-096",
+ "tz": "GraphRAG under Fire：GraphRAG 面临攻击",
+ "az": "GraphRAG 将外部知识组织为多尺度知识图谱，从而推进了检索增强生成（RAG），使语言模型在生成时既能整合宏观上下文，也能利用细粒度细节。尽管 GraphRAG 已在多个领域取得成功，但其安全影响在很大程度上仍未被探索。为填补这一空白，本文研究了 GraphRAG 对投毒攻击的脆弱性，并发现一个有趣的安全悖论：由于 GraphRAG 基于图的索引与检索，现有的 RAG 投毒攻击在 GraphRAG 下的效果不如在传统 RAG 下；然而，同样的特性也带来了新的攻击面。我们提出 GragPoison，一种新型攻击，它利用底层知识图谱中的共享关系来构造投毒文本，从而能够同时攻破多个查询。GragPoison 采用三项关键策略：(i) 关系注入，以引入虚假知识；(ii) 关系增强，以放大投毒的影响；(iii) 叙事生成，将恶意内容嵌入连贯的文本之中。在多种数据集和模型上的实证评估表明，在多种 GraphRAG 变体上，GragPoison 在有效性（成功率最高达 98%）和可扩展性（使用的投毒文本不到 68%）方面均大幅优于现有攻击。我们还探讨了潜在的防御措施及其局限性，并指出了有前景的未来研究方向。",
+ "tl": "发现已有 RAG 投毒攻击对 GraphRAG 效果更差，但图结构也带来了新的攻击面。据此提出 GragPoison，利用知识图谱中的共享关系构造投毒文本，同时影响多个查询；在多种 GraphRAG 变体上成功率最高达 98%，使用的投毒文本不到 68%，并探讨了防御措施及其局限。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "graphrag",
+  "rag poisoning",
+  "knowledge graph",
+  "retrieval-augmented generation",
+  "poisoning attack"
+ ]
+}

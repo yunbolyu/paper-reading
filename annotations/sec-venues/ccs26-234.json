@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-234",
+ "tz": "更少投入、更短证明：在 Tamarin 中用强化学习进行安全协议分析",
+ "az": "Tamarin 和 ProVerif 等工具在分析和验证 EMV、5G 和 WPA2 等复杂的真实世界协议方面取得了显著成功，甚至发现了零日漏洞利用。尽管取得了这些成功，验证此类协议仍然是一项耗时且具有挑战性的任务，往往需要大量的人力投入和专业知识。本文提出了一个受 AlphaZero 和 AlphaProof 启发的强化学习（RL）框架，为 Tamarin 实现了一种新型的证明搜索方式。我们为 Tamarin 开发了一个无状态 API，使其充当经典的 RL 环境。我们用一个从已完成子证明中学习的神经启发式来引导蒙特卡洛树搜索（MCTS）。我们在 16 个案例研究上评估了该框架，这些案例从经典协议模型到近期论文中具有挑战性的最先进协议模型不等。我们的方法比 Tamarin 的标准搜索自动找到了更多证明，并且生成的证明比标准启发式和人工设计的启发式都更短。我们的流水线开箱即可使用，能够在活跃的研究中辅助 Tamarin 用户，减少所需的人力投入。此外，我们的标准化接口为用户提供了一种以编程方式与 Tamarin 交互的途径。最后，我们的工作展示了将基于 RL 的方法应用于 Tamarin 领域的广阔前景。",
+ "tl": "受 AlphaZero 与 AlphaProof 启发，为 Tamarin 构建强化学习证明搜索框架，用神经启发式引导蒙特卡洛树搜索；在 16 个案例研究上，自动找到的证明多于 Tamarin 标准搜索，证明也比标准启发式和人工设计的启发式更短。",
+ "top": "protocol-analysis-formal",
+ "alt": "",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "tamarin",
+  "reinforcement learning",
+  "monte carlo tree search",
+  "proof search",
+  "security protocol verification"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-211",
+ "tz": "一颗坏 token 毁掉一整桶：大语言模型中 glitch token 的评估、检测与修复",
+ "az": "大语言模型（LLM）已在众多应用中展现出卓越的能力。然而，近期出现的「glitch token」——即会导致不可预测且错误的模型行为的 token——带来了严峻的可靠性与安全挑战。尽管此前已有对 glitch token 的研究，但仍存在关键空白，包括安全性评估不足、检测覆盖有限，以及缺乏有效的修复策略。为应对这些挑战，我们首先证明，glitch token 可以通过简单直接的利用方法轻易绕过安全机制，并在各类 LLM 上诱发不安全输出。更为关键的是，我们揭示这些 token 具有跨模型可迁移性，能在不同模型家族、分词器、商业系统及内容审核系统之间引发安全风险，凸显了其普遍存在的安全影响。随后，我们提出 GlitchQuiz，一个受人类语言习得启发的红队测试框架，用于全面检测 glitch token，其表现超越现有检测方法。最后，我们开发了 GlitchEdit，一种无需训练的嵌入层编辑方法，可有效修复 glitch token，在所评估的各 LLM 上将不安全行为的平均不安全率从 96.36% 降至 2.87%，同时保持整体性能。我们的发现已负责任地披露给包括 OpenAI、Anthropic 等在内的九家受影响的主流 LLM 提供商，以助力构建更安全的 AI 生态。",
+ "tl": "研究会让 LLM 行为异常的 glitch token：发现它们能绕过安全机制，并可跨模型家族迁移；提出检测框架 GlitchQuiz 和免训练的嵌入层编辑修复方法 GlitchEdit，在所测 LLM 上平均不安全率从 96.36% 降到 2.87%。",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "glitch tokens",
+  "llm safety",
+  "red teaming",
+  "embedding editing",
+  "jailbreak"
+ ]
+}

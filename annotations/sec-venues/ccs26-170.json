@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-170",
+ "tz": "从二进制到漏洞：通过约束恢复对 macOS MIG 服务进行基于生成的模糊测试",
+ "az": "",
+ "tl": "面向 macOS 的 MIG 服务，从二进制中恢复约束，并据此做基于生成的模糊测试来发现漏洞。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "os-kernel-isolation",
+ "tg": [],
+ "kw": [
+  "fuzzing",
+  "macos",
+  "mig services",
+  "constraint recovery",
+  "binary analysis"
+ ]
+}

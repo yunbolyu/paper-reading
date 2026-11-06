@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-197",
+ "tz": "ropbot：重新构想代码复用攻击合成",
+ "az": "代码复用攻击是现代基于内存破坏的攻击中最关键的基石之一。然而，将 gadget 拼接在一起的任务仍然是一个耗时且依赖人工的过程。过去十年间已有大量研究致力于自动化这一问题，但很少被实际采用。这些方案往往在性能或所支持的架构方面不切实际，或者无法生成有效的链。系统性分析表明，它们都采用生成并测试的方式：先枚举所有 gadget，再使用符号执行或 SMT 求解器来推理应将哪些 gadget 组合成链。遗憾的是，这种方式的开销随可用 gadget 数量呈指数增长，从而限制了其在较大二进制程序上的可扩展性。在本工作中，我们重新审视这一基本策略，并提出一种新的 gadget 分组方式，称为 ROPBlock，它与 gadget 有一个关键区别：ROPBlock 保证可以被链接。我们将 ROPBlock 的概念与图搜索算法相结合，提出一种 gadget 链接方法，相比已有工作显著提升了性能。我们成功地将把寄存器设置为攻击者指定值的时间复杂度从 O(2^n) 降低到 O(n)。这在实践中使链生成速度提升 2–3 个数量级。同时，ROPBlock 使我们能够对复杂 gadget 建模，例如涉及 ret2csu 或带条件分支的 gadget，而大多数其他方法在设计上就未予考虑。并且由于 ROPBlock 与架构无关，我们的方法可应用于多种架构。我们的原型 ropbot 在评估的全部 37 个二进制程序上，平均在 2.5 秒内生成调用 dup-dup-execve 的复杂真实链。在该场景下，除一种方法外，其他方法均无法生成任何链。对于 mmap 链这一需要设置六个寄存器值的困难场景，ropbot 能为 5 倍于次优技术的目标找到链。为展示其通用性，我们在 x64、MIPS、ARM 和 AArch64 上评估了 ropbot。我们仅用十二行代码、不到两小时就加入了 RISC-V 支持。最后，我们证明 ropbot 在各现有工具各自的数据集上均优于所有现有工具。",
+ "tl": "提出 ROPBlock，一种保证可串接的 gadget 分组，并结合图搜索做代码复用链的自动合成，链生成比已有方法快 2–3 个数量级。原型 ropbot 在全部 37 个测试二进制上平均 2.5 秒生成 dup-dup-execve 链；mmap 链能覆盖的目标数是第二名的 5 倍。已在 x64、MIPS、ARM、AArch64 上评估，加 RISC-V 支持只用了 12 行代码、不到两小时。",
+ "top": "memory-safety-exploitation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "code reuse attack",
+  "return-oriented programming",
+  "gadget chaining",
+  "exploit synthesis",
+  "graph search"
+ ]
+}

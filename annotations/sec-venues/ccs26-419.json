@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-419",
+ "tz": "THED:基于 FHE 的门限 Dilithium",
+ "az": "",
+ "tl": "提出 THED，基于全同态加密构造门限 Dilithium 签名。",
+ "top": "threshold-distributed-keys",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "threshold signature",
+  "dilithium",
+  "fully homomorphic encryption",
+  "post-quantum"
+ ]
+}

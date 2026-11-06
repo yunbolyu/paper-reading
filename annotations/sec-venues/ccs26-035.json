@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-035",
+ "tz": "防患于未然：一种在 IoT 边缘抵御群组认证中非对称 DoS 的预过滤框架",
+ "az": "",
+ "tl": "针对 IoT 边缘群组认证中的非对称 DoS 攻击，提出一个预过滤框架进行防御。",
+ "top": "intrusion-detection-dos",
+ "alt": "authentication-identity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "asymmetric dos",
+  "group authentication",
+  "iot edge",
+  "pre-filtering"
+ ]
+}

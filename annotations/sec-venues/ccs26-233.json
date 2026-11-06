@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-233",
+ "tz": "Lemur：可扩展的后量子同步多重签名",
+ "az": "",
+ "tl": "提出 Lemur，一种可扩展的后量子同步多重签名方案。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "post-quantum",
+  "multi-signatures",
+  "synchronized multi-signatures",
+  "scalability"
+ ]
+}

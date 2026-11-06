@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-217",
+ "tz": "STIP：面向生产环境大型 Transformer 的三方隐私保护无损推理",
+ "az": "模型参数和用户数据的隐私对于基于 Transformer 的云服务（如在线聊天机器人）至关重要。尽管安全多方计算和同态加密的最新进展提供了强有力的密码学保证，但其计算开销使其无法用于大规模 Transformer 模型的实时推理。在这项工作中，我们提出了一种在实际部署中兼顾隐私与效率的实用替代方案。我们引入了一个包含模型开发者、云端模型服务器和数据所有者的三方威胁模型，刻画了实际 AI 服务的信任假设与部署条件。在此框架下，我们设计了一种基于半对称置换的保护机制，并提出了 STIP，这是首个可部署在通用硬件上的面向大型 Transformer 的三方隐私保护推理系统。STIP 在形式化地界定隐私泄露上界的同时，保持推理精度无损。为进一步保护模型参数，STIP 集成了可信执行环境，以抵御模型提取和微调攻击。我们在三种部署设置下，对六个具有代表性的 Transformer 模型家族（包括参数量高达 700 亿的模型）评估了 STIP。STIP 的效率与无保护的全云端推理相当，例如，STIP 在 LLaMA2-7B 模型上实现了 31.7 ms 的延迟。STIP 还表现出对针对用户数据和模型参数的各类攻击的有效抵御能力。STIP 已部署在我们自有的 70B 模型的生产环境中。在为期三个月的在线测试中，STIP 仅带来 12% 的额外延迟，且未报告任何隐私事件，证明了其对生产规模 AI 系统的实用性与鲁棒性。",
+ "tl": "STIP 是面向大型 Transformer 的三方（模型开发者、云服务器、数据拥有者）隐私推理系统。它用半对称置换保护机制做到无损推理，并结合 TEE 抵御模型提取与微调攻击。在 LLaMA2-7B 上延迟为 31.7 ms。系统已部署到自有 70B 模型，三个月线上测试中额外延迟为 12%。",
+ "top": "private-verifiable-ml",
+ "alt": "tee-confidential-computing",
+ "tg": [
+  "defense",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "privacy-preserving inference",
+  "transformer",
+  "permutation-based protection",
+  "trusted execution environment",
+  "model extraction"
+ ]
+}

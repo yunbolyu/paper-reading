@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-274",
+ "tz": "MPCArbiter：通过分布感知的差分预言机检测 MPC 实现中的数值误差漏洞",
+ "az": "",
+ "tl": "提出 MPCArbiter，用一种感知分布的差分测试预言（oracle）检测 MPC 实现中的数值误差漏洞。",
+ "top": "crypto-implementation-security",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "secure multi-party computation",
+  "numeric error",
+  "differential testing",
+  "test oracle",
+  "implementation bugs"
+ ]
+}

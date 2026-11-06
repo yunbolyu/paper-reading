@@ -1,0 +1,15 @@
+{
+ "id": "sp26-098",
+ "tz": "Hadal：无需可信第三方的集中式标签差分隐私",
+ "az": "",
+ "tl": "提出 Hadal，在没有可信第三方的情况下实现中心化标签差分隐私（仅有标题，无摘要）。",
+ "top": "differential-privacy",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "label differential privacy",
+  "central dp",
+  "untrusted curator",
+  "privacy-preserving learning"
+ ]
+}

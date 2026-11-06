@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-093",
+ "tz": "编译器溯源即服务：面向复合溯源与运行韧性的解耦式识别",
+ "az": "",
+ "tl": "提出一种以「即服务」形式提供的编译器溯源识别方法，用解耦识别处理复合溯源，并兼顾运行韧性。",
+ "top": "program-binary-analysis",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "compiler provenance",
+  "binary analysis",
+  "composite provenance",
+  "toolchain identification"
+ ]
+}

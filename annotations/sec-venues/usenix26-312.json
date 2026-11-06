@@ -1,0 +1,20 @@
+{
+ "id": "usenix26-312",
+ "tz": "迈向通用性：基于语义检索与可验证推理的任务自适应二进制分析",
+ "az": "去除符号的二进制文件在现实世界的安全分析中占主导地位：COTS 软件、固件和恶意软件发布时均不带符号，使程序语义变得模糊。近期基于 LLM 的方法针对的是狭窄的预定义任务，限制了其在意图驱动分析中的适用性。为实现通用的二进制分析，agent 式 LLM 提供了一个自然的方向，但要实现通用性仍然困难重重：查询意图难以落地到去除符号的二进制文件上，而有效的工具驱动分析也很困难。我们提出 BINREX，这是首个面向通用、全自动静态二进制分析的 agent 式框架。BINREX 采用双编码器流水线，为去除符号的函数补充语义上下文，并配合分层规划，将意图分解为可执行的子任务。它利用代码合成将子任务转换为 IDAPython 脚本，并通过迭代验证来执行，所产生的输出被汇总为最终报告。我们在 BinREval 上评估 BINREX，这是一个涵盖七类 COTS 软件、含 72 个任务且带有机器可检查 oracle 的基准。BINREX 达到 83.3% 的成功率，优于各基线（Codex：27.8%，Codex 搭配 IDA：43.1%），同时将总分析时间从 87.9 小时降至 36.1 小时。在领域基准（Juliet、NYU CTF）上，BINREX 在各自的评估设置下与任务专用方法相比具有竞争力。用户研究和工业部署证实了其实用价值：BINREX 识别出 395 个未知恶意软件样本，平均效率是专家的 96 倍。",
+ "tl": "提出 BINREX，自称首个面向通用、全自动静态二进制分析的 agent 框架，结合语义检索、分层规划，并生成 IDAPython 脚本做迭代验证。在 72 个任务的 BinREval 基准上成功率为 83.3%（Codex 为 27.8%，Codex 加 IDA 为 43.1%），总分析时间从 87.9 小时降到 36.1 小时。在用户研究和工业部署中识别出 395 个未知恶意样本，平均效率是专家的 96 倍。",
+ "top": "ai-security-operations-analysis",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based",
+  "benchmark-dataset",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "binary analysis",
+  "llm agent",
+  "stripped binaries",
+  "idapython",
+  "reverse engineering"
+ ]
+}

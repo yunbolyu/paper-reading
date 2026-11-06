@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-036",
+ "tz": "Anchor-DKG：参与方可重复的分布式密钥生成",
+ "az": "",
+ "tl": "提出 Anchor-DKG，一种面向重复参与方场景的分布式密钥生成协议。",
+ "top": "threshold-distributed-keys",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "distributed key generation",
+  "threshold cryptography",
+  "repeating parties"
+ ]
+}

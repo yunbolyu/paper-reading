@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-176",
+ "tz": "从快照到窥探：大型视觉语言模型中地理位置隐私泄露的实证研究",
+ "az": "",
+ "tl": "实证研究大型视觉语言模型从照片中造成的地理位置隐私泄露。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "geolocation privacy",
+  "vision language models",
+  "location inference",
+  "privacy leakage"
+ ]
+}

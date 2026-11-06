@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-379",
+ "tz": "基于向量半承诺的更短 VOLE-in-the-Head 签名",
+ "az": "",
+ "tl": "基于向量半承诺构造更短的 VOLE-in-the-Head 签名方案。",
+ "top": "post-quantum-crypto",
+ "alt": "zero-knowledge-proofs",
+ "tg": [],
+ "kw": [
+  "vole-in-the-head",
+  "digital signature",
+  "vector commitment",
+  "post-quantum signature"
+ ]
+}

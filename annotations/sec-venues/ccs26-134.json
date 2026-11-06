@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-134",
+ "tz": "免税比特：混淆方案的投影化",
+ "az": "",
+ "tl": "研究如何把混淆电路方案（garbling schemes）「投影化」（projectivizing），具体构造与开销结果仅从标题无法得知。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "garbling schemes",
+  "garbled circuits",
+  "projective garbling",
+  "secure computation"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-203",
+ "tz": "如何备份高价值密钥",
+ "az": "",
+ "tl": "研究高价值秘密密钥应当怎样备份。",
+ "top": "threshold-distributed-keys",
+ "alt": "crypto-implementation-security",
+ "tg": [],
+ "kw": [
+  "key backup",
+  "key recovery",
+  "secret keys",
+  "key management"
+ ]
+}

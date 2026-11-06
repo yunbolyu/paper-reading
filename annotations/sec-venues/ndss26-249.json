@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-249",
+ "tz": "VDORAM：迈向兼具公开可验证性与分布式不经意性的随机存取机",
+ "az": "可验证随机存取机（vRAM）是以可证明的安全保证表达复杂计算的基础模型，应用于安全电子投票、财务审计和隐私保护智能合约等领域。然而，现有的 vRAM 都不提供分布式不经意性，而在多个证明者希望防止信息既被其他证明者又被验证者获知的场景中，这是一项关键需求，原因在于现有方案难以应对 MPC 与 ZKP 之间的范式不匹配，这限制了实用的多证明者 ZKP 前端的发展。这一差距的产生，是因为 MPC 协议针对最小化计算量进行优化，而 ZKP 则需要完整的踪迹来进行证明。此外，改造 RAM 设计同样具有挑战性，因为 vRAM 并非为不经意执行的高昂代价而构建，而现有的 DORAM 又缺乏公开可验证性。为应对这些挑战，我们提出 CompatCircuit，据我们所知这是首个多证明者 ZKP 前端实现，旨在弥合这一差距。CompatCircuit 将协作式 zkSNARK 与新颖的 MPC 协议相结合，把计算与验证统一到单一的兼容电路范式中。在 CompatCircuit 的基础上，我们提出 VDORAM，这是首个公开可验证的分布式不经意 RAM。VDORAM 协调了在线 MPC 的高通信延迟与离线证明生成的复杂性，从而得到一种在这些相互竞争的需求之间取得平衡的 RAM 设计。我们用约 15,000 行代码实现了 CompatCircuit 和 VDORAM，并通过包括微基准测试、对比分析和程序示例在内的大量实验，展示了它们的实际可行性。",
+ "tl": "提出作者所知首个多证明者 ZKP 前端 CompatCircuit，并在其上构建首个公开可验证的分布式不经意 RAM VDORAM，约 1.5 万行代码实现，经微基准、对比分析与程序示例验证可行。",
+ "top": "zero-knowledge-proofs",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "verifiable ram",
+  "distributed oram",
+  "collaborative zksnark",
+  "multi-party computation",
+  "multi-prover zkp"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-299",
+ "tz": "论具有同步解密方的门限全同态加密",
+ "az": "",
+ "tl": "研究带同步解密方的门限全同态加密。",
+ "top": "threshold-distributed-keys",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "threshold fhe",
+  "fully homomorphic encryption",
+  "threshold decryption"
+ ]
+}

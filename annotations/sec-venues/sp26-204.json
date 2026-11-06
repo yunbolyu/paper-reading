@@ -1,0 +1,15 @@
+{
+ "id": "sp26-204",
+ "tz": "Sort, Sweep, Mirror：对数开销的批量隐私区间查询",
+ "az": "",
+ "tl": "按标题，研究批量隐私区间查询，标题以 Sort、Sweep、Mirror 概括其方法，开销为对数级",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "mpc-fhe",
+ "tg": [],
+ "kw": [
+  "private interval lookup",
+  "batch lookup",
+  "private queries",
+  "logarithmic cost"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-007",
+ "tz": "ACE：面向 LLM 集成应用系统的安全架构",
+ "az": "LLM 集成应用系统通过第三方应用扩展大语言模型（LLM）的用途：系统 LLM 以规划与执行交替的阶段调用这些应用来回答用户查询。这类系统引入了新的攻击向量：恶意应用可能破坏规划或执行的完整性、造成可用性崩溃，或在执行期间危害隐私。在这项工作中，我们发现了影响 LLM 集成应用中规划完整性以及执行完整性与可用性的新攻击，并针对 IsolateGPT（一种旨在缓解恶意应用攻击的最新方案）演示了这些攻击。我们提出 Abstract-Concrete-Execute（ACE），一种面向 LLM 集成应用系统的新型安全架构，为系统的规划与执行提供安全保证。具体而言，ACE 将规划解耦为两个阶段：先仅使用可信信息创建抽象执行计划，再利用已安装的系统应用将抽象计划映射为具体计划。我们通过对结构化计划输出进行静态分析，验证系统生成的计划满足用户指定的安全信息流约束。在执行期间，ACE 在应用之间实施数据屏障和能力屏障，并确保执行按照可信的抽象计划进行。我们通过实验表明，ACE 能够抵御来自 InjecAgent 和 Agent Security Bench 间接提示注入基准的攻击以及我们新提出的攻击。我们还使用 LangChain 基准中的 Tool Usage 套件在真实环境中评估了 ACE 的实用性。我们的架构代表了利用系统安全原则加固基于 LLM 的系统方面的重要进展。",
+ "tl": "揭示 LLM 集成应用系统在规划与执行完整性、可用性上的新攻击（在 IsolateGPT 上演示），提出 ACE 架构：先用可信信息生成抽象计划再具体化，静态检查信息流约束，执行时隔离各应用",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "llm-integrated apps",
+  "indirect prompt injection",
+  "information flow control",
+  "plan integrity",
+  "system security"
+ ]
+}

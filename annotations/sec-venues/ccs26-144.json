@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-144",
+ "tz": "通过不经意加密权重传输实现加权集合交集的高效隐私过滤与聚合",
+ "az": "",
+ "tl": "提出不经意加密权重传输方法，用于加权集合交集上的高效隐私过滤与聚合。",
+ "top": "mpc-fhe",
+ "alt": "encrypted-data-oblivious-retrieval",
+ "tg": [],
+ "kw": [
+  "private set intersection",
+  "weighted set intersection",
+  "private aggregation",
+  "oblivious transfer"
+ ]
+}

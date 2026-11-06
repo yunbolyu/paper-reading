@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-217",
+ "tz": "针对端到端自动驾驶的规划攻击研究",
+ "az": "",
+ "tl": "研究针对端到端自动驾驶系统规划的攻击。",
+ "top": "autonomous-driving-robotics",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "end-to-end autonomous driving",
+  "planning attack",
+  "motion planning",
+  "adversarial attack"
+ ]
+}

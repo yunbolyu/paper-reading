@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-239",
+ "tz": "相信我，我了解这个函数：利用偏置劫持 LLM 静态分析",
+ "az": "大语言模型（LLM）越来越多地被信任用于大规模执行自动化代码审查和静态分析，支持漏洞检测、摘要和重构等任务。本文识别并利用了基于 LLM 的代码分析中的一个关键漏洞：一种抽象偏置，它使模型对熟悉的编程模式过度泛化，从而忽略细小但有意义的缺陷。攻击者可以利用这一盲点，以极小的修改劫持 LLM 解读的控制流，且不影响实际运行时行为。我们将这种攻击称为熟悉模式攻击（Familiar Pattern Attack，FPA）。我们开发了一种全自动的黑盒算法，用于发现 FPA 并将其注入目标代码。评估表明，FPA 不仅对基础模型和推理模型有效，还可跨模型家族（OpenAI、Anthropic、Google）迁移，并且对各种编程语言（Python、C、Rust、Go）通用。此外，即使通过稳健的系统提示明确警告模型存在该攻击，FPA 仍然有效。最后，我们探讨了 FPA 的积极、防御性用途，并讨论其对面向代码的 LLM 的可靠性与安全性的更广泛影响。",
+ "tl": "发现 LLM 代码分析中的抽象偏差：模型会把熟悉的编程模式过度泛化，从而忽略小而关键的 bug。据此提出熟悉模式攻击 FPA 及全自动黑盒注入算法；该攻击可在 OpenAI、Anthropic、Google 模型族及四种语言间迁移，即使系统提示中预先警告仍然有效。",
+ "top": "adversarial-examples-robustness",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "llm code analysis",
+  "abstraction bias",
+  "familiar pattern attack",
+  "adversarial code",
+  "static analysis"
+ ]
+}

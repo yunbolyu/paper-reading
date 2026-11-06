@@ -1,0 +1,15 @@
+{
+ "id": "sp26-213",
+ "tz": "TDXRay：面向真实工作负载的 Intel TDX 微架构侧信道分析",
+ "az": "",
+ "tl": "提出 TDXRay，面向真实工作负载分析 Intel TDX 上的微架构侧信道。",
+ "top": "tee-confidential-computing",
+ "alt": "transient-execution-side-channels",
+ "tg": [],
+ "kw": [
+  "intel tdx",
+  "confidential computing",
+  "microarchitectural side channel",
+  "trusted execution environment"
+ ]
+}

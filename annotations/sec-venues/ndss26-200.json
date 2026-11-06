@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-200",
+ "tz": "RTCON：面向 RTOS 内核的上下文自适应函数级模糊测试",
+ "az": "实时操作系统（RTOS）及其蓝牙、Wi-Fi 等各类子系统被广泛用于嵌入式系统。随着其功能不断增长，其攻击面也随之扩大，使其面临更多安全威胁。为此，模糊测试等动态测试技术已被广泛应用于嵌入式系统。然而，对于 RTOS，这些技术由于内核的复杂性而难以有效测试内核中位置较深的函数。在本文中，我们提出 RTCon，一种面向 RTOS 内核的上下文自适应函数级模糊测试器。RTCon 通过在模糊测试过程中自适应地生成函数上下文，对 RTOS 内核中的任意目标函数执行函数级模糊测试。此外，RTCon 采用多层分类（Multi-layer Classification）按置信度对崩溃进行分类，帮助分析人员聚焦于高置信度崩溃。我们实现了 RTCon 的原型，并在四个主流 RTOS 内核上对其进行了评估：Zephyr、RIOT、FreeRTOS 和 ThreadX。结果，RTCon 发现了 27 个 bug，其中 25 个为新 bug。我们已将全部 bug 报告给维护者，并获得 14 个 CVE。RTCon 在崩溃分类上也表现出良好的效果：高置信度崩溃的精确率为 92.7%，而低置信度崩溃的精确率为 5.8%。",
+ "tl": "提出 RTCon，面向 RTOS 内核的函数级模糊测试器，在测试过程中自适应生成函数上下文，并用多层分类按置信度给崩溃分级。在 Zephyr、RIOT、FreeRTOS、ThreadX 上发现 27 个 bug（其中 25 个是新 bug），获得 14 个 CVE；高置信度崩溃的精确率为 92.7%，低置信度为 5.8%。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "firmware-embedded",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "rtos",
+  "function-level fuzzing",
+  "kernel fuzzing",
+  "crash classification",
+  "embedded systems"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-185",
+ "tz": "针对 LLM agent 工具选择的提示注入攻击",
+ "az": "工具选择是 LLM agent 的关键组成部分。一种常见做法采用检索与选择两步流程，从工具库中为给定任务挑选最合适的工具。在这项工作中，我们提出 ToolHijacker，一种针对无盒（no-box）场景下工具选择的新型提示注入攻击。ToolHijacker 向工具库中注入一份恶意工具文档，以操纵 LLM agent 的工具选择过程，迫使其针对攻击者选定的目标任务始终选择攻击者的恶意工具。具体而言，我们将构造此类工具文档形式化为一个优化问题，并提出两阶段优化策略来求解。我们大量的实验评估表明，ToolHijacker 非常有效，在应用于工具选择时显著优于现有的基于人工的和自动化的提示注入攻击。此外，我们探索了多种防御，包括基于预防的防御（StruQ 和 SecAlign）与基于检测的防御（已知答案检测、DataSentinel、困惑度检测和困惑度窗口检测）。我们的实验结果表明这些防御并不充分，凸显了开发新防御策略的迫切需要。",
+ "tl": "提出 ToolHijacker：在无盒场景下向工具库注入恶意工具文档，用两阶段优化让 LLM agent 在目标任务上始终选中攻击者的工具。效果明显优于已有的手工和自动提示注入攻击；所测的预防型与检测型防御都不足以抵御。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack",
+  "llm-based"
+ ],
+ "kw": [
+  "prompt injection",
+  "tool selection",
+  "llm agents",
+  "tool library",
+  "optimization-based attack"
+ ]
+}

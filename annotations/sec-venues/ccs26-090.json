@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-090",
+ "tz": "Code-SeC：一种用于刻画代码 LLM 中密钥记忆的解码时探测方法",
+ "az": "",
+ "tl": "提出 Code-SeC，一种解码时探测方法，用于刻画代码 LLM 对秘密信息（secret）的记忆情况。",
+ "top": "model-privacy-extraction-unlearning",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "code llm",
+  "memorization",
+  "secret leakage",
+  "decoding-time probing"
+ ]
+}

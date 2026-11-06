@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-242",
+ "tz": "Residual-PAC 隐私：超越高斯壁垒的自动隐私控制",
+ "az": "概率近似正确（Probably Approximately Correct，PAC）隐私框架 [xiao2023pac] 提供了一种强大的基于实例的方法，用于在复杂的数据驱动系统中保护隐私。现有的 PAC 隐私算法（我们称之为 Auto-PAC）依赖于高斯互信息上界。然而，我们证明，Auto-PAC 得到的上界是紧的，当且仅当在该数据分布下，未扰动的输出是高斯的，且噪声是独立的高斯噪声。我们提出两种方法来解决这一问题。首先，我们基于 Donsker–Varadhan 表示和切片 Wasserstein 距离，为 Auto-PAC 引入两种可处理的后处理方法。然而，其结果仍然留下了「被浪费」的隐私预算。为了更根本地解决这一问题，我们提出 Residual-PAC（R-PAC）隐私，这是一种基于 f-散度的度量，用于量化对抗性推断之后仍然保留的隐私。为了在实践中实现 R-PAC 隐私，我们提出 Stackelberg Residual-PAC（SR-PAC）自动隐私化算法，这是一种博弈论框架，通过凸双层优化选择最优的噪声分布。我们的方法对任意数据分布都能高效利用隐私预算，并且在多个机制访问数据集时可自然组合。实验表明，SR-PAC 在隐私-效用权衡上始终优于 PAC 和差分隐私基线。",
+ "tl": "指出 Auto-PAC 的高斯互信息上界只有在输出与噪声都是高斯分布时才是紧的，因此提出基于 f 散度的 Residual-PAC 隐私度量和 Stackelberg 博弈式自动加噪算法 SR-PAC；实验中隐私与效用的权衡一直优于 PAC 和差分隐私基线",
+ "top": "differential-privacy",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "pac privacy",
+  "f-divergence",
+  "privacy-utility tradeoff",
+  "bilevel optimization",
+  "mutual information"
+ ]
+}

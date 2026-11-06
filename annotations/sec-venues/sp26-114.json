@@ -1,0 +1,17 @@
+{
+ "id": "sp26-114",
+ "tz": "KeyChaser：揭示浏览器扩展中的 API 密钥",
+ "az": "",
+ "tl": "提出 KeyChaser，用于发现浏览器扩展中暴露的 API 密钥，分析扩展中的密钥泄漏问题。",
+ "top": "browser-security",
+ "alt": "attack-campaign-measurement",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "browser extensions",
+  "api key leakage",
+  "secret detection",
+  "credential exposure"
+ ]
+}

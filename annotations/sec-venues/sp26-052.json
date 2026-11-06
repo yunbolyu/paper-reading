@@ -1,0 +1,19 @@
+{
+ "id": "sp26-052",
+ "tz": "为 Java 漏洞发现提供 sink 知识的上下文化",
+ "az": "Java 应用容易出现由安全敏感 API 的不安全使用所引发的漏洞，例如可导致路径穿越的文件操作，或可导致远程代码执行的反序列化例程。这些 sink API 编码了漏洞发现所需的关键信息：到达它们所需满足的程序特定约束，以及触发安全缺陷所必需的利用条件。尽管如此，现有的模糊测试器在很大程度上忽视了这类漏洞特定的知识，限制了其效果。我们提出 GONDAR，一个以 sink 为中心的模糊测试框架，系统性地利用 sink API 的语义来进行定向漏洞发现。GONDAR 首先通过针对特定 CWE 的扫描，结合 LLM 辅助的静态过滤，识别出可达且可被利用的 sink 调用点。随后，它部署两个与覆盖率引导的模糊测试器协同工作的专用 agent：探索 agent 通过迭代求解路径约束来生成到达目标调用点的输入，而利用 agent 则通过推理并满足触发漏洞的条件来合成概念验证（proof-of-concept）利用。这些 agent 与模糊测试器持续交换种子和运行时反馈，彼此互补。我们在真实世界的 Java 基准上评估了 GONDAR，其发现的漏洞数量是最先进的 Java 模糊测试器 Jazzer 的四倍。值得注意的是，GONDAR 的早期版本曾助力 Team Atlanta 的 CRS 在 DARPA AI Cyber Challenge 中获得第一名，并已被集成到 OSS-CRS（The Linux Foundation 旗下 OpenSSF 的一个沙盒项目）中，用于分析开源 Java 项目，目前已发现一个零日漏洞。",
+ "tl": "GONDAR 以 sink API 为中心做 Java 定向漏洞发现：CWE 扫描加 LLM 辅助静态过滤定位可达且可利用的 sink 调用点，探索与利用两个 agent 配合覆盖率引导的模糊测试器；在真实 Java 基准上发现的漏洞数为 Jazzer 的四倍，集成进 OSS-CRS 后已在开源 Java 项目中发现一个零日漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based",
+  "defense"
+ ],
+ "kw": [
+  "java fuzzing",
+  "sink api",
+  "llm agents",
+  "exploit generation",
+  "vulnerability discovery"
+ ]
+}

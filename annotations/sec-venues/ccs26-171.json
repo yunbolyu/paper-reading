@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-171",
+ "tz": "从文档到零日漏洞：LLM 驱动的 PDF 阅读器 JavaScript 引擎模糊测试",
+ "az": "现有的 PDF 阅读器模糊测试工具依赖仅涉及单个 API 调用的简单测试用例，导致覆盖率有限，并可能遗漏需要一系列 API 调用才能触发的漏洞。为解决这些局限，我们提出 PDFuzzer，一种新颖的 PDF 引擎模糊测试工具，能够自动生成复杂且有意义的 API 调用序列。PDFuzzer 首先利用大语言模型（LLM），从 JavaScript API 手册和执行轨迹中提取的规约出发，构建上下文无关文法，并推断各个 API 调用之间的关系。基于这些文法与关系，PDFuzzer 使用约束求解器生成用于模糊测试的具体 API 调用序列。实验表明，在三款主流 PDF 阅读器 Adobe Acrobat Reader、Foxit PDF Reader 和 PDF-XChange Editor 上，PDFuzzer 显著优于最先进的 PDF 模糊测试工具（TypeOracle、Favocado 和 Cooper）以及基于 LLM 的模糊测试工具（Fuzz4All、naive LLM）。PDFuzzer 的覆盖率比现有工具最高提升 48%，并在这些阅读器中发现了 31 个零日漏洞，涵盖从信息泄露到任意代码执行的多种类型。我们的消融实验验证了各组件的必要性，包括 LLM 在内——LLM 在流水线所有阶段均取得较高准确率（93-98%）。我们通过协调漏洞披露流程向各厂商披露了全部漏洞，并获得了漏洞赏金。",
+ "tl": "PDFuzzer 用 LLM 从 JavaScript API 手册与执行轨迹构造上下文无关文法，推断 API 调用之间的关系，再用约束求解器生成调用序列。在三款主流 PDF 阅读器上，覆盖率比现有工具最多高 48%，发现 31 个零日漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "fuzzing",
+  "pdf reader",
+  "javascript engine",
+  "grammar inference",
+  "constraint solving"
+ ]
+}

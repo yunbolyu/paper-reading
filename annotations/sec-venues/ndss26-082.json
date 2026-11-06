@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-082",
+ "tz": "DNN 延迟排序：通过单步攻击从 Intel SGX enclave 中提取 DNN 架构",
+ "az": "深度神经网络（DNN）是现代计算不可或缺的组成部分，为图像识别、自然语言处理和音频分析等应用提供支撑。由于设计这些模型的架构（例如层数和层的类型）需要大量的专业知识和计算投入，它们被视为有价值的知识产权。尽管 Intel SGX 等可信执行环境（TEE）已被用于保护这些模型，但近期关于模型提取攻击的研究表明，侧信道攻击（SCA）仍可被用来提取 DNN 模型的架构。然而，许多现有的模型提取攻击要么没有考虑 TEE 的保护，要么局限于特定的模型类型，降低了其在现实中的适用性。本文提出 DNN Latency Sequencing（DLS），这是一种新颖的模型提取攻击框架，针对运行在 Intel SGX enclave 内的 DNN 架构。DLS 使用 SGX-Step 对模型执行进行单步执行并收集细粒度的延迟轨迹，再在函数和基本块两个层面对其进行分析，以重建模型架构。我们的关键洞察是，DNN 架构天然会影响执行行为，从而能够根据延迟模式进行准确重建。我们在基于三个广泛使用的深度学习库（Darknet、TensorFlow Lite 和 ONNX Runtime）构建的模型上评估了 DLS，结果表明其架构恢复准确率分别达到 97.3%、96.4% 和 93.6%。我们进一步展示了 DLS 能够支持高级攻击，凸显了其实用性和有效性。",
+ "tl": "提出 DLS 攻击框架：用 SGX-Step 单步执行 Intel SGX enclave 内的模型，采集细粒度延迟轨迹，再在函数与基本块两个层级分析，重建 DNN 架构。在 Darknet、TensorFlow Lite、ONNX Runtime 上的架构恢复准确率分别为 97.3%、96.4%、93.6%。",
+ "top": "tee-confidential-computing",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "intel sgx",
+  "single-stepping",
+  "model extraction",
+  "side channel",
+  "dnn architecture"
+ ]
+}

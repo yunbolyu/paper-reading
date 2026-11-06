@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-417",
+ "tz": "性能与安全之间的权衡:探究 DNS 任务队列调度中的漏洞",
+ "az": "",
+ "tl": "研究 DNS 任务队列调度中性能与安全之间的权衡，探究调度中的漏洞。",
+ "top": "internet-protocols-infrastructure",
+ "alt": "intrusion-detection-dos",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "dns",
+  "task queue scheduling",
+  "dns resolver",
+  "denial of service"
+ ]
+}

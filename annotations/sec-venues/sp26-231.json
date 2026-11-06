@@ -1,0 +1,15 @@
+{
+ "id": "sp26-231",
+ "tz": "UltraProofs：可扩展的 Reed-Solomon 码承诺",
+ "az": "",
+ "tl": "提出 UltraProofs，一种可扩展的 Reed-Solomon 码承诺方案。",
+ "top": "zero-knowledge-proofs",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "reed-solomon code",
+  "code commitment",
+  "polynomial commitment",
+  "succinct proofs"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-135",
+ "tz": "利用 SIMT 程序生成对开源 GPU 硬件进行模糊测试",
+ "az": "GPU 已成为计算系统中的关键组件。在后摩尔定律时代，对性能的需求推动 GPU 微架构日益复杂，进而催生了新的漏洞。在本文中，我们提出了首个在寄存器传输级（RTL）对 GPU 硬件设计进行模糊测试以自动发现漏洞的框架。FuzzGPU 的核心是一个新颖的生成器，它随机构造具有复杂数据流和控制流的有效 SIMT 测试程序，显式地覆盖 GPU 执行模型，从而触发多样的硬件行为。这弥补了一个关键空白：以往的处理器模糊测试器主要针对 CPU，在很大程度上忽略了 GPU 硬件。FuzzGPU 还实现了一个 GPU 专用的差分测试 harness。它解决了微架构的非确定性（例如缓存和内存时序），并支持针对 ISA 级 oracle 的基于轨迹的差分测试。该技术使漏洞检测与定位达到指令级精度。我们在两款真实的开源 GPU——Vortex 和 Ventus OpenGPGPU——上评估了 FuzzGPU，发现了 20 个此前未知的 bug，其中包括 17 个 RTL bug 和 3 个 ISS bug，其中 10 个已被分配 CVE 编号。",
+ "tl": "提出 FuzzGPU，原文称是首个在 RTL 层模糊测试 GPU 硬件设计的框架。它生成有效的 SIMT 测试程序，并以 ISA 级预言做差分测试；在 Vortex 与 Ventus 两款开源 GPU 上发现 20 个此前未知的 bug，其中 10 个获得 CVE 编号。",
+ "top": "hardware-design-security",
+ "alt": "gpu-accelerator-security",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "hardware fuzzing",
+  "gpu",
+  "rtl",
+  "simt",
+  "differential testing"
+ ]
+}

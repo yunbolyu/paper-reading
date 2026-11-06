@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-186",
+ "tz": "基于 LLM 全局视角推理的真实世界漏洞检测",
+ "az": "",
+ "tl": "用大模型做「全局视角」推理，检测真实世界软件中的漏洞。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "vulnerability detection",
+  "large language model",
+  "global-view reasoning",
+  "code analysis"
+ ]
+}

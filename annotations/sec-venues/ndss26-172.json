@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-172",
+ "tz": "PhantomMap：GPU 辅助的内核利用",
+ "az": "图形处理器（GPU）已成为现代计算中的关键组件，驱动着高性能渲染和并行处理。其中，Arm 的 Mali GPU 是移动设备中部署最广泛的 GPU。与 CPU 一侧成熟而稳健的防御相比，GPU 的防护仍然薄弱。因此，GPU 已成为攻击者绕过 CPU 防御的首选目标。Operation Triangulation 等著名事件已经表明，GPU 侧漏洞可被用于破坏系统安全。尽管威胁日益上升，针对 Mali GPU 的全面而深入的安全分析仍然缺失。为填补这一空白，我们对 Mali GPU 的内存映射机制开展了首次深入的安全分析，发现了两个新的安全弱点：分配与映射解耦，以及缺少物理地址校验。利用这些弱点，我们提出 PhantomMap，一种新颖的 GPU 辅助利用技术，可将受限的堆漏洞转化为强大的物理内存读/写原语，无需特权能力或信息泄露即可绕过主流内核防御。为评估其安全影响，我们开发了一个静态分析器，系统性地识别出所有存在漏洞的映射路径，在两种 Mali 驱动架构上发现了 15 条利用链。我们还基于真实世界的 CVE 开发了 15 个端到端利用，以展示 PhantomMap 的实用性，其中包括 CVE-2025-21836 的首个公开利用。最后，我们设计并实现了一种轻量级的驱动内缓解措施，可消除根本原因，并在 Pixel 6 和 Pixel 7 设备上带来的性能开销极小。",
+ "tl": "分析 Arm Mali GPU 的内存映射机制，发现「分配与映射解耦」和「缺少物理地址校验」两类弱点，据此提出 PhantomMap，把有限的堆漏洞转化为物理内存读写原语。静态分析器在两种驱动架构中找出 15 条利用链，基于真实 CVE 完成 15 个端到端利用，并在 Pixel 6、Pixel 7 上实现了开销很小的驱动内缓解。",
+ "top": "gpu-accelerator-security",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "attack",
+  "defense"
+ ],
+ "kw": [
+  "mali gpu",
+  "kernel exploitation",
+  "gpu driver",
+  "physical memory primitive",
+  "static analysis"
+ ]
+}

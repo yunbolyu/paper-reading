@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-123",
+ "tz": "剖析 Apple 的 Lockdown Mode：跨平台、多版本分析",
+ "az": "",
+ "tl": "跨平台、跨多个版本剖析 Apple 的 Lockdown Mode（锁定模式）。",
+ "top": "mobile-app-ecosystems",
+ "alt": "os-kernel-isolation",
+ "tg": [],
+ "kw": [
+  "lockdown mode",
+  "apple",
+  "ios",
+  "attack surface reduction"
+ ]
+}

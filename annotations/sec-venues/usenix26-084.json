@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-084",
+ "tz": "千滴致命：揭示 Windows 生态中的关键资源泄漏",
+ "az": "Windows 远程服务由于其特权执行和广泛部署，是一个关键的攻击面。在共享服务宿主模型（svchost.exe）下，单个资源耗尽缺陷即可在共驻的多个服务之间引发连带失效。然而，大多数漏洞发现仍以崩溃为中心，因而对不会立即引发异常的、隐蔽且长周期的资源泄漏（例如内存/句柄耗尽）视而不见，同时闭源的 Windows 生态也限制了源码级 sanitizer 的适用性。我们提出 REDOSPECTOR，这是一个用于在不透明的 Windows 二进制程序中发现面向资源的拒绝服务（DoS）漏洞的模糊测试框架。REDOSPECTOR 结合了三部分：（1）通过拦截原生 ntdll 堆例程实现的轻量级进程内基于 hook 的遥测；（2）基于放大的 oracle，通过重复执行与增长趋势分析来识别持续性泄漏；（3）混合式种子生成流水线，利用静态二进制分析和大语言模型（LLM）来触达深层协议状态。在最新版本的 Windows 11（24H2）与 Windows Server Preview 上评估，REDOSPECTOR 在核心服务（包括 MSMQ、Remote Desktop Gateway 和 CDP）中发现了 19 个漏洞，其中 12 个已分配 CVE。Microsoft 确认了 CDP 中的七个预认证 DoS 问题并进行了架构调整，表明 REDOSPECTOR 能够暴露规避常规模糊测试的资源管理不当缺陷。",
+ "tl": "提出 REDOSPECTOR，面向闭源 Windows 二进制、专找资源型 DoS 漏洞的模糊测试框架。它结合三部分：钩住 ntdll 堆例程的进程内遥测、基于重复执行与增长趋势的放大式泄漏判定、静态分析加 LLM 的种子生成。在 Windows 11 24H2 与 Windows Server Preview 的核心服务中发现 19 个漏洞，获分配 12 个 CVE。",
+ "top": "fuzzing-vuln-discovery",
+ "alt": "llm-vuln-discovery-pentest",
+ "tg": [
+  "llm-based"
+ ],
+ "kw": [
+  "fuzzing",
+  "resource leak",
+  "denial of service",
+  "windows services",
+  "binary analysis"
+ ]
+}

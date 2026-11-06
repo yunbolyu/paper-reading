@@ -1,0 +1,16 @@
+{
+ "id": "sp26-118",
+ "tz": "LatORAM：基于横向 stash 与延迟洗牌的 ORAM",
+ "az": "",
+ "tl": "提出 LatORAM，一种基于横向 stash 与延迟洗牌构造的 ORAM 方案。",
+ "top": "encrypted-data-oblivious-retrieval",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "oram",
+  "oblivious ram",
+  "stash",
+  "delayed shuffling",
+  "access pattern hiding"
+ ]
+}

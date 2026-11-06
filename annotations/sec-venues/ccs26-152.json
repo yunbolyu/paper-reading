@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-152",
+ "tz": "利用人体耦合泄漏对智能手机进行击键推断",
+ "az": "",
+ "tl": "利用人体耦合泄漏，推断智能手机上的按键输入。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "sensor-signal-attacks",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "keystroke inference",
+  "body-coupled leakage",
+  "smartphone",
+  "side channel"
+ ]
+}

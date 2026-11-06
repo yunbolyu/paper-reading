@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-401",
+ "tz": "基于改进 Sumcheck 的亚对数线性时间 SNARK",
+ "az": "",
+ "tl": "基于改进的 sum-check 协议，构造亚对数、线性时间的 SNARK。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "snark",
+  "sumcheck",
+  "linear-time prover",
+  "succinct proofs"
+ ]
+}

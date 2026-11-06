@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-179",
+ "tz": "Loongleak：LoongArch CPU 上跨特权边界的架构级数据泄露",
+ "az": "近期研究揭示了广泛部署的 CPU 中存在破坏机密性与完整性的架构级漏洞。x86-64、Arm 和 RISC-V CPU 已受到大量审视，而基于 LoongArch 指令集架构、在中国基础设施中被广泛使用的龙芯处理器却没有。这种分析的缺失在全球安全中留下了关键盲区，尤其是在中国逐步淘汰外国 CPU 的背景下。在本文中，我们发现并分析了 LoongLeak，一种影响多款龙芯 CPU 的新型架构级漏洞。LoongLeak 利用 4 字节浮点加载会从 L1 数据缓存返回陈旧比特位这一行为，使无特权攻击者能够跨安全域（例如内核或 hypervisor）泄露机密数据。我们证明这种泄露是架构级的，不需要计时或侧信道，使攻击者能够对缓存组和偏移进行细粒度控制。我们的案例研究包括从内核中恢复全盘加密的 AES 密钥、从用户态恢复部分 root 密码哈希，以及绕过 ASLR 和栈 canary 等传统软件防御，全部在数秒内完成。LoongLeak 可从无特权的用户空间、容器或虚拟机中利用。我们探索了基于软件的缓解措施，包括浮点模拟，其对浮点密集型应用带来 10× 至 21× 的开销，以及在内核到用户态切换时刷新 L1 数据缓存并同时关闭 SMT 线程。虽然这些缓解措施能够在软件层面有效缓解 LoongLeak，但长期解决方案需要硬件修复。",
+ "tl": "在多款 LoongArch 架构的龙芯 CPU 上发现架构级漏洞 LoongLeak：4 字节浮点加载会返回 L1 数据缓存中的陈旧位，无需计时或侧信道即可让非特权攻击者跨内核或 hypervisor 等安全域泄露数据，可在数秒内从内核恢复全盘加密的 AES 密钥；浮点模拟缓解对浮点密集型应用带来 10 到 21 倍开销。",
+ "top": "transient-execution-side-channels",
+ "alt": "hardware-design-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "loongarch",
+  "cpu vulnerability",
+  "l1 data cache",
+  "cross-privilege data leakage",
+  "aes key recovery"
+ ]
+}

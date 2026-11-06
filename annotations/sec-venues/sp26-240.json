@@ -1,0 +1,18 @@
+{
+ "id": "sp26-240",
+ "tz": "VMSCAPE：揭示并利用云环境中不完整的分支预测器隔离",
+ "az": "",
+ "tl": "提出 VMSCAPE：揭示并利用云环境中分支预测器隔离不完整的问题。",
+ "top": "transient-execution-side-channels",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "branch predictor",
+  "spectre",
+  "virtualization",
+  "cloud isolation",
+  "transient execution"
+ ]
+}

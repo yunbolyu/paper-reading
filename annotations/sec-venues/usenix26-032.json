@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-032",
+ "tz": "自主性是有代价的：检测基于 LLM 的 agent 中由资源滥用引发的拒绝服务漏洞",
+ "az": "基于 LLM 的 agent 近来受到广泛关注。借助大语言模型（LLM）的语义理解能力，这些 agent 能够根据用户请求自主完成复杂任务，例如下载文件和总结内容。然而，由于缺乏全面的资源治理，它们容易被滥用，可能导致资源耗尽和拒绝服务（DoS）状况。在这项工作中，我们对基于 LLM 的 agent 中的资源管理开展了首个系统性安全研究。我们识别出资源生命周期管理的三种代表性模式，每种模式都为 DoS 利用提供了不同的途径。基于这些发现，我们提出 AgentDoS，一种新颖的定向灰盒模糊测试框架，用于检测由资源耗尽引发的 DoS 漏洞。AgentDoS 首先分析 agent 内部的资源生命周期，然后利用 LLM 生成针对具体功能的自然语言种子提示，驱动 agent 过度消耗资源。我们在 20 个广泛使用的开源基于 LLM 的 agent 上评估了 AgentDoS，发现了影响 16 个 agent 的 36 个零日漏洞，其中 15 个 agent 在 GitHub 上的星标数超过 10,000。截至目前，这些漏洞已被分配 15 个 CVE 编号。",
+ "tl": "首次系统研究LLM agent的资源管理，归纳出三种资源生命周期模式，并提出用LLM生成种子提示的定向灰盒模糊测试框架AgentDoS。在20个开源agent中发现影响16个agent的36个零日DoS漏洞，已分配15个CVE。",
+ "top": "llm-agent-security",
+ "alt": "fuzzing-vuln-discovery",
+ "tg": [
+  "llm-based",
+  "attack"
+ ],
+ "kw": [
+  "llm agents",
+  "denial of service",
+  "resource exhaustion",
+  "directed greybox fuzzing"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-441",
+ "tz": "TWIST：通过模型与 token 联合变换实现私有的租户专属 LLM 服务",
+ "az": "",
+ "tl": "提出 TWIST，通过对模型与 token 做联合变换，实现私有的租户专属 LLM 服务。",
+ "top": "private-verifiable-ml",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "llm serving",
+  "private inference",
+  "model transformation",
+  "multi-tenant",
+  "token obfuscation"
+ ]
+}

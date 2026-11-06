@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-234",
+ "tz": "TIPSO-GAN：使用新型优化生成对抗网络检测恶意网络流量",
+ "az": "检测高级网络威胁，尤其是零日漏洞，是网络安全中的重大挑战。本文提出 TIPSO-GAN，一种用于检测恶意流量的优化生成对抗网络（GAN）。TIPSO-GAN 通过将 GAN 训练构建为群体优化问题，利用集体智能求解复杂优化，解决了基于 GAN 的入侵检测系统（IDS）中常见的训练不稳定和模式坍塌等问题。为增强粒子群优化（PSO），TIPSO-GAN 采用三种策略：（1）自适应惯性权重，以平衡探索与利用；（2）多样性保持策略，以防止过早收敛；（3）反馈回路，用于重新初始化停滞的粒子。TIPSO-GAN 将迁移学习与时间衰减多头自注意力机制（Temporal-Decaying Multi-Head Self-Attention）相结合，以优先关注近期特征，有助于检测未见过的恶意流量。目标函数中重构损失与 focal loss 的组合，进一步确保生成逼真的正常样本，同时聚焦于具有挑战性的恶意样本。在 CIC-IDS2018、CICAPT-IIoT2024 和 CIC-DDoS2019 上，TIPSO-GAN 的 F1 分别达到 99.1±0.1、98.9±0.1 和 98.7±0.1，比最强基线高出 0.2–1.0 F1，并超过基于 transformer 的 IDS 模型。在 CICAPT-IIoT2024 上，其宏平均 PR-AUC 达到 0.999±0.002，领先于次优方法（0.960±0.005）。在严格的零日评估下，TIPSO-GAN 在 LOFO 测试中达到 92.3 F1，在跨数据集实验中达到 79–83 F1，同时召回率保持在 0.80 以上。尽管采用了 PSO 增强的训练，TIPSO-GAN 仍保持 0.42 ms 的延迟、约 2400 flows/s 的吞吐量和 2.1 GB 的资源占用，并且在多达 10^8 条流的规模下性能保持稳定。我们的代码见 https://github.com/osampas27/tipsoganmod。",
+ "tl": "提出 TIPSO-GAN：把 GAN 训练建模为改进的粒子群优化问题，并结合迁移学习与时间衰减多头自注意力检测恶意流量；在三个数据集上 F1 为 98.7–99.1，比最强基线高 0.2–1.0，跨数据集零日测试 F1 为 79–83。",
+ "top": "intrusion-detection-dos",
+ "alt": "ml-detection-malware-phishing",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "intrusion detection",
+  "generative adversarial network",
+  "particle swarm optimization",
+  "zero-day detection",
+  "network traffic"
+ ]
+}

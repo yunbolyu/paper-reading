@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-183",
+ "tz": "GALAS：基于子域压缩的紧凑 VOLE-in-the-Head 签名",
+ "az": "",
+ "tl": "提出 GALAS，用子域压缩技术构造紧凑的 VOLE-in-the-Head 签名。",
+ "top": "post-quantum-crypto",
+ "alt": "signatures-credentials-primitives",
+ "tg": [],
+ "kw": [
+  "vole-in-the-head",
+  "digital signatures",
+  "subfield compression",
+  "zero-knowledge"
+ ]
+}

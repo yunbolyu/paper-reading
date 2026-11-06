@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-023",
+ "tz": "面向简洁格基零知识证明的工具包",
+ "az": "",
+ "tl": "提出一个用于构造简洁格基零知识证明的工具包。",
+ "top": "zero-knowledge-proofs",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "zero-knowledge proofs",
+  "lattice-based cryptography",
+  "succinct proofs",
+  "toolkit"
+ ]
+}

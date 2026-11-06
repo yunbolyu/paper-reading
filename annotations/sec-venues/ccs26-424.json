@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-424",
+ "tz": "Thunderbolt:快速异步的链下比特币转账",
+ "az": "",
+ "tl": "提出 Thunderbolt，一种快速的异步比特币链下转账方案。",
+ "top": "private-payments-decentralized-identity",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "bitcoin",
+  "off-chain payments",
+  "asynchronous",
+  "payment channel"
+ ]
+}

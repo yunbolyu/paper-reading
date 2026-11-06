@@ -1,0 +1,16 @@
+{
+ "id": "ccs26-396",
+ "tz": "STMark：利用频率统计对标量与文本数据进行鲁棒水印",
+ "az": "",
+ "tl": "提出 STMark，利用频率统计对标量数据和文本数据做鲁棒水印。",
+ "top": "generative-content-deepfakes-watermarking",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [],
+ "kw": [
+  "data watermarking",
+  "frequency statistics",
+  "scalar data",
+  "textual data",
+  "robustness"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-439",
+ "tz": "TurboRetry：借助现成 DPU 卸载缓解大规模 QUIC 握手洪泛",
+ "az": "现代传输协议 QUIC 旨在提升网络性能与安全性，但它仍然易受握手洪泛攻击。这类攻击通过大量握手请求迫使服务器执行开销高昂的密码学操作，从而耗尽 CPU 资源。QUIC 提供了内置的防御机制，即 Retry 机制，用以缓解此类攻击。然而，我们的实验表明，在大规模 QUIC 握手洪泛下，由于计算开销巨大，它仍可能成为性能瓶颈。本文设计并实现了 TurboRetry，一种拆分式设计，将 Retry 机制卸载到 DPU 上，以高效缓解 QUIC 握手洪泛。TurboRetry 将 Retry 的任务划分为两类，并分别分配给 DPU 和主机。为了保持 QUIC 语义并降低协同开销，TurboRetry 设计了扩展的 Retry token 格式和高效的协作方案。此外，TurboRetry 还将连接授权任务卸载到路径上的 DPA，以进一步提升性能与安全性。评估表明，TurboRetry 大幅优于主机侧实现，吞吐量提升至原来的 10-20 倍。",
+ "tl": "提出 TurboRetry，采用拆分设计把 QUIC 的 Retry 机制卸载到 DPU 上，用来缓解大规模握手洪泛。它扩展了 Retry token 格式，并设计了主机与 DPU 的协作方案。评估中吞吐量为主机侧实现的 10-20 倍。",
+ "top": "intrusion-detection-dos",
+ "alt": "internet-protocols-infrastructure",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "quic",
+  "handshake flood",
+  "dpu offloading",
+  "retry mechanism",
+  "dos mitigation"
+ ]
+}

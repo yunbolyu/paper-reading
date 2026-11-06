@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-093",
+ "tz": "利用虚拟化 GPU 中的 TLB 实施跨虚拟机侧信道攻击",
+ "az": "随着虚拟化 GPU 在云计算中的日益普及，多个租户共享 GPU 所带来的潜在安全影响在很大程度上被忽视了。本文迈出了揭示这些风险的奠基性一步，研究了通过 GPU 微架构组件发生的信息泄露。具体而言，我们针对虚拟化 NVIDIA GPU 中的地址转换后备缓冲器（TLB），开发了一种 Prime+Probe 攻击原语。我们讨论了 GPU 虚拟化环境带来的若干独特挑战，并展示了我们的设计如何有效地克服这些挑战。利用该原语，我们在云环境中开展了两个跨虚拟机侧信道攻击案例研究：一个是在游戏 Counter-Strike 2 中暴露隐藏对手的作弊利用，另一个是识别虚拟桌面用户所浏览网页的网站指纹攻击。据我们所知，这是首次在云环境中针对虚拟化 GPU 演示的侧信道攻击，凸显了此前未知的、值得进一步研究的安全风险。",
+ "tl": "针对虚拟化 NVIDIA GPU 的 TLB 构造 Prime+Probe 攻击原语，解决 GPU 虚拟化环境带来的几项挑战，并在云环境中做了两个跨虚拟机案例：Counter-Strike 2 中暴露隐藏对手的作弊，以及识别虚拟桌面用户所浏览网页的网站指纹攻击。",
+ "top": "gpu-accelerator-security",
+ "alt": "transient-execution-side-channels",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "gpu virtualization",
+  "tlb",
+  "prime+probe",
+  "cross-vm side channel",
+  "website fingerprinting"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-033",
+ "tz": "门限签名方案安全概念的扩展层次结构及对使用它们的协议的自动化分析",
+ "az": "",
+ "tl": "为门限签名方案提出一套扩展的安全概念层级，并对使用门限签名的协议做自动化分析。",
+ "top": "threshold-distributed-keys",
+ "alt": "protocol-analysis-formal",
+ "tg": [
+  "formal-verification"
+ ],
+ "kw": [
+  "threshold signatures",
+  "security notions",
+  "automated protocol analysis",
+  "formal analysis"
+ ]
+}

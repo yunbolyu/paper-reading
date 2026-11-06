@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-122",
+ "tz": "DisarmRAG：通过隐蔽的检索器投毒使检索增强生成中的自我纠正失效",
+ "az": "",
+ "tl": "提出 DisarmRAG：隐蔽地向检索器投毒，使检索增强生成系统的自我纠错能力失效。",
+ "top": "poisoning-backdoors-model-integrity",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "retrieval-augmented generation",
+  "retriever poisoning",
+  "self-correction",
+  "stealthy attack"
+ ]
+}

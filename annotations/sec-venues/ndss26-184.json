@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-184",
+ "tz": "PrivORL：面向离线强化学习的差分隐私合成数据集",
+ "az": "近来，离线强化学习（RL）已成为一种流行的 RL 范式。在离线 RL 中，数据提供方共享预先收集的数据集——既可以是单独的转移（transition），也可以是构成轨迹的转移序列——以便在无需与环境直接交互的情况下训练 RL 模型（也称为 agent）。与传统 RL 相比，离线 RL 节省了与环境的交互，并已在导航任务等关键领域取得成效。与此同时，人们开始担忧离线 RL 数据集中的隐私泄露。为保护离线 RL 数据集中的隐私信息，我们提出了首个差分隐私（DP）离线数据集合成方法 PrivORL，它利用扩散模型和扩散 Transformer，分别在 DP 下合成转移和轨迹。合成数据集随后可以安全地发布，用于下游分析和研究。PrivORL 采用常见的做法：先在公开数据集上预训练合成器，再使用 DP 随机梯度下降（DP-SGD）在敏感数据集上微调。此外，PrivORL 引入了好奇心驱动的预训练，利用好奇心模块的反馈使合成数据集多样化，从而能够生成与敏感数据集高度相似且多样的合成转移和轨迹。在五个敏感离线 RL 数据集上的大量实验表明，在 DP 转移合成和轨迹合成两方面，我们的方法相比基线都取得了更好的效用和保真度。复现包可在 GitHub 仓库获取。",
+ "tl": "提出首个差分隐私的离线强化学习数据集合成方法 PrivORL，用扩散模型合成转移、用扩散 Transformer 合成轨迹，并引入好奇心驱动的预训练。在五个敏感离线 RL 数据集上，效用与保真度都优于基线。",
+ "top": "differential-privacy",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "differential privacy",
+  "offline reinforcement learning",
+  "synthetic dataset",
+  "diffusion model",
+  "dp-sgd"
+ ]
+}

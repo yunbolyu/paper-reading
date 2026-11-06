@@ -1,0 +1,15 @@
+{
+ "id": "ccs26-087",
+ "tz": "刻画并检测 OpenBSD 权限分离程序接口处的缺陷",
+ "az": "",
+ "tl": "刻画 OpenBSD 权限分离程序接口处的缺陷，并对这类缺陷进行检测。",
+ "top": "os-kernel-isolation",
+ "alt": "program-binary-analysis",
+ "tg": [],
+ "kw": [
+  "privilege separation",
+  "openbsd",
+  "interface bugs",
+  "bug detection"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-145",
+ "tz": "MIMIR:面向基于互信息的对抗鲁棒性的掩码图像建模",
+ "az": "视觉 Transformer(ViT)已成为一种基础架构,并是现代视觉-语言模型的骨干。尽管性能出色,ViT 对规避攻击表现出明显的脆弱性,因此需要开发针对其独特架构的专门对抗训练(AT)策略。虽然一种直接的办法可能是把现有 AT 方法应用到 ViT 上,但我们的分析揭示了显著的不兼容性,尤其是对 Generalist(CVPR 2023)和 DBAT(USENIX Security 2024)等最先进(SOTA)方法而言。本文对 ViT 的对抗鲁棒性进行了系统研究,并在其基于自编码器的自监督预训练中提供了新颖的互信息(MI)理论分析。具体而言,我们证明 ViT 自编码器中对抗样本与其隐表示之间的 MI 应通过推导出的 MI 界加以约束。基于这一洞见,我们提出一种自监督 AT 方法 MIMIR,它采用 MI 惩罚项,借助自编码器的掩码图像建模来促进对抗预训练。在 CIFAR-10、Tiny-ImageNet 和 ImageNet-1K 上的大量实验表明,MIMIR 能够持续提升自然准确率与鲁棒准确率,并且在 ImageNet-1K 上优于 SOTA AT 的结果。值得注意的是,MIMIR 对未预见的攻击和常见损坏数据表现出更优的鲁棒性,并且还能抵御对手完全知晓防御机制的自适应攻击。我们的代码和训练好的模型公开于:https://github.com/xiaoyunxxy/MIMIR。",
+ "tl": "针对 ViT 提出自监督对抗训练方法 MIMIR：在掩码图像建模预训练中加入互信息惩罚。在 CIFAR-10、Tiny-ImageNet 和 ImageNet-1K 上，自然精度与鲁棒精度都有提升，其中 ImageNet-1K 上超过现有最优对抗训练结果，也能抵御自适应攻击。",
+ "top": "adversarial-examples-robustness",
+ "alt": "",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "adversarial training",
+  "vision transformer",
+  "mutual information",
+  "masked image modeling",
+  "self-supervised learning"
+ ]
+}

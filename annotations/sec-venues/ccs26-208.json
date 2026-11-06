@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-208",
+ "tz": "iEnFlow：Apple Silicon 上基于条件分支预测的内生控制流攻击",
+ "az": "",
+ "tl": "提出 iEnFlow：在 Apple Silicon 上利用条件分支预测实现内生的控制流攻击。",
+ "top": "transient-execution-side-channels",
+ "alt": "memory-safety-exploitation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "branch prediction",
+  "apple silicon",
+  "control-flow attack",
+  "microarchitecture"
+ ]
+}

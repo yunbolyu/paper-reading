@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-428",
+ "tz": "Token Buncher：保护 LLM 免受有害强化学习微调",
+ "az": "随着大语言模型（LLM）能力不断增强，通过微调进行有害滥用的风险也随之上升。以往大多数研究假定攻击者依赖监督微调（SFT）来实施此类滥用，而我们系统地证明，在计算预算相同的情况下，强化学习（RL）能让攻击者更有效地破坏安全对齐，并协助完成更高级的有害任务。为应对这一新出现的威胁，我们提出 TokenBuncher，这是首个专门针对基于 RL 的有害微调的有效防御。TokenBuncher 抑制 RL 所依赖的基础：模型响应熵。通过约束熵，基于 RL 的微调便无法再利用差异化的奖励信号将模型驱向有害行为。我们通过以熵作为奖励的 RL（entropy-as-reward RL）以及一种旨在防止有害能力升级的 Token Noiser 机制来实现这一防御。在多种模型和 RL 算法上的大量实验表明，TokenBuncher 能够稳健地缓解有害的 RL 微调，同时保持良性任务性能与可微调性。我们的结果凸显出，基于 RL 的有害微调比 SFT 带来更大的系统性风险，而 TokenBuncher 提供了一种有效且通用的防御。",
+ "tl": "系统表明在相同计算预算下，强化学习微调比监督微调更能破坏 LLM 安全对齐；提出 TokenBuncher，以熵作奖励的 RL 与 Token Noiser 机制压低模型响应熵，在多个模型与 RL 算法上缓解有害 RL 微调，同时保留良性任务性能与可微调性",
+ "top": "jailbreak-prompt-injection-alignment",
+ "alt": "poisoning-backdoors-model-integrity",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "harmful fine-tuning",
+  "reinforcement learning",
+  "safety alignment",
+  "response entropy",
+  "llm defense"
+ ]
+}

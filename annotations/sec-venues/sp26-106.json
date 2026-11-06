@@ -1,0 +1,15 @@
+{
+ "id": "sp26-106",
+ "tz": "INSIGHT：自动生成解释以高效识别硬件缺陷与规约不完整",
+ "az": "",
+ "tl": "提出 INSIGHT，自动生成解释，用于更高效地识别硬件 bug 与规约不完备（underspecification）问题",
+ "top": "hardware-design-security",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "hardware bugs",
+  "underspecification",
+  "explanation generation",
+  "hardware verification"
+ ]
+}

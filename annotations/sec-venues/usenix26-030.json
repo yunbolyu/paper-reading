@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-030",
+ "tz": "AttriGuard：通过对工具调用的因果归因防御 LLM agent 中的间接提示注入",
+ "az": "LLM agent 极易受到间接提示注入（IPI）的攻击，攻击者将恶意指令嵌入不可信的工具输出中以劫持执行。现有的大多数防御把 IPI 视为输入层面的语义判别问题，往往无法泛化到未见过的攻击载荷。我们提出了一种新范式——动作层面的因果归因，它通过追问某个特定工具调用「为何」产生来保护 agent。其核心目标是区分有用户意图支撑的工具调用与由不可信观测因果驱动的工具调用。我们用 AttriGuard 实例化这一范式，它是一种基于并行反事实测试的运行时防御。对于每个被提出的工具调用，AttriGuard 通过在外部观测的控制衰减视图下重新执行 agent 来验证该调用的必要性。在技术上，AttriGuard 结合了：用于防止归因混淆的 teacher-forced 影子重放、在保留任务相关信息的同时抑制多种控制通道的分层控制衰减，以及对 LLM 随机性具有稳健性的模糊存活判据。在四个 LLM 和两个 agent 基准上，AttriGuard 在静态攻击下实现了 0% 的 ASR，效用损失可忽略、开销适中。重要的是，在领先防御显著退化的设置下，它面对基于优化的自适应攻击依然保持韧性。",
+ "tl": "提出动作级因果归因防御AttriGuard：对每个工具调用，在弱化外部观测控制的视图下做并行反事实重执行，以抵御间接提示注入。在四个LLM和两个agent基准上，静态攻击下ASR为0%，效用损失可忽略、开销适中；在领先防御显著退化的设置下，面对基于优化的自适应攻击仍保持韧性。",
+ "top": "llm-agent-security",
+ "alt": "jailbreak-prompt-injection-alignment",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "indirect prompt injection",
+  "llm agents",
+  "causal attribution",
+  "counterfactual testing",
+  "tool invocation"
+ ]
+}

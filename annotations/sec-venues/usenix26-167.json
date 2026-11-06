@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-167",
+ "tz": "仅需一个比特向量：具有透明设置的免补集环机密交易",
+ "az": "环机密交易（Ring Confidential Transactions，RingCT）依靠其签名方案来保证交易有效性，同时保护用户隐私。在离散对数设置下，最先进的 RingCT 签名以 Bulletproof 为骨干。本文对现有基于 Bulletproof 的 RingCT 签名进行了深入分析，指出两个普遍存在的低效来源：(i) 由二元约束引入的冗余补集辅助信息（complement advice），以及 (ii) 防御已知离散对数知识（Knowledge-of-Known-Discrete-Logarithm，KKDL）问题所带来的大量开销。我们提出了新技术，消除了第一种低效，并显著降低了第二种。我们引入加权范数内线性论证（Weighted-Norm Inner Linear Argument，WNILA）作为新的压缩支点，并利用它设计零知识证明，在不引入补集辅助信息的情况下刻画 RingCT 中出现的约束。随后，我们采用 Omniring 和 Lin 等人的技术，统一了 ZGSX23 与 BulletCT 提出的 K-Weight 和 K-Link 技术。在此框架之上，我们推导出三种 RingCT 签名方案：UniBit、UniBit+ 和 UniBitRange。我们实现了这三种方案，并在实际参数范围下与 BulletCT 和 Omniring⋆ 进行了基准测试。实验结果表明，签名和验证速度达到 Omniring⋆ 的 2.540 倍；相比 BulletCT，签名速度为其 1.6–2.3 倍，验证速度最高为其 1.65 倍，同时签名大小相当。",
+ "tl": "分析基于 Bulletproof 的 RingCT 签名的两类低效来源，提出 WNILA 作为压缩支点，去掉补集辅助信息。由此构造 UniBit、UniBit+ 与 UniBitRange 三种方案：签名速度为 BulletCT 的 1.6–2.3 倍、验证最高为其 1.65 倍，签名大小相当。",
+ "top": "signatures-credentials-primitives",
+ "alt": "zero-knowledge-proofs",
+ "tg": [],
+ "kw": [
+  "ring confidential transactions",
+  "bulletproofs",
+  "ring signatures",
+  "zero-knowledge proofs",
+  "transparent setup"
+ ]
+}

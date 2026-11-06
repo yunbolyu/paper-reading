@@ -1,0 +1,18 @@
+{
+ "id": "usenix26-249",
+ "tz": "SafeFFI:Rust 及混合语言应用中安全代码与不安全代码边界处的高效 Sanitizer",
+ "az": "不安全的 Rust 代码对于与 C/C++ 库的互操作以及实现底层数据结构是必要的，但它可能在原本内存安全的 Rust 程序中引发内存安全违规。Sanitizer 可以在运行时捕获此类内存错误，但即使对于 Rust 类型系统已保证安全的内存访问，也会引入许多不必要的检查。我们提出 SafeFFI，这是一个用于优化 Rust 二进制文件中内存安全插桩的系统，使检查发生在不安全代码与安全代码的边界处，从而把内存安全的强制执行从 sanitizer 移交给 Rust 类型系统。与以往方法不同，我们的设计避免了昂贵的全程序分析，因此编译期开销显著更低（2.01×，而以往方法超过 5.91×）。在一组流行的 Rust crate 上，SafeFFI 最多可减少 79.63% 的 sanitizer 检查，同时仍能检测出我们数据集中所有已知存在漏洞的 Rust 代码中的内存安全违规。",
+ "tl": "提出 SafeFFI，把 Rust 二进制的消毒器检查移到 unsafe 与 safe 代码的边界，边界之后交给类型系统保证内存安全；不做全程序分析，编译开销为 2.01×（既有方法超过 5.91×）；在所测的常用 crate 上，消毒器检查最多减少 79.63%，仍检出数据集中全部已知漏洞。",
+ "top": "memory-safety-exploitation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "rust",
+  "unsafe code",
+  "sanitizer",
+  "ffi",
+  "memory safety"
+ ]
+}

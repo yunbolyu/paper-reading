@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-157",
+ "tz": "OCCUPY+PROBE：指令粒度的跨特权级分支目标缓冲区侧信道攻击",
+ "az": "近年来，分支目标缓冲区（Branch Target Buffer，BTB）在系统安全研究中引发了严重关注。由于该部件在某些攻击场景下是在逻辑上或物理上共享的，攻击者可滥用它构造侧信道，泄露受害进程的敏感分支信息。然而，现有的 BTB 侧信道攻击要么由于跨特权级隔离机制而无法从用户态泄露内核控制流信息，要么在分支监控上的空间分辨率有限。在本文中，我们提出 Occupy+Probe，这是一种新型的基于驱逐的 BTB 侧信道攻击，它弥补了上述不足，能够直接从用户态成功暴露内核控制流行为。我们的方法首先对 Intel 处理器上与偏移相关的 BTB 更新机制进行了深入的逆向工程，并发现：用户态创建的 BTB 表项可以被内核态表项直接替换，而与底层替换策略和硬件隔离无关，这构成了 Occupy+Probe 的基础。与现有 BTB 侧信道攻击相比，Occupy+Probe 无需攻击者与受害者之间共享表项。此外，它在分支监控上达到了指令级粒度，超过了现有基于驱逐的 BTB 侧信道的空间分辨率。我们通过实验证明，Occupy+Probe 能够在多种 Intel 处理器上以高空间分辨率跨特权边界泄露控制流信息。此外，我们通过针对 Linux 内核 Crypto API 的详细案例研究验证了 Occupy+Probe 的实际有效性，展示了其危及关键内核操作的潜力。另外，与此前基于驱逐的 BTB 侧信道相比，Occupy+Probe 具有提取内核分支标签（tag）值的独特能力，可被利用来破解 KASLR。",
+ "tl": "逆向 Intel 处理器的 BTB 更新机制，发现用户态创建的条目可被内核态条目直接替换。据此提出基于驱逐的跨特权 BTB 侧信道 Occupy+Probe，以指令粒度泄漏内核控制流，并以 Linux 内核 Crypto API 为案例，还可用于破解 KASLR。",
+ "top": "transient-execution-side-channels",
+ "alt": "os-kernel-isolation",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "branch target buffer",
+  "side channel",
+  "cross-privilege",
+  "kaslr",
+  "intel"
+ ]
+}

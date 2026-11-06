@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-385",
+ "tz": "SlowPerception：针对自动驾驶中基于摄像头的感知的物理世界延迟攻击",
+ "az": "",
+ "tl": "提出 SlowPerception，一种在物理世界中针对自动驾驶摄像头感知的延迟攻击。",
+ "top": "autonomous-driving-robotics",
+ "alt": "adversarial-examples-robustness",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "autonomous driving",
+  "latency attack",
+  "camera-based perception",
+  "physical-world attack"
+ ]
+}

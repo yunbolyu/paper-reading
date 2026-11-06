@@ -1,0 +1,18 @@
+{
+ "id": "ndss26-069",
+ "tz": "跨共识可靠广播及其应用",
+ "az": "传统的拜占庭容错协议关注一组节点内部的工作流程。近年来，许多共识应用涉及跨组通信，例如运行复制状态机的基础设施之间的通信、基于分片的协议，以及跨链桥。然而，针对跨组通信的性质建模的工作还很少。在本文中，我们提出了一种名为跨共识可靠广播（cross-consensus reliable broadcast，XRBC）的新原语。XRBC 原语对两个组之间通信的安全性质进行建模，其中至少有一个组运行共识协议。我们在不同假设下给出了 XRBC 的三种构造，并为我们的 XRBC 协议提出三个应用：通过对 Reticulum（NDSS 2024）的案例研究实现的跨分片协调协议、通过对 Chainspace（NDSS 2018）的案例研究实现的跨分片交易协议，以及一种跨链桥解决方案。评估结果表明，我们的协议效率很高，并使不同的应用受益。例如，在对 Reticulum 的案例研究中，我们的方法比原始方法延迟降低了 61.16%。",
+ "tl": "提出跨共识可靠广播原语 XRBC，刻画两组节点间（至少一组运行共识）通信的安全性质，给出三种不同假设下的构造，应用于跨分片协调、跨分片交易与跨链桥；在 Reticulum 案例中延迟比原始方法低 61.16%",
+ "top": "consensus-bft",
+ "alt": "defi-smart-contracts-mev",
+ "tg": [
+  "defense"
+ ],
+ "kw": [
+  "reliable broadcast",
+  "byzantine fault tolerance",
+  "sharding",
+  "cross-chain bridge",
+  "cross-consensus"
+ ]
+}

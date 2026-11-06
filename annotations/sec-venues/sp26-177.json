@@ -1,0 +1,17 @@
+{
+ "id": "sp26-177",
+ "tz": "Revelio：模糊图像仍可泄露你的身份",
+ "az": "",
+ "tl": "Revelio：指出模糊处理后的图像仍可能泄露身份（仅有标题，无摘要）。",
+ "top": "device-sensor-privacy-leaks",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "image blurring",
+  "re-identification",
+  "identity disclosure",
+  "image privacy"
+ ]
+}

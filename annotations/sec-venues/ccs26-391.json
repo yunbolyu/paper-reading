@@ -1,0 +1,14 @@
+{
+ "id": "ccs26-391",
+ "tz": "加速 Sum-Check 证明",
+ "az": "",
+ "tl": "研究如何加快 sum-check 协议中证明方的计算。",
+ "top": "zero-knowledge-proofs",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "sum-check protocol",
+  "prover efficiency",
+  "succinct arguments"
+ ]
+}

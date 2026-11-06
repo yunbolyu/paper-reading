@@ -1,0 +1,15 @@
+{
+ "id": "sp26-034",
+ "tz": "借助一位「朋友」突破异步 MPC 的壁垒",
+ "az": "",
+ "tl": "研究异步安全多方计算，在引入一个「朋友」的设定下突破已有壁垒。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "asynchronous mpc",
+  "secure multi-party computation",
+  "helper party",
+  "fault tolerance"
+ ]
+}

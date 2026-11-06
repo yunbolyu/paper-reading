@@ -1,0 +1,19 @@
+{
+ "id": "sp26-021",
+ "tz": "Signal Double Ratchet 的自动化形式化分析：攻击、修复与安全性证明",
+ "az": "",
+ "tl": "对 Signal 的双棘轮协议做自动化形式化分析，给出攻击、修复方案与安全证明。",
+ "top": "protocol-analysis-formal",
+ "alt": "secure-messaging-e2ee",
+ "tg": [
+  "formal-verification",
+  "attack"
+ ],
+ "kw": [
+  "signal",
+  "double ratchet",
+  "formal analysis",
+  "security proofs",
+  "secure messaging"
+ ]
+}

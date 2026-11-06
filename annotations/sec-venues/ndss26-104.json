@@ -1,0 +1,19 @@
+{
+ "id": "ndss26-104",
+ "tz": "从混淆到明晰：面向安全分析的综合性 JavaScript 反混淆工具",
+ "az": "JavaScript 的广泛采用使其成为恶意攻击者的诱人目标，他们采用复杂的混淆技术来隐藏恶意代码。现有的反混淆工具存在严重局限，极大地限制了其实际效果。现有工具难以处理多样的输入格式，只能应对特定类型的混淆，并且输出晦涩难懂，妨碍人工分析。为应对这些挑战，我们提出了 JSIMPLIFIER，一个综合性的反混淆工具，采用多阶段流水线，包括预处理、基于抽象语法树的静态分析、动态执行追踪，以及由大语言模型（LLM）增强的标识符重命名。我们还引入了多维度评估指标，整合了控制流/数据流分析、代码简化评估、熵度量以及基于 LLM 的可读性评估。我们构建并发布了规模最大的真实世界混淆 JavaScript 数据集，共 44,421 个样本（23,212 个真实环境中的恶意样本 + 21,209 个良性样本）。评估表明，JSIMPLIFIER 优于现有工具：在 20 种混淆技术上具备 100% 的处理能力，在评估子集上达到 100% 的正确率，代码复杂度降低 88.2%，并经多个 LLM 验证可读性提升至原来的 4 倍以上。我们的结果推进了 JavaScript 反混淆研究与实际安全应用的基准。",
+ "tl": "JSimplifier 结合预处理、AST 静态分析、动态执行追踪和 LLM 标识符重命名，对 JavaScript 做反混淆，并发布含 44,421 个样本的真实混淆数据集。工具能处理全部 20 种混淆技术，代码复杂度降低 88.2%，经多个 LLM 评估，可读性提升至原来的 4 倍以上。",
+ "top": "malware-analysis-obfuscation",
+ "alt": "program-binary-analysis",
+ "tg": [
+  "benchmark-dataset",
+  "llm-based"
+ ],
+ "kw": [
+  "javascript deobfuscation",
+  "abstract syntax tree",
+  "dynamic tracing",
+  "obfuscation",
+  "malicious javascript"
+ ]
+}

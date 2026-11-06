@@ -1,0 +1,16 @@
+{
+ "id": "usenix26-262",
+ "tz": "Shadowfax：面向 AKEM 的混合安全性与可否认性",
+ "az": "随着密码协议向后量子安全过渡，大多数协议采用结合经典假设与后量子假设的混合方案。这种转变往往以牺牲效率、紧凑性甚至安全性为代价。可否认性便是其中一种性质，它使用户能够合理地否认自己是某些可能带来罪证的消息的作者。X3DH 密钥协商（用于 Signal 和 WhatsApp）等经典协议提供可否认性，而 PQXDH 和 Apple iMessage 的 PQ3 等后量子协议则不提供。本工作针对这一空白，研究如何在后量子协议中高效地保持可否认性。具体而言，我们为认证密钥封装机制（AKEM）提出了两种混合方案。第一种是黑盒构造，当两个组成 AKEM 均具备可否认性时，它能保持可否认性。第二种是 Shadowfax，一种实现混合安全性的非黑盒 AKEM，集成了经典的非交互式密钥交换、后量子密钥封装机制和后量子环签名。Shadowfax 在不诚实接收方和诚实接收方两种设置下均满足可否认性：前者依赖统计安全性，后者依赖单一的前量子或后量子假设。最后，我们给出了 Shadowfax 的若干可移植实现。当使用标准化组件（ML-KEM 和 Falcon）实例化时，Shadowfax 的密文为 1728 字节、公钥为 2036 字节，在 Apple M1 Pro 上封装和解封装的开销分别为 1.8M 和 0.7M 个周期。",
+ "tl": "针对后量子协议丧失可否认性的问题，提出两种混合 AKEM：一种是保持可否认性的黑盒构造，另一种是结合经典 NIKE、后量子 KEM 与后量子环签名的 Shadowfax。以 ML-KEM 与 Falcon 实例化时，密文 1728 字节，公钥 2036 字节。",
+ "top": "post-quantum-crypto",
+ "alt": "secure-messaging-e2ee",
+ "tg": [],
+ "kw": [
+  "authenticated kem",
+  "deniability",
+  "hybrid security",
+  "ring signature",
+  "ml-kem"
+ ]
+}

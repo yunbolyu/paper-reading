@@ -1,0 +1,19 @@
+{
+ "id": "usenix26-166",
+ "tz": "JScamd：用于检测 JavaScript 中密码学 API 误用的自动化静态污点分析框架",
+ "az": "密码学 API 对应用安全至关重要，但开发者频繁的误用导致了广泛存在的漏洞。由于 JavaScript 的动态语义和碎片化的密码库生态，检测其中的密码学误用颇具挑战：这使得静态分析工具难以准确建模数据流，也难以覆盖非标准或不断演进的库，从而导致较高的漏报率。本文提出 JScamd，一个用于大规模检测 JavaScript 中密码学误用的静态分析框架。JScamd 集成了增强的程序表示引擎、LLM 辅助的污点规则生成流水线以及精确的静态污点分析引擎，以应对 JavaScript 的动态特性。基于系统定义的 16 条密码学安全约束，JScamd 自动分析密码学 API，识别安全敏感的污点源（source）与汇（sink），并合成全面的污点分析规则。这一设计能够在多样的 JavaScript 库和应用场景中准确检测密码学误用。我们在 322 个被广泛采用的 JavaScript 项目上进行了全面的大规模评估。JScamd 检测到 1,059 处误用，精确率达 97.78%，显著优于三种最先进的工具。我们的分析还进一步发现了此前未知的漏洞，并因此获得 41 个 CVE 编号。这些结果表明，JScamd 有效地在密码学安全规范与 JavaScript 生态规模的漏洞检测之间架起了桥梁。",
+ "tl": "提出 JScamd，结合增强的程序表示、LLM 辅助生成污点规则和静态污点分析，检测 JavaScript 中的密码 API 误用。在 322 个项目中检出 1,059 处误用，精度 97.78%，优于三款现有工具，并获得 41 个 CVE。",
+ "top": "program-binary-analysis",
+ "alt": "crypto-implementation-security",
+ "tg": [
+  "defense",
+  "llm-based",
+  "industrial-or-large-scale"
+ ],
+ "kw": [
+  "cryptographic api misuse",
+  "static taint analysis",
+  "javascript",
+  "taint rule generation"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sp26-160",
+ "tz": "通过 GPU 命令队列争用在隔离的浏览器实例之间构建实用隐蔽信道",
+ "az": "",
+ "tl": "利用 GPU 命令队列争用，在相互隔离的浏览器实例之间构建一条实用的隐蔽信道。",
+ "top": "gpu-accelerator-security",
+ "alt": "browser-security",
+ "tg": [
+  "attack"
+ ],
+ "kw": [
+  "covert channel",
+  "gpu command queue",
+  "contention",
+  "browser isolation"
+ ]
+}

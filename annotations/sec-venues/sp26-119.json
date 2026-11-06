@@ -1,0 +1,15 @@
+{
+ "id": "sp26-119",
+ "tz": "基于格的门限盲签名",
+ "az": "",
+ "tl": "研究并构造基于格的门限盲签名方案。",
+ "top": "signatures-credentials-primitives",
+ "alt": "post-quantum-crypto",
+ "tg": [],
+ "kw": [
+  "blind signatures",
+  "threshold signatures",
+  "lattice-based cryptography",
+  "post-quantum"
+ ]
+}

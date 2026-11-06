@@ -1,0 +1,18 @@
+{
+ "id": "ccs26-453",
+ "tz": "基于 LLM 辅助 TLA+ 的共识协议验证：以拜占庭可靠广播为例的案例研究",
+ "az": "",
+ "tl": "以拜占庭可靠广播为案例，研究借助 LLM 编写 TLA+ 规约，并以此验证共识协议。",
+ "top": "llm-vuln-discovery-pentest",
+ "alt": "consensus-bft",
+ "tg": [
+  "llm-based",
+  "formal-verification"
+ ],
+ "kw": [
+  "tla+",
+  "byzantine reliable broadcast",
+  "consensus verification",
+  "llm-assisted specification"
+ ]
+}

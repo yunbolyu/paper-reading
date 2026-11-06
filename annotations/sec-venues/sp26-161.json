@@ -1,0 +1,15 @@
+{
+ "id": "sp26-161",
+ "tz": "基于可约简零分享的实用多方隐私集合求交",
+ "az": "",
+ "tl": "提出一种基于可约简零分享的实用多方隐私集合求交（PSI）协议。",
+ "top": "mpc-fhe",
+ "alt": "",
+ "tg": [],
+ "kw": [
+  "private set intersection",
+  "multi-party computation",
+  "zero-sharing",
+  "secure computation"
+ ]
+}

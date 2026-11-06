@@ -1,0 +1,17 @@
+{
+ "id": "ccs26-187",
+ "tz": "8 秒内消失：揭示在公共容器镜像仓库上运作的恶意 bot",
+ "az": "",
+ "tl": "揭示在公共容器镜像仓库上运作的恶意 bot。",
+ "top": "attack-campaign-measurement",
+ "alt": "supply-chain-patching",
+ "tg": [
+  "measurement"
+ ],
+ "kw": [
+  "container registry",
+  "malicious bots",
+  "docker hub",
+  "supply chain"
+ ]
+}

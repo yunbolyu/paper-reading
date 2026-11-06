@@ -1,0 +1,16 @@
+{
+ "id": "sp26-174",
+ "tz": "通过内存取证恢复并重托管移动端本地 LLM 的对话与上下文",
+ "az": "",
+ "tl": "通过内存取证，恢复并重新托管移动端本地 LLM 的对话与上下文（仅有标题，无摘要）。",
+ "top": "mobile-app-ecosystems",
+ "alt": "model-privacy-extraction-unlearning",
+ "tg": [],
+ "kw": [
+  "memory forensics",
+  "on-device llm",
+  "mobile",
+  "conversation recovery",
+  "rehosting"
+ ]
+}
