@@ -253,6 +253,19 @@ a{color:var(--se);text-underline-offset:2px}
 .cat{color:var(--se);background:var(--se-soft);padding:2px 8px;border-radius:2px}
 .cat b{font-weight:600}
 .cat-alt{color:var(--muted)}
+/* 阅读标记：未读 / 已读 / 精读 */
+.row-btn{position:relative}
+.ti,.ti-zh{padding-right:136px}
+.rd{position:absolute;right:4px;top:12px;display:inline-flex;border:1px solid var(--line);border-radius:2px;background:var(--surface)}
+.rd button{border:0;background:none;padding:2px 9px;font-family:var(--cjk);font-size:11px;line-height:1.55;color:var(--muted);white-space:nowrap;cursor:pointer}
+.rd button+button{border-left:1px solid var(--line)}
+@media (pointer:coarse){.rd button{padding:9px 11px}}
+.rd button:hover{color:var(--se)}
+.rd button[aria-pressed="true"]{background:var(--surface-2);color:var(--ink)}
+.rd button[data-mark="read"][aria-pressed="true"]{background:var(--se);color:var(--surface)}
+.rd button[data-mark="close"][aria-pressed="true"]{background:var(--gold);color:var(--surface)}
+.row[data-mark="read"] .ti,.row[data-mark="read"] .ti-zh{color:var(--muted)}
+.only{padding:2px 0 12px}
 .sess{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:0;padding:20px 4px 7px;border-bottom:1px solid var(--ink);font-weight:400}
 .sess b{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.3}
 .sess span{font-family:var(--mono);font-size:11px;color:var(--muted)}
@@ -316,6 +329,9 @@ a{color:var(--se);text-underline-offset:2px}
   .meta{flex-direction:row;align-items:center;flex-wrap:wrap;width:auto;grid-row:auto;grid-column:2}
   .row-btn{grid-template-columns:minmax(0,1fr)}
   .ti,.ti-zh,.tldr,.rowtags,.cats{grid-column:1}
+  .ti,.ti-zh{padding-right:0}
+  .rd{position:static;margin:6px 0 0 auto}
+  .au{flex-basis:100%}
   .meta{grid-column:1}
 }
 @media (max-width:520px){
@@ -371,7 +387,7 @@ const topicOf = {}, themeOfTopic = {};
 THEMES.forEach(th => th.topics.forEach(t => { topicOf[t.id] = t; themeOfTopic[t.id] = th; }));
 const tagName = {}; TAGS.forEach(t => tagName[t.id] = t.zh);
 
-const state = { topic:null, theme:null, venues:new Set(), q:"", limit:60, open:new Set(), order:"topic" };
+const state = { topic:null, theme:null, venues:new Set(), q:"", limit:60, open:new Set(), order:"topic", only:null };
 
 /* 保持源数据顺序（按会议、再按会议列表顺序） */
 P.forEach((p,i) => { p._i = i; });
@@ -405,6 +421,28 @@ function setOrder(o){
   state.order = o; state.limit = 60;
   history.replaceState(null, "", o === "topic" ? location.pathname + location.search : "#" + o);
 }
+
+/* ---------- 阅读标记：按论文 id 存在这个浏览器里，没标的就是未读 ---------- */
+const LS = "paper-reading:se-venues";
+const MARKS = [["new","未读"],["read","已读"],["close","精读"]];
+let marks = {}, saved = true, inView = [];
+function loadMarks(){ try { marks = JSON.parse(localStorage.getItem(LS) || "{}").marks || {}; } catch(e){} }
+function setMark(id, m){
+  loadMarks();   // 别的标签页可能刚标过，先读再写
+  if (m === "new") delete marks[id]; else marks[id] = m;
+  try { localStorage.setItem(LS, JSON.stringify({marks})); saved = true; } catch(e){ saved = false; }
+}
+function paintMarks(){
+  document.querySelectorAll(".row").forEach(r => {
+    const m = marks[r.dataset.pid] || "new"; r.dataset.mark = m;
+    r.querySelectorAll("[data-mark]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mark === m));
+  });
+  const n = {}; inView.forEach(p => { const m = marks[p.id] || "new"; n[m] = (n[m]||0) + 1; });
+  document.querySelectorAll("[data-only]").forEach(b => { b.querySelector("b").textContent = n[b.dataset.only] || 0; });
+  const w = document.getElementById("unsaved"); if (w) w.hidden = saved;
+}
+loadMarks();
+window.addEventListener("storage", e => { if (e.key === LS){ loadMarks(); paintMarks(); } });
 
 /* ---------- search index ---------- */
 P.forEach(p => {
@@ -482,6 +520,7 @@ function paperRow(p){
       ${p.tl?`<span class="tldr">▸ ${hl(p.tl)}</span>`:""}
       <span class="rowtags">
         <button class="row-toggle" type="button" data-toggle aria-expanded="false">展开摘要 · 中英对照</button>
+        <span class="rd" role="group" aria-label="阅读标记">${MARKS.map(([m,zh])=>`<button type="button" data-mark="${m}">${zh}</button>`).join("")}</span>
         <span class="au">${esc(p.au.length>4 ? p.au[0] + " … " + p.au[p.au.length-1] : p.au.join(", "))}${p.au.length>4?` · ${p.au.length} 人`:""}</span>
         ${topicTag}${tags}
       </span>
@@ -567,14 +606,20 @@ function renderMain(){
     link = `<p class="head-def zh"><a href="${esc(ORDER[v].url)}#${byList ? "event-overview" : "program"}" target="_blank" rel="noopener">打开官网这一页 ↗</a></p>`;
   }
 
+  inView = list;
+  if (state.only) list = list.filter(p => (marks[p.id] || "new") === state.only);
+  const only = `<div class="chips only"><span class="lbl">只看</span>${MARKS.map(([m,zh])=>
+    `<button class="chip" type="button" data-only="${m}" aria-pressed="${state.only===m}">${zh} <b></b></button>`).join("")}
+    <span class="cat-alt" id="unsaved" hidden>这个浏览器不让网页保存数据，关掉页面后标记会丢</span></div>`;
   const shown = official() ? list : list.slice(0, state.limit);
   main.innerHTML =
     `<div class="head"><h2 class="zh">${esc(title)}</h2><span class="en">${esc(sub)}</span>
        <span class="n">${list.length} papers</span></div>
      ${def?`<p class="head-def zh">${esc(def)}</p>`:""}${link}
-     ${kws?`<div class="head-kw">${kws}</div>`:'<div style="height:8px"></div>'}
+     ${kws?`<div class="head-kw">${kws}</div>`:'<div style="height:8px"></div>'}${only}
      ${shown.length ? `<div class="list">${listHTML(shown)}</div>` : `<p class="empty">没有符合当前筛选条件的论文。</p>`}
      ${list.length>shown.length?`<button class="more" type="button" id="moreBtn">再显示 ${Math.min(60,list.length-shown.length)} 篇（共 ${list.length} 篇）</button>`:""}`;
+  paintMarks();
 }
 
 function render(){ syncChips(); renderCounts(); renderTree(); renderMain(); }
@@ -629,6 +674,11 @@ document.addEventListener("click", e => {
 
   if (e.target.closest("#resetBtn")){ state.topic=null; state.theme=null; state.limit=60; render(); return; }
   if (e.target.closest("#moreBtn")){ state.limit+=60; renderMain(); return; }
+
+  const mk = e.target.closest("button[data-mark]");
+  if (mk){ setMark(mk.closest(".row").dataset.pid, mk.dataset.mark); paintMarks(); return; }   // 只改颜色和篇数，不重排，正在看的不会跳走
+  const on = e.target.closest("[data-only]");
+  if (on){ state.only = state.only === on.dataset.only ? null : on.dataset.only; state.limit=60; renderMain(); return; }
 
   const tg = e.target.closest("[data-toggle]");   // 只有点「展开摘要」才展开，点标题、作者、空白处都不动
   if (tg){

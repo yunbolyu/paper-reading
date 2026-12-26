@@ -63,6 +63,9 @@ S&P / CCS 只有标题作者，摘要按标题从 arXiv 补（`tools/match_arxiv
 录用列表和 ledger 对不上就报错、不写文件。它和 `ledger.js` 分开存，因为后者的源文件不在仓库里，重导出会把塞进去的字段冲掉。
 sec-venues 没有这份数据，生成器会去掉载入它的那行，页面就不显示「顺序」按钮。
 
+**会议页每篇可标「未读 / 已读 / 精读」**（2026-12-26 用户要求加），只存在读者浏览器的 localStorage：`paper-reading:se-venues`，安全四大会是 `paper-reading:sec-venues`。
+标记按论文 `id` 存，所以重新导出 ledger 时已有论文的 id 不能变，否则读者的标记会错位。
+
 **se-venues 的源数据带个人相关度字段。** 它来自 Conference Paper Atlas（SE 四大会 + AI 三会合在一起
 的那个 artifact），每篇有 `rel` / `rn`——按个人研究方向打的相关度与理由。`tools/build_se_venues.py`
 用白名单把它们挡在外面，SE 这半的 `rel` 还恒为 `core`，本来也没有信息量。

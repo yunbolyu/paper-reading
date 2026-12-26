@@ -22,6 +22,8 @@ REPLACEMENTS = [
     ("ICSE · FSE · ASE · ISSTA 2026 research tracks · 全部录用论文",
      "IEEE S&amp;P · USENIX Security · CCS · NDSS 2026 · 全部录用论文", 1),
     ("window.__SE_ATLAS__", "window.__SEC_ATLAS__", 1),
+    # 阅读标记每个合集各存一份
+    ('const LS = "paper-reading:se-venues";', 'const LS = "paper-reading:sec-venues";', 1),
     # 安全四大会没有抓官网顺序：不载入 order.js，页面就不会显示「顺序」按钮
     ('<script src="data/order.js"></script>\n', "", 1),
     ('const VENUES = ["ICSE 2026","FSE 2026","ASE 2026","ISSTA 2026"];',
