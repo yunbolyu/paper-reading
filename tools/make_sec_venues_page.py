@@ -22,6 +22,8 @@ REPLACEMENTS = [
     ("ICSE · FSE · ASE · ISSTA 2026 research tracks · 全部录用论文",
      "IEEE S&amp;P · USENIX Security · CCS · NDSS 2026 · 全部录用论文", 1),
     ("window.__SE_ATLAS__", "window.__SEC_ATLAS__", 1),
+    # 安全四大会没有抓官网顺序：不载入 order.js，页面就不会显示「顺序」按钮
+    ('<script src="data/order.js"></script>\n', "", 1),
     ('const VENUES = ["ICSE 2026","FSE 2026","ASE 2026","ISSTA 2026"];',
      'const VENUES = ["IEEE S&P 2026","USENIX Security 2026","ACM CCS 2026","NDSS 2026"];\n'
      'const SHORT = {"IEEE S&P 2026":"S&P","USENIX Security 2026":"USENIX","ACM CCS 2026":"CCS","NDSS 2026":"NDSS"};', 1),

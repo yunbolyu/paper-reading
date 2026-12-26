@@ -246,6 +246,18 @@ a{color:var(--se);text-underline-offset:2px}
 .tag{font-family:var(--mono);font-size:9.5px;color:var(--muted);border:1px solid var(--line);
   padding:1px 5px;border-radius:2px;white-space:nowrap}
 .au{font-family:var(--sans);font-size:11.5px;color:var(--muted);line-height:1.4}
+/* 按官网顺序看：序号、主题标签、场次标题 */
+.no{font-family:var(--mono);font-size:15px;font-weight:500;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.no i{font-style:normal;font-size:10px;color:var(--muted)}
+.cats{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:3px 0 1px;font-family:var(--cjk);font-size:12px;line-height:1.45}
+.cat{color:var(--se);background:var(--se-soft);padding:2px 8px;border-radius:2px}
+.cat b{font-weight:600}
+.cat-alt{color:var(--muted)}
+.sess{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:0;padding:20px 4px 7px;border-bottom:1px solid var(--ink);font-weight:400}
+.sess b{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.3}
+.sess span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.sess .n{margin-left:auto}
+#main{scroll-margin-top:calc(var(--topbar,112px) + 10px)}
 
 .panel{padding:0 4px 20px 120px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-items:start}
 .panel h4{
@@ -297,12 +309,13 @@ a{color:var(--se);text-underline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 @media (max-width:1080px){
+  .topbar.official{top:calc(-1 * var(--mast,0px))}   /* 官网顺序要一路往下翻：窄屏上标题和计数滚走，只留搜索和按钮 */
   .shell{grid-template-columns:1fr;gap:18px}
   .rail{position:static;max-height:none}
   .panel{padding-left:4px;grid-template-columns:1fr;gap:18px}
   .meta{flex-direction:row;align-items:center;flex-wrap:wrap;width:auto;grid-row:auto;grid-column:2}
   .row-btn{grid-template-columns:minmax(0,1fr)}
-  .ti,.ti-zh,.tldr,.rowtags{grid-column:1}
+  .ti,.ti-zh,.tldr,.rowtags,.cats{grid-column:1}
   .meta{grid-column:1}
 }
 @media (max-width:520px){
@@ -330,6 +343,7 @@ a{color:var(--se);text-underline-offset:2px}
       <kbd>/</kbd>
     </label>
     <div class="chips" id="venues"><span class="lbl">Venue</span></div>
+    <div class="chips" id="orders" hidden><span class="lbl">顺序</span></div>
   </div>
 </div>
 </div>
@@ -357,11 +371,40 @@ const topicOf = {}, themeOfTopic = {};
 THEMES.forEach(th => th.topics.forEach(t => { topicOf[t.id] = t; themeOfTopic[t.id] = th; }));
 const tagName = {}; TAGS.forEach(t => tagName[t.id] = t.zh);
 
-const state = { topic:null, theme:null, venues:new Set(), q:"", limit:60, open:new Set() };
+const state = { topic:null, theme:null, venues:new Set(), q:"", limit:60, open:new Set(), order:"topic" };
 
 /* 保持源数据顺序（按会议、再按会议列表顺序） */
 P.forEach((p,i) => { p._i = i; });
-function ordered(xs){ return xs.slice().sort((a,b) => a._i-b._i); }
+function ordered(xs){
+  const r = rank[state.order];
+  return xs.slice().sort((a,b) => r ? r[a.id]-r[b.id] : a._i-b._i);
+}
+
+/* ---------- 官网顺序 ----------
+   data/order.js：每个会议的录用列表顺序和日程（tools/fetch_se_order.py 抓的）。没有这份数据的合集不显示「顺序」按钮。
+   官网一次只看一个会，所以这两种顺序下会议是单选，切回「按主题」时恢复原来的筛选。 */
+const ORDER = window.__SE_ORDER__ || null;
+const ORDERS = [["topic","按主题"],["list","官网列表"],["sessions","官网日程"]];
+const rank = { list:{}, sessions:{} }, sessOf = {}, nowTitle = {};
+if (ORDER) VENUES.forEach(v => {
+  const o = ORDER[v]; if (!o) return;
+  let n = 0;
+  o.list.forEach((id,i) => { rank.list[id] = i+1; });
+  o.sessions.forEach(s => s.ids.forEach(id => { rank.sessions[id] = ++n; sessOf[id] = s; }));
+  o.list.forEach(id => { if (!rank.sessions[id]) rank.sessions[id] = ++n; });   // 日程里找不到的放最后
+  Object.assign(nowTitle, o.renamed);
+});
+const official = () => state.order !== "topic";
+function setOrder(o){
+  if (o !== "topic" && !official()){
+    state.savedVenues = state.venues;
+    state.venues = new Set([VENUES.find(v => state.venues.has(v)) || VENUES[0]]);
+    state.topic = null; state.theme = null;
+  }
+  if (o === "topic" && official()) state.venues = state.savedVenues;
+  state.order = o; state.limit = 60;
+  history.replaceState(null, "", o === "topic" ? location.pathname + location.search : "#" + o);
+}
 
 /* ---------- search index ---------- */
 P.forEach(p => {
@@ -421,16 +464,21 @@ function renderTree(){
 function paperRow(p){
   const th = themeOfTopic[p.top], tp = topicOf[p.top];
   const tags = (p.tg||[]).map(t=>`<span class="tag">${esc(tagName[t]||t)}</span>`).join("");
-  const topicTag = state.topic ? "" : `<span class="tag">${esc(tp?tp.zh:p.top)}</span>`;
+  const topicTag = state.topic || official() ? "" : `<span class="tag">${esc(tp?tp.zh:p.top)}</span>`;
+  const no = official() ? `<span class="no">${rank[state.order][p.id]}<i> / ${ORDER[p.v].list.length}</i></span>` : "";
+  const cats = !official() ? "" : `<span class="cats"><span class="cat"><b>${esc(th?th.zh:"")}</b> › ${esc(tp?tp.zh:p.top)}</span>${
+    p.alt&&topicOf[p.alt]?`<span class="cat-alt">次选：${esc(topicOf[p.alt].zh)}</span>`:""}${
+    state.order==="list"&&sessOf[p.id]?`<span class="cat-alt">官网场次：${esc(sessOf[p.id].name)}</span>`:""}</span>`;
   return `<article class="row" data-pid="${p.id}">
     <button class="row-btn" type="button" aria-expanded="false">
       <span class="meta">
-        <span class="ven se">${esc(p.v)}</span>
+        ${no}<span class="ven se">${esc(p.v)}</span>
         <span class="kind">${esc(p.k)}</span>
         ${p.aw?`<span class="award">★ ${esc(p.aw)}</span>`:""}
       </span>
       <span class="ti">${hl(p.t)}</span>
-      ${p.tz?`<span class="ti-zh">${hl(p.tz)}</span>`:""}
+      ${official()&&nowTitle[p.id]?`<span class="tldr">官网现在的标题：${esc(nowTitle[p.id])}</span>`:""}
+      ${p.tz?`<span class="ti-zh">${hl(p.tz)}</span>`:""}${cats}
       ${p.tl?`<span class="tldr">▸ ${hl(p.tl)}</span>`:""}
       <span class="rowtags">
         <span class="row-toggle" data-toggle>展开摘要 · 中英对照</span>
@@ -460,11 +508,24 @@ function panelHTML(p){
   </div>`;
 }
 
+/* 官网日程：换场次时插一行场次标题 */
+function listHTML(xs){
+  if (state.order !== "sessions") return xs.map(paperRow).join("");
+  const n = new Map(); xs.forEach(p => n.set(sessOf[p.id], (n.get(sessOf[p.id])||0)+1));
+  let last = null;
+  return xs.map(p => {
+    const s = sessOf[p.id], head = s === last ? "" : `<h3 class="sess"><b>${esc(s?s.name:"没有排进日程")}</b>${
+      s&&s.day?`<span>${esc([s.day,s.time,s.room].filter(Boolean).join(" · "))}</span>`:""}<span class="n">${n.get(s)} 篇</span></h3>`;
+    last = s;
+    return head + paperRow(p);
+  }).join("");
+}
+
 function renderMain(){
   const main = document.getElementById("main");
   const cur = pool();
 
-  if (!state.topic && !state.theme && !state.q) {
+  if (!state.topic && !state.theme && !state.q && !official()) {
     const byTheme = {};
     cur.forEach(p => { const th=themeOfTopic[p.top]; if(th){ (byTheme[th.id] ||= {}); byTheme[th.id][p.v]=(byTheme[th.id][p.v]||0)+1; } });
     main.innerHTML =
@@ -484,7 +545,7 @@ function renderMain(){
     return;
   }
 
-  let list, title, sub, def = "", kws = "";
+  let list, title, sub, def = "", kws = "", link = "";
   if (state.topic) {
     const tp = topicOf[state.topic], th = themeOfTopic[state.topic];
     list = cur.filter(p => p.top === state.topic);
@@ -495,21 +556,33 @@ function renderMain(){
     const ids = new Set(th.topics.map(t=>t.id));
     list = cur.filter(p => ids.has(p.top));
     title = th.zh; sub = th.en; def = th.blurb;
-  } else {
+  } else if (state.q) {
     list = cur; title = "搜索结果"; sub = `“${state.q}”`;
+  } else {
+    const v = [...state.venues][0], byList = state.order === "list";
+    list = cur; title = `${v} · ${byList ? "官网录用列表的顺序" : "官网日程的顺序"}`; sub = byList ? "Accepted Papers" : "Program";
+    def = (byList ? "和官网研究轨道页的 Accepted Papers 标签页同一个顺序，可以对着往下看。"
+                  : "和官网研究轨道页的 Program 标签页同一个顺序：日期、时段、场次。只列研究轨道的论文，茶歇和其他轨道的报告不列。")
+        + "标题下的色块是这篇的主题 › 子题；在 Topics 里点一个主题就只看那一类，顺序不变。";
+    link = `<p class="head-def zh"><a href="${esc(ORDER[v].url)}#${byList ? "event-overview" : "program"}" target="_blank" rel="noopener">打开官网这一页 ↗</a></p>`;
   }
 
-  const shown = list.slice(0, state.limit);
+  const shown = official() ? list : list.slice(0, state.limit);
   main.innerHTML =
     `<div class="head"><h2 class="zh">${esc(title)}</h2><span class="en">${esc(sub)}</span>
        <span class="n">${list.length} papers</span></div>
-     ${def?`<p class="head-def zh">${esc(def)}</p>`:""}
+     ${def?`<p class="head-def zh">${esc(def)}</p>`:""}${link}
      ${kws?`<div class="head-kw">${kws}</div>`:'<div style="height:8px"></div>'}
-     ${shown.length ? `<div class="list">${shown.map(paperRow).join("")}</div>` : `<p class="empty">没有符合当前筛选条件的论文。</p>`}
+     ${shown.length ? `<div class="list">${listHTML(shown)}</div>` : `<p class="empty">没有符合当前筛选条件的论文。</p>`}
      ${list.length>shown.length?`<button class="more" type="button" id="moreBtn">再显示 ${Math.min(60,list.length-shown.length)} 篇（共 ${list.length} 篇）</button>`:""}`;
 }
 
-function render(){ renderCounts(); renderTree(); renderMain(); }
+function render(){ syncChips(); renderCounts(); renderTree(); renderMain(); }
+function syncChips(){
+  document.querySelector(".topbar").classList.toggle("official", official());
+  document.querySelectorAll("[data-venue]").forEach(b => b.setAttribute("aria-pressed", state.venues.has(b.dataset.venue)));
+  document.querySelectorAll("[data-order]").forEach(b => b.setAttribute("aria-pressed", state.order === b.dataset.order));
+}
 
 /* ---------- controls ---------- */
 const venWrap = document.getElementById("venues");
@@ -519,13 +592,25 @@ VENUES.forEach(v => {
   b.textContent = v; b.setAttribute("aria-pressed","false"); b.dataset.venue = v;
   venWrap.appendChild(b);
 });
+if (ORDER){
+  const ordWrap = document.getElementById("orders");
+  ORDERS.forEach(([id,zh]) => {
+    const b = document.createElement("button");
+    b.type="button"; b.className = "chip zh"; b.textContent = zh; b.setAttribute("aria-pressed","false"); b.dataset.order = id;
+    ordWrap.appendChild(b);
+  });
+  ordWrap.hidden = false;
+}
 
 document.addEventListener("click", e => {
   const ven = e.target.closest("[data-venue]");
   if (ven){ const v=ven.dataset.venue;
-    if(state.venues.has(v)) state.venues.delete(v); else state.venues.add(v);
-    ven.setAttribute("aria-pressed", state.venues.has(v));
+    if(official()) state.venues = new Set([v]);
+    else if(state.venues.has(v)) state.venues.delete(v); else state.venues.add(v);
     state.limit=60; render(); return; }
+
+  const od = e.target.closest("[data-order]");
+  if (od){ setOrder(od.dataset.order); render(); syncTopbar(); document.getElementById("main").scrollIntoView({block:"start"}); return; }
 
   const tc = e.target.closest("[data-theme-card]");
   if (tc){ state.theme=tc.dataset.themeCard; state.topic=null; state.open.add(state.theme);
@@ -573,14 +658,17 @@ document.addEventListener("keydown", e => {
 });
 
 function syncTopbar(){
-  const h = document.querySelector(".topbar").offsetHeight;
-  document.documentElement.style.setProperty("--topbar", h + "px");
+  const bar = document.querySelector(".topbar"), root = document.documentElement.style;
+  root.setProperty("--mast", bar.querySelector(".mast").offsetHeight + "px");
+  root.setProperty("--topbar", bar.offsetHeight + (parseFloat(getComputedStyle(bar).top) || 0) + "px");   // 吸顶时实际占的高度
 }
 window.addEventListener("resize", syncTopbar);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncTopbar);
 
+if (ORDER && ["#list","#sessions"].includes(location.hash)) setOrder(location.hash.slice(1));
 render();
 syncTopbar();
+if (official()) document.getElementById("main").scrollIntoView({block:"start"});   // 手机上主题栏排在列表前面，直接定位到列表
 </script>
 
 </body></html>

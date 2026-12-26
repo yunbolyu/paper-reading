@@ -56,6 +56,10 @@ S&P / CCS 只有标题作者，摘要按标题从 arXiv 补（`tools/match_arxiv
 `fetch_arxiv.py --ignore-other-months` 跳过窗口里没收齐的旧月。
 例外：**2026-12 按用户 2026-12-25 的要求从 12-01 起收全**（`--catchup` 补了滚出窗口的 14 个公告日），两个分类都要；11 月没有收。
 
+**se-venues 的「官网列表 / 官网日程」两种顺序**（2026-12-26 用户要求加）来自 `data/order.js`：`tools/fetch_se_order.py` 抓 conf.researchr.org 四个研究轨道页生成，
+录用列表和 ledger 对不上就报错、不写文件。它和 `ledger.js` 分开存，因为后者的源文件不在仓库里，重导出会把塞进去的字段冲掉。
+sec-venues 没有这份数据，生成器会去掉载入它的那行，页面就不显示「顺序」按钮。
+
 **se-venues 的源数据带个人相关度字段。** 它来自 Conference Paper Atlas（SE 四大会 + AI 三会合在一起
 的那个 artifact），每篇有 `rel` / `rn`——按个人研究方向打的相关度与理由。`tools/build_se_venues.py`
 用白名单把它们挡在外面，SE 这半的 `rel` 还恒为 `core`，本来也没有信息量。

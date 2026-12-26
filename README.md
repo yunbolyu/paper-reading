@@ -19,6 +19,7 @@ collections/
   se-venues/                            ICSE/FSE/ASE/ISSTA 2026 研究轨道 1,005 篇
     index.html                          页面（自 Conference Paper Atlas artifact 迁入；也是 sec-venues 页面的模板）
     data/ledger.js                      数据 3.4MB，外置
+    data/order.js                       官网录用列表和日程的顺序（页面上的「官网列表 / 官网日程」），由 tools/fetch_se_order.py 生成
   sec-venues/                           IEEE S&P / USENIX Security / CCS / NDSS 2026 全部录用论文
     index.html                          页面（tools/make_sec_venues_page.py 从 se-venues 页面生成，勿手改）
     data/ledger.js                      数据，外置，结构与 se-venues 相同
@@ -42,6 +43,7 @@ tools/build_collection.py               原始抓取 + 标注源 → 公开数�
 tools/make_cr_page.py                   从 cs.SE 页面模板生成 cs.CR 合集页（2026-09）
 tools/make_month_page.py                生成新月份的 cs.SE / cs.CR 合集页（同一份模板）
 tools/build_se_venues.py                从 Atlas 原始数据导出 SE 四大会公开数据（挡掉个人相关度字段）
+tools/fetch_se_order.py                 抓 SE 四大会官网的录用列表顺序和日程 → se-venues/data/order.js（对不上就报错）
 tools/sec_taxonomy.py                   安全四大会的主题树（11 主题 / 56 子题）与标签
 tools/fetch_sec_venues.py               把浏览器里抓的四个会官网录用列表清洗合并成 annotations/sec-venues/_papers.json
 tools/match_arxiv.py                    按标题在 arXiv 搜预印本补摘要（S&P / CCS 官网没有摘要）
