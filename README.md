@@ -10,6 +10,7 @@
 
 ```
 index.html                              合集总入口
+assets/icon.svg                         站点图标（书签、标签页），每个页面都链接它
 collections/
   arxiv-se-<YYYY-MM>/                   arXiv cs.SE 日榜，每月一个合集（2026-09 起）
     index.html                          合集页面（2026-09 这份是所有 arXiv 合集页的模板）
