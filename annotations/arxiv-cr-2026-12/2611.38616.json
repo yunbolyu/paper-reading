@@ -1,0 +1,22 @@
+{
+ "id": "2611.38616",
+ "title_cn": "无需 CTV 的 CTV：用 CSFS+CAT 实现经验证的模板检查与可复用的状态授权",
+ "abstract_cn": "当支付通道状态花费的是另一个先前输出时，模板授权能否保持可复用？我们使用提议中的 CAT 和 CHECKSIGFROMSTACK（CSFS）操作码构造了一个 Tapscript 宏，它针对一个已定义的、输出脚本长度固定的单输入 Taproot 交易族检查 32 字节的 BIP-119 CHECKTEMPLATEVERIFY（CTV）谓词。一个可公开刷新的辅助签名同时由 CSFS 和 CHECKSIG 检查，将见证提供的字段绑定到实际交易上。一个单独的参与方签名对模板哈希进行授权，并在共享该哈希的合格先前输出之间保持有效。与辅助签名不同，该授权无需承诺所花费的 outpoint、金额或 tapleaf。我们证明了该宏的可靠性、公开完备性和栈保持性，并给出了将其代入 CTV+CSFS 状态替换协议的条件。一个可执行编译器以及在 regtest 和公共 Signet 上进行的 Bitcoin Inquisition 实验，在一个带有公开恢复数据的两方、三次更新原型中演示了经确认的过期状态覆盖和延迟结算。测得的更新开销为 496 vB，而使用原生 CTV+CSFS 时为 241 vB。其结果是在提议的操作码下实现状态替换的一条有界、成本更高的途径，无需原生 CTV 或 ANYPREVOUT。",
+ "summary_cn": "用提议中的 CAT 与 CSFS 操作码构造 Tapscript 宏，对限定的单输入 Taproot 交易族检查 BIP-119 CTV 谓词，并使状态授权可跨前序输出复用；实测更新成本 496 vB，原生 CTV+CSFS 为 241 vB",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "比特币",
+  "支付通道",
+  "契约操作码",
+  "Taproot"
+ ],
+ "objective_summary": "构造检查 CTV 模板的 Tapscript 宏并证明其可靠性、公开完备性与栈保持性，用可执行编译器和 Bitcoin Inquisition 在 regtest 与公共 Signet 上实验两方、三次更新的原型。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "证明宏的可靠性、公开完备性与栈保持性，并在 regtest 与公共 Signet 上实验两方三次更新原型，与原生 CTV+CSFS 比较更新成本",
+ "novelty": 3,
+ "novelty_note": "用可公开刷新的辅助签名绑定交易字段，与可复用的模板授权分离，从而不依赖原生 CTV 或 ANYPREVOUT",
+ "scope": "限于输出脚本长度固定的单输入 Taproot 交易族，且依赖尚处提议阶段的 CAT 与 CSFS 操作码",
+ "limitations": "作者称这是有界且成本更高的路径：更新成本 496 vB，高于原生 CTV+CSFS 的 241 vB",
+ "artifact": "未提及"
+}

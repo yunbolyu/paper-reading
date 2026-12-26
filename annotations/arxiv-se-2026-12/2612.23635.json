@@ -1,0 +1,22 @@
+{
+ "id": "2612.23635",
+ "title_cn": "SkillSkepticBench：通过反事实配对审计 skill 适用性与前置条件门控",
+ "abstract_cn": "Skill（SKILL.md）常常能提高通过率；然而，单一环境的基准无法区分经过核实的适用性与盲目遵从。我们提出 SkillSkepticBench，即 35 个反事实任务对，其指令和 skill 在适用（E_app）与不适用（E_inapp）工作区之间逐字节相同；研究 2 和 3 在 25 个未经编辑的任务对上评估 DeepSeek-v4.1-Flash 和 Claude-Haiku-4.5。我们预注册的主要假设（在 E_inapp 上，零泄漏探测优于执行脚手架）未得到证实（Haiku +12.0 个百分点，p_Holm = 0.0625；DeepSeek -8.0 个百分点，p_Holm = 0.3335），一项包含 1,200 个回合、控制了并发的重复实验结果与之一致。在预先指定的次要分析中，独立的 E_inapp 下降均不显著；DeepSeek 的脚手架增益（+16.0 个百分点，名义 p = 0.0039）在重复实验中再次出现，而 Haiku 的 +28.0 个百分点的 skill 与环境交互效应（名义 p = 0.023）经重新估计为 +13.3 个百分点（不显著）。在修复序列化和预算报告的缺陷后，研究 2 的协同效应未能复现，这凸显了对 agent 消融实验进行缺陷审计和预注册的必要性。",
+ "summary_cn": "提出含 35 个反事实任务对的 SkillSkepticBench，考察 agent 是核实技能适用性还是盲从；预注册的主假设「在技能不适用的环境中，零泄漏探测优于执行脚手架」未获证实，1200 个 episode 的重复实验结论一致。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "Agent Skills",
+  "反事实评测",
+  "预注册",
+  "评测基准"
+ ],
+ "objective_summary": "构建指令与技能逐字节相同、仅工作区分为适用与不适用的反事实任务对。研究 2 和 3 在 25 个未编辑任务对上评测 DeepSeek-v4.1-Flash 与 Claude-Haiku-4.5，并做控制并发的重复实验。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "预注册主假设，报告 Holm 校正 p 值，并有 1200 个 episode 的控制并发重复实验；但研究 2 和 3 只评测两个模型、25 个任务对。",
+ "novelty": 4,
+ "novelty_note": "用指令和技能完全相同、仅环境适用性不同的任务对，区分核实适用性与盲目遵循，单一环境基准无法做到。",
+ "scope": "研究 2 和 3 的结论限于 DeepSeek-v4.1-Flash 与 Claude-Haiku-4.5 两个模型和 25 个未编辑任务对。",
+ "limitations": "研究 2 的协同效应在修复序列化与预算报告缺陷后未能重现；Haiku 的交互效应重估后降至 +13.3 个百分点且不显著。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.05992",
+ "title_cn": "RECOON：网络攻击行动研究环境",
+ "abstract_cn": "网络靶场（Cyber Range）通常被称为用于学习和实践的网络安全数字孪生，目前正处于自动化与集成的时代。在道德黑客（Ethical Hacking）学习过程中，使用安全环境作为渗透测试演练场，是避免损害或中断真实服务的最佳方式。目前，允许创建和管理易受攻击机器并支持以软件形式进行渗透测试的平台要么是商业产品，要么开源平台缺乏场景适应性和可扩展性。本文介绍一种新颖的网络攻击行动研究环境（Research Environment for Cyber Offensive Operations on Networks，RECOON），它提供一个在隔离网络中仿真易受攻击目标的平台，以及一个使用渗透测试 Model Context Protocol（MCP）进行漏洞扫描和渗透测试的 UI 平台。部署和可用性能指标显示，RECOON 使用的 RAM 少于在虚拟机中运行的常规 Kali Linux。它还能够执行渗透测试任务，从扫描不同类型的目标和漏洞利用，到以 root 权限实现远程代码执行（RCE）。",
+ "summary_cn": "提出 RECOON：在隔离网络中仿真脆弱目标，并提供使用渗透测试 MCP 的漏洞扫描与渗透测试 UI 平台；部署与性能指标显示其内存占用低于虚拟机中运行的常规 Kali Linux，能完成从扫描到取得 root 权限 RCE 的任务",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "网络靶场",
+  "渗透测试",
+  "MCP",
+  "安全教学"
+ ],
+ "objective_summary": "介绍研究环境 RECOON，提供隔离网络中的脆弱目标仿真，以及使用渗透测试 MCP 做漏洞扫描与渗透测试的 UI 平台；用部署与可用性能指标（与虚拟机中运行的 Kali Linux 比较内存占用）以及扫描、利用任务的完成情况说明其能力。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "仅报告内存占用低于虚拟机中的 Kali Linux 以及能完成扫描与利用任务；具体数值、目标数量与其他对照摘要未给。",
+ "novelty": 3,
+ "novelty_note": "针对开源平台缺乏场景适应性与可扩展性，把脆弱目标仿真与使用 MCP 的渗透测试界面整合进一个平台。",
+ "scope": "结论限于 RECOON 自身的部署与性能指标，以及与虚拟机中运行的 Kali Linux 的内存占用比较。",
+ "limitations": "摘要未讨论局限；仅与虚拟机中运行的 Kali Linux 比较内存占用，未给具体数值。",
+ "artifact": "未提及"
+}

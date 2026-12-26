@@ -1,0 +1,22 @@
+{
+ "id": "2612.22348",
+ "title_cn": "ALCHEMY：面向格密码的模块化自动并行 GPU 编译",
+ "abstract_cn": "随着后量子部署加速，格密码日益广泛地涵盖 KEM、签名和证明系统。尽管这些工作负载共享高度并行的多项式运算，它们的 GPU 实现大多仍是手写且针对特定方案的，把可复用的计算与特定协议的调度和控制流纠缠在一起。这种碎片化造成了反复出现的工程负担，拉大了密码学与 GPU 专业知识之间的差距，并使 lattice-SNARK 流水线等高要求的证明者工作负载缺乏可复用的基础设施。我们提出 ALCHEMY，一个把这一手工优化问题转化为结构化编译问题的编译器框架。ALCHEMY 结合了环感知的多项式基底、结构化的内核契约和基于 MLIR 的下降（lowering）流水线，在让协议特定逻辑保持显式且有界的同时生成融合的 GPU 实现。我们在 Kyber、Dilithium 和 LaBRADOR 上实例化同一套技术栈，并评估核心多项式内核和端到端协议。在端到端工作负载上，相对于最先进的 NVIDIA cuPQC，ALCHEMY 在 Kyber 上取得的几何平均加速比为 1.30×，在 Dilithium 上为 1.10×（最高 1.44×）。对于 LaBRADOR，ALCHEMY 提供了首个高效的 GPU 实现，吞吐量约为最先进 CPU 实现的 100×。我们将开源 ALCHEMY 和这些协议实现，以支持社区构建高吞吐量、GPU 加速的格密码。",
+ "summary_cn": "提出面向格密码的 GPU 编译框架 ALCHEMY，用同一套栈覆盖 Kyber、Dilithium 与 LaBRADOR；端到端相对 NVIDIA cuPQC 几何平均加速 1.30 倍（Kyber）与 1.10 倍（Dilithium），LaBRADOR 吞吐约为最优 CPU 实现的 100 倍。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "格密码",
+  "GPU 加速",
+  "编译器",
+  "后量子密码"
+ ],
+ "objective_summary": "论文提出由环感知多项式底层、结构化内核契约和基于 MLIR 的下降流水线组成的编译框架，用于生成融合的 GPU 实现。作者在 Kyber、Dilithium 和 LaBRADOR 上评估了核心多项式内核与端到端协议。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "覆盖三个格密码方案，内核与端到端均有评估，并与 cuPQC 及最优 CPU 实现对照；GPU 型号与重复次数摘要未给。",
+ "novelty": 4,
+ "novelty_note": "把逐方案手写的 GPU 优化转为结构化编译问题，并自称给出 LaBRADOR 的首个高效 GPU 实现。",
+ "scope": "加速结论针对 Kyber、Dilithium 与 LaBRADOR 三个方案的 GPU 实现，对照为 cuPQC 与 CPU 实现。",
+ "limitations": "摘要未讨论局限；仅在 Kyber、Dilithium 与 LaBRADOR 三个方案上实例化和评估。",
+ "artifact": "承诺公开"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2612.22161",
+ "title_cn": "以需求作为预言：面向验收测试生成的模拟软件上的 agent 式探索",
+ "abstract_cn": "验收测试检查软件的行为是否符合其利益相关者的意图，并且与任何测试一样，需要一个预言：关于正确行为的可信参照。对验收测试而言，这一预言是需求和设计，而不是实现，因为实现是被测工件，在生成过程中参照其行为可能把缺陷变成预期结果。由于缺少这一信号，单次通过式 LLM 生成器产出的是泛泛的步骤，遗漏了特定于需求的细节和边界情况，而且只给出单一的可能轨迹，而不是一条需求所蕴含的多样方面。我们提出 SATER（Simulated Acceptance Testing via Exploration from Requirements），一个无需执行的框架，它将验收测试生成重新定义为对所规定行为的前瞻式探索，并从规约本身提供缺失的预言。Elite agent 提出与需求相关的动作，Model agent 根据设计预测由此产生的状态，Critic agent 依据需求判断某个动作是否有效并推进覆盖，Discriminator 则在完整轨迹成为场景之前对其进行验证。我们将这些角色嵌入一个蒙特卡洛树搜索中，该搜索以互不相同且感知兄弟节点的动作扩展每个状态，探索多样的需求方面，而不是单一的最佳路径。为支持可复现的评测，我们发布了 RAW（Requirements-Augmented Android World），首个面向需求驱动验收测试的基准，包含 10 个真实 Android 应用，并补充了需求规约、设计文档和经从业者验证的参考场景。在包括轻量级模型在内的多个 LLM 骨干上，SATER 在自动评测和专家评测下均比单 agent RAG 基线提高了覆盖率和场景质量，表明驱动结果的是架构而非更强的模型。",
+ "summary_cn": "提出免执行的验收测试生成框架 SATER，以需求和设计为预言，用多 agent 与蒙特卡洛树搜索探索规格行为，并发布含 10 个真实 Android 应用的基准 RAW；覆盖与场景质量优于单 agent RAG（SANER 2027）",
+ "topic": "Software Testing",
+ "tags": [
+  "验收测试",
+  "测试预言",
+  "多 agent",
+  "蒙特卡洛树搜索"
+ ],
+ "objective_summary": "提出 SATER，由 Elite、Model、Critic 三个 agent 与 Discriminator 在蒙特卡洛树搜索中依据需求与设计模拟软件行为，生成验收测试场景。在含 10 个 Android 应用的 RAW 基准上，用多个 LLM 与单 agent RAG baseline 比较，采用自动评估与专家评估。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在 10 个真实 Android 应用上用多个 LLM 与单 agent RAG baseline 比较，兼有自动与专家评估；摘要未给具体数值和统计检验",
+ "novelty": 4,
+ "novelty_note": "把验收测试生成重构为对规格行为的前瞻探索，不参考实现；作者称 RAW 是首个需求驱动验收测试基准",
+ "scope": "有需求规格与设计文档的软件，在 10 个真实 Android 应用和多个 LLM（含轻量模型）上评估",
+ "limitations": "摘要未讨论局限；仅在 10 个 Android 应用上评估，对照为单 agent RAG baseline",
+ "artifact": "公开",
+ "venue": "SANER 2027"
+}

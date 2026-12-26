@@ -1,0 +1,22 @@
+{
+ "id": "2612.04946",
+ "title_cn": "预测产品，而非观测：面向编码 agent 的产品级世界模型",
+ "abstract_cn": "世界模型预测环境如何响应动作而变化，帮助 LLM agent 进行规划和学习。现有的 agent 世界模型大多预测下一个观测。然而对编码 agent 而言，观测往往无法反映程序行为的有意义变化：无论一次编辑是否修复了 bug，它返回的确认信息都相同，而且本地测试可能与官方结果不一致。我们认为，面向编码 agent 的世界模型应当预报这些 agent 所构建产品的状态：代码是否通过官方测试，以及渲染出的程序表现如何。我们提出 PreVision，一种将产品级世界建模内化以指导动作选择的训练方法。通过在训练中于关键决策点将经过验证的产品预报写入 agent 的推理过程，PreVision 教会 agent 预判结果，并依据自己的预测采取行动。在 ProWM-Bench（它在相同的真实仓库任务上评估 agent 能力和世界模型能力）上，PreVision 相比仅做 agent 训练，在 SWE-MM 上将试验级任务成功率提高了 10.4 个百分点，在 SWE-rebench V2 + ScaleSWE 上提高了 7.7 个百分点，同时还改进了产品级预测。这些结果表明，学习在 agent 的推理中预报产品结果，能够将世界模型能力转化为更好的任务完成表现。",
+ "summary_cn": "提出 PreVision，在训练时把经验证的产品级预测写入 coding agent 的推理；在 ProWM-Bench 上，试验级任务成功率比仅训练 agent 在 SWE-MM 上高 10.4 个百分点，在 SWE-rebench V2 + ScaleSWE 上高 7.7 个百分点。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "世界模型",
+  "coding agent",
+  "agent 训练",
+  "产品级预测"
+ ],
+ "objective_summary": "论文主张 coding agent 的世界模型应预测产品状态（代码是否通过官方测试、渲染后的程序行为）而不是下一步观测，并提出训练方法 PreVision；在 ProWM-Bench 的真实仓库任务上与仅训练 agent 的方案比较任务成功率和产品级预测能力。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 ProWM-Bench 的 SWE-MM 与 SWE-rebench V2 + ScaleSWE 上与 agent-only 训练对照；任务数、所用模型与统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "把世界模型的预测目标从下一步观测换成产品级结果，并在训练中内化到 agent 的推理里。",
+ "scope": "结论在 ProWM-Bench 的 SWE-MM 与 SWE-rebench V2 + ScaleSWE 真实仓库任务上成立，对照为 agent-only 训练。",
+ "limitations": "摘要未讨论局限；只报告了与 agent-only 训练的对比，所用模型摘要未给。",
+ "artifact": "公开"
+}

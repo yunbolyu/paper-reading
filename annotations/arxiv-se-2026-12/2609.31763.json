@@ -1,0 +1,23 @@
+{
+ "id": "2609.31763",
+ "title_cn": "SMARtCARE：用于有界自主临床决策支持的隐私保护 agentic AI 系统",
+ "abstract_cn": "当既往住院记录落在当前推理上下文之外时，长上下文临床 AI 系统可能遗漏相关的患者病史。在 ICU 监护中，这会使早期生命体征漂移看起来缺乏特异性，即使它与既往的恶化模式相似。SMARtCARE 通过一个四状态临床决策支持架构来弥补这一缺口：稳定（Stable）、元认知（Meta-cognitive）、辅助（Assisted）和受监管（撤销）（Regulated (Revoked)）。SMARtCARE 并不自动检索既往记录，而是使用患者既往轨迹的一种有损六通道指纹。当当前漂移与该指纹匹配且既往记录不在上下文中时，系统发起一次元认知升级，交由临床医生审查；只有在辅助状态下经临床医生操作才会进行完整检索。一个患者身份防护机制旨在确保数据加载、日志记录和审计各层的归属正确。评估结合了一项合成蒙特卡洛研究（它验证的是状态转换逻辑和估计器稳定性，而非临床性能）以及在 MIMIC-III 和 MIMIC-IV Clinical Database Demo 上的真实数据运行。在 MIMIC-III 上，14 名有两次住院记录的患者中识别出一例既往模式复发；在 MIMIC-IV 上，同一流水线在 9 名有两次住院记录的患者中未产生任何指纹匹配，这说明了固定规范模式库的一个关键局限。在两次运行中，所有记录的决策都完全可追溯且归属正确。结果支持 SMARtCARE 作为一种可追溯、具备隐私意识的机制来揭示处于上下文中段的风险；它们并非临床疗效声明。",
+ "summary_cn": "提出四状态临床决策支持架构 SMARtCARE，以有损六通道指纹匹配既往轨迹并交临床医生复核；MIMIC-III 的 14 名两次入院患者中识别出 1 例既往模式复现，MIMIC-IV 的 9 名中无匹配。（IEEE HealthCom 2026）",
+ "topic": "Other",
+ "tags": [
+  "临床决策支持",
+  "有界自主",
+  "隐私保护",
+  "ICU 监测"
+ ],
+ "objective_summary": "设计含 Stable、Meta-cognitive、Assisted、Regulated（Revoked）四个状态的临床决策支持架构：当前漂移与既往轨迹指纹匹配且既往记录不在上下文中时上报临床医生复核，完整检索只经临床医生操作发生。用合成蒙特卡洛研究验证状态转移逻辑与估计器稳定性，并在 MIMIC-III 与 MIMIC-IV Clinical Database Demo 上做真实数据运行。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "合成蒙特卡洛只验证状态转移逻辑与估计器稳定性；真实数据仅 14 名与 9 名两次入院患者，摘要未给对照。",
+ "novelty": 3,
+ "novelty_note": "不自动检索既往记录，而以有损指纹匹配触发元认知上报，完整检索只经临床医生操作。",
+ "scope": "限于 ICU 监测场景及 MIMIC-III、MIMIC-IV Clinical Database Demo 中的两次入院患者。",
+ "limitations": "作者指出固定的规范模式库存在一个关键局限：MIMIC-IV 的 9 名两次入院患者中没有任何指纹匹配即说明了这一点；合成研究不验证临床性能。",
+ "artifact": "未提及",
+ "venue": "IEEE HealthCom 2026"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.12725",
+ "title_cn": "是什么让一个 agent skill 有效？",
+ "abstract_cn": "Agent skill 是编码 agent 在开始工作前阅读的简短自然语言文档，如今被大量公开分发，但它们是凭直觉编写的，而且关于其中哪些部分能提升性能几乎没有证据。我们对 skill 的组成部分进行了受控的留一消融。对每个任务，编写一个包含四个小节（流程、示例、验证和恢复建议）的 skill，并从中机械地派生出六种条件：完整 skill、四个各恰好省略一个小节的变体，以及无 skill 的基线。我们在 Claude Code 中评估 Claude Haiku 4.5 和 Claude Sonnet 5，任务为来自 SWE-bench Lite 的 12 个真实 GitHub issue，以及 12 个专门构建并植入 QuixBugs 缺陷的仓库，每种配置进行六次试验（共 1,728 次完整记录的运行）。在 SWE-bench Lite 上，skill 将 Haiku 4.5 的解决率从 30.6% 提高到 88.9%，将 Sonnet 5 的解决率从 80.6% 提高到 100%，主要是通过将 agent 引向需要修复的文件实现的；带 skill 的较弱模型胜过不带 skill 的较强模型。在专门构建的仓库上，其 issue 本就指明了受影响的包，skill 对成功与否没有可测量的影响。移除单个小节使通过率最多变化 6.9 个百分点，幅度太小，无法用 12 个任务分辨，但轨迹度量能区分各小节：移除流程比移除任何其他小节都更能推迟对目标文件的首次编辑（p < 0.001），因为正是流程将已定位的缺陷转化为修复。因此，skill 的有效性取决于它提供的信息、将该信息转化为行动的有序计划，以及它所规定的动作能否在 agent 的环境中执行。我们为 skill 作者、配置 agent 的团队以及 skill 的评估推导出指导建议。",
+ "summary_cn": "对 agent skill 的四个部分做逐一剔除消融，共 1,728 次运行；在 SWE-bench Lite 上，skill 使 Haiku 4.5 的解决率从 30.6% 升至 88.9%，Sonnet 5 从 80.6% 升至 100%，主要靠指明待修文件",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "Agent Skills",
+  "消融实验",
+  "Claude Code",
+  "SWE-bench Lite"
+ ],
+ "objective_summary": "为每个任务写一份含流程、示例、验证和恢复建议的 skill，比较完整版、四种各缺一部分的版本和无 skill 基线。用 Claude Haiku 4.5 与 Claude Sonnet 5 在 Claude Code 中运行 12 个 GitHub issue 和 12 个植入 QuixBugs 缺陷的仓库。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "24 个任务、六种条件、两个模型、每配置六次试验，共 1,728 次运行，设有无 skill 的基线；p < 0.001 针对的是移除流程推迟首次编辑目标文件这一轨迹指标，剔除单个小节带来的通过率变化用 12 个任务无法分辨",
+ "novelty": 4,
+ "novelty_note": "以逐一剔除的受控消融考察 skill 各组成部分的作用，并用轨迹指标区分通过率分辨不出的差异",
+ "scope": "Claude Code 中的 Claude Haiku 4.5 与 Sonnet 5，12 个 SWE-bench Lite issue 和 12 个专门构建的仓库",
+ "limitations": "作者指出剔除单个部分至多改变通过率 6.9 个百分点，12 个任务不足以分辨这一差异",
+ "artifact": "未提及"
+}

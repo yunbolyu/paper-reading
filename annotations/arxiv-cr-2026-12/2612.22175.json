@@ -1,0 +1,22 @@
+{
+ "id": "2612.22175",
+ "title_cn": "谁来看守守卫？度量并强制 AI 编码智能体安全控制的执行完整性",
+ "abstract_cn": "一个工具调用前的安全守卫可以返回规范的 Deny，同时在主机上执行未经授权的副作用。生产环境中的 AI 编码智能体以开发者权限调用用户编写的生命周期钩子，然而现有评估和工具沙箱很少将守卫本身视为需要受限的执行主体。我们提出智能体强制执行完整性框架（Agent Enforcement Integrity Framework，AEIF），通过评估者编写的参考清单和三值的、限定覆盖范围的判定，将守卫完整性与主机中介和工具权限区分开来。我们的 Linux ptrace 预言机（aeif_tracer）在系统调用边界监控未经修改的守卫，并在覆盖降级时弃权（Inconclusive）。对 7 个报告组中的 2,639 个公开钩子脚本进行审计，发现了分布在 9 个仓库中的 10 个经源码验证的 I 类注入脚本（6 个在模型范围内（in-model）；2 个在逐字原样的上游代码上动态复现），以及 422 个（16.0%）易于失败放行的脚本。在冻结的 allow_network=false 清单下，对 100 个 SHA-256 唯一的社区 Bash 钩子，该预言机达到 100% 的监控覆盖，产生 2/100 个 GIV 警报（均经验证为未声明的套接字创建；95% 上界 7.04%）、94 个 CONFORMANT 和 4 个 MF_FAIL_OPEN（其余 0/98 个 GIV）。我们构建了 SafeHook v2，一个静态 C 垫片（shim），结合了文件描述符关闭、动态 ABI Landlock、PR_SET_NO_NEW_PRIVS、47+2 seccomp-bpf 和失败关闭式规范化（中位数 +0.29–1.11 ms；速度为 Python 沙箱包装器的 45 倍）。在对逐字原样的上游守卫进行的 6 组消融实验中，只有完整的 SafeHook v2 能阻止守卫写入（2/2）和畸形输入故障（30/30），同时保留 18/18 个与裸运行兼容的钩子。在跨 Claude Code、Qwen Code 和 Codex CLI 对逐字原样的上游守卫（cortex-hub、smith）进行的 92 次实时会话中，aeif_tracer 观察到裸守卫 PID 的 openat 金丝雀写入为 31/31，而在 SafeHook v2 下内核以 -EACCES 拒绝为 32/32（0/32 GIV；Fisher p=1.09e-18；尝试次数 31/40 对 0/40，p=3.82e-14）。",
+ "summary_cn": "提出 AEIF 框架、ptrace 监测器 aeif_tracer 与约束垫片 SafeHook v2，检验并强制 AI 编码智能体安全钩子自身的执行完整性；审计 2,639 个公开钩子脚本，发现 10 个经源码核实的注入脚本和 422 个（16.0%）易失效放行的脚本。",
+ "topic": "Security of AI",
+ "tags": [
+  "编码智能体",
+  "安全钩子",
+  "执行完整性",
+  "沙箱约束"
+ ],
+ "objective_summary": "论文把安全守卫本身当作需约束的执行主体，提出 AEIF 框架、系统调用级监测器 aeif_tracer 与 C 语言垫片 SafeHook v2。验证包括 2,639 个公开钩子脚本的审计、100 个去重社区 Bash 钩子的监测、六组消融，以及在 Claude Code、Qwen Code 和 Codex CLI 上的 92 次实时会话。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "审计 2,639 个脚本，监测 100 个去重钩子并给出 95% 上界，六组消融，92 次实时会话做 Fisher 检验；消融中的守卫写入仅 2 例。",
+ "novelty": 4,
+ "novelty_note": "把守卫自身的完整性与宿主中介、工具权限分开评估，指出守卫返回拒绝的同时仍可能执行未授权副作用。",
+ "scope": "Linux 上以开发者权限运行的编码智能体生命周期钩子；实时会话限于 cortex-hub、smith 两个上游守卫与三种智能体。",
+ "limitations": "摘要未专门讨论局限；监测覆盖下降时只能判为 Inconclusive，10 个注入脚本中仅 2 个在上游原始代码上动态复现。",
+ "artifact": "公开"
+}

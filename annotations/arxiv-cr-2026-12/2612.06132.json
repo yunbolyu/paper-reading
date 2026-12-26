@@ -1,0 +1,22 @@
+{
+ "id": "2612.06132",
+ "title_cn": "Celeritas：面向多样化 GPU 的架构感知 FHE 内核生成",
+ "abstract_cn": "GPU 已成为 FHE 加速的首选平台。然而，现代 GPU 架构在内存带宽、算术吞吐量和原生指令支持方面各不相同。因此，针对某一 GPU 调优的优化在另一 GPU 上往往是次优的，甚至适得其反。激进的内核融合使这一问题更加复杂，因为它产生了多样的调用形状，而不同形状适合不同的执行策略。为应对这些挑战，我们提出 Celeritas，这是一个代码生成框架，它将 CKKS 内核针对目标 GPU 和融合后的内核形状进行特化。在对 FHE 瓶颈的架构分析指导下，Celeritas 使算法和实现适配每个 GPU 的限制性资源，根据目标 GPU 的硬件平衡量身定制减少数据流量或减少指令的优化。此外，Celeritas 以多种格式利用 Tensor Core，并实现按内核维度对工作映射和分块策略进行特化的内核变体。在 NVIDIA B300 GPU 上，Celeritas 运行 CKKS 自举耗时 6.6 ms，速度为 Cerium 的 2.0 倍，在多 GPU 扩展下为 3.8 ms。应用运行速度达到 1.8-2.2 倍：在八块 B300 上，ResNet-50 用 0.89 s 对一张加密的 ImageNet 图像完成分类，加密的 BERT-Base 运行耗时 4.5 s，Llama3-8B 的预填充运行耗时 22 s。在下一代 VR200 GPU 上，Celeritas 完成自举耗时 4.4 ms，四块 VR200 的速度大致相当于八块 B300。",
+ "summary_cn": "提出代码生成框架 Celeritas，按目标 GPU 架构与融合内核形状定制 CKKS 内核；在 NVIDIA B300 上 CKKS 自举耗时 6.6 ms，速度为 Cerium 的 2.0 倍，多 GPU 扩展后为 3.8 ms，应用速度为 1.8–2.2 倍。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "全同态加密",
+  "CKKS",
+  "GPU 加速",
+  "代码生成"
+ ],
+ "objective_summary": "依据对 FHE 瓶颈的架构分析，按各 GPU 的受限资源选择算法与实现，并利用 Tensor Core 生成专用内核变体。在 NVIDIA B300 与 VR200 上评估自举，并测试加密的 ResNet-50、BERT-Base 与 Llama3-8B prefill。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在 B300 与 VR200 上测自举，与 Cerium 比较，并含 ResNet-50、BERT-Base、Llama3-8B 应用及多 GPU 结果；统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "按 GPU 的硬件平衡与融合内核形状自动特化 CKKS 内核，而非沿用针对单一 GPU 调优的实现，属实质改进。",
+ "scope": "针对 CKKS 方案在 GPU 上的加速，摘要给出的结果来自 NVIDIA B300 与 VR200，应用含 ResNet-50、BERT-Base 与 Llama3-8B。",
+ "limitations": "摘要未讨论局限；给出的结果限于 CKKS 方案与 NVIDIA B300、VR200 两种 GPU。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.22727",
+ "title_cn": "YOLOEZ：一个用于 YOLO 数据标注、训练和推理的图形界面",
+ "abstract_cn": "YOLOEZ 是一个开源的跨平台桌面应用，为开发和部署 YOLO11（You Only Look Once）计算机视觉模型提供完整的无代码流水线。该应用引导用户完成三个独立的工作流，包括数据集标注、模型训练和推理。所有功能都通过用 PyQt5 构建的图形界面提供，无需命令行交互或 Python 编程。YOLOEZ 同时支持基于边界框的目标检测和基于多边形的实例分割任务，并以适用于 Windows 和 Linux 的独立可执行文件形式分发，无需安装 Python。",
+ "summary_cn": "介绍开源跨平台桌面应用 YOLOEZ，以图形界面提供 YOLO11 模型的数据标注、训练和推理三个独立流程，无需命令行或 Python 编程，支持边界框目标检测与多边形实例分割。",
+ "topic": "Other",
+ "tags": [
+  "YOLO",
+  "无代码工具",
+  "计算机视觉",
+  "数据标注"
+ ],
+ "objective_summary": "论文介绍基于 PyQt5 的桌面应用 YOLOEZ，覆盖 YOLO11 模型的数据集标注、训练与推理，并以独立可执行文件在 Windows 和 Linux 上分发。摘要未给验证或评估方式。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只描述工具功能与分发方式，未给实验、用户研究或与其他工具的比较。",
+ "novelty": 2,
+ "novelty_note": "把 YOLO11 的标注、训练与推理整合进一个无代码图形界面，属于对已有技术的工程封装。",
+ "scope": "适用于 YOLO11 的边界框目标检测与多边形实例分割任务，独立可执行文件面向 Windows 和 Linux。",
+ "limitations": "摘要未讨论局限，也未给评估结果；提到的任务为目标检测与实例分割两类。",
+ "artifact": "公开"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "2612.31856",
+ "title_cn": "宽松的界会搬运字节：认证量化 KV 缓存读取",
+ "abstract_cn": "对键值（KV）缓存进行量化可减少 GPU 显存使用。保守的运行时证书仍可能迫使解码器为那些注意力误差已满足容差的读取去取回原始键和值。我们的方法 KeyWi 沿着从预填充查询中选取的方向存储带符号系数。它分别对舍入分量和省略分量进行界定，以得到在实数算术下对任意当前查询均有效的 logit 误差区间。在 LongBench 和 RULER 上的自由生成中，在相同量化器和证书下，KeyWi 认证的读取数多于频带范数见证（band-norm witness）。两个模型恢复的数据量都大幅减少，且平均完成得更快。大多数答案得分仍接近基线，但在最长的 RULER 上下文上，两个模型在常见词抽取任务上的得分都更低。执行上的收益与质量损失说明了更紧的局部证书能够实现什么，以及在何处必须单独度量答案质量。",
+ "summary_cn": "提出 KeyWi，沿预填充查询选出的方向存储带符号系数，为量化 KV 缓存读取给出更紧的 logit 误差区间；在 LongBench 与 RULER 的自由生成中，比 band-norm witness 认证更多读取，平均恢复的数据更少",
+ "topic": "Other",
+ "tags": [
+  "KV 缓存量化",
+  "误差认证",
+  "LLM 推理"
+ ],
+ "objective_summary": "提出量化 KV 缓存读取的运行时认证方法 KeyWi，分别对舍入误差与省略分量定界，得到在实数运算下对任意当前查询有效的 logit 误差区间。在 LongBench 与 RULER 的自由生成中用两个模型与 band-norm witness 比较。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在 LongBench 与 RULER 上用两个模型，与同一量化器和证书下的 band-norm witness 对照；摘要未给具体数值",
+ "novelty": 3,
+ "novelty_note": "针对保守证书造成的多余数据取回，用带符号系数并分开界定两类误差，得到更紧的局部证书",
+ "scope": "误差区间在实数运算下成立，实验限于两个模型在 LongBench 与 RULER 上的自由生成",
+ "limitations": "两个模型在 RULER 最长上下文的常见词抽取任务上得分下降，作者指出答案质量须另行测量",
+ "artifact": "未提及"
+}

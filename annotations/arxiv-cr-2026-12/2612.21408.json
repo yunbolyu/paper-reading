@@ -1,0 +1,22 @@
+{
+ "id": "2612.21408",
+ "title_cn": "基于单向群作用的量子公钥加密与不经意态制备",
+ "abstract_cn": "我们基于单向群作用（OWGA）构造了具有经典公钥和量子密文的 IND-CPA 安全量子公钥加密（QPKE）。Hhan、Morimae 和 Yamakawa [EUROCRYPT 2023] 基于伪随机群作用构造了此类 QPKE，而能否仅从单向性出发构造它此前一直是公开问题。我们肯定地解决了这一公开问题。我们还基于阿贝尔 OWGA 构造了由 Bartusek 和 Khurana [CRYPTO 2025] 引入的四消息不经意态制备（OSP）。此前，OSP 是基于带错误学习假设 [Brakerski, Christiano, Mahadev, Vazirani, and Vidick, FOCS 2018] 构造的，以及基于带扩展线性隐移位假设的群作用 [Alamati, Malavolta, and Rahimi, TCC 2022] 构造的。我们的构造只要求单向性，从而改进了后者；同时它也是前者的一种替代方案，所依赖的假设与带错误学习之间目前未知任何方向的蕴含关系。我们的结果还表明，阿贝尔 OWGA 蕴含量子性证明、量子比特测试、量子计算的盲经典委托、量子计算的经典验证，以及其中一方为经典方的承诺和不经意传输，因为这些都可由 OSP 构造得到 [Bartusek and Khurana, CRYPTO 2025]。",
+ "summary_cn": "仅从单向群作用（OWGA）构造出公钥为经典、密文为量子的 IND-CPA 安全量子公钥加密，肯定地解决了一个开放问题；并从阿贝尔 OWGA 构造四消息的不经意态制备（OSP）。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "量子公钥加密",
+  "群作用",
+  "不经意态制备",
+  "单向性假设"
+ ],
+ "objective_summary": "论文从单向群作用构造具有经典公钥和量子密文的 IND-CPA 安全量子公钥加密，并从阿贝尔单向群作用构造四消息不经意态制备协议。结果以密码学构造与安全性论证的形式给出，并借助已有的 OSP 结论推出量子性证明、量子计算的经典验证等推论。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 3,
+ "evidence_note": "纯理论工作，摘要给出两项构造及所依赖的假设，comment 注明全文 28 页；摘要未给证明细节，也无实验。",
+ "novelty": 4,
+ "novelty_note": "把量子公钥加密所需假设从伪随机群作用减弱为单向性，解决了此前的开放问题；OSP 也只需单向性。",
+ "scope": "量子公钥加密基于单向群作用，安全性为 IND-CPA；OSP 及其推论要求群作用为阿贝尔且单向。",
+ "limitations": "摘要未讨论局限；加密方案只给出 IND-CPA 安全性，OSP 构造限于阿贝尔单向群作用。",
+ "artifact": "未提及"
+}

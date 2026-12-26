@@ -1,0 +1,22 @@
+{
+ "id": "2612.09699",
+ "title_cn": "Splice Editor：为以编辑方式编写代码的 agent 协同设计推理与训练",
+ "abstract_cn": "长时程编码 agent 在一次运行中有很大一部分时间花在写文件上，而每一次编辑都包含两项工作：改动被要求改动的内容，以及原样复现文件的其余部分。定向编辑省去了第二项工作，但当其搜索字符串匹配失败时就会出错；整文件重写很稳健，但每复现一个词元都要付出一次串行前向传播的代价。我们提出 Splice Editor，它在推理和训练中都把第二项工作交给源文件。Splice Decoder 每次前向传播复制多个词元的未改动代码，仅在模型偏离源文件处逐词元写出，并在输出重新与源文件汇合时恢复复制，且无需被告知编辑位置在哪里；由于它保持输出分布不变，因此既能服务编辑请求，也能同样地生成 RL rollout。Splice Training 先从参考编辑中教授编辑任务，然后用模型自己的重写结果（由该解码器生成）训练模型，其奖励对所要求的改动给予回报，对任何其他改动予以扣罚。Splice Editor 通过该解码器提供训练后的模型服务，作为 agent 的编辑工具。Splice Decoder 使现成的编辑器在输出相同的情况下提速最高达 3.9x，并使 RL rollout 的生成比标准解码快 4.4x。Splice Training 将留出编辑上的准确率从 16%（未训练）提高到 41%，并使编辑器的解码成本更低，永远无法结束的输出也大幅减少。作为 agent 编辑工具背后的模型，Splice Editor 在 SWE-bench Verified 上保持了解决率，并且相比于在同一工具背后使用未训练模型，agent 完成任务快 3.4x。",
+ "summary_cn": "提出 Splice Editor，解码时成段复制未改代码、只逐 token 写改动处，并配套编辑训练；现成编辑模型的速度最高可达原来的 3.9 倍且输出相同，留出编辑的准确率从 16% 升到 41%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "代码编辑",
+  "解码加速",
+  "强化学习训练",
+  "SWE-bench"
+ ],
+ "objective_summary": "提出保持输出分布的 Splice Decoder 与针对编辑任务的 Splice Training，合成为 agent 的编辑工具。用解码速度、RL rollout 生成速度、留出编辑准确率，以及 SWE-bench Verified 上的解决率与完成时间来验证。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "与标准解码、未训练模型对比，覆盖编辑提速、rollout 生成、留出编辑与 SWE-bench Verified；统计检验摘要未给",
+ "novelty": 4,
+ "novelty_note": "把原样复现文件的工作交给源文件，推理与训练协同设计，解码时无需被告知编辑位置且保持输出分布",
+ "scope": "以整文件改写方式编辑代码的模型，以及在 SWE-bench Verified 上把它用作编辑工具的 agent",
+ "limitations": "摘要未讨论局限；训练后留出编辑的准确率为 41%，agent 层面的结果只提到 SWE-bench Verified",
+ "artifact": "未提及"
+}

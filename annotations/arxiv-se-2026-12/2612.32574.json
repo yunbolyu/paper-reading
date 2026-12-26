@@ -1,0 +1,22 @@
+{
+ "id": "2612.32574",
+ "title_cn": "IRCOMPASS：通过分层 agent 与 IR 重分析进行 LLVM pass 优化",
+ "abstract_cn": "选择有效的编译器 pass 流水线可以使程序性能提升到超出标准优化级别的水平。然而，在变换不断重塑中间表示（IR）的过程中，现有方法对程序特定的编译器分析利用有限，未能充分借此协调 LLVM 各层级上的 pass 决策。我们提出 IRCompass，这是一个分层多 agent 框架，它使用通用大语言模型（LLM）来合成 LLVM pass 流水线，无需针对任务的训练。IRCompass 选择相关的编译器分析，并将其结果与一个关于 pass 语义、依赖关系和合法作用域的知识库相结合，以指导优化。一个全局规划器协调 Module、CGSCC、Function 和 Loop agent，它们的提议在 LLVM 的 New Pass Manager 下被组合和验证。在目标硬件上评估候选方案之后，IRCompass 对保留下来的变换后 IR 进行重新分析，并将更新后的编译器证据与实测结果相结合，以修订后续的作用域和 pass 选择。这使得搜索能够重新审视由先前变换暴露出的优化机会。我们使用 LLVM 实现了 IRCompass，并在一台 x86-64 工作站和一台嵌入式 ARM64 设备上对其进行评估。在所评估的方法中，IRCompass 取得了所观测到的相对 LLVM -O3 的最高几何平均加速比：x86-64 上为 1.091x，ARM64 上为 1.085x。",
+ "summary_cn": "提出分层多 agent 框架 IRCompass，用通用 LLM 结合编译器分析与 pass 知识库合成 LLVM pass 流水线，并在变换后重新分析 IR；相对 LLVM -O3 的几何平均加速比在 x86-64 上为 1.091x、ARM64 上为 1.085x。",
+ "topic": "Code Analysis",
+ "tags": [
+  "编译器优化",
+  "LLVM",
+  "多 agent 系统",
+  "pass 选择"
+ ],
+ "objective_summary": "提出 IRCompass，由全局规划器协调 Module、CGSCC、Function、Loop 四级 agent 生成 pass 流水线，并依据重新分析的 IR 与实测结果修正后续选择。在一台 x86-64 工作站和一台嵌入式 ARM64 设备上，与 LLVM -O3 及其他方法对比。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在 x86-64 与 ARM64 两类硬件上实测，并与 LLVM -O3 及其他方法对比；摘要未给测试程序数量、所比方法名称与统计检验",
+ "novelty": 3,
+ "novelty_note": "按 LLVM 层级划分 agent，并在变换后重新分析 IR 以指导后续 pass 选择，且无需任务专门训练",
+ "scope": "适用于 LLVM 的 New Pass Manager 下的 pass 流水线选择；在一台 x86-64 工作站和一台嵌入式 ARM64 设备上评估",
+ "limitations": "摘要未讨论局限；仅在一台 x86-64 工作站与一台嵌入式 ARM64 设备上评估",
+ "artifact": "未提及"
+}

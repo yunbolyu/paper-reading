@@ -1,0 +1,22 @@
+{
+ "id": "2612.26013",
+ "title_cn": "ModCue：面向基于 LLM 的多 agent 系统的基于模型的失败归因",
+ "abstract_cn": "在基于大语言模型（LLM）的多 agent 系统中，早期错误会在任务失败之前跨轮次传播。失败归因旨在识别对最早的决定性错误负责的 agent（WHO）及其出错步骤（WHEN）。然而，现有方法需要重复查询 LLM、任务的真值答案、任务重新执行、LLM 微调或内部访问权限，且没有对可观测的步骤转移进行建模。在本工作中，我们提出 ModCue，一种基于模型的方法，每条轨迹只需一次 LLM 调用即可抽取 <Agent, Action, State> 三元组。ModCue 从带标注的失败轨迹中学习字段项和 Action-State 交互项的词项可疑度分数，将步骤归并为抽象状态，并估计一个离散时间马尔可夫链（DTMC）。对于一条新轨迹，它按 agent 对归一化内容分数求和以确定 WHO，并用 DTMC 转移惊奇度对该 agent 的分数加权以定位 WHEN，无需进一步查询 LLM。在三个 LLM 骨干模型上的 Who&When 上，ModCue 在总体 WHO 准确率和精确 WHEN 准确率上均优于 CHIEF、FALAT 和 FAMAS，使用 DeepSeek-V4-Flash 时达到 68.37% 的 WHO 和 37.77% 的精确 WHEN。它还使 token 消耗相比 CHIEF 减少 84.3%-85.2%，相比 FALAT 减少 48.8%-53.2%，而 FAMAS 使用的 token 是其 241-289 倍。",
+ "summary_cn": "提出 ModCue，每条轨迹只调用一次 LLM 提取三元组，再用可疑度得分和马尔可夫链做多 agent 系统失败归因；在 Who&When 上使用 DeepSeek-V4-Flash 时 WHO 准确率达 68.37%、精确 WHEN 达 37.77%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "多 agent 系统",
+  "失败归因",
+  "马尔可夫链",
+  "token 开销"
+ ],
+ "objective_summary": "从带标注的失败轨迹中学习词项可疑度得分和离散时间马尔可夫链，用来定位责任 agent 与最早决定性错误的步骤。在 Who&When 上用三个 LLM 底座与 CHIEF、FALAT、FAMAS 对比准确率和 token 消耗。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 Who&When 上用三个 LLM 底座与 CHIEF、FALAT、FAMAS 三个方法对比准确率和 token 消耗；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "把可疑度得分与抽象状态的马尔可夫链转移结合用于失败归因，每条轨迹只需一次 LLM 调用。",
+ "scope": "适用于有带标注失败轨迹可供学习的 LLM 多 agent 系统，在 Who&When 和三个 LLM 底座上评估。",
+ "limitations": "摘要未讨论局限；需要带标注的失败轨迹来学习，且仅在 Who&When 上评估。",
+ "artifact": "未提及"
+}

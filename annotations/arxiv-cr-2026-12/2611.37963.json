@@ -1,0 +1,23 @@
+{
+ "id": "2611.37963",
+ "title_cn": "UAVCAN-Graph：面向无人机系统多类攻击检测的时序图构建与残差 GNN",
+ "abstract_cn": "无人机（UAV）依靠由 UAVCAN 协议管理的控制器局域网（CAN）总线通信，在机载组件之间进行实时数据交换。该通信信道仍易受网络攻击，包括泛洪、模糊注入和重放攻击。现有的入侵检测方法主要采用二分类，无法区分具体的攻击类型。本文提出 UAVCAN-GRAPH，一个基于图的入侵检测框架，它使用滑动窗口方法将时序 CAN 总线流量转换为通信图。每个图编码节点级特征，这些特征来自到达间隔时间统计量、载荷熵、UAVCAN 传输 ID 连续性和 PageRank 中心性。一个带跳跃连接的 Residual GraphSAGE 架构通过四个消息传递层处理这些图，随后经双重池化进行图级分类，分为四类：正常、泛洪、模糊和重放。我们采用 Focal Loss 处理类别不平衡，并通过密集时间窗口划分来增强样本不足的攻击类别。在包含 10 个攻击场景的 HCRL UAVCAN Attack Dataset 上的评估表明，UAVCAN-GRAPH 取得了 0.9954 的宏平均 ROC-AUC，在全部四个攻击类别上都有很强的区分度。所学图嵌入的 t-SNE 可视化证实了各攻击类型在潜在空间中形成了明显的聚类。",
+ "summary_cn": "提出 UAVCAN-GRAPH，用滑动窗口把无人机 CAN 总线流量转成通信图，再用残差 GraphSAGE 分为正常、洪泛、模糊注入、重放四类；在含 10 个攻击场景的 HCRL 数据集上宏平均 ROC-AUC 为 0.9954（ECCT 2026）",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "无人机安全",
+  "CAN 总线",
+  "入侵检测",
+  "图神经网络"
+ ],
+ "objective_summary": "提出基于图的 UAVCAN 入侵检测框架，以到达间隔统计、载荷熵、传输 ID 连续性和 PageRank 中心性为节点特征，用带跳跃连接的 GraphSAGE 做图级四分类。在 HCRL UAVCAN Attack Dataset 的 10 个攻击场景上评估。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "在 HCRL UAVCAN 单一数据集的 10 个攻击场景上报告宏平均 ROC-AUC 0.9954；摘要未给基线对比与统计检验",
+ "novelty": 3,
+ "novelty_note": "针对已有方法多为二分类的问题，把 UAVCAN 流量建成时序通信图并区分具体攻击类型",
+ "scope": "适用于 UAVCAN 协议的无人机 CAN 总线流量，覆盖洪泛、模糊注入与重放三种攻击，基于 HCRL 数据集",
+ "limitations": "摘要未讨论局限；仅在 HCRL UAVCAN Attack Dataset 一个数据集、三种攻击上评估",
+ "artifact": "未提及",
+ "venue": "ECCT 2026"
+}

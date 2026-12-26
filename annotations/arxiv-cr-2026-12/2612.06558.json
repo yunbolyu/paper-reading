@@ -1,0 +1,22 @@
+{
+ "id": "2612.06558",
+ "title_cn": "HyperCryptis：Dolev-Yao 模型中关于不可区分性的分离逻辑",
+ "abstract_cn": "Dolev 和 Yao 风格的符号模型中的密码协议验证，在验证大规模现实协议的安全性方面已取得广泛成功。Cryptis 是一种基于 Iris 分离逻辑框架的逻辑，是该领域的一个较新工具，它支持对协议组件进行模块化验证，以及结合在其他基于 Iris 的逻辑中证明的应用层性质进行组合验证。在本文中，我们提出 HyperCryptis，它是基于 Iris 和 ReLoC（逻辑关系范式下的程序等价逻辑）对 Cryptis 的扩展。我们在 Rocq 中提供了 HyperCryptis 逻辑的机器检查实现。我们在以下案例上演示了 HyperCryptis：随机化公钥加密的 IND-CPA 和 IND-CCA2、Needham-Schroeder-Lowe（NSL）会话密钥的真实或随机保密性、具有任意数量投票者和候选人的选举的投票隐私，以及运行在 NSL 会话之上、其写入顺序对攻击者隐藏的键值存储。HyperCryptis 为 Dolev-Yao 模型的交互式定理证明方法带来了更强的安全性质，例如不可区分性。我们的框架允许针对任意数量的参与方，在存在并发会话和分叉控制流、并存在主动 Dolev-Yao 攻击者的情况下，以组合式和模块化的方式证明协议运行的等价性。",
+ "summary_cn": "提出 HyperCryptis，在 Cryptis 基础上结合 Iris 与 ReLoC 支持 Dolev-Yao 模型下的不可区分性证明，并在 Rocq 中机械化验证；案例包括公钥加密的 IND-CPA/IND-CCA2、NSL 会话密钥的真实或随机保密性与任意人数选举的投票隐私等。",
+ "topic": "Formal Methods & Theory",
+ "tags": [
+  "分离逻辑",
+  "Dolev-Yao 模型",
+  "不可区分性",
+  "Rocq"
+ ],
+ "objective_summary": "把基于 Iris 的协议验证逻辑 Cryptis 扩展到程序等价的逻辑关系框架，在 Rocq 中给出机械检查的实现，并用随机化公钥加密、NSL 协议、投票隐私及基于 NSL 会话的键值存储等案例演示。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 4,
+ "evidence_note": "逻辑在 Rocq 中机械检查，并有四类不同协议与性质的案例验证；摘要未提及定量实验",
+ "novelty": 4,
+ "novelty_note": "把不可区分性等更强性质引入 Dolev-Yao 模型的交互式定理证明方法",
+ "scope": "符号 Dolev-Yao 模型，主动攻击者，任意参与方数、并发会话与分叉控制流",
+ "limitations": "摘要未讨论局限；结论限于符号模型，验证需交互式证明",
+ "artifact": "未提及"
+}

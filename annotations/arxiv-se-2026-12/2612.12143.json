@@ -1,0 +1,23 @@
+{
+ "id": "2612.12143",
+ "title_cn": "让代码测量，让 LLM 解释：用 TraceAssist 回答内核 trace 问题",
+ "abstract_cn": "Ciena 的工程师根据 Linux 内核 trace 诊断运行缓慢和卡住的程序。阅读 trace 需要专业知识，而且 trace 太大、交错程度太高，大语言模型 (LLM) 无法通读：只看到其中一部分的模型会拒绝回答，或报告一个并不存在的问题，而一次误报会耗费工程师数小时。我们提出 TraceAssist，一个嵌入 Trace Compass 的助手，其中代码负责测量，LLM 负责解释。分析器从整个 trace 中计算出经测量的发现；LLM 只做由代码检查的小决定，仅依据这些发现撰写答案，并打开展示证据的 Trace Compass 视图。为了在衡量答案的同时衡量误报，我们构建了 TraceSymptoms，这是一个由九个带故障开关的程序组成的基准，其 56 条 trace 附带由程序自身写出的标准答案，其问题则针对带有和不带有各症状的 trace 提出。TraceAssist 的判定达到 0.93 的平衡准确率，在三次运行中保持稳定，而让 LLM 阅读 trace 文本或 TMLL 分析结果的基线为 0.58-0.69。一个使用相同回答模型、并可通过 shell 访问整个 trace 的编码 agent 发现的问题几乎一样多（召回率 0.91 对 0.93），但产生的误报接近五倍，其中大多数出现在问题的日常化措辞上，且每个答案耗时为 13 倍。",
+ "summary_cn": "提出 Trace Compass 内的助手 TraceAssist，由代码测量 Linux 内核 trace、LLM 负责解释；在含 56 条 trace 的 TraceSymptoms 基准上平衡准确率为 0.93，LLM 读 trace 文本或 TMLL 分析结果的基线为 0.58-0.69。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "内核 trace",
+  "性能诊断",
+  "LLM 助手",
+  "误报"
+ ],
+ "objective_summary": "由分析器从完整 trace 计算测量结果，LLM 只做由代码检查的小决策并仅依据这些结果作答。用自建基准 TraceSymptoms 评估，与读取 trace 文本或 TMLL 分析的 LLM 基线，以及可用 shell 访问完整 trace 的 coding agent 比较。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "九个故障开关程序的 56 条 trace 带有程序自身写出的答案，对比 LLM 基线与 coding agent，三次运行结果稳定；摘要未提统计检验。",
+ "novelty": 4,
+ "novelty_note": "把测量交给代码、解释交给 LLM，并用有症状与无症状的 trace 同时衡量回答正确性与误报。",
+ "scope": "Linux 内核 trace 的慢与卡住问题诊断，在九个故障开关程序的 56 条 trace 上评估。",
+ "limitations": "摘要未讨论局限；仅在自建基准 TraceSymptoms 的九个程序、56 条 trace 上评估。",
+ "artifact": "未提及",
+ "venue": "ICPE 2027 Industry Track（投稿）"
+}

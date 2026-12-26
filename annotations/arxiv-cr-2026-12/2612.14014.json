@@ -1,0 +1,22 @@
+{
+ "id": "2612.14014",
+ "title_cn": "BitExact LLM：带密码学执行凭据的跨硬件逐位一致 BF16 推理",
+ "abstract_cn": "当批大小、KV 缓存布局、内核选择或硬件发生变化时，标准 LLM 推理会出现漂移，因为 IEEE-754 浮点加法不满足结合律。即便是批次不变的浮点内核，也只是在单个 GPU 系列内固定归约调度，而不能保证在不同 GPU 和 CPU 上得到完全相同的输出。我们提出 BitExact LLM，这是一个执行与验证引擎，它使跨硬件可复现性成为一项显式契约。BitExact 将未经修改的 BFloat16（BF16）权重逐位分解为三个有符号 8 位整数分量（limb）加一个稀疏残差，使用带溢出检查的定点和整数算术执行线性投影和 transformer 非线性运算，并通过确定性的整数 Gumbel-max 规则采样 token。每次生成都会发出紧凑（约 2.5-3.7 KB）、不含浮点数的 bitexact.receipt.v1 证明（对逐 token 的 int64 logit 摘要所构成的 RFC 6962 SHA-256 Merkle 根进行可选的 Ed25519 签名），并配有 bitexact.trace.v1 层承诺（O(log L) 的交互式二分深度；在给定已承诺的 int64 见证时，单层争议重放为 O(1)）以及一个 SHA-256 哈希链式的 SQLite WORM 账本。在七个公开 BF16 检查点（Llama-3.2-1B、Llama-3.1-8B、Qwen2.5-1.5B/7B-Instruct、Qwen3-1.7B/4B-Instruct-2507/8B）上，BitExact 逐位重建了 BF16 权重，在 H100 Triton、H100 cuBLAS 和 x86_64 CPU 验证之间实现了 0 比特的 logit 和 token 偏差，并且按平均 logit 误差衡量，与 FP32 的接近程度是标准 BF16 的 137 倍至 5,015 倍（top-1 一致率 100.0%）。我们还报告了 eager 模式解码吞吐量（在 H100 上为 2.57-7.14 tok/s）、历史上的 vLLM 插件测量结果，以及关于分量（limb）缩减的形式化 Amdahl 下界。",
+ "summary_cn": "提出 BitExact LLM 推理与验证引擎，用整数与定点运算执行 BF16 模型并生成约 2.5-3.7 KB 的执行凭证；在七个公开检查点上，H100 Triton、H100 cuBLAS 与 x86_64 CPU 验证之间的 logit 与 token 均为 0 比特偏差。",
+ "topic": "Security of AI",
+ "tags": [
+  "可验证推理",
+  "LLM 推理",
+  "跨硬件可复现",
+  "执行凭证"
+ ],
+ "objective_summary": "提出把 BF16 权重逐位分解为三个有符号 8 位整数分量加稀疏残差、并以整数与定点运算执行推理的引擎，同时输出可验证的执行凭证与逐层承诺。在七个公开 BF16 检查点上验证跨硬件一致性、相对 FP32 的 logit 误差与解码吞吐。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "七个公开检查点、三种执行后端，以标准 BF16 为对照比较相对 FP32 的 logit 误差，并报告吞吐；摘要未给针对凭证的攻击实验。",
+ "novelty": 4,
+ "novelty_note": "把跨 GPU 与 CPU 的逐位一致作为显式契约，并与密码学执行凭证、逐层争议重放结合；已有批不变核仅限单一 GPU 系列。",
+ "scope": "适用于所测的七个 Llama 与 Qwen 系列 BF16 检查点，硬件为 H100 与 x86_64 CPU。",
+ "limitations": "摘要未讨论局限；所报 H100 上 eager 解码吞吐为 2.57-7.14 tok/s，验证仅覆盖 H100 与 x86_64 CPU。",
+ "artifact": "公开"
+}

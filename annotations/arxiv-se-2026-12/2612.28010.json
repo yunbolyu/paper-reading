@@ -1,0 +1,22 @@
+{
+ "id": "2612.28010",
+ "title_cn": "ODFuse：面向高效工具使用 Agent 的观察依赖引导步骤融合",
+ "abstract_cn": "多步工具使用的 LLM agent 必须在任何带有观察依赖的操作之前结束当前步骤：在观察到中间结果之前，它无法确定如何使用该结果。现有的 agent（例如原版 CodeAct）仅隐式地满足这一依赖：它们在每个简短代码块之后停下，并在每次停顿时为新一轮模型推理付出代价。不加区分地融合可以消除这些停顿，但 agent 随后会依据它尚未看到的证据采取行动。我们提出 ODFuse，这是对 CodeAct agent 的一种仅修改提示的扩展，它根据观察依赖构造每个执行步骤：融合已由观察解决依赖的操作，并将未解决的操作推迟到其所需证据被观察到之后。在两个流行的工具使用基准（AppWorld 和 MCP-Universe）上使用四个骨干模型时，ODFuse 所用步骤比原版 CodeAct 少 27-78%，在大多数设置中将每个任务的成本最多降低 50%，而准确率损失有限。在不加区分融合的 agent 出错最多的那个基准上，ODFuse 的过度融合次数还比该 agent 平均少 86%。",
+ "summary_cn": "提出 ODFuse，仅靠提示扩展 CodeAct agent，按观察依赖合并可确定的操作并推迟未决操作；在 AppWorld 与 MCP-Universe 的四个骨干模型上，步数比原始 CodeAct 少 27-78%，多数设置下单任务成本最多降低 50%，准确率损失有限。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "工具调用",
+  "CodeAct",
+  "步骤合并",
+  "推理成本"
+ ],
+ "objective_summary": "提出按观察依赖构造每个执行步骤的提示方法，合并依赖已满足的操作，并把其余操作推迟到所需证据被观察之后。在两个工具使用基准和四个骨干模型上，与原始 CodeAct 及无条件合并的 agent 对比。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "两个基准、四个骨干模型，与原始 CodeAct 和无条件合并的 agent 对比步数、成本与过度合并；摘要未提统计检验",
+ "novelty": 3,
+ "novelty_note": "在 CodeAct 上把观察依赖显式化，作为决定步骤何时合并、何时停下的依据，只需改提示",
+ "scope": "限于 CodeAct 类工具使用 agent，在 AppWorld 与 MCP-Universe 两个基准和四个骨干模型上成立",
+ "limitations": "摘要称准确率有有限损失，成本最多降低 50% 只在多数设置下成立；未另行讨论局限",
+ "artifact": "未提及"
+}

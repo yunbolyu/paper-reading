@@ -1,0 +1,22 @@
+{
+ "id": "2612.05449",
+ "title_cn": "NASReplayLab：srsRAN 4G UE 下行 NAS 重放保护的实验分析",
+ "abstract_cn": "一旦 NAS 安全被激活，设备（UE）与移动性管理实体（MME）之间的 LTE 信令就受到完整性保护，接收方应当对每个 NAS COUNT 值只接受一次。我们测试了开源 srsRAN 4G 协议栈中的 UE（即 srsUE）是否对下行消息强制执行这一点。我们在一台主机上通过 ZeroMQ 回环运行 srsUE、srsENB 和 srsEPC，在 UE 的 NAS 接收路径上添加日志以记录递交、完整性验证、分派和丢弃，并修改 EPC 以重发记录下来的 NAS 消息。我们比较了四种情形：正常附着、安全建立前重复的明文 Authentication Request、同一会话内重复的受完整性保护的 EMM Information，以及将一个会话的 EMM Information 发送到另一个会话中。UE 拒绝了来自另一会话的消息，但接受了重复的受保护消息：两份副本都通过了完整性检查，处理程序运行了两次，且存储的接收 COUNT 从 3 回退到 2。原因在于 nas_base::integrity_check，它根据接收到的序列号构造 COUNT，并在任何 MAC 匹配之后存储它，而不检查它是否比已接受的 COUNT 值更新。同一根本原因曾在一个公开的 srsRAN issue 中针对 srsUE 的 5G NAS 被报告；由于 4G 和 5G NAS 类共享该函数，我们的结果以数据包级证据和跨上下文对照，独立地在 4G EPS 路径上确认了它。源代码检查显示当前 master 分支上存在相同代码。每种情形使用空加密运行一次，且 EMM Information 不改变注册状态。",
+ "summary_cn": "实验检验 srsRAN 4G 的 srsUE 是否对下行 NAS 消息做重放保护：UE 拒绝了来自另一会话的消息，却接受了同一会话内重复的受保护消息，接收 COUNT 从 3 退回 2；根因是 MAC 匹配后直接存储 COUNT，未检查它是否新于已接受的值。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "LTE",
+  "NAS 重放保护",
+  "srsRAN",
+  "蜂窝网络安全"
+ ],
+ "objective_summary": "在单机 ZeroMQ 回环上运行 srsUE、srsENB 与 srsEPC，为 UE 的 NAS 接收路径加日志并修改 EPC 重发已记录的消息；比较正常附着、明文重复、同会话受保护重复与跨会话注入四种情形，并结合源码检查定位原因。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 2,
+ "evidence_note": "共四种情形，含正常附着与跨会话对照，有数据包级证据和源码检查；但每种情形只运行一次，且使用空加密。",
+ "novelty": 2,
+ "novelty_note": "同一根因已在公开的 srsRAN issue 中就 5G NAS 报告过，本文在 4G EPS 路径上独立确认并补充数据包级证据。",
+ "scope": "结论针对 srsRAN 4G 的 srsUE 下行 NAS 处理，在单机 ZeroMQ 回环与空加密条件下得到。",
+ "limitations": "作者说明每种情形只运行一次且使用空加密，所重放的 EMM Information 不会改变注册状态。",
+ "artifact": "公开"
+}

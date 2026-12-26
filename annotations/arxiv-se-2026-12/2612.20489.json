@@ -1,0 +1,23 @@
+{
+ "id": "2612.20489",
+ "title_cn": "SWE-OpenHarmony：评测 AI 编码 agent 实现 OpenHarmony 应用的基准",
+ "abstract_cn": "成熟移动平台上的基准可以从应用和开发历史中还原出可执行任务。新兴平台往往缺少这些历史，然而每个应用任务都需要一个可运行的脚手架、一份 agent 可见的行为契约、可在设备上执行的测试以及一个经过验证的实现。我们把这一组相互关联的内容称为任务包，把其中的契约称为公开 Spec。构建它的成本很高，因为正确性必须通过设备级 GUI 工作流来检验。我们提出 HomeTrans，这是一套跨生态系统的基准构建协议，将 Android 源代码和运行时证据迁移为目标平台原生的 OpenHarmony 任务包。它的四个阶段分别是对齐 UI、提取功能点和需求、生成 Hypium 测试，以及使用测试驱动开发构建 UI Base、公开 Spec、评估器和黄金实现。只有当每个功能点测试都能到达其目标控件、在黄金实现上通过、并在 UI Base 上出现行为层面的失败时，任务才会被接纳。利用 HomeTrans，我们构建了 SWE-OpenHarmony 数据集：70 个 Spec、七个 UI Base 和 301 个功能点。来源追溯将每个 Spec 与 Android 证据相链接，并且一位作者和一位独立开发者分别判定全部 70 个均真实且合理。在四个模型和两个编码 agent 的 560 次运行中，24.2% 的功能点通过，8.9% 的 Spec 被完全解决；最佳组合分别达到 37.5% 和 15.7%。在 521 个经过编辑的项目中，510 个能够编译，但有 460 个在功能上仍不完整，暴露出可构建性与行为实现之间的较大差距。",
+ "summary_cn": "提出跨生态基准构建协议 HomeTrans，把 Android 源码与运行时证据迁移为 OpenHarmony 任务包，建成含 70 个 Spec、301 个功能点的数据集；560 次运行中 24.2% 的功能点通过、8.9% 的 Spec 完全解决。（AAAI-27）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "编码 agent 评测",
+  "OpenHarmony",
+  "移动应用开发",
+  "基准构建"
+ ],
+ "objective_summary": "论文提出四阶段协议 HomeTrans，依次对齐 UI、提取功能点与需求、生成 Hypium 测试，并以测试驱动开发构建任务包，由此得到 SWE-OpenHarmony 数据集。作者用四个模型和两个编码 agent 共 560 次运行进行评估。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "70 个 Spec、七个 UI Base、301 个功能点，四个模型与两个编码 agent 共 560 次运行，任务经两人分别判定；任务规模有限，摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "针对缺少开发历史的新兴平台，用 Android 证据跨生态构建可在设备上执行的任务包，而非从已有历史中恢复任务。",
+ "scope": "限于由 Android 证据迁移而来的 70 个 OpenHarmony 应用任务，以及所测的四个模型和两个编码 agent。",
+ "limitations": "摘要未讨论局限；数据集为 70 个 Spec、七个 UI Base，任务真实性与合理性由一位作者和一位独立开发者判定。",
+ "artifact": "公开",
+ "venue": "AAAI 2027"
+}

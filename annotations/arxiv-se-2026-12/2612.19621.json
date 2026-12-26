@@ -1,0 +1,23 @@
+{
+ "id": "2612.19621",
+ "title_cn": "MCP-Web：大规模地将前端状态、操作和 UI 轻松暴露为 AI Agent 的工具",
+ "abstract_cn": "操作 Web 应用的 AI agent 可以提高可访问性和生产力，但用户应当能够在任何时刻接手。当 agent 通过与用户不同的路径（例如后端 MCP 服务器）进行操作时，这种人类与 AI 的对等性很难实现。我们认为，围绕声明式响应式状态设计 Web 应用可以使对等性变得简单直接：每个状态只需用户能通过 GUI 访问、agent 能通过由状态的 schema 生成的工具访问即可。对于大型 schema，工具是难点所在：严格工具调用会拒绝它们，而且哪种替代方案效果最好仍不清楚。我们提出 MCP-Web，这是一组开源库，即使状态很大，也能将 Web 应用的状态、操作和 UI 暴露为 Model Context Protocol（MCP）工具。为了找到可扩展的设计，我们在三种可视化语法（其 schema 为 42k 到 385k token）上比较了 JSON 接口和代码接口，以及用一个工具覆盖整个 schema 或用许多小工具的做法，使用六种模型设置，共进行 4,320 次生成。在提供完整文档的情况下，单个 JSON 工具或代码工具达到了相近的质量，但许多小工具平均消耗的 token 是用一个程序调用它们的 9-19 倍。因此，MCP-Web 默认使用 JSON 工具，并为大型 schema 提供带 schema 索引的代码工具。",
+ "summary_cn": "提出开源库 MCP-Web，把 Web 应用的状态、操作与界面暴露为 MCP 工具；4,320 次生成的比较显示，在完整文档下单个 JSON 或代码工具质量相近，而许多小工具平均消耗的 token 是用一个程序调用它们的 9-19 倍。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "MCP",
+  "工具调用",
+  "Web 前端",
+  "人机协作"
+ ],
+ "objective_summary": "实现一组由声明式响应式状态的 schema 生成 agent 工具的开源库，并在三种可视化语法、六种模型设置下比较 JSON 与代码接口、单一工具与许多小工具的设计。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在 42k 至 385k token 的三种 schema、六种模型设置下做了 4,320 次生成的接口对比；摘要未给统计检验或用户研究。",
+ "novelty": 3,
+ "novelty_note": "以声明式响应式状态统一用户界面与 agent 工具，并比较大型 schema 下的工具接口设计，属已有 MCP 方向的改进。",
+ "scope": "适用于围绕声明式响应式状态构建的 Web 应用；接口比较限于三种可视化语法与六种模型设置。",
+ "limitations": "摘要未讨论局限；接口比较只在三种可视化语法上进行，单一工具质量相近的结论以提供完整文档为前提。",
+ "artifact": "公开",
+ "venue": "NAACL 2027 System Demonstrations（投稿）"
+}

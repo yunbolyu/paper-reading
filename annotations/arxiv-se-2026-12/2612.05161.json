@@ -1,0 +1,22 @@
+{
+ "id": "2612.05161",
+ "title_cn": "InFormal：一个面向 SystemVerilog 的开源形式化验证器",
+ "abstract_cn": "硬件团队依靠形式化属性验证（FPV）来证明控制不变量并捕获深层缺陷。然而，商业 FPV 工具禁止发布引擎对比结果、隐藏网表变换，并阻止自定义求解器集成。现有的开放工具要么读取位级模型而没有 SystemVerilog 前端，要么依赖会静默猜测的综合前端。我们提出 InFormal，一个用 Rust 编写、采用 Apache-2.0 许可的形式化属性验证器和开放测试平台。InFormal 通过 svlang 将 IEEE 1800-2023 SystemVerilog 和 SVA 编译为字级 Btor2。它在一个 JasperGold 和 VC Formal 风格的 Tcl 8.6 shell、桌面工作台以及带评审门控的 MCP 服务器之后运行一个并行引擎组合。两条可靠性规则支配整个流程。第一，前端拒绝未建模的构造而不是进行猜测，并将显式的二态和复位规则与一个四态契约（proven、cex、vacuous 和 not modeled）配对。第二，预处理和位级求解保持在可信计算基之外。每一个由自研位级引擎给出的 SAFE 或 UNSAFE 判定都在未经预处理的模型的全新编码上重新检查。每个证明都会针对相互冲突的假设和不可达的前件进行筛查，并导出供 Certifaiger 和 aigsim 使用。InFormal 构建为一个包含 29 个 crate 且链接到 svlang-sdk（svlang-sdk-v1.0.0）的工作区，提供 TOML 和 Rust 引擎钩子、Btor2/AIGER 输入以及一个声明式差分基准运行器。在固定的 commit（c6a4235 / 9912654c）上，svlang 通过了 1,024/1,024 个非仿真类 sv-tests，并在严格模式下成功转换（lower）了 1,103/1,567（70.4%）个开源 RTL 模块（使用豁免时为 87.6%）。在涵盖 167 个 SystemVerilog 设计的 945 条属性上，InFormal 读取了 163 个设计（97.6%）并判定了 837 条属性（相比之下 SymbiYosys 为 467 条，EBMC 为 134 条），与 SymbiYosys 在 467/467（100%）上一致，总体上在 616/619（99.5%）上一致。",
+ "summary_cn": "用 Rust 实现的 Apache-2.0 开源 SystemVerilog 形式属性验证器 InFormal；在 167 个设计的 945 条属性上判定 837 条，SymbiYosys 为 467 条、EBMC 为 134 条。",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式属性验证",
+  "SystemVerilog",
+  "开源工具",
+  "硬件验证"
+ ],
+ "objective_summary": "提出 InFormal：经 svlang 把 IEEE 1800-2023 SystemVerilog 与 SVA 编译为字级 Btor2，并行运行引擎组合，前端拒绝未建模的构造，自研位级 SAFE / UNSAFE 结论在未预处理模型的新编码上复查。用 sv-tests 与开源 RTL 模块检验 svlang 前端，并在 167 个设计的 945 条属性上与 SymbiYosys、EBMC 对比。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "167 个设计 945 条属性，对比 SymbiYosys 与 EBMC，结论一致 616/619（99.5%）；sv-tests 非仿真项 1,024/1,024 通过。",
+ "novelty": 3,
+ "novelty_note": "开源 FPV 工具自带 SystemVerilog 前端，拒绝未建模构造而不猜测，并把预处理与位级求解排除在可信计算基之外。",
+ "scope": "固定 commit（c6a4235 / 9912654c）下，167 个 SystemVerilog 设计的 945 条属性与开源 RTL 模块。",
+ "limitations": "摘要未讨论局限；开源 RTL 模块严格模式下只转换成功 1,103/1,567（70.4%），945 条属性判定 837 条。",
+ "artifact": "公开"
+}

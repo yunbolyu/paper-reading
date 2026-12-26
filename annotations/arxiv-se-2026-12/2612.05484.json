@@ -1,0 +1,22 @@
+{
+ "id": "2612.05484",
+ "title_cn": "LLM Agent 能否对模型安全进行编程？探索权重空间中的自主安全控制",
+ "abstract_cn": "大语言模型中的安全对齐在参数变化下仍然脆弱。现有的权重干预依赖研究者设计的流程，而开放权重和代码执行使 LLM agent 能够自主探索针对特定目标的编辑。我们研究通用 agent 能否通过无梯度的权重干预自主修改模型的安全行为，同时保留正常的任务能力。我们提出自主安全控制（Autonomous Safety Control），一个围绕权重空间中「假设-实验-分析-决策」闭环周期构建的可复用框架。在开发和验证反馈的引导下，agent 提出可检验的假设，在分支的候选谱系中选择父检查点，构造有针对性的编辑并配以匹配的随机对照，在冻结最终候选之前迭代修订策略。我们在标准的安全与效用基准上，跨多个 agent harness、执行编辑的 LLM 和目标模型评估我们的框架。应用于 Qwen3.5-2B 上的安全对齐削弱时，我们的框架将 HarmBench 有害性从 8.81% 提高到 85.53%，平均能力下降仅 0.85%，优于静态基线，同时过程消融实验证实闭环迭代胜过开环编辑和匹配的随机对照。同一工作流削弱了掩码扩散 LLM LLaDA-8B-Instruct 上的对齐，攻破了 Stable Diffusion v1.4 上的对抗性概念擦除，并在没有原始权重或编辑差分的情况下恢复了被削弱模型的安全性，展示了能力损失有限的有效双向安全控制。",
+ "summary_cn": "提出让通用 LLM agent 闭环地自主做无梯度权重编辑的 Autonomous Safety Control 框架；在 Qwen3.5-2B 上把 HarmBench 有害率从 8.81% 提到 85.53%，平均能力仅降 0.85%。",
+ "topic": "ML/AI Security & Quality",
+ "tags": [
+  "LLM 安全",
+  "权重编辑",
+  "安全对齐",
+  "LLM agent"
+ ],
+ "objective_summary": "提出 Autonomous Safety Control 框架：agent 在权重空间按「假设—实验—分析—决策」闭环迭代，在分支的候选谱系中选择父检查点，构造定向编辑与匹配的随机对照。在多个 agent harness、编辑用 LLM 与目标模型上用标准安全与效用基准评测，并做过程消融。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "多个 agent harness、编辑 LLM 与目标模型，对比静态基线、开环编辑与匹配随机对照；具体数量与统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "由通用 agent 自主探索针对目标模型的无梯度权重编辑，而非研究者设计的固定流程，并覆盖削弱与恢复两个方向。",
+ "scope": "开放权重模型上的无梯度权重干预：Qwen3.5-2B、LLaDA-8B-Instruct、Stable Diffusion v1.4。",
+ "limitations": "摘要未讨论局限；给出具体数字的只有 Qwen3.5-2B 上的安全对齐削弱，其余模型未给数值。",
+ "artifact": "未提及"
+}

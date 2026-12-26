@@ -1,0 +1,23 @@
+{
+ "id": "2612.05714",
+ "title_cn": "通过算子级控制优化异构边缘 SoC 上的 LLM 推理",
+ "abstract_cn": "在异构边缘片上系统（SoC）上进行端侧大语言模型（LLM）推理可以改善隐私、延迟和能效。然而，高效利用 CPU-NPU 异构性颇具挑战，因为矩阵乘法（MM）的性能在不同张量几何形状和加速器配置间差异很大，同时 NPU 执行还可能面临加速器可寻址内存有限的问题。我们提出一个用于边缘 LLM 推理中形状感知 MM 放置的两阶段框架。第 1 阶段对每种唯一的 MM 几何形状在各种 CPU 和 NPU 配置上进行性能剖析，第 2 阶段则在内存预算下选择交由 NPU 执行的 MM 实例，并考虑几何形状相同的 MM 所共享的激活缓冲区。我们在一个面向 llama.cpp 的 3,000 行代码的 Rockchip NPU 后端中实现了该框架，它支持细粒度放置、多核 NPU 执行以及高效的内存和布局管理。在 18 个模型-量化组合上，相比不感知形状的先到先服务（FCFS）策略，形状感知放置将平均预填充/解码吞吐量提高了 32.9%/20.2%，相比仅用 CPU 的策略提高了 253.8%/12.6%，且在每一个组合上都优于这两种策略。",
+ "summary_cn": "提出面向边缘异构 SoC 上 LLM 推理的两阶段形状感知矩阵乘放置框架，实现为 llama.cpp 的 Rockchip NPU 后端；18 个模型-量化组合上 prefill/decode 平均吞吐比 FCFS 策略高 32.9%/20.2%（DATE'27）",
+ "topic": "Systems & Performance",
+ "tags": [
+  "端侧 LLM 推理",
+  "CPU-NPU 异构",
+  "算子放置",
+  "llama.cpp"
+ ],
+ "objective_summary": "提出两阶段框架：先对每种矩阵乘几何形状在 CPU 与 NPU 配置上做剖析，再在内存预算下选择交给 NPU 执行的矩阵乘实例；实现为 3,000 行的 llama.cpp Rockchip NPU 后端，在 18 个模型-量化组合上与形状无关的 FCFS 策略和纯 CPU 策略比较 prefill/decode 吞吐。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "18 个模型-量化组合，对照 FCFS 与纯 CPU 两种策略，每个组合都胜出；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在 CPU-NPU 放置中按矩阵乘几何形状逐一剖析，并在内存预算中计入同形状矩阵乘共享的激活缓冲。",
+ "scope": "结论限于 llama.cpp 的 Rockchip NPU 后端与所测 18 个模型-量化组合的 prefill/decode 吞吐。",
+ "limitations": "摘要未讨论局限；仅在 Rockchip NPU 后端上评估，报告的指标只有吞吐。",
+ "artifact": "未提及",
+ "venue": "DATE 2027"
+}

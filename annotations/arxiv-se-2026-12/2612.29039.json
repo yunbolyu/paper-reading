@@ -1,0 +1,22 @@
+{
+ "id": "2612.29039",
+ "title_cn": "开源软件开发中的受托管理式协作",
+ "abstract_cn": "本文是数字基础设施洞察基金 (Digital Infrastructure Insights Fund) 资助项目「The Sociotechnical Repercussions of FOSS Engineering Processes and Code Classification」的结题报告。在自由与开源软件 (FLOSS) 中，许多企业和非营利组织作为组织层面的受托管理者 (steward)，承担起项目开发的责任。已有研究表明，当受托管理者对项目开发工作施加直接控制时，可能会损害项目的贡献者社区并赶走志愿者。然而，并非受托管理者的所有行动都直接指挥项目开发。单一实现受托管理者 (single-implementation steward) 通过自己对目标 FLOSS 库的下游实现，控制该 FLOSS 库何时以及如何部署给用户。为了更好地理解这种独特的组织模式如何间接塑造项目开发，我们考察了单一实现受托管理者的下游功能部署对上游 FLOSS 协作的影响。我们对维基媒体基金会 (WMF) 受托管理 MediaWiki 期间有争议的功能部署进行了定量案例分析，分析了三类贡献者活动：代码 commit、issue 跟踪中的问题解决以及开发者交流。我们发现，维基媒体的部署影响了非 WMF 贡献者支持 MediaWiki 的方式和时机，即便 WMF 集中了服务于其下游功能特性的上游技术工作。尽管存在这种 WMF 集中化，我们在项目 issue 解决以及 WMF 与非 WMF 贡献者的交流中未发现社会层级的证据。基于这些发现，我们提出了五个概念性命题以指导未来的研究工作，并讨论了对 FLOSS 生态系统中组织受托管理、开发者协作和同伴交流的启示。",
+ "summary_cn": "以维基媒体基金会（WMF）管理 MediaWiki 为案例，量化分析有争议的下游功能部署对上游协作的影响：部署影响了非 WMF 贡献者支持项目的方式与时机，WMF 集中了相关上游技术工作，但在 issue 解决与沟通中未发现社会层级的证据。",
+ "topic": "Human & Process",
+ "tags": [
+  "开源治理",
+  "组织管理者",
+  "MediaWiki",
+  "协作沟通"
+ ],
+ "objective_summary": "研究单一实现型管理组织的下游功能部署如何间接影响上游开源协作，对 WMF 管理 MediaWiki 过程中有争议的功能部署做量化案例分析，考察代码 commit、issue 解决和开发者沟通三类活动，并提出五条概念性命题。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "对 WMF 与 MediaWiki 这一案例做量化分析，涵盖 commit、issue 解决、沟通三类活动；摘要未给样本规模与统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有的管理组织直接控制研究之外，考察单一实现型管理组织通过下游部署对上游协作的间接影响。",
+ "scope": "WMF 管理下的 MediaWiki 项目，限于有争议的功能部署及 commit、issue 解决、沟通三类贡献活动。",
+ "limitations": "摘要未讨论局限；仅分析 WMF 管理 MediaWiki 这一个案例，五条命题用于指导后续研究。",
+ "artifact": "未提及"
+}

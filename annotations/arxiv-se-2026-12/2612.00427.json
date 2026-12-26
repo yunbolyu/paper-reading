@@ -1,0 +1,22 @@
+{
+ "id": "2612.00427",
+ "title_cn": "比西方更快：可移植快速傅里叶变换的 agentic 工程",
+ "abstract_cn": "编码 agent 正越来越多地编写科学软件。我们提出的问题是：在领域专家的指导下，编码 agent 能否比肩最好的手工工程库，以及专家贡献了什么。快速傅里叶变换是一项严苛的考验：其参照实现 FFTW 凝结了数十年的专家工作。在本研究中，一个 agent 在直至公开发布的 7 天内，用 60 个活跃小时构建出了这样一个库。一个 Julia 包即可运行于 ARM 和 x86 处理器、Apple 和 NVIDIA 图形处理器上，并可作为 C 库使用。在 9 天后的测量中，它在处理器上有 76-85% 的情形快于其他库中最快者，在 Apple 图形处理器上有 73% 的情形如此，在 NVIDIA 图形处理器上则与 VkFFT 持平。记录显示，agent 着手处理与竞品对比测得的差距，而专家大多是在检查其工作；少数几项关于以什么为对照进行测量的决定起到了规约的作用。",
+ "summary_cn": "在领域专家指导下，coding agent 于 7 天内用 60 个活跃小时建成跨 ARM、x86 处理器与 Apple、NVIDIA 图形处理器的 Julia FFT 库；9 天后实测在处理器上 76-85% 的情形快于其他最快的库。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent",
+  "FFT",
+  "科学计算软件",
+  "人机协作"
+ ],
+ "objective_summary": "记录一个 coding agent 在领域专家指导下构建可移植 FFT 库的过程，在 ARM、x86 处理器及 Apple、NVIDIA 图形处理器上与其他库比较速度，并依据过程记录分析专家的贡献。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "单一案例（一个库、一位专家）；与其他库对比速度，处理器上 76-85%、Apple 图形处理器上 73% 的情形快于其他最快的库，NVIDIA 图形处理器上与 VkFFT 相当；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "以凝聚数十年专家工作的 FFTW 为参照，检验 agent 加专家能否做出同级性能的库，并分析专家起的作用。",
+ "scope": "一个 Julia FFT 包，ARM 与 x86 处理器、Apple 与 NVIDIA 图形处理器；为公开发布 9 天后的测量结果。",
+ "limitations": "摘要未讨论局限；仅为一个 agent 配一位领域专家、构建一个库的单一案例。",
+ "artifact": "公开"
+}

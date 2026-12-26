@@ -1,0 +1,23 @@
+{
+ "id": "2612.16993",
+ "title_cn": "从 Vibe-Coding 到 Verified-Coding：nano-vLLM 中 MoE 推理支持的人类架构、AI 辅助、人类审计式验证案例研究",
+ "abstract_cn": "AI4Code 模型已使「vibe-coding」成为常态，但 AI 生成代码的正确性仍依赖测试，而非验证。随着 agent 逐渐能够低成本地起草证明，一种分工随之出现：领域专家设计系统架构并陈述每个子组件的性质，AI agent 起草证明，人类专家对照一个组合定理审计这些证明，再由一个 agent 将经过验证的组件端到端地组装起来。我们在一项棕地案例研究中实例化了这一工作流：为 nano-vLLM（一个教学用的 vLLM 分支）添加 Qwen3-30B-A3B 混合专家（MoE）推理支持，这需要组合分组查询注意力（GQA）、张量并行（TP）、专家并行（EP）和数据并行（DP），以及一个融合的 MoE Triton 内核。(1) 一套经过验证的微基准套件：九个手工实现的子组件，每个都带有 AI 起草的 Verus 契约，规定了形状、数据类型以及路由/分片不变式，由 Verus 进行机器检查，并由人类对照实现进行审计；该 artifact 是开源的。(2) 一个组合定理：组合出的各 MoE 变体在 Verus 模型中精化同一个公共参考语义，并满足四项全局性质（完备性、不相交性、无数据竞争和无死锁）；它认证了两种等价的块级替换：用一个融合的 Triton 内核替换逐专家的 FFN 循环，以及在 dp=1 时用单次 all-reduce 替换 EP 调度中的三次 all-to-all。(3) 由 agent 组合完成的集成：给定组件及其契约，一个编码 agent 构建出端到端的 nano-vLLM 模型，其 GSM8K 准确率与 vLLM 相当。经认证等价的变体带来最高 1.43x 的端到端加速（融合内核带来 1.24x，单次 all-reduce 带来 1.15x），而在准确率匹配的情况下，生产级 vLLM 手工调优的内核速度仍是这些变体的 1.5-2.6 倍。本工作展示了一种利用 AI 模型构建可验证的关键系统软件（例如模型推理基础设施）的方法。",
+ "summary_cn": "以给 nano-vLLM 增加 Qwen3-30B-A3B MoE 推理为案例，由专家定架构、AI 起草 Verus 证明、人工审计；经验证等价的变体端到端加速最高 1.43 倍，GSM8K 准确率与 vLLM 持平（NeurIPS 2026 Workshop）。",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式化验证",
+  "Verus",
+  "AI 辅助证明",
+  "MoE 推理"
+ ],
+ "objective_summary": "提出由领域专家定架构与性质、AI agent 起草证明、人类专家审计、agent 组装的工作流，并在 nano-vLLM 的 MoE 推理支持上做案例研究。用 Verus 机器检查九个子组件的契约并给出组合定理，再以 GSM8K 准确率和端到端加速检验集成结果。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "单一案例：九个子组件经 Verus 机器检查并人工审计，另有组合定理，与 vLLM 比较了 GSM8K 准确率和速度；摘要未提统计检验。",
+ "novelty": 4,
+ "novelty_note": "把 AI 起草证明与人工对照组合定理审计的分工用于已有代码库中的 MoE 推理，并据此认证两处块级等价替换。",
+ "scope": "在 nano-vLLM 中加入 Qwen3-30B-A3B MoE 推理的单一案例；全局性质在 Verus 模型中成立，单次 all-reduce 替换限 dp=1。",
+ "limitations": "作者报告准确率相当时，生产版 vLLM 手工调优内核的速度仍是本文变体的 1.5 至 2.6 倍；仅为一个案例研究。",
+ "artifact": "公开",
+ "venue": "NeurIPS 2026 Workshop"
+}

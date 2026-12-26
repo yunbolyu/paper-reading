@@ -1,0 +1,22 @@
+{
+ "id": "2612.13801",
+ "title_cn": "MiniMax Code：面向 agent 效率的 harness 工程",
+ "abstract_cn": "agent harness 常被视为模型外面薄薄的一层封装而不受重视，然而在八个主流编码 harness 上用同一 M4 检查点运行 230 个任务表明，尽管顶尖得分趋于一致，单任务 token 成本的差异却接近三倍。由于一个靠耗尽用户精力来节省算力的 agent 只是把账单转成了对人类注意力的征税，我们将整体系统效率——即在非劣效质量门槛下，单位稀缺资源所完成的被接受工作量——表述为三个以人为中心的层面：Token 效率（消除二次方增长的上下文重复读取）、注意力效率（通过非对称模型协调，将开发者从多窗口监督中解放出来），以及杠杆效率（将经过验证的工作流打包成可复用的技能、插件和 Mini Apps，使其收益跨任务累积）。MiniMax Code 在全部三个层面上进行了工程化实现，位于帕累托前沿——以少 57% 的 token 达到 Claude Code 的前沿质量（单任务 token 成本不到其一半），且没有任何 harness 能以更少的 token 取得更高得分——并以 MIT 许可证开源。",
+ "summary_cn": "用同一 M4 检查点在 8 个编码 harness、230 个任务上比较，发现头部得分趋同而单任务 token 成本相差近三倍；据此构建的 MiniMax Code 以少 57% 的 token 达到与 Claude Code 相当的质量，并以 MIT 许可开源。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "token 效率",
+  "人机协作",
+  "开源工具"
+ ],
+ "objective_summary": "把 agent 系统效率表述为质量非劣前提下单位稀缺资源的被接受工作量，分为 token、注意力与杠杆三层，并据此实现 MiniMax Code。用同一 M4 检查点在 230 个任务上对比 8 个编码 harness。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "固定同一 M4 检查点，在 230 个任务上对比 8 个编码 harness 的得分与 token 成本；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在编码 harness 工程的已有方向上，把 token、人的注意力和工作流复用纳入同一效率框架并加以实现。",
+ "scope": "对比结论基于 M4 检查点、8 个编码 harness 与 230 个任务；定量结果集中在得分与 token 成本。",
+ "limitations": "摘要未讨论局限；harness 对比仅用 M4 检查点，注意力与杠杆两层效率在摘要中未给定量结果。",
+ "artifact": "公开"
+}

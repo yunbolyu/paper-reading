@@ -1,0 +1,22 @@
+{
+ "id": "2612.04701",
+ "title_cn": "dfArena：DataFrame 编程中编码 agent 行为的实证研究",
+ "abstract_cn": "随着企业越来越多地采用 AI agent 进行数据分析，编码 agent 正在成为构建基于 DataFrame 的分析与准备工作流的自然语言接口。在实践中，用户可能从不清晰的请求开始，通过多轮交互进行细化，并面向广泛使用的 pandas 之外的后端，例如 PySpark。在这种场景下，agent 能多可靠地理解用户需求并跨后端生成正确的 DataFrame 程序，仍不清楚。我们提出 dfArena，一个面向 agentic DataFrame 编程的评估框架。它包含来自 DataAgentBench、PrepBench 和 PandasBench 的 472 个经过整理的工作负载，涵盖自然语言驱动的 DataFrame 生成和 pandas 工作流迁移。我们在 pandas、Polars、Ibis 和 PySpark 上评估基于五个模型和三个 agent harness 的配置，考察正确性、人-agent 交互行为、失败机制和 API 成本。我们的发现揭示了三个模式。第一，随着模型能力提升，主要瓶颈从代码实现转向需求理解；在用户澄清需求后，DataFrame 后端的差异对最强模型几乎不构成障碍。第二，用户澄清可以帮助 agent 解决不清晰的需求，但不精确的回复可能是有害的，尤其是对强模型。一个可复用的澄清技能提高了所评估的较弱模型的准确率，但对最强模型没有带来增益，这表明它可能已经具备该技能所描述的部分澄清能力。第三，在预算允许时，更强的模型在更难的工作负载上可以提供更好的性价比。这些发现为何时依赖编码 agent、如何沟通分析需求以及如何选择模型和 harness 提供了参考。",
+ "summary_cn": "提出面向 agent 式 DataFrame 编程的评测框架 dfArena，含 472 个工作负载，在 pandas、Polars、Ibis、PySpark 上评测五个模型与三种 harness；发现模型能力越强，瓶颈越从代码实现转向需求理解。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "DataFrame 编程",
+  "编码 agent 评测",
+  "需求澄清",
+  "多后端"
+ ],
+ "objective_summary": "构建 dfArena 评测框架，472 个工作负载取自 DataAgentBench、PrepBench 和 PandasBench，覆盖自然语言驱动的 DataFrame 生成与 pandas 工作流迁移；在四个后端上评测基于五个模型、三种 agent harness 的配置，考察正确性、人与 agent 的交互行为、失败机制与 API 成本。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "472 个工作负载、五个模型、三种 harness、四个后端；摘要未给具体准确率数字，也未报告统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有三个基准的工作负载之上，把用户澄清交互与多个 DataFrame 后端纳入对编码 agent 的评测。",
+ "scope": "DataFrame 编程的 472 个工作负载，pandas、Polars、Ibis、PySpark 四个后端，五个模型与三种 harness。",
+ "limitations": "摘要未讨论局限；结论限于所评估的五个模型、三种 harness 与 472 个工作负载。",
+ "artifact": "公开"
+}

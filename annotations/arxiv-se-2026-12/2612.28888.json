@@ -1,0 +1,23 @@
+{
+ "id": "2612.28888",
+ "title_cn": "面向编码 agent 的历史感知与范围约束的 skill 演化",
+ "abstract_cn": "基于大语言模型（LLM）的编码 agent 在自动化软件工程方面取得了实质性进展，近期研究进一步使它们能够从已完成的任务轨迹中积累可复用的知识。然而，随着代码仓库不断演化，积累的知识可能变得过时，甚至在新任务上误导 agent，因此知识有必要随仓库一同演化。现有的知识自演化方法通常根据知识的当前状态和新获得的经验来更新知识，既忽视了相继更新的历史，也忽视了知识保持适用的范围。这导致了知识退化（反复更新使知识变得越来越冗余或过度针对特定任务），以及跨仓库污染（特定于某个仓库的经验被不当地用于在其适用范围之外修改知识）。为了解决这些局限，我们提出 EvoGraph，一个用于编码 agent 知识自演化的历史感知、范围约束的框架，它将可复用知识表示为 skill。为了缓解知识退化，EvoGraph 维护一个演化历史图（EHG），保存 skill 的历史版本及其修订、派生和合并关系，使拟议的更新能够对照早期版本和演化相关的 skill 进行评估。为了减少跨仓库污染，EHG 还记录每个 skill 的仓库范围，EvoGraph 据此对 skill 检索和 skill 更新加以约束，限制不当的跨仓库知识复用和修改。在 SWE-bench Verified 和 Pro 上使用 Qwen3.6-27B、GPT-5 mini、DeepSeek-V4-Flash 和 GPT-6-Luna 进行的实验表明，在这四个模型上，EvoGraph 的解决率相对所有基线取得了 6.90%-14.04% 的平均相对提升。",
+ "summary_cn": "提出 coding agent 技能自演化框架 EvoGraph，用演化历史图保存技能的历史版本与仓库范围，以约束检索和更新；在 SWE-bench Verified 与 Pro 上，解决率较各基线平均相对提升 6.90%-14.04%（ICLR 2027）。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent",
+  "技能演化",
+  "知识复用",
+  "SWE-bench"
+ ],
+ "objective_summary": "论文提出 EvoGraph，以演化历史图记录技能版本、版本间关系与适用仓库范围，用来评估更新提议并限制跨仓库的复用和修改。在 SWE-bench Verified 与 Pro 上用四个模型与基线方法比较解决率。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 SWE-bench Verified 与 Pro 两个基准、四个模型上与多个基线比较解决率；摘要未提统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有知识自演化方法上加入历史版本关系与仓库范围约束，针对知识退化和跨仓库污染两个问题。",
+ "scope": "结论基于 SWE-bench Verified 与 Pro，以及 Qwen3.6-27B、GPT-5 mini、DeepSeek-V4-Flash、GPT-6-Luna 四个模型。",
+ "limitations": "摘要未讨论局限；仅在 SWE-bench Verified 与 Pro 上用四个模型评估。",
+ "artifact": "未提及",
+ "venue": "ICLR 2027"
+}

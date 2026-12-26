@@ -1,0 +1,22 @@
+{
+ "id": "2612.39996",
+ "title_cn": "TScert：面向 strict TypeScript 的基础性类型安全验证",
+ "abstract_cn": "TypeScript 的类型检查器有意接纳不健全的模式（any、未经检查的类型断言、协变的可变数组、双变方法、未经检查的索引读取），因此被 tsc --strict 接受的程序可能在 string 类型处产生 undefined，或在运行时抛出 TypeError。我们提出 TScert，这是一个独立的、面向 strict TypeScript 的基础性验证器，以 Lean 4 中机械化的操作演算和可靠性证明为支撑。TScert 将不受信任的提议合成与经过证明的检查分离开来：一个基于 TypeScript 编译器 API 构建的前端将 strict TypeScript 脱糖为核心 AST；Lean 合成不受信任的类型、调用足迹、泛型实例化和循环头不变式；再由单次前向遍历依据经过证明的规则验证每个控制流节点和边。主定理 unitAccepted_sound 以零 sorry、零项目公理得到证明（超过 240 kLOC 的 Lean 4 代码），它表明被验证器 CLI 接受的每个验证单元永远不会卡住（stuck），并且在输入符合要求的情况下满足其声明的返回、足迹和后置条件契约。其余每一项假设（解析、lowering、与 ECMA-262 的对应关系、经审计的库规约、缓存重放）都列举在一个显式的信任面中，并由对抗性测试加以防护。在发布版本 v1.1.0 中，TScert 验证了其自身前端中 100% 的可验证代码（46,690 LOC、1,155 个顶层函数、25,656 条语句中的 25,656 条），并将运行时反射和进程钩子隔离在四个经审计的宿主边界封装器（504 LOC）中。在一个实验性的效应多态模式下（其十条规则在一个理想化的堆模型中机械化，并与主定理保持分离），TScert 验证了 Pretext 文本布局库的全部 12 个库模块（9,669 LOC），每一次数组读取都被证明在界内，并发现了两个上游越界缺陷，且已在 Node 下复现。",
+ "summary_cn": "提出严格 TypeScript 的独立验证器 TScert，可靠性证明在 Lean 4 中机械化；v1.1.0 验证了自身前端全部可验证代码（46,690 行），实验模式验证 Pretext 库 12 个模块并发现两个上游越界缺陷",
+ "topic": "Code Analysis",
+ "tags": [
+  "TypeScript",
+  "类型安全",
+  "形式化验证",
+  "Lean 4"
+ ],
+ "objective_summary": "构建面向严格 TypeScript 的验证器 TScert，把不受信任的候选信息合成与经证明的检查分开，并在 Lean 4 中机械化操作语义演算和可靠性证明。用它验证自身前端代码和 Pretext 文本排版库。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "可靠性定理在 Lean 4 中证明，无 sorry 与项目公理，并验证自身前端 46,690 行；Pretext 的 9,669 行是在独立于主定理的实验性模式下验证的；摘要未给与其他验证器的对比",
+ "novelty": 4,
+ "novelty_note": "为 tsc 有意放行的不可靠模式提供有机械化可靠性证明支撑的独立验证，并显式列出全部剩余信任假设",
+ "scope": "适用于被验证器接受的严格 TypeScript 单元且输入符合约定；实测对象为自身前端与 Pretext 库",
+ "limitations": "解析、lowering、与 ECMA-262 的对应等仍属信任假设；效应多态模式为实验性，其规则不在主定理之内",
+ "artifact": "公开"
+}

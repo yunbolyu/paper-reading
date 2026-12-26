@@ -1,0 +1,22 @@
+{
+ "id": "2612.09903",
+ "title_cn": "HER-Bench：agent 能否构建并演化研究型 agent harness？",
+ "abstract_cn": "我们提出 HER-Bench（Harness Evolution for Research），这是一个评估 LLM agent 构建和演化 harness 能力的基准，该 harness 驱动另一个 LLM agent 完成研究任务。构建者，即在某个 agent harness 内工作的 LLM，在看不到任何任务的情况下根据规约编写一个执行者 harness，利用其在开发集上的评估记录经过若干轮对其进行演化，并选出它认为最好的版本。每个版本还会在一个由不同论文构建的留出集上评估，而构建者从未见过该集合。我们从 37 篇带公开代码的 ICLR 2025 论文中重构任务，涵盖文献综述、想法与假设生成、CPU 实验和论文写作。HER-Bench 总共包含 164 个任务。为对每个任务打分，我们将对提交文件的确定性规则检查与一个基于 LLM 的评判器相结合，该评判器依据任务类型特定的评分细则和从源论文准备的私有参考证据对运行进行评分。我们评估了七个构建者，每个都是处于其原生 agent harness（即由其供应商发布的那个）中的 LLM。每个构建者自选的版本在留出集上都胜过其初始执行者 harness，将平均分从满分 4 分中的 0.54 提高到 2.08。我们进一步描绘了执行者 harness 的质量-成本帕累托前沿，并分析构建者如何演化它们。我们在 https://github.com/kekekawaii2839/her-bench 开源了代码和数据。",
+ "summary_cn": "提出 HER-Bench，用取自 37 篇 ICLR 2025 论文的 164 个任务，评测 LLM agent 构建并演化科研 agent harness 的能力；7 个构建者自选版本在留出集上的均分从 0.54 升到 2.08（满分 4）。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "科研 agent",
+  "基准",
+  "自我演化"
+ ],
+ "objective_summary": "构建基准，让构建者在看不到任务的情况下按规格编写执行 harness，再依据开发集评测记录多轮演化。用规则检查加 LLM 评审打分，在取自不同论文的留出集上评测 7 个构建者。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "164 个任务、37 篇论文、7 个构建者，留出集与开发集论文不同，并以初始版本为对照；统计检验摘要未给",
+ "novelty": 4,
+ "novelty_note": "评测对象是 agent 编写并演化另一 agent 的 harness 的能力，而非直接完成科研任务的能力",
+ "scope": "取自 37 篇有公开代码的 ICLR 2025 论文的四类科研任务，7 个使用厂商原生 harness 的构建者",
+ "limitations": "摘要未讨论局限；任务只取自 ICLR 2025 论文，实验类任务限于 CPU 实验",
+ "artifact": "公开"
+}

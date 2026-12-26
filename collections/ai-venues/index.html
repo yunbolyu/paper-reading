@@ -153,7 +153,7 @@ a{color:var(--se);text-underline-offset:2px}
 .band.spotlight .dot{background:var(--spot)} .band.spotlight .nm{color:var(--spot)}
 .band.poster .dot{background:var(--poster)} .band.poster .nm{color:var(--poster)}
 
-.row{border-bottom:1px solid var(--line-soft)}
+.row{border-bottom:1px solid var(--line-soft);overflow-wrap:anywhere}
 .row-btn{width:100%;background:none;border:0;text-align:left;display:grid;grid-template-columns:auto minmax(0,1fr);
   gap:2px 12px;padding:10px 3px;-webkit-user-select:text;user-select:text;cursor:default}
 .meta{grid-column:1;grid-row:1/span 4;display:flex;flex-direction:column;gap:4px;align-items:flex-start;width:96px;flex:none;padding-top:2px}
@@ -218,7 +218,7 @@ a{color:var(--se);text-underline-offset:2px}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:1080px){
-  .shell{grid-template-columns:1fr;gap:16px}
+  .shell{grid-template-columns:minmax(0,1fr);gap:16px}
   .rail{position:static;max-height:none}
   .panel{padding-left:3px;grid-template-columns:1fr;gap:16px}
   .row-btn{grid-template-columns:minmax(0,1fr)}
@@ -229,6 +229,7 @@ a{color:var(--se);text-underline-offset:2px}
   .mast,.bars,.shell{padding-left:16px;padding-right:16px}
   .tallies{margin-left:0;gap:12px}
   .mast h1{font-size:21px}
+  .trend th,.trend td{padding-left:4px;padding-right:4px}
 }
 </style>
 
@@ -237,7 +238,7 @@ a{color:var(--se);text-underline-offset:2px}
     <div>
       <h1>AI Venue Ledger</h1>
       <div class="sub" style="margin-top:3px"><a href="../../" style="font-family:var(--mono);font-size:10px;letter-spacing:.08em">← 全部合集</a></div>
-      <div class="sub" id="sub">ICLR · ICML · NeurIPS &nbsp;/&nbsp; nine main-conference editions, 2024–2026</div>
+      <div class="sub" id="sub">ICLR · ICML · NeurIPS &nbsp;/&nbsp; main conferences</div>
     </div>
     <div class="tallies" id="tallies"></div>
   </div>
@@ -259,11 +260,11 @@ a{color:var(--se);text-underline-offset:2px}
   <main id="main"></main>
 </div>
 
-<script src="data/ledger.js"></script>
+<script src="data/ledger.js?v=2"></script><!-- 数据结构有不兼容的改动时把 v 加一，免得新页面配上浏览器里缓存的旧数据 -->
 <script>
 const DATA = window.__LEDGER__;
 const AREAS = DATA.areas, HELP = DATA.help_types, EV = DATA.evidence;
-/* rows arrive positionally (see DATA.fields) — key names repeated 36k times would blow the page budget */
+/* rows arrive positionally (see DATA.fields) — key names repeated on every row would blow the page budget */
 const P = DATA.rows.map(r => ({
   a: "x" + r[0], v: DATA.venues[r[1]], h: DATA.honors[r[2]], sub: DATA.subs[r[3]], rel: DATA.rels[r[4]],
   t: r[5], tz: r[6], au: r[7], na: r[8], ab: r[9], az: r[10], tl: r[11], rn: r[12], kw: r[13],
@@ -271,13 +272,15 @@ const P = DATA.rows.map(r => ({
   q: DATA.tier_list[r[20]], qa: r[21], qw: r[22],
   cf: DATA.venues[r[1]].split(" ")[0], y: +DATA.venues[r[1]].split(" ")[1],
 }));
-const CYC_OF = {"ICLR 2024":"C1","ICML 2024":"C1","NeurIPS 2023":"C1",
-                "ICLR 2025":"C2","ICML 2025":"C2","NeurIPS 2024":"C2",
-                "ICLR 2026":"C3","ICML 2026":"C3","NeurIPS 2025":"C3"};
+/* 周期、哪些届计入占比、哪些届还是暂定状态，都由 tools/build_ai_venues.py 写进数据；加新一届不用改页面 */
+const CYC = DATA.cycles, PROV = DATA.provisional || {}, CYC_OF = {};
+CYC.forEach(c => c.venues.forEach(v => { CYC_OF[v] = c.id; }));
 P.forEach(p => { p.c = CYC_OF[p.v]; });
+document.getElementById("sub").textContent =
+  `ICLR · ICML · NeurIPS / ${DATA.venues.length} main-conference editions, ${Math.min(...DATA.venues.map(v=>+v.split(" ")[1]))}–${Math.max(...DATA.venues.map(v=>+v.split(" ")[1]))}`;
 const AREA_LIST = DATA.area_list, SITE_LIST = DATA.site_list;
-/* URLs are reconstructed from interned parts to keep 36k rows inside the page budget */
-const siteUrl = p => `${SITE_LIST[p.sb]}/${p.sk}/${p.si}`;
+/* URLs are reconstructed from interned parts to keep the rows inside the page budget */
+const siteUrl = p => p.si ? `${SITE_LIST[p.sb]}/${p.sk}/${p.si}` : "";   // 会议官网还没发布论文页时为空
 const paperUrl = p => p.pu ? `https://openreview.net/forum?id=${p.pu}` : "";
 const officialArea = p => p.oa >= 0 ? AREA_LIST[p.oa] : "";
 
@@ -285,7 +288,11 @@ const subOf = {}, areaOfSub = {};
 AREAS.forEach(a => a.subs.forEach(s => { subOf[s.id] = s; areaOfSub[s.id] = a; }));
 const helpName = {}; HELP.forEach(h => helpName[h.id] = h.zh);
 
-const CYCLES = [["C1","2023/24"],["C2","2024/25"],["C3","2025/26"]];
+const CYCLES = CYC.map(c => [c.id, c.label]);
+/* 占比只看有届次计入的周期；一个周期里只有暂定的届次时，先不画也不列 */
+const SHARE = CYC.map((c,i) => ({...c, i})).filter(c => c.counted.length);
+const CONDITIONAL = new Set(Object.values(PROV).flatMap(p => p.conditional || []).map(a => "x" + a));
+const lacks = (p, what) => PROV[p.v] && PROV[p.v].lacking.includes(what);
 const HONORS = [["Oral","Oral"],["Spotlight","Spotlight"],["Poster","Poster"]];
 const CONFS = ["ICLR","ICML","NeurIPS"];
 
@@ -331,14 +338,15 @@ function renderTree(){
   const cur = pool();
   const bySub = {}, byArea = {};
   cur.forEach(p => { bySub[p.sub]=(bySub[p.sub]||0)+1; const a=areaOfSub[p.sub]; if(a) byArea[a.id]=(byArea[a.id]||0)+1; });
-  // per-subarea cycle sparkline from the FULL corpus, so shape is stable under filtering
+  // per-subarea cycle sparkline from the FULL corpus, so shape is stable under filtering.
+  // 画的是占该周期论文的比例而不是篇数：最新一个周期往往还缺会议，画篇数会处处像在下降
   document.getElementById("tree").innerHTML = AREAS.map(a => {
     const n = byArea[a.id]||0;
     const open = state.open.has(a.id) || (state.sub && areaOfSub[state.sub]?.id===a.id);
     const subs = a.subs.map(s => {
       const c = bySub[s.id]||0;
-      const tr = s.trend||[0,0,0]; const mx = Math.max(1,...tr);
-      const bars = tr.map(v=>`<i style="height:${Math.max(1,Math.round(v/mx*8))}px"></i>`).join("");
+      const tr = SHARE.map(c => (s.trend[c.i]||0)/EV.cycle_totals[c.id]); const mx = Math.max(1e-9,...tr);
+      const bars = tr.map((v,i)=>`<i style="height:${Math.max(1,Math.round(v/mx*8))}px${SHARE[i].partial?";opacity:.2":""}"></i>`).join("");
       return `<button class="sub-btn" type="button" data-sub="${s.id}" aria-current="${state.sub===s.id}"${c?"":' style="opacity:.4"'}>
         <span class="sub-zh">${esc(s.zh)}</span><span class="sub-n">${c}</span><span class="spark">${bars}</span></button>`;
     }).join("");
@@ -366,7 +374,7 @@ function rowHTML(p){
       ${p.tz?`<span class="ti-zh">${hl(p.tz)}</span>`:""}
       ${p.tl?`<span class="tldr">▸ ${hl(p.tl)}</span>`:""}
       <span class="rowtags">
-        <span class="au">${esc(p.au.slice(0,3).join(", "))}${p.na>3?` 等 ${p.na} 人`:""}</span>
+        <span class="au">${p.au.length ? esc(p.au.slice(0,3).join(", "))+(p.na>3?` 等 ${p.na} 人`:"") : lacks(p,"authors") ? "作者尚未公开" : ""}</span>
         ${qTag}${relTag}${help}${subTag}
       </span>
     </div>
@@ -378,8 +386,9 @@ function panelHTML(p){
   const links = [];
   const pu = paperUrl(p);
   if (pu) links.push(`<a href="${esc(pu)}" target="_blank" rel="noopener">OpenReview ↗</a>`);
-  links.push(`<a href="${esc(siteUrl(p))}" target="_blank" rel="noopener">会议页面 ↗</a>`);
-  const en = p.ab ? `<p>${hl(p.ab)}</p>` : `<p class="nope">本页内嵌 Oral 与全部软工相关论文的摘要（共 ${DATA.stats.with_abstract.toLocaleString()} 篇）；其余论文受单页体积上限所限未内嵌，点上方“会议页面”即可看原文摘要。</p>`;
+  const su = siteUrl(p);
+  if (su) links.push(`<a href="${esc(su)}" target="_blank" rel="noopener">会议页面 ↗</a>`);
+  const en = p.ab ? `<p>${hl(p.ab)}</p>` : `<p class="nope">本页内嵌 Oral 与全部软工相关论文的摘要（共 ${DATA.stats.with_abstract.toLocaleString()} 篇）；其余论文受单页体积上限所限未内嵌，点下方“${su?"会议页面":"OpenReview"}”即可看原文摘要。</p>`;
   const zh = p.az ? `<p>${hl(p.az)}</p>` : `<p class="nope">未翻译（中文翻译只覆盖与软件工程相关的 ${DATA.stats.translated.toLocaleString()} 篇）。</p>`;
   return `<div class="panel">
     ${p.au.length?`<div class="authors-full"><h4>Authors · ${p.na}</h4><div class="au-list">${esc(p.au.join(" · "))}</div></div>`:""}
@@ -389,9 +398,9 @@ function panelHTML(p){
       <span class="note">${esc(a?a.zh:"")} › ${esc(s?s.zh:p.sub)}</span>
       ${p.q?`<span class="note">· ${p.q} ${esc(TIER_INFO[p.q].name)}${p.qa?`／${esc(DATA.archetypes[p.qa]||p.qa)}`:""}${p.qw?`：${esc(p.qw)}`:""}</span>`:""}
       ${p.rn?`<span class="note">· ${esc(p.rn)}</span>`:""}
-      ${officialArea(p)?`<span class="note">· 会议自报领域：${esc(officialArea(p))}</span>`:""}
+      ${officialArea(p)?`<span class="note">· ${officialArea(p).startsWith("作者自选：")?"投稿时":"会议自报领域："}${esc(officialArea(p))}</span>`:""}
       ${links.join("")}
-      <span class="aid">${esc(p.a)} · ${esc(p.h)}</span>
+      <span class="aid">${esc(p.a)} · ${lacks(p,"honors")?`${CONDITIONAL.has(p.a)?"Conditional Accept":"Accept"}（Oral / Spotlight 未公布）`:esc(p.h)}</span>
     </div></div>`;
 }
 
@@ -404,16 +413,28 @@ function renderMain(){
     const byArea = {};
     cur.forEach(p => { const a=areaOfSub[p.sub]; if(a){ (byArea[a.id] ||= {o:0,s:0,p:0,se:0}); const b=byArea[a.id];
       if(p.h==="Oral")b.o++; else if(p.h==="Spotlight")b.s++; else b.p++; if(p.rel!=="none")b.se++; } });
-    const rows = EV.area_trend.map(r =>
-      `<tr><td>${esc(r.zh)}</td><td>${r.c1.toFixed(2)}</td><td>${r.c2.toFixed(2)}</td><td>${r.c3.toFixed(2)}</td>
-       <td class="delta ${r.c3-r.c1>=0?"up":"dn"}">${(r.c3-r.c1>=0?"+":"")}${(r.c3-r.c1).toFixed(2)}</td></tr>`).join("");
+    // Δ 只比完整的周期（三个会都齐了的），最新一个周期缺会议时单独标出来
+    const full = SHARE.filter(c=>!c.partial), last = "c"+(full[full.length-1].i+1);
+    const rows = EV.area_trend.map(r => { const d = r[last]-r.c1;
+      return `<tr><td>${esc(r.zh)}</td>${SHARE.map(c=>`<td${c.partial?' style="color:var(--muted)"':""}>${r["c"+(c.i+1)].toFixed(2)}</td>`).join("")}
+       <td class="delta ${d>=0?"up":"dn"}">${d>=0?"+":""}${d.toFixed(2)}</td></tr>`; }).join("");
+    const heads = SHARE.map(c=>`<th>${c.label}${c.partial?`<br><span style="text-transform:none;letter-spacing:0">仅 ${esc(c.counted.join("、"))}</span>`:""}</th>`).join("");
+    const part = SHARE.filter(c=>c.partial);
+    const cyc = part.map(c=>`${c.label} 周期目前只计入 ${c.counted.join("、")}`).join("；");
+    const prov = Object.entries(PROV).map(([v,x])=>{
+      const gaps = [x.lacking.includes("authors") && "作者名单还没公开", x.lacking.includes("honors") && "Oral / Spotlight 还没公布，全部先列在 Poster 下",
+        x.conditional.length && `其中 ${x.conditional.length} 篇是有条件录用`,
+        x.lacking.includes("topics") && "会议的官方领域还没有或对不上，子领域基本靠论文内容判断；其他届先按官方领域归类、对不上唯一子领域的才看内容，两边不是同一把尺子，所以不计入占比变化，官网补上后这一届的归类也会变动"].filter(Boolean);
+      return `<b>${esc(v)}</b> 的数据还不完整（截至 ${esc(x.asof)}）：${gaps.join("；")}。`; }).join("");
     main.innerHTML =
-      `<div class="head"><h2 class="zh">九届总览</h2><span class="en">${AREAS.length} areas · ${AREAS.reduce((n,a)=>n+a.subs.length,0)} subareas</span>
+      `<div class="head"><h2 class="zh">${DATA.venues.length} 届总览</h2><span class="en">${AREAS.length} areas · ${AREAS.reduce((n,a)=>n+a.subs.length,0)} subareas</span>
         <span class="n">${cur.length.toLocaleString()} papers</span></div>
-       <p class="ov-note zh">收录 ICLR、ICML、NeurIPS <b>近三届主会</b>的全部录用论文（已排除 workshop、TMLR、Datasets&amp;Benchmarks、Position 等非主会轨道）。左侧按领域浏览；每个子领域的小柱状图是它在三个周期中的篇数变化。论文默认按 <b>Oral → Spotlight → Poster</b> 分层排列。中文翻译与摘要覆盖 Oral / Spotlight 全部，以及所有判定为与软件工程相关的论文。</p>
+       <p class="ov-note zh">收录 ICLR、ICML、NeurIPS 从 ${CYC[0].label} 周期起 <b>${DATA.venues.length} 届主会</b>的全部录用论文（已排除 workshop、TMLR、Datasets&amp;Benchmarks、Position 等非主会轨道；例外：ICML 2024 含 75 篇 Position，到 ICML 2026 为止的九届另含 151 篇期刊轨道论文）。左侧按领域浏览；每个子领域的小柱状图是它在各周期论文中的占比变化${part.length?`，颜色最浅的一根只含 ${esc(part.map(c=>c.counted.join("、")).join("；"))}，不能直接和前面几根比`:""}。论文默认按 <b>Oral → Spotlight → Poster</b> 分层排列。中文翻译覆盖所有判定为与软件工程相关的论文，原文摘要另外还覆盖全部 Oral。</p>
+       ${prov?`<p class="ov-note zh" style="border-left:2px solid var(--line);padding-left:12px">${prov}</p>`:""}
        <p class="ov-note zh" style="border-left:2px solid var(--accent);padding-left:12px"><b>质量分级</b>覆盖全部 Oral、Spotlight 与软工相关论文（${DATA.stats.graded.toLocaleString()} 篇），只依据标题与摘要，荣誉等级不参与评判——所以能看到委员会与标准的分歧。${esc(DATA.high_quality_zh)}</p>
-       <h3 style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:4px 0 8px">各领域占比变化（% of cycle）</h3>
-       <div style="overflow-x:auto"><table class="trend"><thead><tr><th>领域</th><th>2023/24</th><th>2024/25</th><th>2025/26</th><th>Δ</th></tr></thead><tbody>${rows}</tbody></table></div>
+       <h3 style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:4px 0 8px">各领域占比变化（% of cycle）</h3>${cyc?`
+       <p class="ov-note zh" style="padding:0 0 8px">${cyc}，不参与 Δ；会议构成不同，和前面几列只能粗略对照。</p>`:""}
+       <div style="overflow-x:auto"><table class="trend"><thead><tr><th>领域</th>${heads}<th>Δ</th></tr></thead><tbody>${rows}</tbody></table></div>
        <div class="ovgrid">${AREAS.map(a=>{
          const d = byArea[a.id]||{o:0,s:0,p:0,se:0}; const t=d.o+d.s+d.p||1;
          return `<button class="ovcard" type="button" data-areacard="${a.id}">

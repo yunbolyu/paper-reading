@@ -1,0 +1,23 @@
+{
+ "id": "2612.41320",
+ "title_cn": "编码 agent 中从部分成功状态出发的补丁条件回归恢复",
+ "abstract_cn": "自主编码 agent 通常按其最终是否产出能解决软件 issue 的补丁来评估。然而，agent 可能会到达一种既非完全失败、也非正确解答的中间状态：它的编辑能修复所要求的行为，却同时在原本正常工作的功能中引入回归。我们通过补丁条件回归恢复（Patch-Conditioned Regression Recovery，PCRR）研究从这类状态中的恢复，在该任务中，agent 必须修复所引入的回归，同时不撤销已经实现的目标修复。我们提出 Repair-the-Repair，这是一个包含 67 个经行为验证的部分成功状态的基准，覆盖 43 个 SWE-bench issue，由自然产生的编码 agent 输出和执行轨迹构建而成。在三个模型家族和两种恢复条件下，完全恢复仍然困难，Recovery@1 仅在 11.9% 到 23.9% 之间。恢复失败也具有结构性：模型更常见的情况是保住了目标修复但回归仍未解决，而不是以丢失该修复为代价修好回归。显式地向模型说明两项恢复义务会一致地提高回归修复，但其对目标保持和完全恢复的影响取决于模型。最后，有 14 个 issue 包含多个经验证的 PCRR 状态，从而能够对候选状态依赖性进行受控分析。同一 issue 的不同状态之间，恢复结果经常不同，并且即使将分析限定于可应用的恢复编辑，行为分歧依然存在。这些结果表明，行动后的可恢复性不仅取决于软件 issue，还取决于 agent 所造成的中间状态，这提示应将 agent 韧性作为编码 agent 评估的一个互补维度。",
+ "summary_cn": "研究编码 agent 修好目标问题却引入回归后的恢复能力，构建含 67 个部分成功状态的基准 Repair-the-Repair；三个模型家族、两种恢复条件下 Recovery@1 仅为 11.9% 至 23.9%（AAMAS 2027 Findings）。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "编码 agent 评测",
+  "回归修复",
+  "部分成功状态",
+  "SWE-bench"
+ ],
+ "objective_summary": "提出「补丁条件下的回归恢复」（PCRR）任务，要求 agent 修复补丁引入的回归而不撤销已完成的目标修复，并构建基准 Repair-the-Repair。用覆盖 43 个 SWE-bench issue 的 67 个经行为验证的状态，在三个模型家族和两种恢复条件下评测。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "67 个经行为验证的状态、43 个 SWE-bench issue，三个模型家族与两种恢复条件对照；样本规模有限，摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "把评测对象从最终是否解决 issue 转向 agent 自身产生的部分成功状态能否恢复，并比较同一 issue 的不同状态。",
+ "scope": "源自 43 个 SWE-bench issue 的 67 个部分成功状态，三个模型家族、两种恢复条件。",
+ "limitations": "摘要未讨论局限；仅在 67 个源自 SWE-bench 的状态上评估，其中只有 14 个 issue 含多个可比较的状态。",
+ "artifact": "未提及",
+ "venue": "AAMAS 2027 Findings"
+}

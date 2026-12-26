@@ -1,0 +1,22 @@
+{
+ "id": "2612.03789",
+ "title_cn": "Guard：Ansible Playbooks 中硬编码机密的鲁棒检测",
+ "abstract_cn": "DevOps 实践和基础设施即代码（IaC）的采用改变了 IT 和云基础设施管理，但也带来了新的安全挑战，因为整个基础设施现在都以代码定义。现有的安全异味检测工具要么是基于规则的，将配置键与必须手工整理和维护的关键词列表进行匹配，要么是在模块级元数据而非按原样书写的配置上运行的学习模型。本文提出 GUARD，一种针对硬编码机密的学习型分类器，它只依赖于 IaC playbook 文件中出现的键名。与基于正则表达式的方法不同，GUARD 不依赖固定词表，因为它能识别已知机密键名的变体，并能持续标记那些词元从未出现在其训练集中的键。我们将 GUARD 与 GLITCH（Ansible 上最先进的基于正则表达式的检测器）以及三个零样本大语言模型（即 Sonnet 4.6、Fable 5 和 Mistral 7B）进行比较。在 F1 和精确率上，Sonnet 4.6 和 Fable 5 显著优于 GUARD，而 GUARD 又显著优于 GLITCH 和 Mistral 7B；然而在召回率上，GUARD 与 Sonnet 4.6 和 Fable 5 在统计上无法区分。与商业 LLM 不同，GUARD 以可忽略的推理成本和完全确定性的预测达到了这一召回率持平，并且无需将可能敏感的 IaC 数据传输给第三方服务。我们进一步开展了一项消融研究，逐步剥离 GLITCH 所依赖的词表：一旦列表耗尽，GLITCH 的检测便崩溃（F1 从 0.662 降至 0.000），而在其余键名上重新训练的 GUARD 保持 0.287 的 F1，其精确率始终未超出 [0.783, 0.868]。因此，失去关键词覆盖会使 GUARD 在召回率上出现权衡，但在可靠性上则不会。",
+ "summary_cn": "提出只依据键名检测 Ansible playbook 硬编码机密的学习式分类器 GUARD：F1 与精确率显著优于 GLITCH 和 Mistral 7B，但低于 Sonnet 4.6 与 Fable 5，召回率与后两者无统计差异。",
+ "topic": "Vulnerability & Exploitation",
+ "tags": [
+  "硬编码机密",
+  "基础设施即代码",
+  "Ansible",
+  "机器学习检测"
+ ],
+ "objective_summary": "提出仅使用 IaC playbook 文件中键名的硬编码机密分类器 GUARD。与基于正则的检测器 GLITCH 及三个零样本大语言模型（Sonnet 4.6、Fable 5、Mistral 7B）比较，并做了逐步削减 GLITCH 所依赖词表的消融实验。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "与 GLITCH 和三个零样本 LLM 对比，报告了差异是否具有统计意义，并做词表削减消融；摘要未给数据集规模与检验方法。",
+ "novelty": 3,
+ "novelty_note": "以仅看键名的学习式分类器替代固定关键词表，能识别已知键名的变体，并继续标记词元未在训练集中出现的键。",
+ "scope": "针对 Ansible playbook 中的硬编码机密，仅依据键名判断；对比对象为 GLITCH 与三个零样本大语言模型。",
+ "limitations": "F1 与精确率不及 Sonnet 4.6 和 Fable 5；失去关键词覆盖后召回率下降，词表耗尽时重训的 F1 为 0.287。",
+ "artifact": "未提及"
+}

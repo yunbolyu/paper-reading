@@ -1,0 +1,22 @@
+{
+ "id": "2611.38462",
+ "title_cn": "GUIOpsBench：评估多模态 agent 在以 GUI 为中心的云运维上的表现",
+ "abstract_cn": "日常云管理要求运维人员解读可视化仪表盘、在密集的界面中导航，并跨多个控制台页面遵循流程性指令。以遥测为中心的 AIOps 基准或通用 GUI agent 基准都没有直接评估这些工作流。受一项关于日常运维的工业研究启发，我们提出 GUIOpsBench，一个用于评估视觉语言模型在云管理控制台上表现的基准。GUIOpsBench 包含来自 AWS、Google Cloud、Alibaba Cloud 和 Volcengine 的 21,680 个标注样本，分为 Ops-UI Understanding、Ops-Action Grounding 和 Ops-Task Completion 三类。一个双路径采集引擎将 SOP 引导的轨迹生成与探索驱动的语义重建相结合，既捕获有文档记载的流程，也捕获更广泛的界面状态。对七个专有和开源模型的评估揭示出它们在领域特定理解和精确视觉交互方面存在很大局限。最佳平均定位准确率为 19.09%，仅使用截图时的最高平均任务成功率为 13.7%。借助 TrajMAS 中的 DOM 辅助定位和多 agent 执行，最高平均任务成功率升至 50.1%，但仍有很大的改进空间。这些结果表明，视觉定位和运维知识是实现可靠的基于 GUI 的云自动化的关键挑战。",
+ "summary_cn": "GUIOpsBench 含来自 AWS、Google Cloud、阿里云、火山引擎的 21,680 个标注样本，评测七个模型：最佳平均定位准确率 19.09%，仅用截图的最高平均任务成功率 13.7%，在 TrajMAS 中加 DOM 辅助定位与多 agent 执行后升至 50.1%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "GUI agent",
+  "云运维",
+  "视觉语言模型",
+  "基准"
+ ],
+ "objective_summary": "构建面向云管理控制台的基准 GUIOpsBench，分为 Ops-UI Understanding、Ops-Action Grounding、Ops-Task Completion 三部分，样本由 SOP 引导的轨迹生成与探索驱动的语义重建两条路径采集。评测了七个专有与开源模型，并测试了 TrajMAS 中的 DOM 辅助定位与多 agent 执行。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "21,680 个标注样本、四个云平台、七个专有与开源模型，含仅截图与 DOM 辅助两种设置；摘要未报告统计检验。",
+ "novelty": 4,
+ "novelty_note": "针对以遥测为中心的 AIOps 基准和通用 GUI agent 基准都未直接评估的云控制台运维流程建立基准。",
+ "scope": "限于 AWS、Google Cloud、阿里云、火山引擎四家的云管理控制台与所测的七个模型。",
+ "limitations": "摘要未讨论局限；仅在四个云平台的控制台和七个模型上评估。",
+ "artifact": "未提及"
+}

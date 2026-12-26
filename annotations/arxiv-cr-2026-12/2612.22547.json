@@ -1,0 +1,22 @@
+{
+ "id": "2612.22547",
+ "title_cn": "VSGuard：通过因果溯源和虚拟时间引爆捕获恶意 IDE 扩展",
+ "abstract_cn": "集成开发环境（IDE）扩展市场，例如 Visual Studio Code（VS Code）Marketplace，已成为一个关键的软件供应链攻击面。与浏览器扩展不同，VS Code 扩展在未经沙箱隔离的 Node.js Extension Host 中以开发者的完整操作系统权限执行。由于合法工具和恶意软件经常调用相同的 API，单靠静态分析难以在不产生过多误报的情况下区分二者，而短时间的动态运行又会漏掉休眠的逻辑炸弹；此外，按软件包名称划分数据集会使恶意软件家族在训练集和测试集之间泄漏。为弥补这些不足，本文旨在以无泄漏的评估方法，实现对混淆和规避型 VS Code 恶意软件的准确、低延迟检测。我们提出 VSGuard，一个两阶段检测器，将静态抽象语法树（AST）调用形态分析与一个插桩的 Node.js 沙箱相结合，该沙箱具备 366 天虚拟时钟和闭环的值级污点跟踪。我们在两个经过泄漏审计的基准（组间不相交划分和时间划分）上对 4,957 个扩展评估 VSGuard：123 个 DataDog 恶意样本、1,044 个市场良性对照和 3,790 个被 Microsoft 下架的扩展（VSMEx）。在留出的 DataDog 测试划分上，Stage 1 Primary 相对于 Datadog GuardDog Critical 将误报减少 88.46%，并将精确率提高到其 5.7x（59.46% 对 10.34%，误报率为 2.84% 对 24.57%），扫描时间中位数为 0.13 s 对 0.51 s。在组间不相交的测试集上，在匹配的标记率下，VSGuard 优于 Trail of Bits 的 vsix-audit（精确率 98.44% 对 78.79%），而 Union 融合策略在 2.58% 的误报率下将召回率从 12.63% 提高到 29.96%（Matthews 相关系数从 +0.21 提高到 +0.32）。",
+ "summary_cn": "提出两阶段检测器 VSGuard，结合静态 AST 调用形态分析与带 366 天虚拟时钟、值级污点追踪的沙箱来识别恶意 VS Code 扩展；在 DataDog 留出测试集上，第一阶段精确率为 59.46%，GuardDog Critical 为 10.34%。",
+ "topic": "Malware & Attacks",
+ "tags": [
+  "恶意扩展检测",
+  "VS Code",
+  "软件供应链",
+  "污点追踪"
+ ],
+ "objective_summary": "论文提出由静态 AST 调用形态分析和插桩 Node.js 沙箱组成的 VS Code 恶意扩展检测器。作者在两个经泄漏审计的基准（组不相交与按时间划分）共 4,957 个扩展上评估，并与 GuardDog 和 vsix-audit 对比。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "共 4,957 个扩展，采用组不相交与按时间两种划分，对照 GuardDog 与 vsix-audit；其中 DataDog 恶意样本仅 123 个，统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "将静态调用形态分析与虚拟时钟沙箱、值级污点追踪结合，并用防家族泄漏的划分方式评估。",
+ "scope": "结论针对 VS Code 扩展，基于 DataDog 恶意样本、市场良性对照与微软下架扩展构成的两个基准。",
+ "limitations": "组不相交测试集上，Union 融合策略的召回率提升后仍只有 29.96%；摘要未另外讨论局限。",
+ "artifact": "未提及"
+}

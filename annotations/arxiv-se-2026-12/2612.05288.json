@@ -1,0 +1,22 @@
+{
+ "id": "2612.05288",
+ "title_cn": "Perdura：模型做决定，运行时保存状态",
+ "abstract_cn": "语言模型 agent 在一个 harness 内工作，harness 即构建模型上下文并执行其动作的循环。随着模型变得更强，harness 还应该做多少事情？如今它保存一份对话记录，即已发生事情的记录，并让模型在每一步自行推断当下什么是成立的。我们主张一种分工：模型做决定，harness 保存任务的状态。当动作是代码时（如在 CodeAct 中），这一分工适用于任何任务：这些动作所创建的状态就是一个正在运行的程序的状态。Perdura 是一个 CodeAct harness，其运行时保存这一状态，并向模型展示它的一个投影。与四个广泛使用的 harness 相比，Perdura 在八个模型-基准设置中的七个上位于得分-成本的帕累托前沿。去掉其状态机制后，一个强模型以高出 11-38% 的成本将得分保持在运行间波动范围之内，而在任务中途被终止的运行时能从其存储的状态中恢复。",
+ "summary_cn": "提出 CodeAct harness Perdura，由运行时保存任务状态并向模型展示其投影；与四个常用 harness 相比，在 8 个模型—基准设置中的 7 个位于得分—成本帕累托前沿。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "CodeAct",
+  "状态管理",
+  "成本"
+ ],
+ "objective_summary": "主张「模型做决策、harness 保存任务状态」的分工，实现 CodeAct harness Perdura，由运行时保存状态并向模型展示其投影。与四个广泛使用的 harness 在八个模型—基准设置上比较得分与成本，并报告去掉状态机制的消融以及运行时在任务中途被终止后的恢复。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "对比四个 harness、八个模型—基准设置，有去掉状态机制的消融；具体模型与基准名称摘要未给。",
+ "novelty": 4,
+ "novelty_note": "把任务状态从对话记录转交运行时保存，并向模型展示状态的投影；动作即代码时，状态就是运行中程序的状态。",
+ "scope": "动作为代码（CodeAct）的 agent harness；八个模型—基准设置，消融结论针对强模型。",
+ "limitations": "摘要未讨论局限；八个设置中有一个不在帕累托前沿，所用基准与模型的名称摘要未给。",
+ "artifact": "公开"
+}

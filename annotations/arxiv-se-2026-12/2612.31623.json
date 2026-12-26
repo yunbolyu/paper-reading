@@ -1,0 +1,22 @@
+{
+ "id": "2612.31623",
+ "title_cn": "日志之王：日志库的选择是否影响 Python 的能耗？",
+ "abstract_cn": "计算的用电量正在快速增长，而细小的实现选择会使其进一步增加：日志记录几乎运行在每个服务器、流水线和训练循环中，其能耗在数百万次调用中不断累积。然而据我们所知，日志记录的能耗迄今只在 Android 应用中测量过，从未在不同日志库之间进行比较。我们用硬件功率计测量了七个 Python 日志库的整机能耗，在 5,290 次运行中覆盖六种日志速率和六种消息大小，随后在 Hugging Face Transformers 和 TensorFlow 工作负载中替换了日志库。在基准测试中，以每秒 10 条或更少的消息记录日志时，无论使用哪个库，增加的功率至多为 0.18 W。在每秒 100 条和 1,000 条消息时，各库出现差异：Picologging 每条消息的能耗约为标准库的一半，Aiologger 约为标准库的八倍，且日志速率通常比消息大小影响更大。这些节省也延续到了真实应用中：当配置为每次运行输出约两百万条日志消息时，Hugging Face Transformers 和 TensorFlow 工作负载使用 Picologging 比使用标准库分别少消耗 1,235 J 和 828 J 能量。因此，当日志记录频繁且占程序工作量的相当比例时，日志库的选择对能耗有影响。",
+ "summary_cn": "用硬件功率计对七个 Python 日志库做 5,290 次能耗测量：每秒 10 条及以下时最多增加 0.18 W；每秒 100 和 1,000 条时 Picologging 每条能耗约为标准库一半，Aiologger 约为八倍。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "能耗测量",
+  "Python",
+  "日志库",
+  "绿色软件"
+ ],
+ "objective_summary": "测量七个 Python 日志库在六种日志速率和六种消息大小下的整机能耗，共 5,290 次运行。随后在 Hugging Face Transformers 与 TensorFlow 工作负载中替换日志库，检验节能是否延续。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "硬件功率计实测 5,290 次运行，覆盖七个库、六种速率、六种消息大小，并在两个真实应用负载中验证；统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "作者称据其所知，日志能耗此前只在 Android 应用中测过，且未在日志库之间比较；本文把比较扩展到 Python 日志库。",
+ "scope": "适用于所测七个 Python 日志库；差异出现在日志频繁且占程序工作量可观比例的场景。",
+ "limitations": "摘要未讨论局限；应用层验证仅涉及 Hugging Face Transformers 与 TensorFlow，且配置为每次运行约两百万条日志。",
+ "artifact": "未提及"
+}

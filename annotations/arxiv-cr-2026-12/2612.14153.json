@@ -1,0 +1,22 @@
+{
+ "id": "2612.14153",
+ "title_cn": "Arm CCA 的嵌套虚拟化",
+ "abstract_cn": "Arm 的机密虚拟机（CVM）生态系统处于割裂状态：一边是建立在 Arm 虚拟化扩展（VE）之上的遗留系统，例如 pKVM 虚拟机监控器框架；另一边是较新的 Arm 机密计算架构（CCA），它利用新兴的、植根于硬件的特性。这些系统在架构上互不兼容，因为它们依赖不同的硬件原语和软件接口。这种互操作性的缺失限制了已有机密工作负载在各类 Arm 硬件上的可部署性和迁移。我们提出 CCAnest，一个使 Arm 基于 VE 的遗留虚拟机监控器能够直接在新兴 CCA 硬件上执行的新系统，从而弥合兼容性鸿沟。CCAnest 使用嵌套虚拟化，高效地将 VE 暴露给在 Realm 内运行的虚拟机监控器，使其能够直接执行并承载自己的虚拟机。CCAnest 继承了 CCA 的设计原则，并通过硬件辅助的内存影子机制保持较小的攻击面。据我们所知，CCAnest 是第一个在 Arm CCA Realm 内运行未经修改的虚拟机监控器的系统。它透明地承载未经修改的多处理器虚拟机监控器，包括 pKVM 和主线 KVM，使它们能够在 Arm CCA 环境中运行和迁移其虚拟机。",
+ "summary_cn": "提出 CCAnest，用嵌套虚拟化让依赖 Arm 虚拟化扩展的旧式 hypervisor 直接在 Arm CCA 的 Realm 中运行，可透明承载未修改的多处理器 hypervisor（含 pKVM 与主线 KVM）并支持其虚拟机运行与迁移",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "Arm CCA",
+  "机密计算",
+  "嵌套虚拟化",
+  "TEE"
+ ],
+ "objective_summary": "设计 CCAnest 系统，通过嵌套虚拟化向 Realm 内的 hypervisor 暴露虚拟化扩展，并以硬件辅助的内存影子机制保持较小攻击面。以承载未修改的 pKVM 与主线 KVM 说明其兼容性。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "摘要称可运行未修改的 pKVM 与主线 KVM 并支持虚拟机迁移，但未给性能数据、对照系统或安全性评估结果",
+ "novelty": 4,
+ "novelty_note": "作者称据其所知是首个在 Arm CCA Realm 内运行未修改 hypervisor 的系统，弥合 VE 与 CCA 两套体系的不兼容",
+ "scope": "适用于 Arm CCA 硬件上基于虚拟化扩展的 hypervisor，摘要点名的有 pKVM 与主线 KVM",
+ "limitations": "摘要未讨论局限，也未给出性能开销等量化结果；点名的 hypervisor 只有 pKVM 与主线 KVM",
+ "artifact": "未提及"
+}

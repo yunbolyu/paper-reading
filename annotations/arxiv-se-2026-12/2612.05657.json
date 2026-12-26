@@ -1,0 +1,22 @@
+{
+ "id": "2612.05657",
+ "title_cn": "HarnessTax：harness 对编码 agent 有多重要？",
+ "abstract_cn": "每个编码 agent 都在一个 harness 内运行模型，然而我们对 harness 增添了什么以及它的哪些组件重要缺乏原则性的理解。我们首次系统研究生产级编码 agent harness 及其各个组件如何影响成本和成功率，并考察 harness 在何处增加成本、以及何时改变模型能解决什么问题。我们在四个基准上评估三个生产级 harness（Claude Code、Codex、Pi）中的八个模型：SWE-bench Lite、Terminal-Bench 2.0 和 4.0，以及 Terminal-Bench Science 0.1。对于固定的模型，harness 对成功率影响很小，但对成本的影响大得多，我们称之为 harness 税。例如，在 Terminal-Bench 4.0 上使用 Claude Fable 5 时，Claude Code 的花费是 Pi 的 2.1 倍，而成功率没有统计上可检测到的差距。Pi 只有四个工具，却在每个基准上都位于成本-成功率的帕累托前沿。模型在其提供商的 harness 之外也有具竞争力的表现，而且往往成本更低。额外成本的很大一部分来自 harness 在每次模型调用时重复发送的系统提示、工具定义和累积的上下文，其中包括模型从未调用过的工具的定义。不同 harness 之间的成功率很少有显著差异。当存在差异时，部分差距来自系统层面的功能，例如对大型图像输入的处理。我们还每次修改一个组件，共修改五个组件，以分离 harness 设计选择的效果。例如，在 Codex 中启用子 agent 使 Terminal-Bench 2.0 上的成本增至原来的 3.0 倍，而没有提高成功率。HarnessTax 是朝着理解每个 harness 组件如何影响成本和成功率迈出的一步，我们希望它能指引未来关于编码 agent harness 中什么重要的研究。",
+ "summary_cn": "在 Claude Code、Codex、Pi 三个生产级 harness 中用 8 个模型跑 4 个基准：固定模型时 harness 对成功率影响很小、对成本影响大得多，作者称之为 harness 税。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "coding agent",
+  "成本",
+  "Terminal-Bench"
+ ],
+ "objective_summary": "在三个生产级 coding agent harness（Claude Code、Codex、Pi）中评测八个模型，基准为 SWE-bench Lite、Terminal-Bench 2.0 与 4.0、Terminal-Bench Science 0.1，比较成本与成功率；另外逐一修改五个组件，以分离 harness 设计选择的影响。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 5,
+ "evidence_note": "8 个模型、3 个生产级 harness、4 个基准，成功率差异按统计显著性判断，另有 5 个组件的逐一修改实验。",
+ "novelty": 4,
+ "novelty_note": "作者自称是对生产级 coding agent harness 及其各组件如何影响成本与成功率的首个系统性研究。",
+ "scope": "八个模型、Claude Code / Codex / Pi 三个 harness，SWE-bench Lite 与三个 Terminal-Bench 系列基准。",
+ "limitations": "摘要未讨论局限；只覆盖三个 harness 与四个基准，组件实验只逐一修改了五个组件。",
+ "artifact": "未提及"
+}

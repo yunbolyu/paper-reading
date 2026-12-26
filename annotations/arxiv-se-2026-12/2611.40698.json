@@ -1,0 +1,22 @@
+{
+ "id": "2611.40698",
+ "title_cn": "两个视图，一个修复：面向自动漏洞修复的多模态学习",
+ "abstract_cn": "许多漏洞需要在由控制流和数据流依赖连接的非连续代码区域中进行编辑。token 序列对这些依赖的表示效果较差。在对 24 种源码级方法的比较中，那些使用代码结构的方法要么将其序列化为 token，要么用它来引导注意力，要么用它来选择提示内容。没有一种将图本身传给修复模型。我们提出 GraphT5，一个面向自动漏洞修复（Automated Vulnerability Repair）的图增强 Transformer。GraphT5 读取脆弱函数的两个视图：其源代码和漏洞依赖图（Vulnerability Dependence Graph，VDG），后者是代码属性图（Code Property Graph）的一个切片，保留了与修复相关的依赖。一个以 CodeT5 初始化的文本编码器和一个 VDG 编码器通过门控双重交叉注意力为解码器提供输入。我们在来自三个数据集的 2,411 个 C/C++ 测试样本上评估 GraphT5。它在 Exact Match 上超过 VulMaster 平均相对提升 17.1%，在 BLEU-4 上为 19.6%，在 CodeBLEU 上为 8.1%，并在两个数据集上的静态相似度方面超过零样本的 GPT-4o 和 Gemini 2.5 Pro。在动态验证下，GraphT5 为 81 个 Vul4C 漏洞中的 12 个生成了看似合理的补丁，与最佳基线持平，并为 35 个 Vul4J 案例中的 15 个生成了通过测试的补丁，在已报告的总数中位列第三高。",
+ "summary_cn": "提出图增强 Transformer GraphT5，同时读取漏洞函数的源码与漏洞依赖图（VDG）做自动漏洞修复；在三个数据集 2,411 个 C/C++ 测试样本上，Exact Match 相对 VulMaster 平均提升 17.1%。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "自动漏洞修复",
+  "代码属性图",
+  "图增强 Transformer",
+  "C/C++"
+ ],
+ "objective_summary": "提出 GraphT5，由 CodeT5 初始化的文本编码器和 VDG 编码器经门控双交叉注意力接入解码器。在三个数据集的 2,411 个 C/C++ 测试样本上与 VulMaster、零样本 GPT-4o 和 Gemini 2.5 Pro 比较，并在 Vul4C、Vul4J 上做动态验证。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "三个数据集 2,411 个测试样本，对比 VulMaster 与两个零样本 LLM，另有 Vul4C、Vul4J 动态验证；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "摘要称所比较的 24 种源码级方法都未把图本身传给修复模型，本文用图编码器直接输入 VDG。",
+ "scope": "在三个数据集的 2,411 个 C/C++ 测试样本及 Vul4C 81 个、Vul4J 35 个案例的动态验证上成立。",
+ "limitations": "摘要未讨论局限；静态相似度仅在两个数据集上超过零样本 GPT-4o 与 Gemini 2.5 Pro。",
+ "artifact": "未提及"
+}

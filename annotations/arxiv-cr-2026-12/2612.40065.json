@@ -1,0 +1,22 @@
+{
+ "id": "2612.40065",
+ "title_cn": "后量子 OpenID Connect：测量授权码流程中 ML-DSA 令牌签名与混合 TLS 的性能开销",
+ "abstract_cn": "在面向 JOSE 的 ML-DSA（RFC 9964）和面向 TLS 1.3 的混合 ML-KEM 密钥协商（RFC 10024）发布之后，OpenID Foundation（OIDF）及其 Connect 工作组于 2026 年开始积极开展后量子（PQ）迁移工作。大部分争论涉及互操作性和密码敏捷性；关于迁移成本的定量数据仍然稀缺。我们在三个层面测量该成本：JWS 令牌签名、TLS 1.3 握手，以及一个采用 private_key_jwt 客户端认证的完整 OpenID Connect 授权码流程。我们在五台使用完全相同的固定版本工具链的机器上比较了七种配置，从经典配置（RS256/ES256、ECDSA 证书、X25519）到完全 PQ 配置（ML-DSA-65 令牌和证书、X25519MLKEM768）。混合密钥协商使每次握手增加约 2.3 KB 和 43-267 微秒的 CPU 时间（17-31%）。ML-DSA-44 的 ID Token 大小是 ES256 令牌的 5.9 倍；签名耗时是后者的 15-23 倍，但验证耗时仅为后者的 1.25-1.74 倍。ML-DSA-44 级别的完全 PQ 使端到端登录相对 ES256 增加 1.5-9.3 ms（+40-91%），相对 RS256 增加 0.4-5.0 ms。主要风险在于大小而非计算。ML-DSA-65 和 ML-DSA-87 证书链超过典型的 TCP 初始拥塞窗口，使每个连接增加一个往返（在我们的模型中，在 60 ms 的移动链路上每次登录约增加 150 ms）；ML-DSA-44 证书链只有在不带 SCT 时才能容纳得下。ML-DSA-65 的 ID Token 还超过了浏览器必须支持的 4,096 字节 cookie 大小。我们还表明，随附的 OpenSSL 的平台特定构建可能使 PQ 基准测试结果失真，最多可达一个数量级。我们将这些发现与 OIDF 讨论中的开放问题联系起来：算法协商（OSKAN）、JWK Set 的健壮性、混合签名与复合签名之争，以及受缓存时限约束的算法撤除。我们发布了基准测试 harness。",
+ "summary_cn": "在五台机器上比较七种配置，测量 OpenID Connect 后量子迁移的开销：采用 ML-DSA-44 的全后量子配置使端到端登录比 ES256 多 1.5-9.3 ms（+40-91%），主要风险在于尺寸而非计算。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "后量子迁移",
+  "OpenID Connect",
+  "ML-DSA",
+  "混合 TLS"
+ ],
+ "objective_summary": "在 JWS 令牌签名、TLS 1.3 握手和完整的 OpenID Connect 授权码流程三个层面测量后量子迁移成本。在五台使用相同固定版本工具链的机器上，比较从经典到全后量子的七种配置。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "五台机器、相同的固定版本工具链、七种配置、三个测量层面，以经典配置为对照，并公开基准测试 harness 与原始结果；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "为以互操作和密码敏捷性为主的讨论补充迁移成本的量化数据，并指出平台特定的 OpenSSL 构建可能使基准结果失真，最多可达一个数量级。",
+ "scope": "针对采用 private_key_jwt 客户端认证的 OpenID Connect 授权码流程，在五台机器与七种配置上成立。",
+ "limitations": "摘要未专门讨论局限；60 ms 移动链路上每次登录约增加 150 ms 的结论来自作者的模型。",
+ "artifact": "公开"
+}

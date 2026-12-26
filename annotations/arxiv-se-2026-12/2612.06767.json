@@ -1,0 +1,22 @@
+{
+ "id": "2612.06767",
+ "title_cn": "理解 Unreal Engine Blueprint 可视化脚本的大规模研究",
+ "abstract_cn": "电子游戏开发越来越依赖 Unreal Engine 的 Blueprint 可视化脚本系统等可视化编程语言来构建游戏玩法元素。通过使用可视化编程，开发团队可以让游戏设计师、关卡设计师和美术人员等最终用户程序员参与进来。尽管应用广泛，针对 Unreal Engine Blueprints 这类可视化代码的软件工程研究仍然稀少，这为探索基于节点和边的源代码的特征提供了机会。本文实证研究 Blueprint 可视化源代码的空间和视觉方面，以及它相对于传统文本编程构造如何运作。我们研究 Blueprints 中使用的常见特性，包括节点在二维平面上的组织、图的典型用法，以及图中读取和设置的变量的值类型。作为基线，我们将来自 24,009 个 GitHub Unreal Engine 项目的 Blueprints 中的特性使用情况，与来自 23 个精心挑选的 GitHub 电子游戏项目的可比 C++ 文本源代码进行比较。我们发现，Blueprint 函数图和宏图超出 1920x1080 屏幕面积的频率高于可比的 C++ 函数和类函数宏，这表明所考察的可视化源代码可能需要在屏幕上进行更多导航才能理解代码。我们还发现事件图包含的节点多于函数图和宏图，表明不同图类型之间规模不同。最后，我们发现 Blueprints 中对象/结构体变量的比例高于可比的 C++ 源代码。这些发现揭示了用于电子游戏开发的可视化编码在视觉方面的细微差别，并提供了对 Blueprints 内编程实践的见解，有助于提高对可视化代码与文本代码之间异同的认识。",
+ "summary_cn": "对比 24,009 个 GitHub Unreal Engine 项目的 Blueprint 与 23 个精选 C++ 游戏项目：Blueprint 函数图与宏图比可比的 C++ 函数与类函数宏更常超出 1920x1080 屏幕面积，事件图节点多于函数图与宏图，对象/结构体变量占比更高。",
+ "topic": "MSR & Empirical",
+ "tags": [
+  "Blueprint 可视化脚本",
+  "Unreal Engine",
+  "游戏开发",
+  "可视化编程"
+ ],
+ "objective_summary": "实证研究 Blueprint 可视化源码的空间与视觉特征，包括节点在二维平面上的组织、图的典型用法、图中读写变量的值类型；以 23 个精选 GitHub 电子游戏项目的 C++ 源码为基线，与 24,009 个 GitHub Unreal Engine 项目中的 Blueprint 做特征使用情况的比较。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "Blueprint 侧 24,009 个 GitHub 项目，C++ 基线为 23 个精选游戏项目；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "作者称针对 Blueprint 这类节点与边构成的可视化代码的软工研究仍然稀少，本文从空间与视觉角度做大规模测量。",
+ "scope": "限于 GitHub 上 Unreal Engine 项目的 Blueprint 与 23 个精选 C++ 游戏项目之间的比较。",
+ "limitations": "摘要未讨论局限；数据只来自 GitHub，C++ 基线仅 23 个项目。",
+ "artifact": "未提及"
+}

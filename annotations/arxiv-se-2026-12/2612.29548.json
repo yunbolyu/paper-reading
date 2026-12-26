@@ -1,0 +1,22 @@
+{
+ "id": "2612.29548",
+ "title_cn": "跨数据目录的语义层解析差分一致性测试（lookml-conformance）",
+ "abstract_cn": "OpenMetadata、DataHub 和 Dagster 等元数据目录与编排器离线解析 Looker 的 LookML 仓库，以构建从数据仓库到仪表板的血缘关系。这三个 Python 工具共用一个单文件解析器，但各自重新实现了对限定于模型范围的 include、+view 细化（refinement）、extends、manifest 常量以及 SQL_TABLE_NAME 视图引用的跨文件解析。当解析出错时，数据摄取通常仍会成功，而目录记录下错误的表和列。在来自不同组织、因其 explore 使用了跨文件结构而被选中的 22 个公开 LookML 代码库中，OpenMetadata 在全部 22 个上与参考解析器出现分歧（其中 13 个仅在 extends: 上有分歧，它按设计将其建模为一条血缘边），DataHub 视某个配置开关而定在 9 至 13 个上弄错或丢失视图，Dagster 则在 9 个上中止（原因是仪表板文件、模板化或多段式表名，或重复键）。lookml-conformance 是一个采用 Apache-2.0 许可的 Python 测试套件，用分属八个类别的 41 个最小多文件用例将这些规则固定下来。每个用例都引用 Looker 文档（81 处引文，每周复核），文档未作明确规定的 11 个用例在 Looker 26.24.0 上得到确认。适配器运行各工具自身的入口点，不填补任何缺口。四个工具的已发布版本通过了适用用例的 19% 到 78%。基于该套件的五个上游修复已被合并并发布，另有更多 PR 正在评审中，仍有缺口尚存。这些测试夹具（fixture）是普通文件，任何项目都可以将其引入自己的 CI；代码见 https://github.com/looker-open-source/lookml-conformance。",
+ "summary_cn": "发布 lookml-conformance 一致性测试套件，用 41 个多文件最小用例固定 LookML 跨文件解析规则；四个工具的已发布版本只通过 19% 至 78% 的适用用例，已有五个基于该套件的上游修复合并并发布。",
+ "topic": "Software Testing",
+ "tags": [
+  "一致性测试",
+  "差分测试",
+  "数据血缘",
+  "LookML"
+ ],
+ "objective_summary": "论文构建了覆盖八个类别的 LookML 跨文件解析一致性套件，用例均引用 Looker 文档，文档未明确的 11 个用例在 Looker 26.24.0 上确认。另在 22 个公开 LookML 代码库上比较 OpenMetadata、DataHub、Dagster 与参考解析器的差异。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "41 个用例附 81 条文档引文，11 个用例在真实 Looker 上确认；在 22 个公开代码库上对照参考解析器；五个上游修复已合并发布；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "把差分与一致性测试用于数据目录工具对 LookML 跨文件语义的解析，用例可作为纯文件放进任意项目的 CI。",
+ "scope": "针对 LookML 跨文件解析，涉及四个工具的已发布版本，以及 22 个因使用跨文件构造而选入的公开代码库。",
+ "limitations": "摘要未专门讨论局限；22 个代码库是因其 explore 使用跨文件构造而选入的，作者称仍有未修复的差距。",
+ "artifact": "公开"
+}

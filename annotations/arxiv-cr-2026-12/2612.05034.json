@@ -1,0 +1,22 @@
+{
+ "id": "2612.05034",
+ "title_cn": "在 WPA2 中实施认证 OCI，你还能 KRACK 吗？",
+ "abstract_cn": "自 2017 年以来，Wi-Fi 中的 WPA2 安全协议套件一直遭受一种名为密钥重装攻击（KRACK）的攻击，其严重性促使人们提出了一套名为 WPA3 的新安全协议套件。然而，由于其 DragonFly 认证机制中的一个漏洞，WPA3 也可能遭受 KRACK。KRACK 利用了一个漏洞（CVE-2017-13077），即基于信道的中间人（MitM）攻击者在四次握手（4WH）中重复发送 M3，导致请求方（即 Wi-Fi 客户端）安装一个已知的成对临时密钥（PTK）。本文通过在 4WH 中包含经认证的工作信道信息（A-OCI）来解决 KRACK 问题。A-OCI 包含三项信息：签名、工作信道频率和工作信道编号。这些元素共计 23 字节，包含在 4WH 数据包中容量最多为 256 字节的强健安全网络（RSN）字段内。我们在 WPA2 的现有代码库中实现了所提方案，并在 Ubuntu 20.04 中重新构建和更新了 hostapd 与 wpa_supplicant v2.9 的可执行文件。为进行核查和验证，我们确保了库是充分的，然后确认 Wi-Fi 流量中的 4WH 消息里存在更新后的 RSN 信息。我们修改了一个现有的基于 Tamarin prover 的 WPA2 形式化验证框架，并表明，与现有最先进方法不同，我们所提方案满足握手中以下各项的完整性：i）工作信道，ii）nonce，以及 iii）认证。使用一个名为 Greyhound 的 Wi-Fi 模糊测试器，我们表明更新后的 WPA2 请求方对与 KRACK 相关的攻击具有鲁棒性。我们通过分析表明，所提方案能够满足 WPA3 中提出的修订内容，即受保护管理帧（PMF）和工作信道验证（OCV），却无需在遗留设备中采用 WPA3，而后者是一项具有挑战性的任务。",
+ "summary_cn": "在 WPA2 四次握手的 RSN 字段中加入共 23 字节的认证工作信道信息（A-OCI）以抵御 KRACK，在 hostapd 与 wpa_supplicant v2.9 上实现，并用 Tamarin 验证信道、随机数与认证的完整性。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "Wi-Fi 安全",
+  "WPA2",
+  "KRACK",
+  "形式化验证"
+ ],
+ "objective_summary": "论文把签名、工作信道频率与信道号加入 WPA2 四次握手报文，并在 Ubuntu 20.04 上修改现有代码实现。通过检查 Wi-Fi 流量中的 RSN 信息、修改已有的 Tamarin 验证框架以及使用模糊测试工具 Greyhound 进行验证。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "有基于 hostapd 与 wpa_supplicant v2.9 的实现、Tamarin 形式化验证和 Greyhound 模糊测试；摘要未给性能开销与测试规模数据。",
+ "novelty": 3,
+ "novelty_note": "在已有 WPA2 四次握手中加入带签名的工作信道信息，不要求旧设备改用 WPA3，属于对现有协议的改进。",
+ "scope": "适用于 WPA2 四次握手中基于信道的中间人 KRACK 攻击，实现基于 Ubuntu 20.04 上的 hostapd 与 wpa_supplicant v2.9。",
+ "limitations": "摘要未讨论局限；实现仅涉及 Ubuntu 20.04 上的 v2.9 版本，对 WPA3 中 PMF 与 OCV 的满足性只作分析论证。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.37651",
+ "title_cn": "PurpAgent：将安全推理集成到编码智能体中",
+ "abstract_cn": "大语言模型（LLM）智能体日益自动化软件开发，然而功能正确的实现仍可能引入安全漏洞。将安全审查集成到这些智能体中，需要能在有限执行预算内支持成功修复的反馈。在本文中，我们提出 PurpAgent Harness，这是首个将安全推理无缝集成到编码智能体中的脚手架。其核心思想是将代码仓库证据转化为明确的安全义务，用以在原有的编码轨迹中指导验证和修复。我们进一步开发了 PurpAgent 27B，做法是在合成的编码与安全审查轨迹上应用相互监督微调，使单一模型原生具备执行这两种智能体角色的能力。在 SusVibes 上，相较于 mini-SWE-agent，PurpAgent Harness 在七个 LLM 后端上将功能与安全联合通过率（SecPass）提高了 2.15-14.52 个百分点，同时总体上保持或提升了功能通过率（FuncPass）。在同一 harness 内，PurpAgent 27B 达到 36.56% 的 FuncPass 和 17.74% 的 SecPass，相比其基座模型分别提高了 11.29 和 6.99 个百分点，并在两项指标上均领先于规模相当的开源模型。第三方红队测试进一步表明，PurpAgent Harness 将 PurpAgent 27B 的安全应用（Secure Apps）比例从 35.0% 提高到 55.0%，表明其对自适应利用尝试的鲁棒性有所增强。",
+ "summary_cn": "提出把安全推理融入编码智能体的 PurpAgent Harness，将仓库证据转为明确的安全义务来指导验证与修复；在 SusVibes 上，七个 LLM 后端的 SecPass 比 mini-SWE-agent 高 2.15-14.52 个百分点，并训练出 PurpAgent 27B，其 SecPass 为 17.74%。",
+ "topic": "AI for Security",
+ "tags": [
+  "编码智能体",
+  "代码安全",
+  "安全审查",
+  "监督微调"
+ ],
+ "objective_summary": "提出 PurpAgent Harness，并用合成的编码与安全审查轨迹做互监督微调得到 PurpAgent 27B；在 SusVibes 上与 mini-SWE-agent、基座模型及同等规模开源模型比较，另做第三方红队测试。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 SusVibes 上用七个 LLM 后端与 mini-SWE-agent 对照，27B 模型与基座及同规模开源模型比较，另有第三方红队测试；摘要未提统计检验。",
+ "novelty": 3,
+ "novelty_note": "把仓库证据转为安全义务并并入原编码轨迹，作者自称是首个将安全推理无缝融入编码智能体的脚手架。",
+ "scope": "结论在 SusVibes 基准、七个 LLM 后端与 PurpAgent 27B 上得到，另有第三方红队测试中 Secure Apps 占比的结果。",
+ "limitations": "摘要未讨论局限；功能与安全的联合评测仅在 SusVibes 上报告，PurpAgent 27B 的 SecPass 为 17.74%。",
+ "artifact": "未提及"
+}

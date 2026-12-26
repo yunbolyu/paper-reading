@@ -1,0 +1,23 @@
+{
+ "id": "2612.35107",
+ "title_cn": "ARBB：一个使用蜕变预言对 REST API 进行 agentic 黑盒测试的工具",
+ "abstract_cn": "ARBB（Agentic Rest Black Box）是一个面向 REST API 的自动化黑盒测试工具。它从 OpenAPI 规范推导测试，旨在最大化 API 操作覆盖率和故障检测。它采用基于 LLM 的 agent 和奖励驱动的测试生成来探索 API 行为，同时使用蜕变关系来检测 HTTP 服务器错误之外的故障。agent 推理使用一个本地部署的小型语言模型异步执行，使测试执行能够独立于模型推理而推进。ARBB 在 ICSE REST League 2027 竞赛中获得了 Gold API Tester 和 Road Runner 徽章。",
+ "summary_cn": "提出 REST API 自动化黑盒测试工具 ARBB，从 OpenAPI 规范派生测试，结合 LLM agent、奖励驱动的测试生成与蜕变关系，检测 HTTP 服务器错误之外的故障；在 ICSE REST League 2027 竞赛中获 Gold API Tester 与 Road Runner 徽章",
+ "topic": "Software Testing",
+ "tags": [
+  "REST API 测试",
+  "黑盒测试",
+  "蜕变测试",
+  "LLM agent"
+ ],
+ "objective_summary": "介绍黑盒测试工具 ARBB：由 LLM agent 与奖励驱动的测试生成探索 API 行为，用蜕变关系充当测试预言，agent 推理由本地部署的小型语言模型异步完成。摘要给出的外部评价是 ICSE REST League 2027 竞赛的两枚徽章。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "摘要仅报告在 ICSE REST League 2027 竞赛中获两枚徽章，未给被测 API 数量、覆盖率、故障数或对比数据",
+ "novelty": 3,
+ "novelty_note": "把 LLM agent、奖励驱动生成与蜕变预言组合用于 REST API 黑盒测试，并让模型推理与测试执行异步进行",
+ "scope": "适用于提供 OpenAPI 规范的 REST API 黑盒测试；摘要中的结果限于 ICSE REST League 2027 竞赛",
+ "limitations": "摘要未讨论局限；除竞赛徽章外未给出定量结果",
+ "artifact": "未提及",
+ "venue": "ICSE 2027 REST League"
+}

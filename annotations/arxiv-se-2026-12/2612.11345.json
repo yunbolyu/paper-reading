@@ -1,0 +1,23 @@
+{
+ "id": "2612.11345",
+ "title_cn": "利用 API 文档进行约束感知模糊测试",
+ "abstract_cn": "测试软件库颇具挑战，因为 API 常常施加复杂且仅有非正式文档记载的输入约束，这些约束难以编码和维护。这限制了依赖准确规约的基于语法的模糊测试和约束感知模糊测试。我们提出 DoGFuzz，一种文档引导的方法，它使用大语言模型（LLM）把 API 文档翻译成供现成的基于语法的模糊测试器使用的输入约束。在来自多个领域的 1,100 个 Python API 上，DoGFuzz 生成的有效输入比普通的基于语法的模糊测试多 11.1%，并且比直接使用 LLM 的基线探索了更多的有效输入空间；其约束达到 69.3% 的精确率和 70.7% 的召回率。在深度学习库上，它将通过率从 46.5%（DocTer）提高到 70.3%，将 ACETest 的通过率提高 11.5 个百分点，并提升了代码覆盖率。与基于 LLM 的模糊测试器 Centaur 相比，它为 264 个 API 中的 243-252 个生成了有效输入（对比 163 个），且生成的互不相同的有效输入数量是其十倍。在一项可扩展性分析中，跨 2,048 个 API，DoGFuzz 在无人工调优的情况下为 99.8% 的 API 生成了语法，为 1,010 个（49.3%）生成了有效输入，并在 25 个 PyTorch 和 TensorFlow API 中暴露出崩溃，其中包括 TensorFlow 中一个此前未被报告的未初始化内存内容泄露（disclosure）问题，该问题已用我们的补丁在上游修复。这些结果表明，基于 LLM 的约束提取能够有效增强基于语法的模糊测试。",
+ "summary_cn": "提出 DoGFuzz，用 LLM 把 API 文档翻译成输入约束，交给现成的基于文法的模糊器；在 1,100 个 Python API 上比纯文法模糊多生成 11.1% 的有效输入；另在 2,048 个 API 的可扩展性分析中，暴露出 25 个 PyTorch 与 TensorFlow API 的崩溃。",
+ "topic": "Software Testing",
+ "tags": [
+  "模糊测试",
+  "API 文档",
+  "输入约束抽取",
+  "深度学习库"
+ ],
+ "objective_summary": "论文提出文档引导的方法 DoGFuzz，用 LLM 把 API 文档翻译成输入约束，供现成的基于文法的模糊器使用。在 1,100 个 Python API 上与纯文法模糊和直接 LLM 基线比较，在深度学习库上与 DocTer、ACETest 比较，另在 264 个 API 上与 Centaur 比较，并在 2,048 个 API 上做可扩展性分析。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "1,100 个 Python API，对照纯文法模糊、直接 LLM 基线、DocTer、ACETest 与 Centaur，另有 2,048 个 API 的可扩展性分析；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "用 LLM 把非正式的 API 文档转成输入约束并接入现成的文法模糊器，属于约束感知模糊方向上的改进。",
+ "scope": "结论来自 1,100 个 Python API、深度学习库（含 PyTorch 与 TensorFlow）以及 2,048 个 API 的可扩展性分析。",
+ "limitations": "摘要未讨论局限；可见的是约束精确率 69.3%、召回率 70.7%，2,048 个 API 中 1,010 个（49.3%）生成了有效输入。",
+ "artifact": "未提及",
+ "venue": "ACM TOSEM（投稿）"
+}

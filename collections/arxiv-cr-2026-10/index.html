@@ -155,7 +155,7 @@ img{max-width:100%}
   display:flex; align-items:center; justify-content:center; transition:background .12s,border-color .12s,color .12s}
 .readbox:hover{border-color:var(--good); color:var(--good)}
 .paper.read .readbox{background:var(--good); border-color:var(--good); color:var(--surface)}
-.p-main{min-width:0; flex:1}
+.p-main{min-width:0; flex:1; overflow-wrap:anywhere}
 .p-title{font-family:var(--serif); font-size:15.5px; line-height:1.42; font-weight:500; color:var(--ink);
   text-align:left; display:block}
 .p-title:hover{color:var(--accent)}
@@ -169,7 +169,7 @@ img{max-width:100%}
 .badge{font-family:var(--mono); font-size:10px; padding:1px 6px; border-radius:3px; border:1px solid var(--border);
   color:var(--ink-2); background:var(--surface-2); white-space:nowrap}
 .badge.type{border-color:var(--accent-line); color:var(--accent); background:var(--accent-soft)}
-.badge.venue{border-color:var(--border-strong)}
+.badge.venue{border-color:var(--border-strong); max-width:100%; overflow:hidden; text-overflow:ellipsis}
 .badge.star{border-color:var(--gold); color:var(--gold); background:var(--gold-soft)}
 .p-sum{font-size:13.5px; line-height:1.75; color:var(--ink-2); margin-top:8px; max-width:46em}
 .scores{display:flex; flex-wrap:wrap; gap:16px; margin-top:9px}
@@ -407,7 +407,7 @@ function paperRow(p, i, total){
   var tp = p.topic || "未标注";
   h += '<span class="badge" data-act="topic" data-topic="' + esc(tp) + '">' + esc(tp) + "</span>";
   if(p.contribution_type) h += '<span class="badge type" data-act="type" data-type="' + esc(p.contribution_type) + '">' + esc(p.contribution_type) + "</span>";
-  if(p.venue) h += '<span class="badge venue">' + esc(p.venue) + "</span>";
+  if(p.venue) h += '<span class="badge venue" title="' + esc(p.venue) + '">' + esc(p.venue) + "</span>";
   if(state.stars[p.id]) h += '<span class="badge star">★</span>';
   if(p.day) h += '<span class="p-id">' + esc(p.day) + "</span>";
   var a = p.authors || [];
@@ -467,7 +467,7 @@ function render(){
   });
   chipHtml("topicChips", tc, state.topics, "topic");
   chipHtml("typeChips", cc, state.types, "type");
-  $("starCnt").textContent = keys(state.stars).length;
+  $("starCnt").textContent = PAPERS.filter(function(p){ return state.stars[p.id]; }).length;
   $("btnUnreadOnly").classList.toggle("on", state.unreadOnly);
   $("dayBox").hidden = state.view !== "day";
   $("dayList").innerHTML = DAYS.map(function(d){
@@ -513,7 +513,7 @@ function render(){
   state.sel = -1;
 }
 function introHtml(){
-  var done = keys(state.read).length;
+  var done = PAPERS.filter(function(p){ return state.read[p.id]; }).length;
   if(state.view === "day"){
     var n = PAPERS.filter(function(p){ return p.day === state.day; }).length;
     var un = PAPERS.filter(function(p){ return p.day === state.day && !state.read[p.id]; }).length;
@@ -534,8 +534,8 @@ function introHtml(){
     '评分不代表「值不值得读」，只描述这篇论文<em>拿出了什么证据</em>、<em>新在哪里</em>、<em>结论在什么范围内成立</em>。</p>' +
     '<p class="hint">阅读进度只存在你自己的浏览器里；点右上角「同步」可以改存到你自己 GitHub 账号下的 private gist。' +
     '本站不收集任何数据，也没有后端。</p>' +
-    '<p class="hint">本合集先从 ' + (META.annotated_days||[]).length + ' 个公告日（' + (META.annotated_days||[]).join("、") +
-    '）开始做中文摘要与逐篇评价；其余论文先提供原文与全文检索，标注随公告日逐步补齐。</p>' +
+    ((META.with_objective||0) < (META.count||0) ? '<p class="hint">本合集先从 ' + (META.annotated_days||[]).length + ' 个公告日（' + (META.annotated_days||[]).join("、") +
+    '）开始做中文摘要与逐篇评价；其余论文先提供原文与全文检索，标注随公告日逐步补齐。</p>' : '') +
     '<div class="stats"><span class="stat"><b>' + (META.count||0) + '</b>篇</span>' +
     '<span class="stat"><b>' + (META.days||[]).length + '</b>个公告日</span>' +
     '<span class="stat"><b>' + done + '</b>已读</span>' +

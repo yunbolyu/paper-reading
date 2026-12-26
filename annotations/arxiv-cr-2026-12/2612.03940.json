@@ -1,0 +1,22 @@
+{
+ "id": "2612.03940",
+ "title_cn": "SPiDER：一种逐跳安全且保护隐私的 DNS 扩展",
+ "abstract_cn": "传统的域名系统（DNS）通过 UDP 53 端口以明文解析查询，使其容易遭受窃听和篡改。DNS-over-TLS（DoT）、DNS-over-HTTPS（DoH）和 DNS-over-QUIC（DoQ）对客户端到解析器的流量进行加密；DNSSEC 对 DNS 数据进行认证，RFC 9539 则保护解析器到名称服务器的流量。然而，每种协议都只保护单一一跳，而且 RFC 9539 仅以机会性方式实现保护，不带认证，使查询仍然暴露在外。Full-DoH 覆盖了每一跳，但需要针对每个权威服务器建立 TLS 会话并验证证书，这使解析时间增至原来的 2.4-2.7 倍。为了在每一跳提供认证加密而无需逐跳 TLS 握手，我们提出 SPiDER，即带加密解析的安全与私密 DNS（Secure and Private DNS with Encrypted Resolution），它利用无握手的逐消息非对称密码保护每一跳：从本地解析器，经过递归解析器，直到权威名称服务器。每条消息都用 RSA-PSS 签名，并用 RSA-OAEP 加密。每条 SPiDER 消息都承载于固定的 516 字节密文中，我们的实验表明，对于不感知 SPiDER 的域名，SPiDER 的 RTT 介于 DoT 与 DoH 之间，而对于兼容 SPiDER 的域名，RTT 更高。",
+ "summary_cn": "提出 DNS 扩展 SPiDER，用免握手的逐消息非对称加密保护从本地解析器到权威服务器的每一跳；对不支持 SPiDER 的域名，RTT 介于 DoT 与 DoH 之间，对支持的域名 RTT 更高。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "DNS 安全",
+  "加密 DNS",
+  "逐跳加密",
+  "网络协议"
+ ],
+ "objective_summary": "论文设计了逐跳认证加密的 DNS 扩展，每条消息用 RSA-PSS 签名、RSA-OAEP 加密，并以固定 516 字节密文承载。实验测量其 RTT，并与 DoT、DoH 对比。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "有 RTT 实验并与 DoT、DoH 对比，但摘要未给测试域名数量、网络环境和具体 RTT 数值",
+ "novelty": 3,
+ "novelty_note": "以免握手的逐消息非对称加密覆盖全部 DNS 跳，区别于只保护单跳的 DoT、DoH、DoQ 等协议",
+ "scope": "针对本地解析器、递归解析器到权威服务器的 DNS 解析路径，性能结论分支持与不支持 SPiDER 的域名",
+ "limitations": "对支持 SPiDER 的域名 RTT 更高；摘要未讨论其他局限",
+ "artifact": "未提及"
+}

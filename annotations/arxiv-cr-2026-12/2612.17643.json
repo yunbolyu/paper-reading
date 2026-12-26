@@ -1,0 +1,22 @@
+{
+ "id": "2612.17643",
+ "title_cn": "对于采用逆字典序驱逐的 Path ORAM，桶大小为 2 即已足够",
+ "abstract_cn": "本文证明了采用逆字典序驱逐且桶容量 Z=2 的 Path ORAM 的指数级 stash 界，等价地，即 Z=2 且每次访问执行一次驱逐的 Ring ORAM 的指数级 stash 界。证明沿用了 Chang 和 Au 近期关于 Path ORAM stash 分析的工作。确定性的驱逐顺序显著简化了证明。由于标准 Path ORAM 要求桶大小 Z>=4，采用逆字典序驱逐且 Z=2 的变体最多可节省 25% 的带宽，这甚至是在应用 Ring ORAM 的其他优化之前。",
+ "summary_cn": "证明采用逆字典序驱逐的 Path ORAM 在桶容量 Z=2 时有指数级 stash 界，等价于 Z=2 且每次访问驱逐一次的 Ring ORAM；相比需 Z≥4 的标准 Path ORAM，最多可节省 25% 带宽。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "ORAM",
+  "Path ORAM",
+  "stash 分析",
+  "带宽优化"
+ ],
+ "objective_summary": "沿用 Chang 与 Au 近期的 Path ORAM stash 分析思路，证明逆字典序驱逐、桶容量为 2 的 Path ORAM 变体具有指数级 stash 界，并据此给出带宽节省。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 3,
+ "evidence_note": "以证明给出 Z=2 时的指数级 stash 界，带宽节省由桶容量比较得出；摘要未提及实验。",
+ "novelty": 3,
+ "novelty_note": "证明思路沿用 Chang 与 Au 的工作，新在借确定性驱逐顺序简化证明，并把桶容量降到 2。",
+ "scope": "适用于采用逆字典序驱逐且 Z=2 的 Path ORAM，或等价的 Z=2、每次访问驱逐一次的 Ring ORAM。",
+ "limitations": "摘要未讨论局限；结论仅针对逆字典序驱逐的变体，25% 为带宽节省的上限值。",
+ "artifact": "未提及"
+}

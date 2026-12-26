@@ -1,0 +1,22 @@
+{
+ "id": "2612.02371",
+ "title_cn": "Vsock-net：面向机密虚拟机的安全快速半虚拟化网络 I/O",
+ "abstract_cn": "机密虚拟机（CVM）正越来越多地部署在多租户云环境中，用于保护专有工作负载和数据。然而，CVM 的可信计算基（TCB）包含一个复杂且可能存在缺陷的内核网络协议栈，其中任何漏洞都可能破坏其安全保证。我们提出 Vsock-net，这是一种面向基于 Linux 的 CVM 的新型半虚拟化网络委托架构，它利用 virtio-vsock 设备将客户机网络流量透明地代理到宿主机，从客户机 TCB 中彻底移除了 TCP/IP 协议栈。Vsock-net 优化了网络数据路径，以降低通常与网络委托相关的性能开销，同时增强 virtio-vsock 以满足云工作负载的需求。对我们在 KVM 上的 Linux Vsock-net 原型的评估表明，它显著优于最先进的方法。此外，我们表明，为安全而缩减 TCB 并不以牺牲效率为代价：Vsock-net 能够优于依赖客户机内完整 Linux TCP/IP 协议栈的事实标准 virtio-net 配置。另外，我们对 virtio-vsock 的优化相较主线 virtio-vsock 大幅提升了性能，从而在虚拟化基础设施内实现了高效的通信通道。",
+ "summary_cn": "提出面向 Linux 机密虚拟机的半虚拟化网络委托架构 Vsock-net，经 virtio-vsock 把客户机流量透明代理到宿主机，从客户机 TCB 中移除 TCP/IP 栈；KVM 原型性能优于现有最先进方案。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "机密虚拟机",
+  "TCB 缩减",
+  "网络虚拟化",
+  "virtio-vsock"
+ ],
+ "objective_summary": "论文设计网络委托架构 Vsock-net，优化网络数据路径并增强 virtio-vsock。在 KVM 上实现 Linux 原型，与现有最先进方案、使用客户机内完整 TCP/IP 栈的 virtio-net 配置以及主线 virtio-vsock 比较性能。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "有 KVM 上的 Linux 原型，并与现有最先进方案、virtio-net 和主线 virtio-vsock 对比；摘要未给具体性能数字与负载。",
+ "novelty": 3,
+ "novelty_note": "在网络委托这一已有方向上，用 virtio-vsock 透明代理移除客户机 TCP/IP 栈，并优化数据路径以降低开销。",
+ "scope": "适用于基于 Linux 的机密虚拟机，评估基于 KVM 上的原型实现。",
+ "limitations": "摘要未讨论局限；仅报告了 KVM 上 Linux 原型的评估。",
+ "artifact": "未提及"
+}

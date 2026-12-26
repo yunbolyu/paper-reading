@@ -1,0 +1,22 @@
+{
+ "id": "2611.38347",
+ "title_cn": "vibe coding 项目包含测试吗？一项实证研究",
+ "abstract_cn": "随着生成式 AI 的迅速普及，一种称为 vibe coding 的新实践出现了：开发者通过描述期望结果来提示 AI 工具编写代码，往往并不完全理解生成的代码。这种做法可能带来风险，而有限的代码评审以及开发者可能缺乏编程知识会放大这种风险。尽管软件测试是一项基本保障，但尚不清楚 vibe coding 项目是否包含测试。我们首次对 vibe coding 项目中的测试开展实证研究，分析了 335 个自称「vibe-coded」的 GitHub 仓库。我们发现约半数的 vibe coding 项目（52.8%）包含测试，而热门 GitHub 项目中这一比例约为 90%。测试若存在，则引入得较早，常常在第一个 commit 中就已引入。此外，测试采用率正在上升，从 2025 年的 42.9% 升至 2026 年的 57.4%，并在 2026 年末达到 72.2%。最后，我们讨论了对研究和实践的启示。",
+ "summary_cn": "分析 335 个自称 vibe-coded 的 GitHub 仓库：52.8% 含测试，热门 GitHub 项目约为 90%；测试多在早期引入，采用率从 2025 年的 42.9% 升到 2026 年的 57.4%，2026 年末达 72.2%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "vibe coding",
+  "测试采用",
+  "GitHub 仓库",
+  "实证研究"
+ ],
+ "objective_summary": "对 335 个自我声明为 vibe-coded 的 GitHub 仓库做实证分析，考察是否包含测试、测试何时引入以及采用率随时间的变化，并与热门 GitHub 项目的比例对照。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "335 个仓库，与热门 GitHub 项目（约 90%）对照，并给出按年份的比例；统计检验与测试质量数据摘要未给。",
+ "novelty": 4,
+ "novelty_note": "作者称这是对 vibe-coded 项目中测试情况的首个实证研究，此前不清楚这类项目是否包含测试。",
+ "scope": "限于 335 个自我声明为 vibe-coded 的 GitHub 仓库，时间覆盖 2025 至 2026 年。",
+ "limitations": "摘要未讨论局限；样本仅为自我声明 vibe-coded 的 GitHub 仓库。",
+ "artifact": "未提及"
+}

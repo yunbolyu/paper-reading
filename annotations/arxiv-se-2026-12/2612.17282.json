@@ -1,0 +1,22 @@
+{
+ "id": "2612.17282",
+ "title_cn": "AI agent 如何重构，以及我们如何看待它",
+ "abstract_cn": "人工智能（AI）编码 agent 正迅速获得关注，并越来越多地被用于各种各样的软件工程任务。随着 AI 辅助重构工具日益融入开发工作流，对于开发者在 GitHub PR 中与这些 agent 交互时如何表达其重构需求，以及 AI agent 如何处理和回应这类与重构相关的 PR，人们的理解仍然有限。目标。为填补这一空白，我们的目标是理解人类和 AI agent 的 PR 中的重构实践，从是什么（文档记录）、为什么（意图）、怎么做（重构操作）以及最后的影响（评审工作量）几方面入手。方法。本文考察了由人类开发者和五个广泛使用的 AI agent（包括 OpenAI Codex、Devin、GitHub Copilot、Cursor 和 Claude Code）创建的 PR，分析了从 AIDev 数据集中得到的 11,345 个与重构相关的 PR。我们的方法包括对 GitHub PR 进行文本挖掘以找出与重构相关的变更，并考察开发者和 agent 的重构实践。",
+ "summary_cn": "基于 AIDev 数据集的 11,345 个重构相关 PR，从文档、意图、重构操作和评审工作量四方面考察人类开发者与五种 AI 编码 agent 的重构实践；摘要未给具体发现。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "AI 编码 agent",
+  "重构",
+  "Pull Request",
+  "仓库挖掘"
+ ],
+ "objective_summary": "研究人类开发者与 OpenAI Codex、Devin、GitHub Copilot、Cursor、Claude Code 在 GitHub PR 中的重构实践，涵盖文档、意图、操作与评审工作量。方法是对 AIDev 数据集中 11,345 个重构相关 PR 做文本挖掘与分析。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "分析 11,345 个重构相关 PR，涉及人类开发者与五种 AI agent；摘要未给具体结果，也未提统计检验。",
+ "novelty": 3,
+ "novelty_note": "同时考察人类与 AI agent 的 PR 中的重构实践，覆盖文档、意图、操作与评审工作量；摘要未与已有工作比较。",
+ "scope": "AIDev 数据集中的 GitHub 重构相关 PR，AI 一侧限于 Codex、Devin、Copilot、Cursor 与 Claude Code。",
+ "limitations": "摘要未讨论局限，也未给出研究结果；数据只来自 AIDev 数据集中的 GitHub PR。",
+ "artifact": "未提及"
+}

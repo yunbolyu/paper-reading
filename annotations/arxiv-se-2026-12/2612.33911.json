@@ -1,0 +1,22 @@
+{
+ "id": "2612.33911",
+ "title_cn": "KiroLean：为 agent harness 中的上下文、记忆和工具使用提供经 Lean 检查的契约",
+ "abstract_cn": "agentic harness 可以建模为相互作用的扩展状态机，它们组装上下文、维护持久记忆，并协调工具和并发任务。这些组件通过事件和共享状态耦合在一起，决定了模型观察到什么以及哪些动作生效。检查它们的正确性契约需要对单元测试可能漏掉的微妙边界情况进行推理。我们提出 KiroLean，这是一个工作流，其中编码 agent 构建可执行的 Lean 模型、尝试证明，并通过差分测试和反例重放将模型结果与实现联系起来。将该工作流应用于开源的 KiroCrew，揭示出上下文管理、并发执行和工具使用强制约束方面的正确性故障。证明为所有权、工具权限、持久化和取消建立了限定范围的保证，而反例则标记出潜在的实现缺陷。该分析促成了已合并的 harness 修复，展示了一条从形式化 Lean 契约到生产环境中 harness 修复的实用路径。我们的工作表明，模型证明和复现的反例可以为 harness 性质提供可检查的证据，并指导验证驱动的 harness 改进。",
+ "summary_cn": "提出 KiroLean 工作流，由 coding agent 构建可执行的 Lean 模型并尝试证明，再用差分测试和反例重放与实现对接；应用于开源 KiroCrew，暴露出上下文管理、并发执行和工具使用约束中的正确性问题，并促成已合并的修复",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "Lean",
+  "形式化验证",
+  "差分测试"
+ ],
+ "objective_summary": "把 agent harness 建模为相互作用的扩展状态机，由 coding agent 编写 Lean 模型与证明，并通过差分测试和反例重放把模型结果连接到实现。在开源 KiroCrew 上应用，得到限定范围的保证、反例和已合并的修复。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "在 KiroCrew 一个开源 harness 上应用并有修复被合并；摘要未给缺陷数量、证明规模和对照",
+ "novelty": 4,
+ "novelty_note": "把 Lean 契约用于 agent harness 的上下文、记忆与工具使用，并以差分测试和反例重放衔接模型与实现",
+ "scope": "开源 KiroCrew harness，证明所给的是关于所有权、工具权限、持久化与取消的限定范围保证",
+ "limitations": "摘要未讨论局限；仅报告在 KiroCrew 上的应用，反例标示的是潜在的实现缺陷",
+ "artifact": "未提及"
+}

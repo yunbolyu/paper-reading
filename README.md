@@ -22,15 +22,16 @@ collections/
   sec-venues/                           IEEE S&P / USENIX Security / CCS / NDSS 2026 全部录用论文
     index.html                          页面（tools/make_sec_venues_page.py 从 se-venues 页面生成，勿手改）
     data/ledger.js                      数据，外置，结构与 se-venues 相同
-  ai-venues/                            ICLR/ICML/NeurIPS 九届主会 36,237 篇
+  ai-venues/                            ICLR/ICML/NeurIPS 十一届主会（NeurIPS 2023 – ICLR 2027）55,026 篇
     index.html                          页面（自 AI Venue Ledger artifact 迁入）
-    data/ledger.js                      数据 14.8MB，外置以便浏览器单独缓存
+    data/ledger.js                      数据 27.8MB，外置以便浏览器单独缓存；NeurIPS 2026 起的行由 tools/build_ai_venues.py 写入
     data/meta.json                      统计
   <以后的合集>/                          同样结构
 annotations/
   arxiv-cr-<YYYY-MM>/                   cs.CR 逐篇标注的源文件（进仓库，可复核、可增量）
-  arxiv-se-<YYYY-MM>/                   cs.SE 逐篇标注（2026-11 起；更早月份的标注在原作者的 vault 里，没进仓库）
+  arxiv-se-<YYYY-MM>/                   cs.SE 逐篇标注（2026-12 起；更早月份的标注在原作者的 vault 里，没进仓库）
   sec-venues/                           安全四大会：_papers.json 原始数据 + 逐篇翻译与归类
+  ai-venues/<届次>.json                 AI 三大会新届次的逐篇标注（NeurIPS 2026 起；前九届的标注只在 ledger.js 里），规程在同目录 RUBRIC.md
   days/<slug>.json                      每个公告日的完整成员名单（换机器也能还原日榜归属）
   institutions/<slug>.json              一作机构（另抓论文首页标的，不来自 vault）
 tools/build_site.py                     从本地 Obsidian vault 导出公开数据（cs.SE 2026-09 / 10 用过的旧链路，仅存档）
@@ -47,6 +48,9 @@ tools/match_arxiv.py                    按标题在 arXiv 搜预印本补摘要
 tools/annotate_sec_venues.py            安全四大会的中译（sonnet）+ 主题归类（opus）+ 复核（opus）
 tools/build_sec_venues.py               原始数据 + 标注 → collections/sec-venues/data/
 tools/make_sec_venues_page.py           从 se-venues 页面生成 sec-venues 页面
+tools/fetch_ai_venues.py                抓 ICLR / ICML / NeurIPS 某一届主会的录用论文（会议官网；官网没出时用公开的 OpenReview 快照）
+tools/build_ai_venues.py                元数据 + 标注 → 合并进 collections/ai-venues/data/（幂等，不动已有届次）
+tools/latex_text.py                     英文标题 / 摘要里的 LaTeX 转成纯文本（build_ai_venues 用；直接运行会跑自带的用例）
 .github/workflows/deploy.yml            只负责部署
 ```
 
@@ -77,6 +81,7 @@ arXiv 的元数据里**没有**机构字段（提交时可选，几乎没人填�
 再由模型定位**第一作者**的那一条。纯正则做不了这件事——同一个作者会挂系/大学/邮编三个
 并列条目，实验室和大学之间可能没有分隔符，上标 `34` 是 3 和 4 不是 34，
 `N Corresponding author.` 长得和编号机构条目一模一样，邮箱域名还会指向别的作者。
+HTML 版有时会丢掉作者后面的编号：看不出一作对应哪个机构时不按顺序猜，下一次运行改看 PDF 首页。
 
 结果按篇存在 `annotations/institutions/<slug>.json`，含原始机构串与置信度，可复核。
 **只发 high / medium，低置信度留空**：机构挂错是对论文作者的错误归属，比空着严重。
@@ -85,26 +90,26 @@ arXiv 的元数据里**没有**机构字段（提交时可选，几乎没人填�
 ## 日常更新
 
 抓取和 AI 标注在本地跑（不需要往 GitHub 放任何 API key），推上来后 Actions 自动部署。
-cs.SE 与 cs.CR 自 2026-11 起走同一条仓库自足的链路（cs.SE 更早的月份用的是原作者 vault 里的脚本，见 CLAUDE.md）：
+cs.SE 与 cs.CR 自 2026-12 起走同一条仓库自足的链路（cs.SE 更早的月份用的是原作者 vault 里的脚本，见 CLAUDE.md）：
 
 ```bash
 # 1. 增量抓 recent 窗口里的新论文（已抓的不重抓；本机没有原始缓存时从已发布数据还原）
 #    只跟 recent、不回头补旧月时加 --ignore-other-months（窗口里别的月份没收齐只警告不报错）
-python3 tools/fetch_arxiv.py --category cs.SE --month 2026-11 --ignore-other-months
-python3 tools/fetch_arxiv.py --category cs.CR --month 2026-11 --ignore-other-months
+python3 tools/fetch_arxiv.py --category cs.SE --month 2026-12 --ignore-other-months
+python3 tools/fetch_arxiv.py --category cs.CR --month 2026-12 --ignore-other-months
 
 # 2. 新论文的翻译（sonnet）+ 分类评级（opus）+ 复核（opus），只做日榜上还没标的；断了重跑只补缺的
-python3 tools/annotate_collection.py --category cs.SE --month 2026-11
-python3 tools/annotate_collection.py --category cs.CR --month 2026-11
+python3 tools/annotate_collection.py --category cs.SE --month 2026-12
+python3 tools/annotate_collection.py --category cs.CR --month 2026-12
 
-# 3. 一作机构
-python3 tools/fetch_institutions.py --slug arxiv-se-2026-11
-python3 tools/fetch_institutions.py --slug arxiv-cr-2026-11
+# 3. 一作机构（跑两次：HTML 版里没找到的，第二次改看 PDF 首页；都看过了会直接结束）
+python3 tools/fetch_institutions.py --slug arxiv-se-2026-12
+python3 tools/fetch_institutions.py --slug arxiv-cr-2026-12
 
 # 4. 合成公开数据（某个公告日全部标完，这个日榜才会出现），推上去
-python3 tools/build_collection.py --category cs.SE --month 2026-11
-python3 tools/build_collection.py --category cs.CR --month 2026-11
-git add -A && git commit -m "update 2026-11" && git push
+python3 tools/build_collection.py --category cs.SE --month 2026-12
+python3 tools/build_collection.py --category cs.CR --month 2026-12
+git add -A && git commit -m "update 2026-12" && git push
 ```
 
 两个分类的抓取都会打 arxiv.org，**不要同时跑**（各自限速 3.5s/请求，并发就翻倍了）。
@@ -122,6 +127,24 @@ python3 tools/annotate_sec_venues.py       # 中译 + 归类 + 复核，逐篇�
 python3 tools/build_sec_venues.py          # → collections/sec-venues/data/
 python3 tools/make_sec_venues_page.py      # 页面从 se-venues 模板生成（改页面改模板）
 ```
+
+### AI 三大会合集（ai-venues）
+
+加一届（或在官网数据更新后刷新一届）：
+
+```bash
+python3 tools/fetch_ai_venues.py --edition "ICLR 2027"    # → .cache/ai-venues/iclr-2027.papers.json
+# 逐篇标注写进 annotations/ai-venues/iclr-2027.json，键是 OpenReview forum id
+python3 tools/build_ai_venues.py --edition "ICLR 2027"    # → collections/ai-venues/data/，页面不用改
+```
+
+只收主会轨道，一篇论文一行。标注的覆盖范围和前九届一致：相关度每篇都有；翻译、要点、与软工的关系只做判定为相关的论文；
+评级覆盖相关论文与全部 Oral / Spotlight。子领域先按会议官方 topic 映射，映射不唯一或没有 topic 的才按内容判断。
+怎么判、怎么写见 `annotations/ai-venues/RUBRIC.md`。标注不齐时 build 不写文件，把缺的列在 `.cache/ai-venues/<届次>.todo.json`。
+
+**ICLR 2027 目前是暂定状态**：录用结果 2026-12-16 刚出，iclr.cc 还没有论文数据，作者（双盲未解除）、Oral / Spotlight、官方 topic 都是空的，
+子领域全靠内容判断，所以不计入领域占比。iclr.cc 放出论文页面后重跑上面两条命令：作者、荣誉、归类自动补上；
+新评为 Oral / Spotlight 而又与软工无关的论文要补评级，新出现的论文要标注，build 会列出来，补完再跑一次；改过标题或摘要的也会列出来，等文件写出来之后再复核。
 
 ### 换月
 

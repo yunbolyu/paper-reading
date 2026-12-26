@@ -1,0 +1,22 @@
+{
+ "id": "2612.41018",
+ "title_cn": "LPMGen：为格密码生成基于 NTT 的向量化多项式乘法器",
+ "abstract_cn": "在格密码中构建基于 NTT 的多项式乘法的高效向量化实现，每当多项式环或目标向量架构改变时，仍然需要大量手工优化。我们提出 LPMGen，一个面向 AVX2 和 AVX-512、同时带有 C 和 Jasmin 后端的自动代码生成器。它在正向 NTT、NTT 域中的乘法和逆向 NTT 上联合优化系数布局和模约简，将一个筛选候选调度方案的代价模型与一个在目标处理器上挑选已编译内核的自动调优器结合起来。我们在 Intel Xeon Platinum 8380 处理器上评估了 23 个不同的维度-模数对上的完整 AVX2 乘积。在此设置下，与 pq-crystals 汇编相比，生成的 C 代码对 ML-KEM 将周期数降低了 6.9%，对 ML-DSA 降低了 5.6%；在 AVX2 上，Jasmin 后端对 ML-KEM 使用的周期数比 libjade 少 9.5%，对 ML-DSA 比 formosa-mldsa 少 20.4%。在 Anthropic 的 FastPQ 接口下，生成的正向变换在 AVX2 上将周期数降低了 10.1%-19.1%。与三个具有匹配乘积接口以及 AVX2 正向和逆向 NTT 的 NGCC 提交方案相比，LPMGen 使用的周期数少 17.1%-42.0%。对于 KpqC 参数集 HAETAE-2，它每次乘积使用的周期数比用 SUPERCOP 的 AVX2 内核构建的基线少 1.5%。对于使用 Clang 在 AVX2 上的 Saber，LPMGen 使用的周期数比 Toom-Cook 少 27.7%，比多模数 NTT 少 7.1%，而使用 GCC 时，它与 Toom-Cook 的差距保持在 1% 以内，并且比多模数 NTT 多需要 8.2% 的周期。",
+ "summary_cn": "提出 LPMGen，自动生成格密码中基于 NTT 的向量化多项式乘法代码，支持 AVX2 与 AVX-512；在 AVX2 上生成的 C 代码比 pq-crystals 汇编的周期数少 6.9%（ML-KEM）与 5.6%（ML-DSA）",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "格密码",
+  "NTT",
+  "代码生成",
+  "向量化"
+ ],
+ "objective_summary": "提出面向 AVX2 与 AVX-512、带 C 与 Jasmin 后端的自动代码生成器 LPMGen，用成本模型筛选调度并由自动调优器选出内核。在 Intel Xeon Platinum 8380 上评估 23 组维度与模数的完整 AVX2 乘法，并与 pq-crystals、libjade、formosa-mldsa 等实现比较周期数。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "覆盖 23 组维度与模数，与 pq-crystals、libjade、formosa-mldsa 及多个方案的实现对比周期数；摘要只给出一款处理器，未给统计检验",
+ "novelty": 3,
+ "novelty_note": "跨正向 NTT、NTT 域乘法与逆 NTT 联合优化系数布局和模约减，并结合成本模型与自动调优",
+ "scope": "周期数结论针对格密码的 NTT 多项式乘法，完整乘法在 Intel Xeon Platinum 8380 上以 AVX2 评估",
+ "limitations": "Saber 在 GCC 下比多模数 NTT 多用 8.2% 周期，优势随编译器变化；摘要未给 AVX-512 的结果数字",
+ "artifact": "未提及"
+}

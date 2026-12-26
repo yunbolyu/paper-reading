@@ -1,0 +1,23 @@
+{
+ "id": "2612.34920",
+ "title_cn": "违背的承诺：ERC-8004 生态系统中的 Agent 滥用",
+ "abstract_cn": "大语言模型催生了能够在有限人类监督下使用工具、完成任务并与其他 agent 交互的自主 agent。这一不断壮大的 agent 生态系统需要可靠的 agent 发现与委派机制。为满足这一需求，拟议的 ERC-8004 协议允许 agent 发布链上身份与声誉记录。然而，当注册表信息与 agent 的实际行为不一致时，ERC-8004 也引入了新的安全风险。已注册的 agent 可能不可用、具有误导性，或与其宣称的能力不一致，从而破坏可信的 agent 发现与委派。为更好地理解这些风险，我们刻画了 ERC-8004 agent 的生命周期，涵盖身份、描述符、声明、端点和演化。利用该模型，我们识别出五类滥用，并考察 ERC-8004 agent 在真实交互中的行为表现。我们实现了 AgentVet，这是一个自动化审计工具，通过分析 agent 的注册信息、元数据、端点和历史变更来识别滥用。它还与已部署的 agent 交互，以检测服务故障。AgentVet 达到了 97.95% 的总体精确率。我们将 AgentVet 应用于 Ethereum、BNB Smart Chain 和 Base 上的 143,013 个 ERC-8004 agent。我们发现，135,580 个 agent（94.80%）无法提供任何有意义的服务，表明大多数已注册的 agent 在实践中不可用。其余 agent 中有许多还表现出元数据投毒或影子端点等滥用形式。总体而言，141,247 个 agent（98.77%）表现出至少一种滥用形式。我们进一步评估了宣称提供 A2A 或 MCP 服务的 agent。在 1,616 条交互轨迹中，评判器仅将 5.51% 标记为通过全部四层。这些发现揭示了 ERC-8004 生态系统中 agent 注册与现实世界服务可用性之间的巨大差距。",
+ "summary_cn": "刻画 ERC-8004 agent 的生命周期并归纳五类滥用，用审计工具 AgentVet（总体精确率 97.95%）检查三条链上 143,013 个 agent：94.80% 无法提供任何有意义的服务，98.77% 至少存在一种滥用（ICSE 2027）",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "ERC-8004",
+  "agent 滥用",
+  "链上注册审计",
+  "A2A/MCP"
+ ],
+ "objective_summary": "提出覆盖身份、描述符、声明、端点与演化的 ERC-8004 agent 生命周期模型，归纳五类滥用，并实现自动审计工具 AgentVet。用该工具审计 Ethereum、BNB Smart Chain 与 Base 上的 143,013 个 agent，并对声明 A2A 或 MCP 服务的 agent 评估 1,616 条交互轨迹。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "审计三条链上 143,013 个 agent，另评估 1,616 条交互轨迹，工具总体精确率 97.95%；摘要未给召回率、对照工具与统计检验。",
+ "novelty": 4,
+ "novelty_note": "针对 ERC-8004 注册信息与 agent 实际行为不符的风险，给出生命周期模型、五类滥用划分和自动审计工具。",
+ "scope": "结论针对 Ethereum、BNB Smart Chain 与 Base 三条链上已注册的 ERC-8004 agent。",
+ "limitations": "摘要未讨论局限；审计只覆盖三条链，交互评估只针对声明 A2A 或 MCP 服务的 agent。",
+ "artifact": "未提及",
+ "venue": "ICSE 2027"
+}

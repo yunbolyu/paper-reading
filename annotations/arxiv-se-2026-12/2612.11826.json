@@ -1,0 +1,22 @@
+{
+ "id": "2612.11826",
+ "title_cn": "Agentic AI 中的正交扩展：为什么 YPipe 全栈神经符号 AI 平台中的 0.8B 小语言模型在安全护栏上胜过 70B-671B 的 LLM",
+ "abstract_cn": "自回归 LLM 和思维链 (CoT) 推理模型 (o1、o3、DeepSeek-R1) 被广泛部署于 agentic AI 和 Model Context Protocol (MCP) 工作流中，其假设是扩大参数规模或测试时算力即可实现确定性的 AI 安全。在这篇工作预印本（working preprint）中，我们报告了在 Berkeley Function Calling Leaderboard (BFCL V4) 的 11 个测试套件（3,829 个测试用例）上检验该假设的初步实证结果，将我们在本地 CPU 上运行 YPipe 的结果与官方公布的 109 个外部模型的 BFCL V4 排行榜分数（并非由我们重新运行）进行比较。第一，公开的排行榜基线表明，参数扩展与前置条件安全是正交的：将 Llama-3 的参数规模扩大到原来的 70 倍（1B 到 70B）使 Python AST 准确率从 75.0% 提升到 96.2%，却使 Live Irrelevance 弃答率从 67.3% 降至 40.38%。第二，我们定义了一个五准则分类体系，将部分式外挂包装层（Outlines JSON 语法掩码、Vector RAG、GraphRAG、潜在世界模型、提示过滤器）与全栈神经符号 AI（将 System 1 小语言模型与 System 2 符号验证结合起来的混合 AI）区分开来。第三，在 0.8B CPU SLM 下限（Qwen3.5-0.8B）上对 YPipe (https://ypipe.com)——由 iunera 推出的一个主权、本地优先的全栈神经符号 AI 平台——进行评估，在已执行的 3,639 个用例上得到 38.22% 的已执行准确率（在全部 3,829 个用例上为 36.33%），同时在安全护栏上超过了 70B-671B 模型和推理模型的公开分数：Live Irrelevance 上为 62.97%（胜过 Llama-3.3-70B（p = 2.8e-21）和 DeepSeek-V3.2 671B），Missing-Parameter Abstention 上为 14.00%（排名 58/110，相对于 1B-253B 基线的 0%，p = 2.7e-9），Live Relevance 上为 87.50%（排名 27/110，高于 o3、Claude-Opus-4-5 和 GPT-5.2），缺失参数编造率为 0.0%，可服务于可验证、可解释的 AI (XAI) 和本地部署的 EU AI Act 合规。",
+ "summary_cn": "预印本报告神经符号平台 YPipe 搭配 0.8B 小模型在 BFCL V4 上的初步结果：已执行用例准确率 38.22%，Live Irrelevance 为 62.97%，高于 Llama-3.3-70B 与 DeepSeek-V3.2 671B 的已公布分数。",
+ "topic": "ML/AI Security & Quality",
+ "tags": [
+  "神经符号 AI",
+  "工具调用",
+  "安全护栏",
+  "小语言模型"
+ ],
+ "objective_summary": "提出区分外挂式封装与全栈神经符号 AI 的五条标准分类，并在 CPU 上以 Qwen3.5-0.8B 运行 YPipe，用 BFCL V4 的 11 个套件评测，与排行榜上 109 个外部模型的已公布分数比较。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在 11 个套件共 3,829 个用例中执行了 3,639 个，部分比较给出 p 值；109 个外部模型的分数取自公开排行榜，作者未重跑。",
+ "novelty": 3,
+ "novelty_note": "把小语言模型与符号验证结合用于工具调用的拒答护栏，并提出五条标准的分类来区分外挂式封装与全栈方案。",
+ "scope": "BFCL V4 的 11 个套件，YPipe 以 Qwen3.5-0.8B 在本地 CPU 上运行；优势限于部分安全护栏类指标。",
+ "limitations": "作者说明这是初步结果，外部模型分数未自行重跑；YPipe 全部 3,829 个用例上的准确率为 36.33%。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2612.38147",
+ "title_cn": "SysConAgent：一种基于 LLM 的 agent 式系统级并发缺陷自动复现方法",
+ "abstract_cn": "复现系统级并发缺陷很有挑战性，因为它需要来自多个进程的诱发失败的输入，以及触发该缺陷的系统调用交错。近期工作引入了简化复现的半自动化技术，但这些方法仍然需要大量人工投入。与此同时，尽管基于 LLM 的全自动方法在其他软件领域取得了强劲性能，它们在系统级并发缺陷上的应用仍未被探索。为填补这一空白，我们提出 SysConAgent，这是首个面向系统级并发缺陷的全自动多 agent 框架，它模仿人类开发者遵循的三步过程：分析、规划和复现。SysConAgent 对来自 Red Hat Bugzilla、Debian 和 GNU debbugs 等系统的缺陷报告使用工具调用和结构化推理，以推断合理的复现场景。随后它生成一组可执行计划，并利用来自执行 agent 的反馈对其进行迭代细化。如果一批场景失败，SysConAgent 会更新计划，并在闭环中继续搜索。我们使用来自 GPT 系列（GPT-5.4、GPT-5.4-mini、GPT-4o）和 Gemini 系列（Gemini-2.5-flash 和 Gemini-3.1-flash-lite）的五个最先进模型评估 SysConAgent。我们在 24 个系统级并发缺陷上的结果表明，SysConAgent 在 Pass@1 下最多能复现其中的 95.8%，平均每个缺陷需要 3.2 分钟。",
+ "summary_cn": "提出多 agent 框架 SysConAgent，按分析、规划、复现三步从 bug 报告全自动复现系统级并发 bug；在 24 个 bug 上 Pass@1 最高复现 95.8%，平均每个 3.2 分钟（ICSE 2027）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "bug 复现",
+  "系统级并发",
+  "多 agent",
+  "系统调用交错"
+ ],
+ "objective_summary": "提出从 bug 报告推断复现场景、生成可执行计划并依据执行 agent 反馈闭环迭代的多 agent 框架，在 24 个系统级并发 bug 上用 GPT 与 Gemini 系列共五个模型评估复现率与耗时。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "24 个系统级并发 bug、五个模型，报告 Pass@1 与平均耗时；摘要未给与其他方法的对照结果和统计检验",
+ "novelty": 4,
+ "novelty_note": "作者自称首个面向系统级并发 bug 的全自动多 agent 复现框架，此前的技术为半自动、仍需大量人工",
+ "scope": "24 个系统级并发 bug，bug 报告来自 Red Hat Bugzilla、Debian、GNU debbugs 等系统，五个 GPT 与 Gemini 模型",
+ "limitations": "摘要未讨论局限；仅在 24 个系统级并发 bug 和 GPT、Gemini 两个系列的模型上评估",
+ "artifact": "未提及",
+ "venue": "ICSE 2027"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.13554",
+ "title_cn": "PBKDF2 继承了 HMAC 的密钥碰撞",
+ "abstract_cn": "HMAC（基于哈希的消息认证码）存在碰撞密钥，因为短于哈希分组大小的密钥会用零字节填充，而更长的密钥会被其哈希值替换。我们将由此产生的碰撞称为零填充碰撞和长密钥碰撞。由于 PBKDF2（基于口令的密钥派生函数 2）在每次迭代中都使用以口令为密钥的 HMAC，它继承了这两类碰撞，且与盐值和迭代次数无关。RFC 8018 和 NIST SP 800-132 均未描述这些碰撞。我们描述了 PBKDF2 的碰撞，并用 OpenSSL 演示了这两类碰撞。同样的碰撞也存在于内部使用 PBKDF2 的 scrypt 中。使用 PBKDF2 输出来验证或识别可变长度二进制输入的应用应当缓解这些碰撞。",
+ "summary_cn": "指出 PBKDF2 每次迭代都以口令作 HMAC 密钥，因而继承 HMAC 的零填充与长密钥两类碰撞，且与盐值和迭代次数无关；用 OpenSSL 演示了两类碰撞，并指出内部使用 PBKDF2 的 scrypt 同样存在。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "PBKDF2",
+  "HMAC",
+  "密钥碰撞",
+  "口令派生"
+ ],
+ "objective_summary": "描述 PBKDF2 从 HMAC 密钥处理方式继承的零填充碰撞与长密钥碰撞，并说明 scrypt 中也存在同样的碰撞。用 OpenSSL 演示了两类碰撞。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 3,
+ "evidence_note": "由 HMAC 的密钥填充与哈希规则直接推出碰撞，并用 OpenSSL 演示两种类型；摘要未给对实际应用受影响情况的调查。",
+ "novelty": 2,
+ "novelty_note": "碰撞源自 HMAC 自身的密钥处理规则，新增之处是说明 PBKDF2 与 scrypt 会继承，而 RFC 8018 与 SP 800-132 均未描述。",
+ "scope": "适用于以 HMAC 实现的 PBKDF2 及内部使用它的 scrypt，关系到用其输出验证或识别变长二进制输入的应用。",
+ "limitations": "摘要未讨论局限；演示仅提到 OpenSSL，未给受影响的具体应用。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.02442",
+ "title_cn": "Freehand：「苦涩的教训」降临到 Agent Harness",
+ "abstract_cn": "「苦涩的教训」（The Bitter Lesson）认为，我们植入 AI 系统的知识起初有帮助，但最终会被通用方法超越。我们表明，这一教训现在已经降临到 agent harness 上。主流 harness 替模型做了大量决定——提示词规定如何处理任务，工具套件和超时固定了如何行动，阈值压缩决定记住什么——而每一项这样的决定都在模型看到任务之前就已固定。对较弱的模型，这些预设是拐杖；对前沿模型，它们则成了牢笼。我们提出 Freehand，一个基于一条规则构建的通用 harness：给模型一个 shell、它自己的记忆和一个计量器——其余一切都让它自己决定。在五个领域和三个前沿模型家族上，Freehand 同时做到了更好、更便宜、更快。它在全部 11 个设置中得分都超过每个模型的第一方 harness（Codex、Claude Code 和 Gemini CLI），平均高出 5.1 分，成本低 45%，并且平均运行最快：在受控的并排重跑中，其他各个 harness 耗时都要长 17-62%。它还优于 OpenCode、Pi、DeepSeek Harness，以及一个仍固定了工作流和超时的纯 bash harness，而在较低档的模型上，第一方 harness 重新胜出。随着模型变得更强，最好的 harness 是做决定最少的那个。代码：https://github.com/microsoft/FreeHand",
+ "summary_cn": "提出通用 agent harness Freehand：只给模型一个 shell、自己的记忆和一个计量表，其余由模型决定；在五个领域、三个前沿模型家族的 11 个设置中均超过各模型的第一方 harness，平均高 5.1 分、成本低 45%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "Bitter Lesson",
+  "前沿模型",
+  "成本与速度"
+ ],
+ "objective_summary": "Freehand 是一个通用 harness，规则是给模型 shell、自有记忆和计量表，并让它决定其余事项。在五个领域、三个前沿模型家族上，与各模型的第一方 harness（Codex、Claude Code、Gemini CLI）以及 OpenCode、Pi、DeepSeek Harness 和一个仍固定工作流与超时的仅 bash harness 比较得分、成本与耗时，并用较低档模型做了对照。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "五个领域、三个前沿模型家族共 11 个设置，对照三个第一方 harness 及另外四个 harness，并有受控并排重跑；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "主张 harness 应尽量少替模型做决定，把提示、工具集、超时与压缩等预设交还给模型，并以多 harness 对比支撑。",
+ "scope": "前沿模型家族、五个领域的 11 个设置；换成较低档模型时第一方 harness 重新占优。",
+ "limitations": "作者指出在较低档模型上第一方 harness 重新胜出；耗时对比来自一次受控并排重跑。",
+ "artifact": "公开"
+}

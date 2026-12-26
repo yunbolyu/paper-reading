@@ -1,0 +1,22 @@
+{
+ "id": "2612.32528",
+ "title_cn": "DiVaST：蒸馏小型 Transformer 用于漏洞与 SATD 联合检测",
+ "abstract_cn": "自认技术债（SATD）和漏洞常常出现在同一批函数中，但在实践中同时检测二者很困难，因为在每个函数上运行一个 transformer 代价高昂，而且长函数会把其中的任务标签挤出模型输入之外。本文提出 DiVaST（Distilled Vulnerability and SATD Transformer），这一方案将 CodeBERTa-small 教师模型蒸馏为一个由教师自身的层构建的三层学生模型。我们用层选择和逐标签温度缩放蒸馏来解决教师模型的开销问题，并用保留长函数末尾部分的截断方式来解决任务标签丢失问题。在包含 306,552 个 C 和 C++ 函数的 NLBSE'27 数据集上评测，我们蒸馏得到的学生模型以 666,673 GFLOPs 和 60.53s 的运行时间达到平均 F1 0.930。它以教师模型一半的 GFLOPs 保留了教师 F1 的 99.4%，并将竞赛得分从 CodeBERT 基线的 0.720 提高到 0.901。",
+ "summary_cn": "提出 DiVaST，把 CodeBERTa-small 教师蒸馏为三层学生模型，联合检测漏洞与自认技术债，平均 F1 为 0.930，以一半 GFLOPs 保留教师 99.4% 的 F1，竞赛得分 0.901（CodeBERT 基线 0.720）",
+ "topic": "Vulnerability & Exploitation",
+ "tags": [
+  "漏洞检测",
+  "自认技术债",
+  "知识蒸馏",
+  "模型压缩"
+ ],
+ "objective_summary": "用教师自身的层构建三层学生模型，配合按标签的温度缩放蒸馏和保留长函数末尾的截断，联合检测漏洞与自认技术债。在含 306,552 个 C 和 C++ 函数的 NLBSE'27 数据集上评估。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "306,552 个 C/C++ 函数，与教师模型和 CodeBERT 基线对比 F1、GFLOPs 与竞赛得分；仅一个数据集，摘要未给统计检验",
+ "novelty": 2,
+ "novelty_note": "层选择、温度缩放蒸馏与保留末尾的截断的组合，用于漏洞与自认技术债的联合检测",
+ "scope": "结论限于 NLBSE'27 数据集中的 C 和 C++ 函数，以及由 CodeBERTa-small 蒸馏出的三层学生模型",
+ "limitations": "摘要未讨论局限；仅在 NLBSE'27 这一个 C/C++ 函数数据集上评估",
+ "artifact": "未提及"
+}

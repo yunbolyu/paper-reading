@@ -1,0 +1,22 @@
+{
+ "id": "2612.07017",
+ "title_cn": "在兼容 OSEK 的实时操作系统中实现 AUTOSAR OS 调度表",
+ "abstract_cn": "OSEK/VDX OS 是许多汽车控制单元所使用的操作系统标准，它是事件触发的。当其他任务、中断例程或报警器（alarm）激活任务时，任务才会运行。周期性和时间触发的任务序列必须用报警器和计数器来构建，而随着报警器数量增长，这会变得难以理解和跟踪。AUTOSAR OS 保留了 OSEK 编程模型，并增加了调度表（Schedule Tables）：它是静态配置的时间表，在计数器的固定偏移处激活任务和设置事件，并且可以与全局时间基准同步。本报告的目标是展示调度表如何将时间触发的激活引入事件触发的 OSEK 内核，以及实现时必须注意哪些问题。本报告描述了 AUTOSAR OS 调度表的语义，以及将其集成到 DOSEK 中的方法；DOSEK 是在埃斯林根应用科学大学（Hochschule Esslingen）为教学而开发的兼容 OSEK 的实时操作系统。该实现在事件触发内核中增加了调度表和 AUTOSAR 计数器接口，同时保留其基于优先级的调度。它还引入了一种静态配置方案和符合 AUTOSAR 的文件结构。在 Freescale HCS12 微控制器上运行的测试应用显示，调度表的启动、停止和衔接（chaining）均表现出预期行为。这项工作于 2010 年作为学士学位论文完成，本文以精简形式呈现，并附有简短的回顾。",
+ "summary_cn": "报告把 AUTOSAR OS 的 Schedule Tables 与计数器接口加入教学用 OSEK 兼容实时操作系统 DOSEK 的实现，Freescale HCS12 上的测试应用在启动、停止与衔接调度表时表现符合预期。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "AUTOSAR OS",
+  "OSEK",
+  "实时操作系统",
+  "时间触发调度"
+ ],
+ "objective_summary": "描述 AUTOSAR OS Schedule Tables 的语义及其在 Hochschule Esslingen 教学用 OSEK 兼容实时操作系统 DOSEK 中的集成，保留基于优先级的调度，并引入静态配置方案与符合 AUTOSAR 的文件结构；用 Freescale HCS12 微控制器上的测试应用检验调度表的启动、停止与衔接。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "仅以 Freescale HCS12 上的测试应用检验调度表的启动、停止与衔接行为，摘要未给定量结果或对照。",
+ "novelty": 2,
+ "novelty_note": "按既有 AUTOSAR OS 标准在教学内核中实现 Schedule Tables，工作源自 2010 年的学士论文。",
+ "scope": "教学用 OSEK 兼容内核 DOSEK，Freescale HCS12 微控制器上的测试应用。",
+ "limitations": "摘要未讨论局限；仅在 Freescale HCS12 上以测试应用检验，工作完成于 2010 年。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.29134",
+ "title_cn": "用于优化差分隐私合成数据生成的零预算去噪",
+ "abstract_cn": "Private Evolution（PE）是一个仅依赖 API 的差分隐私（DP）合成文本框架（Lin et al., 2024）。每次 PE 迭代都将隐私预算花费在一个带噪的最近邻投票直方图上，该直方图用于选择合成候选样本。我们表明，该直方图未被充分利用，并且在 PE 框架下可以在不产生额外隐私损失的情况下进行去噪：去噪器是对带噪直方图、合成候选图和公开的投票总和约束所做的 DP 后处理。我们的估计器 GRE 求解一个凸规划，它将「总和为 N」的单纯形约束与候选 kNN 图上的拉普拉斯平滑性结合起来。二者是互补的：单纯形约束保持了已知总量但忽略几何结构，而图惩罚项利用了几何结构但不强制直方图约束。经验上，直方图误差最小化、一次性排序准确率最大化与闭环 PE 生成质量之间并无严格的关联。因此，我们依据一条面向闭环生成质量的自由度规则来设定平滑强度。在采用 top-N 选择的端到端运行中，GRE 在 AG News 上于全部四个隐私预算下均使 MAUVE 优于 AugPE，而在 DBpedia 上则使其降低；收益依赖于数据集，我们对两种结果都予以报告。",
+ "summary_cn": "提出估计器 GRE，在 Private Evolution 框架下不额外消耗隐私预算地对投票直方图去噪；端到端运行中，MAUVE 在 AG News 的四档隐私预算上均高于 AugPE，在 DBpedia 上则更低。",
+ "topic": "Privacy",
+ "tags": [
+  "差分隐私",
+  "合成文本",
+  "直方图去噪",
+  "后处理"
+ ],
+ "objective_summary": "论文把 Private Evolution 的带噪最近邻投票直方图去噪视为差分隐私后处理，用一个凸规划结合总和为 N 的单纯形约束与候选 kNN 图上的拉普拉斯平滑。在 AG News 与 DBpedia 上与 AugPE 做端到端比较。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "与 AugPE 在 AG News 和 DBpedia 上端到端对比，AG News 覆盖四档隐私预算；摘要未给具体数值与统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有 PE 框架上加入去噪后处理，将单纯形约束与图平滑合入一个凸规划，并按自由度规则设定平滑强度。",
+ "scope": "适用于 PE 框架下的差分隐私合成文本；端到端结果来自 top-N 选择下的 AG News 与 DBpedia。",
+ "limitations": "作者指出收益依赖数据集：在 AG News 上提高 MAUVE，在 DBpedia 上则使其降低。",
+ "artifact": "未提及"
+}

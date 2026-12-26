@@ -1,0 +1,23 @@
+{
+ "id": "2612.29711",
+ "title_cn": "ACS-Boot：面向资源受限边缘设备鲁棒性认证的高效随机平滑",
+ "abstract_cn": "随机平滑（RS）是一种被广泛采用的认证防御，可提供针对对抗攻击的可证明鲁棒性。它即插即用，只需对模型的黑盒访问，因此非常适合保护部署在端侧平台上的压缩和编译模型。然而，由于需要大量蒙特卡洛（MC）采样，其计算开销限制了它在资源受限平台上的实际部署。我们通过引入 Agresti-Coull 式 Studentized Bootstrap（ACS-Boot）区间来解决这一局限，它是 RS 中传统 Clopper-Pearson 区间的一种计算高效的替代方案。ACS-Boot 显著降低了获得同等水平鲁棒性保证所需的样本复杂度，使认证能以大幅降低的成本完成。在 MNIST、CIFAR-10 和 ImageNet 上的实验表明，ACS-Boot 在保持鲁棒认证准确率的同时，将样本数量最多削减至原来的 1/20，推理加速达 20-24 倍。值得注意的是，在相同采样预算下，ACS-Boot 可认证最多大 34% 的 l_2 扰动，在低样本情形下尤为明显。我们还从理论上阐释了认证半径如何随样本量变化。此外，我们在包括 Raspberry Pi 和 Google Pixel 智能手机在内的边缘与移动设备上验证了 ACS-Boot，在样本减少为原来的 1/10 的情况下取得相当的认证准确率，推理速度最高达原来的 10 倍，凸显了其在现实中的可部署性。",
+ "summary_cn": "提出 ACS-Boot 区间替代随机平滑中的 Clopper-Pearson 区间，在 MNIST、CIFAR-10、ImageNet 上样本数最多降至原来的 1/20、推理加速达 20-24 倍，同采样预算下可认证的 l2 扰动最多大 34%（IEEE INFOCOM 2026）。",
+ "topic": "Security of AI",
+ "tags": [
+  "随机平滑",
+  "鲁棒性认证",
+  "边缘设备",
+  "对抗样本"
+ ],
+ "objective_summary": "以 Agresti-Coull 风格学生化 Bootstrap 区间降低随机平滑所需的蒙特卡洛样本数，给出认证半径随样本量变化的理论分析，并在三个图像数据集及树莓派、Google Pixel 上实验。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "MNIST、CIFAR-10、ImageNet 三个数据集与 Clopper-Pearson 区间对比，并在树莓派与 Pixel 手机上验证",
+ "novelty": 3,
+ "novelty_note": "以不同的置信区间构造降低随机平滑采样开销，属已有认证方法上的改进",
+ "scope": "随机平滑下的 l2 认证，MNIST、CIFAR-10、ImageNet 及树莓派、Google Pixel",
+ "limitations": "摘要未讨论局限；仅评估 l2 扰动与三个图像数据集",
+ "artifact": "未提及",
+ "venue": "IEEE INFOCOM 2026"
+}

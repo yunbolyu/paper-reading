@@ -1,0 +1,22 @@
+{
+ "id": "2612.06106",
+ "title_cn": "PQCMigrate-Bench：LLM agent 能否完成真实世界的后量子密码迁移？",
+ "abstract_cn": "依赖公钥密码学的软件必须迁移到后量子密码学（PQC）。迁移需要改变软件生成和编码密钥的方式、向对端提供哪些算法，以及如何派生共享密钥和生成签名。由于各系统升级时间不同，迁移后的软件必须与仍使用经典算法的对端保持兼容。我们提出 PQCMigrate-Bench，这是一个包含 22 个任务的基准，构建自横跨九种编程语言的 17 个开源仓库中的真实 PQC 改动。这些任务包括对现有 PQC 库的绑定、协议与密钥格式的扩展，以及协议的重新设计。我们在 ReAct 风格的 agentic 设置下评估 GLM 5.3 Flash 和 GPT-6.2 Sol，并用隐藏测试评分。GLM 5.3 Flash 解决了 50% 的任务，GPT-6.2 Sol 解决了 55%。每个迁移任务涉及若干组件，例如密钥生成、密钥编码、封装和协议握手。为进行错误分析，我们分别评估每个组件。GPT-6.2 Sol 在 67% 的组件上通过了全部测试，GLM 5.3 Flash 在 57% 的组件上通过，且这一差异大部分出现在密钥封装和解封装上。我们发布该基准和 agentic harness 供未来研究使用。",
+ "summary_cn": "从 17 个开源仓库的真实后量子密码迁移改动构建含 22 个任务的基准 PQCMigrate-Bench，ReAct 式 agent 设置下 GLM 5.3 Flash 解决 50% 的任务、GPT-6.2 Sol 解决 55%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "后量子密码迁移",
+  "coding agent 评测",
+  "基准",
+  "隐藏测试"
+ ],
+ "objective_summary": "基于 17 个开源仓库、九种编程语言中的真实 PQC 改动构建 22 个迁移任务，在 ReAct 式 agent 设置下用隐藏测试评测 GLM 5.3 Flash 与 GPT-6.2 Sol；并按组件（密钥生成、密钥编码、封装、协议握手等）分别评测做错误分析，GPT-6.2 Sol 在 67% 的组件上通过全部测试，GLM 5.3 Flash 为 57%。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "22 个任务、17 个仓库、九种语言，只评测两个模型，用隐藏测试判分；摘要未给重复运行或统计检验。",
+ "novelty": 3,
+ "novelty_note": "把 agent 评测对象定为真实仓库中的后量子密码迁移，并按迁移组件拆开做错误分析。",
+ "scope": "结论限于 22 个任务、GLM 5.3 Flash 与 GPT-6.2 Sol 两个模型及 ReAct 式 agent 设置。",
+ "limitations": "摘要未讨论局限；仅 22 个任务、两个模型、一种 agent 设置。",
+ "artifact": "公开"
+}

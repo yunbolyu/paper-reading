@@ -1,0 +1,22 @@
+{
+ "id": "2611.38887",
+ "title_cn": "MockMaster：如何自动 Mock 你的朋友与服务",
+ "abstract_cn": "现代云应用由通过 API 通信的独立组件构建而成。测试这类应用颇具挑战，因为它们的组件可能难以部署、归其他团队所有，或带有会干扰测试的副作用。因此，开发者转而使用 mock 来模拟这类组件。然而，手工编写的 mock 脆弱、维护成本高、容易出错，并且通常只覆盖可能行为中的一小部分；依赖它们会让开发者遭遇那句臭名昭著的正则表达式格言的测试版本：「我有一个测试问题，于是我写了一个 mock。现在我有两个问题了。」我们提出 MockMaster，这是一个根据云 API 和基于服务的应用的 API 规约自动为其生成 mock 的系统。MockMaster 将 LLM agent 与符号技术相结合，使开发者无需再手工实现 mock。MockMaster 能够反复执行一个测试，同时变换 mock 的行为，包括故障和边界情况。在总计 65kloc 的 10 个 RESTful 服务基准上，MockMaster 在 10 个中的 9 个上达到了行业标准中优秀/可接受水平的代码覆盖率，共发现 119 个不同的 500 错误，并消除了 flaky test，而每个服务的成本不到 $0.20。",
+ "summary_cn": "MockMaster 结合 LLM agent 与符号技术，从 API 规约自动生成云 API 与服务的 mock；在 10 个 RESTful 服务基准（65kloc）中有 9 个达到行业标准的优秀/可接受代码覆盖率，共发现 119 个不同的 500 错误。",
+ "topic": "Software Testing",
+ "tags": [
+  "mock 生成",
+  "API 规约",
+  "LLM agent",
+  "云服务测试"
+ ],
+ "objective_summary": "提出 MockMaster，结合 LLM agent 与符号技术，从 API 规约自动生成云 API 与服务型应用的 mock，并可在变化 mock 行为（含失败与边界情况）的同时反复执行测试。在 10 个 RESTful 服务基准（共 65kloc）上报告代码覆盖率、发现的 500 错误数与每个服务的成本。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "10 个 RESTful 服务基准共 65kloc，报告覆盖率、119 个 500 错误与单服务成本；摘要未给对比基线与统计检验。",
+ "novelty": 4,
+ "novelty_note": "把 LLM agent 与符号技术结合，从 API 规约自动生成行为可变的 mock，免去开发者手写。",
+ "scope": "结论限于 10 个 RESTful 服务基准（65kloc），方法以 API 规约为输入。",
+ "limitations": "摘要未讨论局限；仅在 10 个 RESTful 服务基准上评估，其中 9 个达到所述覆盖率标准。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2611.40659",
+ "title_cn": "Agent Package Manager 在开源软件中的早期采用、使用与维护",
+ "abstract_cn": "Agent Package Manager（APM）是一个面向 AI agent 资源的新兴依赖管理系统，使开发者能够通过声明式清单打包、分发和复用 agent 配置。尽管人们对可复用 agent 资源的兴趣日益增长，但对这些资源基于包的管理在实践中如何被采用却知之甚少。我们给出了首个关于 APM 的实证研究，分析了 126 个 GitHub 仓库。我们考察开发者如何配置 APM、它如何被引入现有项目，以及它如何与手工维护的 agent 资源交互。我们的发现表明，APM 主要是补充而非取代现有配置，从而形成混合生态系统，其中由包管理的资源和手工维护的资源共同演化。这些早期观察首次对 AI agent 资源基于包的管理给出了实证刻画，并为今后关于新兴 agent 软件生态系统的研究奠定了基础。",
+ "summary_cn": "分析 126 个 GitHub 仓库中 Agent Package Manager（APM）的配置、引入方式及其与手工维护 agent 资源的关系，结果提示 APM 主要是补充而非取代已有配置。（APSEC 2026）",
+ "topic": "MSR & Empirical",
+ "tags": [
+  "Agent Package Manager",
+  "agent 配置",
+  "包生态",
+  "仓库挖掘"
+ ],
+ "objective_summary": "对 AI agent 资源的依赖管理系统 APM 做实证研究，分析 126 个 GitHub 仓库，考察开发者如何配置 APM、如何把它引入已有项目，以及它与手工维护的 agent 资源如何相互作用。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "分析 126 个 GitHub 仓库；摘要未给具体统计数字，也未提对照或统计检验。",
+ "novelty": 4,
+ "novelty_note": "论文自称是对 APM 的首个实证研究，刻画包管理与手工维护的 agent 资源并存的混合生态。",
+ "scope": "限于 126 个使用 APM 的 GitHub 开源仓库，属早期采用阶段的观察。",
+ "limitations": "作者称为早期观察；样本为 126 个 GitHub 仓库，摘要未给量化结果。",
+ "artifact": "未提及",
+ "venue": "APSEC 2026"
+}

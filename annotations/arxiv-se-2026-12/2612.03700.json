@@ -1,0 +1,22 @@
+{
+ "id": "2612.03700",
+ "title_cn": "Secure-Miner：通过挖掘安全编码实践改进 LLM 的安全代码生成",
+ "abstract_cn": "现有的大语言模型（LLM）安全代码生成研究大多严重依赖已披露的漏洞报告或合成数据集进行微调。这种做法常常忽视了在真实软件开发过程中自然涌现的多样化安全编码实践。本文通过提出一个新颖的框架来弥补这一空白，该框架自动提取并利用在真实环境中观察到的安全实践以增强安全代码生成，尤其关注低资源的常见弱点枚举（CWE）。我们的方法使用一个多 agent 系统，由以下部分组成：(1) 一个 RegEx Agent，根据 CWE 描述动态构造与安全相关的模式，并通过迭代反馈循环进行优化；(2) 一个 Verification Agent，从开源仓库中精确识别真正的安全函数；以及 (3) 一个 Refinement Agent，通过简化外部依赖来分离出核心安全模式，以汇编高质量数据集。",
+ "summary_cn": "提出 Secure-Miner 多 agent 框架，从开源仓库自动挖掘真实开发中的安全编码实践并整理成数据集，用于提升 LLM 的安全代码生成，侧重低资源 CWE；摘要未给实验结果。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "安全代码生成",
+  "CWE",
+  "多 agent",
+  "数据集构建"
+ ],
+ "objective_summary": "框架由三个 agent 组成：RegEx Agent 依据 CWE 描述生成安全相关模式并经迭代反馈优化，Verification Agent 从开源仓库识别真正的安全函数，Refinement Agent 简化外部依赖以提炼核心安全模式。摘要未说明用什么实验验证。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只描述了三个 agent 的方法流程，未给任何实验规模、baseline 或结果。",
+ "novelty": 3,
+ "novelty_note": "数据来源从已披露的漏洞报告或合成数据集，转向真实开发中自然出现的安全编码实践。",
+ "scope": "面向 LLM 安全代码生成，侧重低资源 CWE；数据取自开源仓库，摘要未给评估范围。",
+ "limitations": "摘要未讨论局限，也未给出评估设置与结果。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.19039",
+ "title_cn": "SymPy 中的一次 agentic 缺陷搜寻",
+ "abstract_cn": "开源计算机代数系统 SymPy 是数学基础设施的核心组成部分，被广泛信赖，用作符号计算的判定依据（oracle）。在本工作中，我们提出一个构建在当前编码 agent 之上的 agentic harness，用于审计此类软件：它搜索候选的正确性缺陷，对其进行独立验证，检查是否存在公开的重复报告，诊断可能的源代码级机理，并输出可复现的制品包。将其应用于 SymPy，该 harness 在常规的代数和微积分运算中发现了许多静默的正确性故障。我们给出一份经过整理的代表性缺陷目录，每个缺陷都附有复现该故障的代码以及对根本原因的可能解释。",
+ "summary_cn": "提出基于现有 coding agent 构建的 agentic harness，用于审计计算机代数系统 SymPy：搜索候选正确性缺陷、独立验证、查重并诊断可能的成因，在常规代数与微积分中发现许多静默的正确性错误。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "缺陷发现",
+  "计算机代数系统",
+  "SymPy"
+ ],
+ "objective_summary": "论文构建了一套 agentic harness，自动搜索并独立验证候选正确性缺陷、检查公开重复、诊断可能的源码级机制，并输出可复现的 artifact 包。作者将其应用于 SymPy，整理出代表性缺陷目录，每个缺陷附复现代码与可能的根因解释。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "在 SymPy 一个系统上应用，候选缺陷经独立验证，代表性缺陷附复现代码；缺陷总数、误报率、baseline 与开发者确认情况摘要未给。",
+ "novelty": 3,
+ "novelty_note": "把现有 coding agent 组织成搜索、验证、查重、诊断的审计流程，用于查找计算机代数系统的静默正确性错误。",
+ "scope": "结果限于 SymPy 这一开源计算机代数系统，摘要提到的错误出现在常规代数与微积分运算中。",
+ "limitations": "摘要未讨论局限；仅应用于 SymPy，所给根因为可能的解释。",
+ "artifact": "未提及"
+}

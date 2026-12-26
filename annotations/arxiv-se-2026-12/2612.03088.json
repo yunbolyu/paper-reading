@@ -1,0 +1,22 @@
+{
+ "id": "2612.03088",
+ "title_cn": "PQCImplement-Bench：评估 LLM 在生产级密码库中实现 NIST 后量子标准的能力",
+ "abstract_cn": "大规模量子计算机将会攻破保护当今通信的公钥密码学，NIST 已将 ML-KEM、ML-DSA 和 SLH-DSA（FIPS 203-205）标准化为替代方案，密码库必须实现它们。coding agent 能否将这样一项标准转化为现有库中一个可工作且符合标准的补丁，目前尚未得到探索。本文提出 PQCImplement-Bench，这是一个基准，包含 15 个任务，源自九个仓库、七种编程语言中的 14 个 PR，每个任务将变更前的仓库快照与一份经过审阅的需求和接口规约配对。该基准用两个相互独立的测试预言对补丁评分，将仓库内的正确性与对标准的符合性区分开来。一个预言由相关的仓库测试组成，另一个由针对每项标准的 NIST 验证向量组成。我们在 OpenHands 中评估了三个模型：GPT-6.1-Sol、Kimi K3.1 Pro 和 GLM-5.3-FlashX。仅给出问题陈述时，GPT-6.1-Sol 在验证向量上的平均通过率为 29.0%，在仓库测试上为 18.9%。加入接口规约后，GPT-6.1-Sol 的通过率升至 100%，而 Kimi K3.1 Pro 达到 55.8%，GLM-5.3-FlashX 为 6.7%。在仓库测试上，这三个模型的平均通过率分别为 93.7%、52.4% 和 0.0%。我们发布该数据集和评估框架，供未来研究使用。",
+ "summary_cn": "提出 PQCImplement-Bench，用 15 个任务考察 coding agent 能否在现有密码库中实现 NIST 后量子标准；仅给问题描述时 GPT-6.1-Sol 在验证向量上平均通过率 29.0%，加入接口规约后升至 100%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "后量子密码",
+  "coding agent 基准",
+  "标准符合性",
+  "OpenHands"
+ ],
+ "objective_summary": "从 9 个仓库、7 种编程语言的 14 个 PR 构建 15 个任务，每个任务配变更前的仓库快照与经审阅的需求和接口规约，用相关仓库测试与 NIST 验证向量两套独立预言评分。在 OpenHands 中评估 GPT-6.1-Sol、Kimi K3.1 Pro、GLM-5.3-FlashX 三个模型。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "15 个任务、三个模型、两套独立测试预言，比较有无接口规约两种设置；统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "作者称 coding agent 能否把标准落成合规补丁尚未被探索；基准把仓库内正确性与标准符合性分开评分。",
+ "scope": "限于 ML-KEM、ML-DSA、SLH-DSA 三项标准的 15 个任务，在 OpenHands 中的三个模型上得到。",
+ "limitations": "摘要未讨论局限；任务仅 15 个，只评估了 OpenHands 中的三个模型。",
+ "artifact": "公开"
+}

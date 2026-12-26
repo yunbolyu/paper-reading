@@ -1,0 +1,23 @@
+{
+ "id": "2611.37964",
+ "title_cn": "基于量子核的分类用于 Quishing 检测：QKNN 与 QSVM 的比较研究",
+ "abstract_cn": "Quishing（基于 QR 码的网络钓鱼）是现代网络安全中快速增长的威胁，但通过机器学习对其进行自动检测仍缺乏探索。本文对量子 K 近邻（QKNN）和量子支持向量机（QSVM/QKSVM）在良性与恶意 QR 码图像二分类上进行了全面的实证评估。我们使用 PennyLane 在一个类别均衡的 QR 码图像数据集上实现，系统比较了四种量子核变体 Angle Embedding、ZZ Feature Map、IQP Embedding 和 Amplitude-Entangling 与采用线性核、RBF 核和多项式核的经典 SVM 基线。此外，我们评估了以量子层替换经典处理模块的混合量子-经典神经网络（HQCNN），并进一步考察了量子-经典跳跃连接架构。实验采用三折和五折分层交叉验证方案。结果表明，QKNN 中采用的可训练量子保真度核在 K=15 时取得了更优的 AUC 0.7601，而经典 KNN 的 AUC 为 0.7449，在排序质量上始终优于经典对应方法。本文还提供了详细的方法流程图，以及关于量子电路深度和 PCA 维度的消融研究，从而为网络安全应用中的量子机器学习贡献了一个可复现的框架。",
+ "summary_cn": "比较 QKNN 与 QSVM 对良性和恶意二维码图像的二分类效果，考察四种量子核与经典基线；采用可训练量子保真度核的 QKNN 在 K=15 时 AUC 为 0.7601，经典 KNN 为 0.7449（ECCT 2026）",
+ "topic": "Malware & Attacks",
+ "tags": [
+  "二维码钓鱼",
+  "量子机器学习",
+  "量子核",
+  "钓鱼检测"
+ ],
+ "objective_summary": "用 PennyLane 实现 QKNN、QSVM 及混合量子-经典神经网络，对二维码图像做良性与恶意二分类。在一个类别均衡的二维码图像数据集上，以三折和五折分层交叉验证与经典 SVM、KNN 比较，并对量子电路深度和 PCA 维度做消融。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "有经典 SVM 与 KNN 对照、三折和五折分层交叉验证及消融；摘要未给数据集规模与统计检验",
+ "novelty": 2,
+ "novelty_note": "把 QKNN、QSVM 等量子核方法用于二维码钓鱼检测并做系统比较，以应用和对比为主",
+ "scope": "适用于均衡数据集上的二维码图像良性与恶意二分类，基于 PennyLane 实现的所测量子核与电路",
+ "limitations": "摘要未讨论局限；仅在一个均衡的二维码图像数据集上评估",
+ "artifact": "未提及",
+ "venue": "ECCT 2026"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.26325",
+ "title_cn": "ESBMC v8.7：为 Python 有界模型检测逐值选择类型编码（竞赛贡献）",
+ "abstract_cn": "ESBMC-Python 通过将 Python 程序翻译为软件模型检测器 ESBMC 的 GOTO 语言来验证它们。核心难点在于，一个 Python 名称可以持有不同类型的值，而位精确编码给每个变量一种类型。因此，ESBMC-Python 为每个值选择它在公式中的表示方式。在安全的情况下，它复制代码使每个副本具有固定类型，而经静态证明只包含整数的列表则成为带类型的数组。只有在两者都不适用时才保留运行时类型标签，对带标签值的不支持操作则成为一个仅在到达它的路径上失败的检查。报告的违规必须首先通过在 CPython 中具体执行，或使用无界整数重新求解来确认。在首次参加 Python 类别时，ESBMC-Python 获得 2364 分且没有任何错误结果，在总类别的四个验证器中排名第三。",
+ "summary_cn": "ESBMC-Python 为 Python 有界模型检验逐值选择类型编码，仅在代码复制与类型化数组都不适用时保留运行时类型标签；首次参加竞赛 Python 类别得 2364 分且无错误结果，在总类别的四个验证器中排第三。",
+ "topic": "Code Analysis",
+ "tags": [
+  "有界模型检验",
+  "Python 验证",
+  "类型编码",
+  "ESBMC"
+ ],
+ "objective_summary": "介绍 ESBMC v8.7 将 Python 程序翻译为 GOTO 语言并逐值选择表示方式的做法，违例须经 CPython 具体执行或无界整数重新求解确认；以竞赛 Python 类别的成绩验证。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "竞赛 Python 类别得 2364 分、无错误结果，在总类别的四个验证器中排第三；任务数量与消融摘要未给。",
+ "novelty": 3,
+ "novelty_note": "在已有的 ESBMC 上，针对 Python 动态类型逐值选择编码，并在报告违例前加入确认步骤。",
+ "scope": "适用于 ESBMC-Python 对 Python 程序的有界模型检验，成绩来自一次竞赛的 Python 类别。",
+ "limitations": "摘要未专门讨论局限；代码复制与类型化数组都不适用时仍需运行时类型标签，且仅以竞赛成绩评估。",
+ "artifact": "未提及"
+}

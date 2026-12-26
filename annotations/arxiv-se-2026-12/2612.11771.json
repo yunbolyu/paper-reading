@@ -1,0 +1,22 @@
+{
+ "id": "2612.11771",
+ "title_cn": "用 LLM agent 分解硬件模型检验中 IC3 的卡住之处",
+ "abstract_cn": "IC3 经常卡在某一帧上。我们提出 CLAD（Checker Locates, Agent Decomposes，检验器定位、agent 分解），其中 IC3 在卡住处定位证明缺口。一个 LLM agent 从 RTL 代码中推断设计语义，并将该证明缺口分解为辅助性质。这些辅助性质引导 IC3 的搜索，使其重新取得进展。在我们的实验中，CLAD 形式化证明了两个 RISC-V 处理器的全部 66 个性质，而最先进的模型检验器 rIC3 的 IC3 引擎无法在 5 小时内证明这些性质。借助跨性质的证明复用，CLAD 使用 GPT-6.1 Sol 或 DeepSeek-V4.1-Flash 均证明了全部 37 个 PicoRV32 性质，平均每个性质分别耗时 3.7 分钟和 8.7 分钟。",
+ "summary_cn": "提出 CLAD：由 IC3 定位卡住处的证明缺口，LLM agent 从 RTL 推断设计语义并将缺口分解为辅助性质；形式化证明了两个 RISC-V 处理器上 rIC3 的 IC3 引擎 5 小时内无法证明的全部 66 条性质。",
+ "topic": "Code Analysis",
+ "tags": [
+  "硬件模型检验",
+  "IC3",
+  "LLM agent",
+  "辅助性质"
+ ],
+ "objective_summary": "提出让模型检验器定位证明缺口、由 LLM agent 将其分解为辅助性质以引导 IC3 继续推进的方法 CLAD，并在两个 RISC-V 处理器的 66 条性质上实验，另在 PicoRV32 的 37 条性质上考察跨性质证明复用与两种 LLM。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在两个 RISC-V 处理器的 66 条难证性质上以 rIC3 的 IC3 引擎（5 小时限时）为对照，另在 PicoRV32 的 37 条性质上换用两种 LLM；设计数量有限，摘要未给消融。",
+ "novelty": 4,
+ "novelty_note": "用 IC3 卡住的位置确定证明缺口，再由 agent 结合 RTL 语义针对该缺口分解出辅助性质。",
+ "scope": "结论来自两个 RISC-V 处理器上的 66 条性质；证明复用的耗时数据仅针对 PicoRV32 的 37 条性质。",
+ "limitations": "摘要未讨论局限；仅在两个 RISC-V 处理器的性质上评估。",
+ "artifact": "未提及"
+}

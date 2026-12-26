@@ -1,0 +1,22 @@
+{
+ "id": "2612.08921",
+ "title_cn": "短分支：揭示软件工程 agent 中的早期可解决性",
+ "abstract_cn": "软件工程 agent 随着探索的持续会产生额外成本，但进一步探索并不总是带来更好的结果。我们引入短分支（short branching），这是一种诊断方法，从中间状态采样简短的、仅做编辑的后续轨迹，不再进一步检查代码或进行测试。我们使用搭配 GPT-5.6 Sol、Gemini 3.8 Flash 和 DeepSeek V4 Flash 的 mini-SWE-agent 以及搭配 GPT-5.6 Sol 的 Codex，分析了 111 个 SWE-rebench issue 上的 444 个 rollout。在 251 个已解决的 rollout 中的 54.6% 里，短分支揭示出比通向首个可解决问题的基础补丁的路径更短的解决路径。在 193 个以未解决告终的 rollout 中，有 13 个此前包含过能解决问题的补丁。短分支还在另外 19 个从未产生过此类补丁的 rollout 中找到了能解决问题的补丁。通过案例研究，我们对与解决延迟和错失解决机会相关的行为进行了分类，包括重复检查、编辑错误以及遗漏 issue 要求的测试。短分支揭示了提升软件工程 agent 效率的机会，并使得对解决机会如何被错失进行更细致、更系统的分析成为可能。",
+ "summary_cn": "提出诊断方法 short branching：从中间状态采样只做编辑的短续写，不再查看代码或进行测试。在 111 个 SWE-rebench issue 的 444 条 rollout 上，251 条已解决 rollout 中有 54.6% 被揭示出比到达首个解决补丁更短的解决路径。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "SWE agent",
+  "轨迹诊断",
+  "探索成本",
+  "SWE-rebench"
+ ],
+ "objective_summary": "提出从 agent 中间状态采样只含编辑的短续写的诊断方法，分析 111 个 SWE-rebench issue 上的 444 条 rollout，覆盖 mini-SWE-agent 搭配 GPT-5.6 Sol、Gemini 3.8 Flash、DeepSeek V4 Flash 以及 Codex 搭配 GPT-5.6 Sol，并通过案例研究归类与延迟解决、错失解决机会相关的行为。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "111 个 SWE-rebench issue 上 444 条 rollout，四种 agent 与模型组合；行为归类来自案例研究，摘要未给对照方法与统计检验。",
+ "novelty": 4,
+ "novelty_note": "用只编辑、不再查看代码或进行测试的短续写去探测中间状态是否已可解决，把早期可解决性作为诊断对象。",
+ "scope": "限于 SWE-rebench 的 111 个 issue，以及 mini-SWE-agent 搭配三个模型、Codex 搭配 GPT-5.6 Sol 的共 444 条 rollout。",
+ "limitations": "摘要未讨论局限；仅在 111 个 SWE-rebench issue、四种 agent 与模型组合上分析，行为归类基于案例研究。",
+ "artifact": "未提及"
+}

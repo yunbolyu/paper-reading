@@ -1,0 +1,22 @@
+{
+ "id": "2612.03796",
+ "title_cn": "SuriTrain：培训网络入侵检测规则工程师的平台",
+ "abstract_cn": "安全运营中心（SOC）依赖 Suricata 等基于规则的检测方法，其规则质量会显著影响告警数量以及 SOC 应对不断演变的威胁的有效性。然而，检测规则质量很少受到关注，规则工程仍更像一门手艺而非工程实践。为此，本工作提出 SuriTrain：一个帮助讲师设计规则工程练习、监控学员进展并识别可操作洞见的框架与平台。我们与一家专业 SOC 和两家托管安全服务提供商（MSSP）一起设计、测试和评估 SuriTrain，审视该 SOC 的专家从在培训中使用该平台所得出的洞见。对另外两家 MSSP 的访谈表明，SuriTrain 与该 SOC 之外的行业需求也很契合，并且可以融入多样化的培训。",
+ "summary_cn": "提出 SuriTrain 框架与平台，帮助讲师设计 Suricata 规则工程练习、监控学员进度并提炼可行动的洞见；与一家专业 SOC 和两家托管安全服务提供商（MSSP）一起设计、测试与评估。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "入侵检测规则",
+  "Suricata",
+  "SOC",
+  "培训平台"
+ ],
+ "objective_summary": "设计并实现面向网络入侵检测规则工程培训的框架与平台，在一家专业 SOC 的培训中使用并回顾其专家由此得到的洞见，另对两家 MSSP 做访谈。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "与一家专业 SOC 和两家 MSSP 合作评估，依据是专家洞见与访谈；摘要未给人数、量化结果或对照。",
+ "novelty": 3,
+ "novelty_note": "针对摘要所称少受关注的检测规则质量问题，给出面向规则工程师培训的专用平台。",
+ "scope": "基于一家专业 SOC 的培训使用和对两家 MSSP 的访谈，对象为 Suricata 这类基于规则的检测。",
+ "limitations": "摘要未讨论局限；评估只涉及一家专业 SOC 与两家 MSSP，MSSP 一侧的依据是访谈，未给量化结果。",
+ "artifact": "未提及"
+}

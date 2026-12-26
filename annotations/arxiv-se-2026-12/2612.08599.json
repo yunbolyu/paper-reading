@@ -1,0 +1,22 @@
+{
+ "id": "2612.08599",
+ "title_cn": "Mega-Prompt：声明式上下文组装",
+ "abstract_cn": "大语言模型（LLM）能够解释软件仓库、生成文档、实现功能和修复缺陷。编码 agent 让 LLM 通过工具调用发现仓库上下文；每次工具调用及其结果都会附加到下一次请求中，因此请求规模随每次工具调用而增长。然而，对许多任务而言，相关证据是事先已知的，让 LLM 决定如何构建上下文，可能导致在与任务无关的部分上花费额外的 token，甚至更糟，产生错误的上下文。我们提出 Mega-Prompt，一个开源工具，它根据声明式 JSON 配置将任务特定的上下文组装成一个可检查的包。该包可以作为单个请求提交（Prompt Mode），也可以用作迭代式工具使用循环的起始上下文（Agent Mode）。我们将这两种模式与两个编码 agent（OpenCode 和 pi）进行比较，使用四个 LLM，在九个开源仓库上执行三项常见任务：为仓库编写文档、添加功能和修复缺陷。我们记录了每个请求、工具调用和 token 计数，并用验收检查和 LLM 辅助的质量分数评估每个结果。在 Prompt Mode 下，Mega-Prompt 在文档任务上传输的 token 约为编码 agent 的 1/3 到 1/15，并且其文档在每个 LLM 上九次运行中至少有八次被接受，评分大致相当。在 Agent Mode 下，Mega-Prompt 在代码任务上与 OpenCode 和 pi 持平。在四个 LLM 中的三个上，它在各迭代式实验组中发出的请求最少；在端点缓存重复输入的情况下，它新处理的 token 与 OpenCode 和 pi 大致一样多，但使用 DeepSeek 时除外，此时它处理得更多。与需要通过工具调用来应用和测试变更的编码类任务相比，Prompt Mode 下的 Mega-Prompt 更适合所需上下文可以事先组装的任务。",
+ "summary_cn": "开源工具 Mega-Prompt 按声明式 JSON 配置预先组装任务上下文；在 9 个开源仓库、4 个 LLM 上与 OpenCode、pi 对比，Prompt Mode 做文档任务时传输 token 约为后者的 1/3 至 1/15，Agent Mode 在代码任务上与两者持平。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "上下文组装",
+  "coding agent",
+  "token 成本",
+  "声明式配置"
+ ],
+ "objective_summary": "提出按声明式 JSON 配置把任务相关上下文组装成可检查的 bundle 的开源工具，可单次请求提交（Prompt Mode）或作为工具调用循环的起始上下文（Agent Mode）；在九个开源仓库的文档、加功能、修 bug 三类任务上，用四个 LLM 与 OpenCode、pi 对比，记录请求数、工具调用与 token 数，并以验收检查和 LLM 辅助质量评分评估结果。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "九个开源仓库、三类任务、四个 LLM，以 OpenCode 和 pi 两个编码 agent 为对照；质量评分由 LLM 辅助，摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有的 agent 上下文管理方向上，改为由声明式配置预先组装上下文，而不是让 LLM 通过工具调用自行发现。",
+ "scope": "在九个开源仓库、四个 LLM、三类任务上与 OpenCode 和 pi 的对比；Prompt Mode 更适合所需上下文可事先组装的任务。",
+ "limitations": "作者自陈 Prompt Mode 更适合上下文可预先组装的任务，而不是需要工具调用来应用与测试改动的编码类任务；Agent Mode 在端点缓存重复输入的情况下，搭配 DeepSeek 时新处理的 token 多于 OpenCode 和 pi。",
+ "artifact": "公开"
+}

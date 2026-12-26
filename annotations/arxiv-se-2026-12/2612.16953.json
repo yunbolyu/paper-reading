@@ -1,0 +1,22 @@
+{
+ "id": "2612.16953",
+ "title_cn": "可靠性必须成为 Agentic Web 的协议层要求",
+ "abstract_cn": "可靠性是 Agentic Web 的一项核心要求，但目前尚未得到满足；Agentic Web 是一个新兴生态系统，其中由 LLM 驱动的 agent 通过 MCP 和 A2A 等标准化 API 进行协调。主流的 agent 通信协议采用无状态的请求-响应交互模型，无法防止错误提交（false commitment）：即 agent 在收到一个语义已损坏、却原样通过传输层校验的工具响应后，自信地提交了错误答案的情形。由于此类损坏对协议是不可见的，因此无论模型智能水平如何，都需要进行输出验证。为考察会话层设计能否弥补这一缺口，我们实现了 Agent Contract Protocol（ACP），这是一个概念验证协议，构建于三个原语之上：持久化上下文句柄、结构化错误信号和确定性任务边界。我们在四个已发表的基准上对比评估 ACP 与 MCP：APPS（代码生成）、InterCode-Spider（多轮 SQL）、SWE-bench Verified（软件工程）和 TravelPlanner（约束规划），评估时在工具输出层面进行受控的语义噪声注入。在所有基准和噪声水平（ε ∈ [0.0-0.6]）下，ACP 的 FCR 均为 0.000：没有任何已提交的输出未通过执行预言。缺乏协议层验证的 MCP，即使在注入噪声为零时，FCR 也达到 0.27-1.00，具体取决于任务难度。这些结果在三个模型家族上均成立：OpenAI（GPT-4o-mini）、Anthropic（Claude Haiku 4.5）和 Google（Gemini 2.5 Flash），证实了可靠性缺口是结构性的，而非取决于模型能力。能力更强的模型在 ACP 下取得了更高的任务完成率，表明该协议是在引导能力，而不是抑制能力。",
+ "summary_cn": "主张可靠性应成为 Agentic Web 的协议层要求，并实现概念验证协议 ACP；在四个基准、0.0 至 0.6 的语义噪声水平下，ACP 的 FCR 均为 0.000，MCP 即使在零注入噪声时也达 0.27 至 1.00。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent 协议",
+  "MCP",
+  "可靠性",
+  "错误提交"
+ ],
+ "objective_summary": "实现了基于持久上下文句柄、结构化错误信号和确定性任务边界的概念验证协议 ACP。在 APPS、InterCode-Spider、SWE-bench Verified 和 TravelPlanner 上，于工具输出层注入受控语义噪声，与 MCP 对比，并覆盖三个模型家族。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "四个已发表基准、噪声水平 0.0 至 0.6、三个模型家族，以 MCP 为对照；摘要未给各基准任务数，也未提统计检验。",
+ "novelty": 4,
+ "novelty_note": "把 agent 在语义损坏的工具响应后自信提交错误答案的问题放到协议会话层处理，而不依赖模型能力。",
+ "scope": "四个基准上受控语义噪声（0.0 至 0.6）条件，模型为 GPT-4o-mini、Claude Haiku 4.5 与 Gemini 2.5 Flash。",
+ "limitations": "摘要未讨论局限；ACP 为概念验证实现，对照协议只提到 MCP，噪声为在工具输出层受控注入。",
+ "artifact": "未提及"
+}

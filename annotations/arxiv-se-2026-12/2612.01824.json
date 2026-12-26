@@ -1,0 +1,22 @@
+{
+ "id": "2612.01824",
+ "title_cn": "ReleaseSynth：从软件演化中规模化获取面向长时程编码 agent 的数据",
+ "abstract_cn": "随着编码 agent 评估从 issue 解决扩展到长时程软件开发，现有训练任务大多聚焦于单个 PR 或小的代码单元。软件发布版本以更粗的粒度记录开发过程并突出核心功能，但整个版本跃迁过于庞大，无法作为一个训练任务。我们提出 ReleaseSynth，这是一条将版本跃迁分解为单个变更、提取功能种子并将其合成为可执行训练任务的流水线。我们从 6,062 个仓库的 8,604 个版本跃迁中，使用 ReleaseSynth 构建了 45,262 个任务，其参考解答的改动行数中位数为 400 行，分布在 7 个文件中。以配合 Claude Code 的 DeepSeek-V4.1-Flash-1017 作为教师，我们成功地对其中 19,461 个任务进行了 rollout。在这些任务上微调 Qwen3.6-27B、Qwen3.6-35B-A3B 和 Qwen3.8-27B，使三者在 DeepSWE v1.1 上都得到提升，其中 Qwen3.6-27B 从 13.3% 升至 33.3%（+20.0 个百分点）。在功能实现上的训练还使 Qwen3.6-27B 在 SWE-Bench Pro v2（+12.1 个百分点）、Terminal-Bench 2.1（+12.6 个百分点）和 NL2Repo-Bench（+10.5 个百分点）上得到提升，超过了基座 Qwen3.8-27B。代码见 https://github.com/DonaldLamNL/ReleaseSynth",
+ "summary_cn": "ReleaseSynth 把版本迁移分解为单个变更并合成可执行训练任务：从 6,062 个仓库的 8,604 次迁移构建 45,262 个任务；用其中成功 rollout 的 19,461 个微调后，Qwen3.6-27B 在 DeepSWE v1.1 上从 13.3% 升至 33.3%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "训练数据合成",
+  "长程 coding agent",
+  "软件发布",
+  "微调"
+ ],
+ "objective_summary": "提出把软件版本迁移分解为单个变更、抽取特性种子并合成可执行训练任务的流水线；以 DeepSeek-V4.1-Flash-1017 配 Claude Code 为教师成功 rollout 其中 19,461 个任务，微调三个 Qwen 模型并在 DeepSWE v1.1 等基准上评测。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "19,461 个成功 rollout 的任务；三个模型在 DeepSWE v1.1 上对比基座，其一另测三个基准；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "以发布版本迁移而非单个 PR 为数据来源，分解并合成特性实现级的可执行训练任务。",
+ "scope": "三个 Qwen 模型微调后在 DeepSWE v1.1 上均有提升；另三个基准上的提升只报告了 Qwen3.6-27B。",
+ "limitations": "摘要未讨论局限；45,262 个任务中成功 rollout 的为 19,461 个，跨基准结果仅报告一个模型。",
+ "artifact": "公开"
+}

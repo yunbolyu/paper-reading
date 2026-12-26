@@ -1,0 +1,22 @@
+{
+ "id": "2612.30449",
+ "title_cn": "通过能耗评估丰富 HEPscore 基准",
+ "abstract_cn": "HEPscore 基准被广泛用于评估高能物理中的计算性能，已被指出需要加入能耗指标，以应对能效在大规模计算基础设施中日益增长的重要性。本研究为 HEPscore 引入一个能量测量扩展，其设计可在多样化的硬件平台上运行，无需管理员权限或物理改动。该扩展利用现代处理器中提供的 Running Average Power Limit (RAPL) 接口，并根据系统能力动态选择最合适的测量方法。当无法访问 RAPL 时，系统会自动切换到替代测量途径。为验证基于软件的测量的准确性，使用外部硬件监测设备直接从供电电路采集参考数据。所得结果表明，在运行标准 HEP 工作负载的多个测试平台上存在显著相关性。所开发的扩展将能耗数据集成到标准 HEPscore 报告中，使得能够计算诸如 HEPscore/Watt 的能效指标。该实现满足 HEPiX Benchmarking Working Group 的要求，为在计算性能之外量化能效提供了一个可靠且可移植的解决方案。所提出的方法支持在 HEP 计算环境的资源规划和硬件采购中做出知情决策。",
+ "summary_cn": "为高能物理基准 HEPscore 开发能耗测量扩展，无需管理员权限或物理改动，优先使用 RAPL、不可用时自动切换替代方法，可计算 HEPscore/Watt，并用外部硬件测量数据验证。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "能耗测量",
+  "HEPscore",
+  "RAPL",
+  "高能物理计算"
+ ],
+ "objective_summary": "实现 HEPscore 的能耗测量扩展，按系统能力动态选择测量方法，并在多个测试平台上运行标准 HEP 负载，与外部硬件监测设备的参考数据比对。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在多个测试平台上以供电回路的外部硬件测量为参照，原文称相关性显著；摘要未给平台数量、相关系数与误差。",
+ "novelty": 2,
+ "novelty_note": "把已有的 RAPL 接口与替代测量方法集成进 HEPscore 报告，属于对现有基准的工程扩展。",
+ "scope": "适用于运行 HEPscore 标准 HEP 负载的计算平台，验证限于所测的多个测试平台。",
+ "limitations": "摘要未讨论局限；仅在运行标准 HEP 负载的测试平台上验证，未给具体误差数值。",
+ "artifact": "未提及"
+}

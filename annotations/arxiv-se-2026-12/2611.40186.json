@@ -1,0 +1,22 @@
+{
+ "id": "2611.40186",
+ "title_cn": "DUPLEX：用于受监控的分阶段仓库级代码修复的双平面架构",
+ "abstract_cn": "由大语言模型（LLM）驱动的 agent 的最新进展显著改进了软件修复自动化。虽然最先进的 LLM 取得了很强的结果，但主流 LLM 价格更可承受，却常常由于可控性有限和长程进度管理薄弱而难以胜任仓库级修复。我们提出 DUPLEX，一个采用双平面架构的端到端仓库级修复 agent：Monitor Plane 用于停滞检测和上下文回退，Worker Plane 用于在独立上下文中以受控通信进行分阶段修复。在 SWE-bench Verified 上，使用开源模型时，DUPLEX 相较基线方法将修复准确率提升了 10.0%。这些结果表明，agent 架构能够在不同规模的开源模型上大幅提升仓库级修复性能。",
+ "summary_cn": "提出仓库级修复 agent DUPLEX，采用双平面架构：监控平面做停滞检测与上下文回退，工作平面在独立上下文中分阶段修复；在 SWE-bench Verified 上用开源模型比基线方法的修复准确率提高 10.0%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "仓库级修复",
+  "编码 agent",
+  "双平面架构",
+  "SWE-bench"
+ ],
+ "objective_summary": "设计端到端的仓库级修复 agent DUPLEX，由做停滞检测与上下文回退的监控平面，和在独立上下文中分阶段修复、受控通信的工作平面组成。在 SWE-bench Verified 上用开源模型与基线方法比较修复准确率。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在 SWE-bench Verified 上与基线方法比较，报告提高 10.0%；所用模型、基线名称与统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "在修复 agent 方向上加入监控平面与分阶段工作平面的双平面架构，属架构层面的改进。",
+ "scope": "结论限于 SWE-bench Verified 上、使用开源模型的仓库级修复。",
+ "limitations": "摘要未讨论局限；仅在 SWE-bench Verified 上用开源模型评估。",
+ "artifact": "未提及"
+}

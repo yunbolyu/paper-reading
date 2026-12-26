@@ -1,0 +1,22 @@
+{
+ "id": "2612.23051",
+ "title_cn": "借助多语言代码图弥合 Android 故障定位中的视觉到代码鸿沟",
+ "abstract_cn": "Android 应用中的功能性 UI 缺陷难以定位，因为它们表现为错误的 GUI 行为而非崩溃或异常，且其根因往往横跨 UI 交互、XML 布局、Kotlin/Java 代码、资源绑定和框架回调。我们提出 Raven，一个根据 issue 报告定位此类缺陷的框架。它使用视觉-语言模型从复现步骤、截图或视频中重建 UI 交互序列，并在 Android 模拟器上自适应地重放这些序列，从而将 GUI 层面的症状落实到运行时证据上。然后，它通过结合解析器推导的候选依赖、模拟器执行以及经过验证的 LLM 辅助跨制品链接（涵盖 UI 操作、控件、XML 布局、资源、Kotlin/Java 代码、生成的绑定和生命周期回调），构建一个执行引导的多语言异构依赖图（Polyglot Heterogeneous Dependency Graph，HDG）。最后，Raven 执行迭代式的图引导根因分析，沿着以执行为依据的 HDG 依赖逐步遍历并检查相连的源代码制品，同时保留定位历史，直到识别出最能解释所观察到故障的代码。",
+ "summary_cn": "提出 Raven，从 issue 报告定位 Android 功能性 UI 缺陷：用视觉语言模型重建交互序列并在模拟器上重放，构建执行引导的多语言异构依赖图，再沿图迭代做根因分析；摘要未给实验结果",
+ "topic": "Bug & Defect",
+ "tags": [
+  "故障定位",
+  "Android",
+  "UI 缺陷",
+  "代码图"
+ ],
+ "objective_summary": "提出面向 Android 功能性 UI 缺陷的定位框架 Raven，结合视觉语言模型重建交互、模拟器重放、跨制品依赖图与迭代式图引导根因分析。摘要未给评估方式与结果。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只描述方法流程，未给评估数据集、baseline、定位准确率或统计检验",
+ "novelty": 4,
+ "novelty_note": "把 GUI 症状经模拟器重放落到运行时证据，并用执行引导的依赖图连接 UI 操作、XML 布局、资源与 Kotlin/Java 代码",
+ "scope": "从 issue 报告（复现步骤、截图或视频）出发定位 Android 应用的功能性 UI 缺陷",
+ "limitations": "摘要未讨论局限，也未给出任何评估结果",
+ "artifact": "未提及"
+}

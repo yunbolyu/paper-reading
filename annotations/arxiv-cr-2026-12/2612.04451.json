@@ -1,0 +1,23 @@
+{
+ "id": "2612.04451",
+ "title_cn": "让 Reluplex 更实用：Leaky ReLU",
+ "abstract_cn": "近年来，深度神经网络（DNNs）经历了快速发展，并已广泛应用于各个领域。然而，尽管 DNNs 展现出强大的能力，其安全问题也逐渐暴露出来。因此，需要对神经网络输出进行形式化保证。在 Reluplex 算法出现之前，DNNs 的验证一直是一个难题。Reluplex 算法专门用于验证带 ReLU 激活函数的 DNNs。这是一个优秀而有效的算法，但它无法验证更多的激活函数。ReLU 激活函数会带来「神经元死亡」问题，而 Leaky ReLU 激活函数可以解决这一问题，因此有必要验证基于 Leaky ReLU 激活函数的 DNNs。因此，我们提出 Leaky-Reluplex 算法，它基于 Reluplex 算法。Leaky-Reluplex 算法可以验证基于 Leaky ReLU 激活函数的 DNNs。",
+ "summary_cn": "在 Reluplex 算法基础上提出 Leaky-Reluplex，把深度神经网络的形式化验证扩展到使用 Leaky ReLU 激活函数的网络；摘要未给实验结果。（IEEE ISCC 2020）",
+ "topic": "Formal Methods & Theory",
+ "tags": [
+  "神经网络验证",
+  "形式化验证",
+  "Reluplex",
+  "Leaky ReLU"
+ ],
+ "objective_summary": "论文基于 Reluplex 提出 Leaky-Reluplex 算法，用于验证采用 Leaky ReLU 激活函数的深度神经网络。摘要未说明用什么实验或证明进行验证。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只陈述算法可验证基于 Leaky ReLU 的网络，未给实验、网络规模、对照或证明信息",
+ "novelty": 2,
+ "novelty_note": "在已有 Reluplex 算法上把支持的激活函数从 ReLU 扩展到 Leaky ReLU，属直接延伸",
+ "scope": "适用于采用 Leaky ReLU 激活函数的深度神经网络，摘要未给可处理的网络规模",
+ "limitations": "摘要未讨论局限；所述验证能力只涉及 Leaky ReLU 激活函数",
+ "artifact": "未提及",
+ "venue": "IEEE ISCC 2020"
+}

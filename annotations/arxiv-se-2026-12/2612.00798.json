@@ -1,0 +1,22 @@
+{
+ "id": "2612.00798",
+ "title_cn": "J2KMigBench：评估 LLM 在真实仓库中的 Java 到 Kotlin 迁移",
+ "abstract_cn": "将 Java 迁移到 Kotlin 要求在一个可工作的仓库中保持行为和接口不变。现有的调用方、构建配置和测试对翻译构成约束。Java/Kotlin 互操作性还使得部分的、不完整的迁移也能持续通过测试。如果一次迁移没有把每个被要求的 Java 文件都替换为对应的 Kotlin 文件，它就是不完整的。我们提出 J2KMigBench，一个取自真实迁移 PR 的基准。每个任务结合了原始 Java 代码、一份以源代码和 PR 为依据的规格说明，以及一个离线构建环境，其中开发者编写的 Kotlin 代码对 agent 不可见。从 383 个候选 PR 中，经环境和任务检查得到 31 个可评估任务，覆盖六个仓库和 167 个目标文件。我们在相同的任务预算下，使用 OpenHands 评估 Gemini 3.8 Flash 和 GPT-6.1 Terra。任务算作解决需要通过编译、保持稳定的基线测试，并转换每一个被要求的文件。Gemini 解决了 25 个任务（80.6%），Terra 解决了 26 个（83.9%），平均模型成本分别为 1.25 美元和 0.15 美元。有六个补丁能够编译并保持测试通过，但最多只转换了一个目标文件。Gemini 总体上转换的文件更多，并且在双方共同的目标文件上更接近开发者的 Kotlin 代码，平均 token 编辑相似度为 0.57，而 Terra 为 0.53。对选定 Kotlin 语言构造的分析揭示了二者在空值处理和访问器上的不同选择，但并未据此确立惯用性的排名。该基准暴露出仅凭构建成功或与参考实现的相似度会漏掉的不完整转换和调用方不兼容问题。",
+ "summary_cn": "从真实迁移 PR 构建 Java 到 Kotlin 迁移基准 J2KMigBench（31 个任务、6 个仓库、167 个目标文件）；用 OpenHands 评测，Gemini 3.8 Flash 解决 25 个（80.6%），GPT-6.1 Terra 解决 26 个（83.9%）。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "Java 到 Kotlin 迁移",
+  "仓库级基准",
+  "OpenHands",
+  "不完整迁移"
+ ],
+ "objective_summary": "从 383 个候选 PR 经环境与任务检查得到 31 个可评估任务，每个任务含原始 Java、基于源码与 PR 的规格和离线构建环境，开发者的 Kotlin 不提供给 agent。在相同任务预算下用 OpenHands 评测两个模型，解决标准为通过编译、保留稳定的基线测试并转换全部要求的文件。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "31 个任务、6 个仓库、167 个目标文件，两个模型在相同任务预算下对比；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "把是否转换全部要求的文件纳入解决判定，暴露只看构建成功或参考相似度会漏掉的不完整迁移。",
+ "scope": "6 个仓库的 31 个 Java 到 Kotlin 迁移任务，OpenHands 搭配 Gemini 3.8 Flash 与 GPT-6.1 Terra。",
+ "limitations": "摘要未讨论局限；383 个候选 PR 只得到 31 个可评估任务，仅评测两个模型。",
+ "artifact": "未提及"
+}

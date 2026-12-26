@@ -1,0 +1,23 @@
+{
+ "id": "2612.39463",
+ "title_cn": "你的 Terraform 流水线有多安全？公开 GitHub 工作流中 CI/CD 门控实践研究",
+ "abstract_cn": "GitHub Actions 中的 Terraform 和 OpenTofu 流水线决定了基础设施变更进入生产环境时是经过评审还是未经评审、有门控还是无门控。我们使用一个基于规则的分类器，按涵盖审批关卡、凭据处理、静态分析和风险指标的 21 个变量对 127 个公开工作流进行了编码，该分类器以人工编码标签为参照验证的准确率为 92.4%（95% CI [89.8, 94.4]）。在纳入的 127 个工作流中，96.9% 绕过了 Terraform 的交互式审批提示，40.9% 在没有任何可见人工关卡的情况下运行——没有环境保护、没有审批 action、没有手动触发确认。OIDC 与静态凭据平分秋色，各占 40.9%；凭据迁移只完成了一半。安全扫描仅覆盖 7.0% 的仓库；策略即代码为 3.1%；漂移检测为 3.1%。我们将 14.2% 的工作流归为高（HIGH）风险——无门控、由 push 触发、使用静态凭据运行——并认为公开仓库生态中 IaC 流水线的默认安全态势需要引起关注。",
+ "summary_cn": "对 127 个公开 GitHub Actions 中的 Terraform/OpenTofu 工作流按 21 个变量编码：96.9% 绕过交互式审批提示，40.9% 没有可见的人工门控，14.2% 被归为高风险",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "基础设施即代码",
+  "CI/CD 安全",
+  "Terraform",
+  "GitHub Actions"
+ ],
+ "objective_summary": "考察公开 GitHub 工作流中 Terraform 与 OpenTofu 流水线的审批门控、凭据处理、静态分析和风险指标。用基于规则的分类器对 127 个工作流的 21 个变量编码，并以人工标注验证分类器准确率。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "样本为 127 个公开工作流、21 个变量，分类器对照人工标注准确率 92.4%（95% CI 为 89.8 至 94.4）；以描述性比例为主",
+ "novelty": 3,
+ "novelty_note": "把审批门控、凭据方式、安全扫描与风险指标放在一起，量化 IaC 流水线的门控现状，方法为常规编码测量",
+ "scope": "适用于公开 GitHub 仓库中用 GitHub Actions 运行 Terraform 或 OpenTofu 的工作流，样本为 127 个",
+ "limitations": "摘要未讨论局限；仅覆盖 127 个公开工作流，人工门控以工作流中可见的为准",
+ "artifact": "公开",
+ "venue": "JSS（投稿）"
+}

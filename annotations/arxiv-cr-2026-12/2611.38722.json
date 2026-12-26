@@ -1,0 +1,22 @@
+{
+ "id": "2611.38722",
+ "title_cn": "TraceLift：执行蒸馏的二进制反混淆与可靠的差分验证",
+ "abstract_cn": "防御性二进制审计和恶意软件取证需要从经过 FLA、BCF、MBA、污点清洗和自擦除加壳器（SMC）加固的可执行文件中恢复可验证的源码语义。在 Polaris-Obfuscator 和 Tigress 等真实混淆器下，符号执行遭受路径爆炸和 SMT 爆炸，动态污点分析使 MBA 原样保留，而原始反汇编会使 LLM 提示膨胀，同时密码雪崩效应又掩盖了轮次错误。我们提出 TraceLift，一个三阶段的执行蒸馏与可靠差分验证框架。阶段 I 在 Unicorn 中捕获带纪元版本的 W^X 快照，支持 .rodata 解析和惰性自动分页，并通过因果 DDFG 切片剥离控制脚手架和零熵污点锥。阶段 II 求解 concolic BCF 谓词，通过 {0,-1}^2 SiMBA-Z3 格反演化简混合位宽的 MBA 子 DAG，并依据 RAW 依赖调度跳转表。阶段 III 通过一个四层验证器（AST 奥卡姆守卫、4,096 步熔断、4 次探测、100 个模糊测试向量）对照未经修改的 ELF 认证候选结果，并通过感知 Reg2Mem 的航点对齐（r*）诊断故障。在 30 个函数（60 个真实混淆的 ELF）上，TraceLift 实现了 60/60 的等价性，将静态指令削减 66.3%、Polaris 复杂度削减 96.4%，并对 218/218 个 MBA 完成了 Z3 认证，而 angr 在 46.7% 的情形下超时，Triton 消除了 0 个 MBA，GAMBA 严格化简了 94.0%。在零泄漏评估下，TraceLift 将 deepseek-v4.1-flash 从 25.0% 提升到 83.3%，改善了 deepseek-v4.1-flash（58.3% 到 66.7%，提示 token -61.2%）和 gpt-6.2-sol（33.3% 到 58.3%，提示 token -45.7%）上的 Polaris OLLVM 提升（lifting）效果，并在 0.0% FPR（0/72）下达到 100.0% 的故障召回率（216/216）。",
+ "summary_cn": "提出三阶段二进制反混淆与差分验证框架 TraceLift，在 30 个函数（60 个真实混淆 ELF）上达到 60/60 等价，静态指令减少 66.3%；零泄漏评估下把 deepseek-v4.1-flash 从 25.0% 提高到 83.3%",
+ "topic": "Malware & Attacks",
+ "tags": [
+  "二进制反混淆",
+  "差分验证",
+  "LLM 反编译",
+  "MBA 化简"
+ ],
+ "objective_summary": "构建结合执行快照、因果切片、MBA 化简与四层差分验证的反混淆框架，在 Polaris 与 Tigress 混淆的 60 个 ELF 上评估，与 angr、Triton、GAMBA 比较，并在两个 LLM 上测试代码提升（lifting）效果。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "30 个函数、60 个真实混淆 ELF，对照 angr、Triton、GAMBA，测两个 LLM 并做验证器故障注入；函数规模有限，摘要未给统计检验",
+ "novelty": 3,
+ "novelty_note": "把执行蒸馏切片、SiMBA-Z3 化简与四层差分验证串成流程，并用路径点对齐诊断候选代码的错误",
+ "scope": "限于 30 个函数编译出的 60 个 ELF，混淆器为 Polaris 与 Tigress，LLM 为所测的两个模型",
+ "limitations": "摘要未讨论局限；仅在 30 个函数、60 个 ELF 和两种混淆器上评估",
+ "artifact": "未提及"
+}

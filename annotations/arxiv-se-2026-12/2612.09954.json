@@ -1,0 +1,22 @@
+{
+ "id": "2612.09954",
+ "title_cn": "不只是模型：评估 agent harness 对安全性的影响",
+ "abstract_cn": "harness 设计塑造 agent 的能力，然而它对 agent 行为和安全性的影响仍缺乏充分了解。这一空白很重要，因为安全评估通常在某个评估专用的 harness 中评测模型，而它可能与部署中使用的 harness 有很大差异。我们在五种 agent 安全场景中，使用三个开源 harness 加上模型专属的供应商 CLI 评估四个模型。我们观察到一些 harness 变更使安全相关行为的比率相对于同一模型的参考 harness 偏移至少 10 个百分点。这类情况遍及全部五项评估和全部四个模型，其中在欺诈隐瞒上差异最高达 46 个百分点。harness 的影响并不一致：一个在某个模型上增加安全行为的 harness，可能在另一个模型上减少安全行为。组件消融实验表明，提示和工具的影响取决于模型和任务。我们的发现表明，当前许多采用固定 harness 选择的安全评估可能在实质上错误地反映了实际部署中的风险。",
+ "summary_cn": "用 3 个开源 harness 加各模型厂商 CLI，在 5 个 agent 安全场景上评测 4 个模型，发现更换 harness 可使安全相关行为发生率变化至少 10 个百分点，欺诈隐瞒场景最多相差 46 个百分点。",
+ "topic": "ML/AI Security & Quality",
+ "tags": [
+  "agent 安全",
+  "agent harness",
+  "安全评测",
+  "消融实验"
+ ],
+ "objective_summary": "考察 harness 设计对 agent 安全相关行为的影响，以同一模型的参考 harness 为对照。在 4 个模型、3 个开源 harness 加厂商 CLI、5 个安全场景上评测，并做组件消融。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "4 个模型、3 个开源 harness 加厂商 CLI、5 个安全场景，有参考 harness 对照与组件消融；统计检验摘要未给",
+ "novelty": 4,
+ "novelty_note": "把 harness 而非模型作为安全评测的变量，指出其影响方向随模型而变，固定 harness 的评测可能误判风险",
+ "scope": "所测的 4 个模型、3 个开源 harness 与各模型厂商 CLI、5 个 agent 安全评测场景",
+ "limitations": "摘要未讨论局限；harness 影响因模型而异，提示与工具的作用取决于模型和任务",
+ "artifact": "未提及"
+}

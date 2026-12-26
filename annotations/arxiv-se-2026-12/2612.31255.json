@@ -1,0 +1,22 @@
+{
+ "id": "2612.31255",
+ "title_cn": "WebSfM：浏览器标签页中的摄影测量",
+ "abstract_cn": "运动恢复结构（Structure-from-Motion）和多视图立体软件要求用户安装桌面应用，或将图像上传到服务器。我们提出 WebSfM，这是一个完全在 Web 浏览器中运行的开源摄影测量流水线，从照片到地理配准的稠密点云、数字高程模型、正射影像和带纹理的网格，无需安装任何东西，也无需上传任何内容。它的计算内核用 Rust 编写，编译为 WebAssembly，并在并行的 web worker 中运行，通过 WebGPU 使用显卡。我们在相同的机器和图像上将它与 COLMAP、Agisoft Metashape 和 OpenDroneMap 进行比较，对照的参照包括激光扫描真值、RTK 相机位置、实测检查点、机载 LiDAR 以及扫描历史胶片上的地面控制点。在 ETH3D 上，它的相机误差比 Metashape 最多大 0.8 mm，且小于 COLMAP 的误差，不同运行之间的重复性在 0.02 mm 以内；它的稠密点云在低纹理室内场景上领先 Metashape，而在大多数开阔室外场景上落后于后者。在开箱即用的设置下，它在一个无人机区块上完成整个流水线的速度快于 Metashape 和 OpenDroneMap，但生成的网格更小、正射影像更粗糙，并能在一个浏览器标签页中处理 1,940 张照片。我们描述了该流水线如何在浏览器的限制内工作。WebSfM 1.0.0 可在 https://websfm.app/v/1.0.0/ 获取。",
+ "summary_cn": "WebSfM 是完全在浏览器中运行的开源摄影测量流水线，无需安装或上传；在 ETH3D 上相机误差比 Metashape 最多大 0.8 mm、小于 COLMAP，并在单个标签页中处理了 1,940 张照片。",
+ "topic": "Other",
+ "tags": [
+  "摄影测量",
+  "三维重建",
+  "WebAssembly",
+  "WebGPU"
+ ],
+ "objective_summary": "实现了从照片到地理配准稠密点云、数字高程模型、正射影像和带纹理网格的浏览器端流水线，内核用 Rust 编写并编译为 WebAssembly，借助 WebGPU 使用显卡。在同一机器和图像上与 COLMAP、Agisoft Metashape、OpenDroneMap 对比，并以激光扫描真值、RTK 相机位置、测量检查点、机载 LiDAR 等为参照。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在同一机器和图像上与 COLMAP、Metashape、OpenDroneMap 三款软件对比，参照激光扫描、RTK、检查点、机载 LiDAR 等多类真值，并报告重复运行差异；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有的运动恢复结构与多视图立体流程上，把从照片到测绘产品的整条流水线放进浏览器本地运行。",
+ "scope": "精度结论针对 ETH3D 等所测数据，速度结论针对一个无人机航测区块的开箱设置，规模展示到单个标签页 1,940 张照片。",
+ "limitations": "稠密点云在多数开阔室外场景落后于 Metashape；在无人机区块上输出的网格更小、正射影像更粗。",
+ "artifact": "公开"
+}

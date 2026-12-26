@@ -1,0 +1,22 @@
+{
+ "id": "2612.33162",
+ "title_cn": "VeriBRT：计划引导、基于证据的自动化缺陷复现",
+ "abstract_cn": "缺陷复现测试（BRT）为定位、理解和验证软件缺陷提供可执行的证据。近期的大语言模型（LLM）agent 在直接从自然语言 issue 报告和源码仓库生成 BRT 方面取得了实质性进展。然而，现有方法在很大程度上将缺陷复现视为一个顺序生成问题，反复重新发现行为信息，同时无差别地使用异质证据，尽管其可靠性各不相同。因此，在流水线早期提取的行为信息无法一致地指导后续推理，而潜在有效的 BRT 可能因不确定的执行证据或基于 LLM 的证据而被丢弃。我们提出 VeriBRT，这是一个基于 LLM 的框架，重新思考了行为表示和证据利用两方面。VeriBRT 将 issue 报告中的行为表示为一个持久的 Two-Axis Plan，其中 Checklist 规定生成的测试应到达何处，Intentlist 规定它应验证什么行为。它进一步引入了一种可靠性感知的证据策略，并且是首个将定位覆盖作为确定性有效性标准纳入 BRT 生成循环的方法，使用确定性证据进行诊断性再生成，而不确定证据仅用于基于置信度的排序。我们在 SWT-Bench Verified 上评估 VeriBRT。在相同的 DeepSeek-V4-Flash 模型和评估协议下，VeriBRT 复现了 433 个 issue 中的 341 个，比最强基线高出 9.7 个绝对百分点。消融、证据质量和人类一致性分析进一步支持了所提方法的有效性。",
+ "summary_cn": "提出基于 LLM 的缺陷复现测试生成框架 VeriBRT，用持久的双轴计划与可靠性感知的证据策略引导生成；在 SWT-Bench Verified 的 433 个 issue 中复现 341 个，比最强基线高 9.7 个绝对百分点。",
+ "topic": "Software Testing",
+ "tags": [
+  "缺陷复现测试",
+  "测试生成",
+  "LLM",
+  "定位覆盖"
+ ],
+ "objective_summary": "把 issue 报告描述的行为表示为由 Checklist 与 Intentlist 组成的双轴计划，用确定性证据做诊断式再生成，不确定证据只用于置信度排序。在 SWT-Bench Verified 上以相同模型和评测协议与基线对比，并做消融、证据质量与人工一致性分析。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "433 个 issue，在相同的 DeepSeek-V4-Flash 模型与评测协议下对比基线，并有消融、证据质量和人工一致性分析；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "作者自称首个把定位覆盖作为确定性有效性准则纳入缺陷复现测试生成循环，并按可靠性区分使用证据。",
+ "scope": "结论限于 SWT-Bench Verified 的 433 个 issue，对比在 DeepSeek-V4-Flash 模型下进行。",
+ "limitations": "摘要未讨论局限；摘要中的结果只来自 SWT-Bench Verified 一个基准和 DeepSeek-V4-Flash 一个模型。",
+ "artifact": "未提及"
+}

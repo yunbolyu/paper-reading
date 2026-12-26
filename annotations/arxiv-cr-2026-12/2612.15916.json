@@ -1,0 +1,22 @@
+{
+ "id": "2612.15916",
+ "title_cn": "揭开 CET 影子栈的面纱",
+ "abstract_cn": "硬件影子栈本应以低于纯软件缓解措施的开销，提供针对返回导向编程的强健保护。作为控制流强制技术（Control-Flow Enforcement Technology）的一部分，Intel 和 AMD 的 CPU 自 2020 年起就支持硬件影子栈。六年过去了，没有任何操作系统（也没有任何主流 Linux 发行版）在用户态默认启用影子栈；尝试过的人遇到了意想不到的障碍。为什么？我们表明，影子栈在软件中启用远非轻而易举，它需要大量软件支持，其中的设计权衡会影响可用性和向后兼容性。启用影子栈的责任横跨许多系统组件，而这些组件的开发者都拥有否决权。我们还发现，尽管影子栈在硬件中实现，它们并不总是只有「极小的性能影响」。在多代 Intel 和 AMD CPU 上，影子栈分别使 SPECspeed 整数套件减慢 1-2% 和 4-6%（几何平均），其中部分基准程序减慢超过 10%。我们将开销差异归因于 Intel 和 AMD 在微架构实现上所做的选择。在此过程中，我们发现了 Zen 4 核心在启用影子栈时一个看似是勘误（erratum）的问题，它是造成高开销的原因之一。消息并非全是坏的。我们通过在 Firefox 浏览器（包括其 JavaScript 即时编译器）中实现影子栈支持，表明影子栈能够扩展到支持最复杂的软件系统。我们修改后的 Firefox 版本是首个在启用 CET 影子栈的情况下通过其完整测试套件的浏览器。我们已成功将这些补丁合入 Firefox 上游。",
+ "summary_cn": "分析 CET 硬件影子栈为何六年来未在用户态默认启用：需要大量软件支持，且使 SPECspeed 整数套件按几何平均在 Intel 上慢 1-2%、在 AMD 上慢 4-6%，部分基准慢 10% 以上；作者为 Firefox 实现支持并已合入上游",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "影子栈",
+  "Intel CET",
+  "控制流完整性",
+  "性能开销"
+ ],
+ "objective_summary": "分析在软件中启用硬件影子栈所需的支持、设计取舍与兼容性障碍，并在多代 Intel 与 AMD CPU 上测量 SPECspeed 整数套件的开销。另在 Firefox 浏览器及其 JavaScript 即时编译器中实现影子栈支持，用完整测试套件检验。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "在多代 Intel 与 AMD CPU 上测 SPECspeed 整数套件（几何平均慢 1-2% 与 4-6%），改造后的 Firefox 通过完整测试套件；摘要未提统计检验。",
+ "novelty": 4,
+ "novelty_note": "把开销差异归因到两家的微架构实现，发现 Zen 4 疑似勘误，并称改造的 Firefox 是首个启用 CET 影子栈后通过完整测试的浏览器。",
+ "scope": "开销结论适用于所测的多代 Intel 与 AMD CPU 及 SPECspeed 整数套件，软件支持以 Firefox 为例。",
+ "limitations": "摘要未讨论局限；所报开销数字来自 SPECspeed 整数套件，复杂软件的支持以 Firefox 一例展示。",
+ "artifact": "未提及"
+}

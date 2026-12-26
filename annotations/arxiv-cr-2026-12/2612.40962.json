@@ -1,0 +1,23 @@
+{
+ "id": "2612.40962",
+ "title_cn": "使用 Hyperledger Fabric 和 IPFS 的基于许可区块链的去中心化土地登记系统",
+ "abstract_cn": "土地登记系统是保护财产权和确保交易安全的关键电子政务服务。传统的基于数据库的中心化系统存在显著缺点，例如单点故障、数据被篡改的风险以及可审计性有限。本研究提出一个基于许可区块链的去中心化土地登记系统，集成了 Hyperledger Fabric 和星际文件系统（IPFS）技术。大型地契文档存储在 IPFS 上，而内容标识符（CID）和交易元数据保存在 Hyperledger Fabric 账本中。我们开发了一个可运行的基于 Web 的原型，以展示所提架构的可行性。此外，还为该系统建立了一个形式化安全模型；对文档完整性和记录准确性做了形式化分析，并由功能验证测试加以支持。结果表明，所提方法提供了一个安全且可行的数字土地登记基础设施。",
+ "summary_cn": "提出基于 Hyperledger Fabric 与 IPFS 的许可链土地登记系统，地契文件存于 IPFS，内容标识符与交易元数据上链，并实现 Web 原型以展示可行性；另用形式化安全模型分析文件完整性与记录准确性，辅以功能验证测试",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "许可链",
+  "Hyperledger Fabric",
+  "IPFS",
+  "土地登记"
+ ],
+ "objective_summary": "设计并实现了结合 Hyperledger Fabric 与 IPFS 的去中心化土地登记系统的 Web 原型。为系统建立形式化安全模型，分析文件完整性与记录准确性，并辅以功能验证测试。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "有可运行的 Web 原型、形式化安全分析与功能验证测试；摘要未给性能数据、测试规模或与现有系统的对比",
+ "novelty": 2,
+ "novelty_note": "把 Hyperledger Fabric 与 IPFS 组合用于土地登记，大文件链下存储、标识符上链，属已有技术的集成",
+ "scope": "适用于采用许可链与 IPFS 的土地登记场景，结论来自一个 Web 原型及其形式化安全模型",
+ "limitations": "摘要未讨论局限；仅以原型的功能验证测试与形式化分析支持结论",
+ "artifact": "未提及",
+ "venue": "International European Conference On Interdisciplinary Scientific Research（第 14 届）"
+}

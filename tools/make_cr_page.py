@@ -46,11 +46,11 @@ REPLACEMENTS = [
     '<p>这一页收录 ' + (META.count||0) + ' 篇 2026 年 9 月 arXiv <code>cs.CR</code>（密码学与安全）论文的中文标题与摘要，' +
     '以及一份<strong>只依据论文自身内容</strong>的评价：贡献类型、证据强度、新颖性、适用边界、局限、artifact 是否公开。' +
     '评分不代表「值不值得读」，只描述这篇论文<em>拿出了什么证据</em>、<em>新在哪里</em>、<em>结论在什么范围内成立</em>。</p>' +"""),
-    # 全月导语第三段：cs.CR 首批先覆盖最近几个公告日的标注
+    # 全月导语第三段：标注还没覆盖全部论文时才提示（全部标完的月份不显示）
     ("""'<p class="hint">其中 ' + (META.count - (META.with_day||0)) + ' 篇是月初批量归档进来的，' +
     'arXiv 不保留历史公告日，所以它们只出现在「全月」里，不进日榜。</p>' +""",
-     """'<p class="hint">本合集先从 ' + (META.annotated_days||[]).length + ' 个公告日（' + (META.annotated_days||[]).join("、") +
-    '）开始做中文摘要与逐篇评价；其余论文先提供原文与全文检索，标注随公告日逐步补齐。</p>' +"""),
+     """((META.with_objective||0) < (META.count||0) ? '<p class="hint">本合集先从 ' + (META.annotated_days||[]).length + ' 个公告日（' + (META.annotated_days||[]).join("、") +
+    '）开始做中文摘要与逐篇评价；其余论文先提供原文与全文检索，标注随公告日逐步补齐。</p>' : '') +"""),
     # BibTeX 兜底分类
     ('(p.primary_category||"cs.SE")', '(p.primary_category||"cs.CR")'),
     # Markdown 导出的元信息

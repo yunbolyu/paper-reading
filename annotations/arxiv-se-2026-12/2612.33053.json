@@ -1,0 +1,22 @@
+{
+ "id": "2612.33053",
+ "title_cn": "从失败到演化：面向自演化 agent harness 的行为评分准则",
+ "abstract_cn": "大语言模型（LLM）agent 日益依赖外部 agent harness，由其在底层模型之外管理上下文、工具和执行策略。自动化的 harness 演化为自演化 agent 的递归自我改进（RSI）提供了一条实用路径，可在不更新模型参数的情况下持续增强 agent 能力。尽管现有方法利用执行证据和结构化反馈来迭代修改 agent 系统，但它们通常缺少一个中间行为规约，用以将 agent 应当做什么与 harness 如何实现它分离开来。这样的规约应刻画期望行为、适用情境和边界约束，同时独立于具体的 harness 实现。我们提出评分准则引导的 harness 演化（RHE），引入行为评分准则（behavioral rubrics），作为执行证据与 harness 修改之间与实现无关的接口。通过将行为目标与跨提示、记忆、工具和中间件的具体 harness 实现解耦，单条评分准则可以指导同一行为需求的多种不同实现。分层经验记忆进一步保存执行证据、行为评分准则与历史实现之间的溯源关系，使其能够在各演化迭代间持续复用。我们在 SWE-bench Verified 和 AppWorld 上使用三个骨干模型评估 RHE，它持续优于现有的 harness 演化方法和基于经验的自我改进方法。跨环境迁移实验进一步表明，在 SWE-bench Verified 上发现的行为评分准则能有效迁移到 AppWorld，证明行为评分准则能够为自演化 agent 实现超越特定轨迹优化的可泛化 harness 演化。",
+ "summary_cn": "提出 rubric 引导的 harness 演化方法 RHE，用与实现无关的行为 rubric 连接执行证据与 harness 修改，并以分层经验记忆保留溯源；在 SWE-bench Verified 和 AppWorld 上用三个骨干模型评测，一致优于已有的 harness 演化与基于经验的自我改进方法。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "自演化 agent",
+  "行为 rubric",
+  "经验记忆"
+ ],
+ "objective_summary": "提出 RHE，把行为目标与提示、记忆、工具、中间件中的具体 harness 实现解耦，并用分层经验记忆支持跨迭代复用。在 SWE-bench Verified 与 AppWorld 上用三个骨干模型与已有方法比较，并做跨环境迁移实验。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "两个基准、三个骨干模型，与已有 harness 演化和经验式自我改进方法对比，另有跨环境迁移实验；摘要未给具体数值与统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有的 harness 自动演化方向上，加入独立于具体实现的行为规约作为执行证据与修改之间的中间层。",
+ "scope": "结论基于 SWE-bench Verified 与 AppWorld 两个基准和三个骨干模型，迁移方向为前者到后者。",
+ "limitations": "摘要未讨论局限；仅在两个基准上评估，迁移实验只报告了从 SWE-bench Verified 到 AppWorld 的方向。",
+ "artifact": "未提及"
+}

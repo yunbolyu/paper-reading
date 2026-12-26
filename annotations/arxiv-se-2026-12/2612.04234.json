@@ -1,0 +1,23 @@
+{
+ "id": "2612.04234",
+ "title_cn": "局部正确，全局错误：agent 构建的系统中人类不得不抓出的缺陷",
+ "abstract_cn": "AI 编码 agent 能够生成通过测试的代码，但其中仍包含在人工测试中发现的缺陷。我们通过一种 blame 关联流程，将 agent 编写的代码追溯到其后由人类指导的修正，从而在一个已部署的软件系统中考察这些缺陷。我们在 57 个 agent commit 中识别出 95 个缺陷，并将它们与 Tambon 等人的函数级错误分类法进行比较。有趣的是，许多缺陷落在该分类法之外，尤其是那些涉及不一致的事实来源和变更传播不完整的缺陷。只有少数缺陷被自动化测试捕获。这些发现凸显了现有评估 agent 编写代码的方法中的不足。本文提供了一个初始数据集，用于以人类指导的修正为参照对缺陷检测进行基准测试。",
+ "summary_cn": "在一个已部署的软件系统中，用 blame 关联把 agent 所写代码追溯到之后由人主导的修正，识别出 57 个 agent commit 中的 95 个缺陷；许多缺陷落在 Tambon 等人的分类之外。（APSEC 2026 Poster）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent",
+  "缺陷分类",
+  "人工修正",
+  "blame 关联"
+ ],
+ "objective_summary": "在一个已部署的软件系统中，通过 blame 关联流程把 agent 编写的代码与随后由人主导的修正对应起来，识别出 57 个 agent commit 中的 95 个缺陷，并与 Tambon 等人的函数级错误分类做对照。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 2,
+ "evidence_note": "单个已部署系统上的 95 个缺陷、57 个 agent commit；3 页海报论文，各类缺陷的比例与统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "以人主导的修正作为参照来刻画通过测试却仍有缺陷的 agent 代码，发现不少缺陷超出既有函数级分类。",
+ "scope": "结论来自一个已部署软件系统中的 57 个 agent commit 与 95 个缺陷。",
+ "limitations": "摘要未讨论局限；仅考察一个已部署系统，作者称所给数据集为初步数据集。",
+ "artifact": "未提及",
+ "venue": "APSEC 2026 Poster"
+}

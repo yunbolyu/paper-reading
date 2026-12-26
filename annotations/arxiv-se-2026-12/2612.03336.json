@@ -1,0 +1,22 @@
+{
+ "id": "2612.03336",
+ "title_cn": "ProgramGen：面向长周期编码 agent 的可扩展环境构建",
+ "abstract_cn": "编码 agent 正从 issue 级别的修复走向长周期开发，但兼具真实项目复杂度、清晰目标、可运行工作区和可靠评测的训练环境仍然稀缺。我们提出 ProgramGen，这是一条可扩展且高效的流水线，把真实仓库变成此类环境，让编码 agent 在其中学习正向工程和逆向工程。在正向模式下，agent 依据规格说明实现一个仓库，由仓库的测试对结果评分。在逆向模式下，agent 在看不到源代码的情况下重新实现一个参考程序，由所提流水线生成的测试对结果评分。ProgramGen 分三步构建这两种模式：构建仓库、生成任务和验证结果。为了保持低成本，ProgramGen 只重新生成任务中验证失败的部分，并使用基于规则的程序来安装依赖、提取接口和运行检查。实验表明，仅用 2,585 条轨迹，Qwen3.8-27B 的平均通过率就能得到有效提升，即在 NL2Repo 上从 39.3% 提升到 46.6%，在 ProgramBench 上从 48.0% 提升到 61.0%。该模型在与 SWE 相关的基准上也表现出良好的泛化能力，例如在 DeepSWE 上从 41.6% 提升到 60.2%，在 Terminal-Bench 2.1 上从 60.7% 提升到 70.8%，在 SWE-bench Pro V2 Hard 上从 76.5% 提升到 84.3%。我们开源任务、轨迹、模型和代码，供社区研究使用。",
+ "summary_cn": "ProgramGen 把真实仓库转成正向实现与逆向重实现两类长程编码 agent 训练环境；仅用 2,585 条轨迹，Qwen3.8-27B 的平均通过率在 NL2Repo 上由 39.3% 升至 46.6%，在 ProgramBench 上由 48.0% 升至 61.0%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent",
+  "训练环境构建",
+  "长程开发任务",
+  "轨迹数据"
+ ],
+ "objective_summary": "提出分为构建仓库、生成任务、验证结果三步的流水线，只重新生成未通过验证的部分，并用基于规则的程序安装依赖、提取接口、运行检查。用 2,585 条轨迹训练 Qwen3.8-27B，在 NL2Repo、ProgramBench、DeepSWE、Terminal-Bench 2.1、SWE-bench Pro V2 Hard 上比较训练前后的成绩。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "2,585 条轨迹训练单一模型 Qwen3.8-27B，在 5 个基准上给出训练前后对比；摘要未给其他方法对照与统计检验。",
+ "novelty": 4,
+ "novelty_note": "把真实仓库同时构造成按规格实现与不看源码重实现两种环境，并只重生成验证失败的部分以控制成本。",
+ "scope": "结论基于 Qwen3.8-27B 与 2,585 条轨迹，在 NL2Repo、ProgramBench 及三个 SWE 相关基准上成立。",
+ "limitations": "摘要未讨论局限；训练效果只在 Qwen3.8-27B 一个模型上报告。",
+ "artifact": "公开"
+}

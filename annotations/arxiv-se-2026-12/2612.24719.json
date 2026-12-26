@@ -1,0 +1,22 @@
+{
+ "id": "2612.24719",
+ "title_cn": "精悍的 Lean 轨迹验证机器：Confidential Consortium Framework 的持续验证",
+ "abstract_cn": "分布式系统以难以正确设计和实现而著称，因为它们要求对并发、部分故障和异步通信进行仔细推理。Confidential Consortium Framework（CCF）是一个用于开发可信、可靠云应用的开源平台，它也同样面临这些挑战。本文报告了我们应用 smart casual verification 的经验，该方法将形式化规约和机械化证明与自动化测试相结合，以建立对 CCF 设计与实现正确性的信心。我们的方法使用 Lean 编写的规约、用于构造协议性质的机器检查证明的 AI agent，以及将规约与生产代码联系起来的轨迹验证。传统上，形式化方法需要大量时间和领域专业知识，使其对许多现有的生产分布式系统而言并不可行。与此相反，我们发现可以高效地对 CCF 的分布式协议建模，使 agent 能够相对轻松地证明其正确性：证明生成只需两三个小时，证明修复只需几分钟。我们已将该方法集成到 CCF 的持续集成（CI）流水线中，其中轨迹验证持续强制保证实现与规约保持一致，并确保任何实质性改动在合并之前都准确反映在已验证的性质中。这项工作发现了七个我们早先的验证工作未发现的实现缺陷。",
+ "summary_cn": "报告在 Confidential Consortium Framework（CCF）上应用 smart casual verification 的经验：用 Lean 写规约、AI agent 构造机器检查证明，并在 CI 中做轨迹验证；证明生成只需两三个小时，发现 7 个此前验证工作未发现的实现缺陷。",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式化验证",
+  "Lean",
+  "轨迹验证",
+  "分布式系统"
+ ],
+ "objective_summary": "把 Lean 规约、AI agent 构造的协议性质证明与连接生产代码的轨迹验证结合，用于验证 CCF 的设计与实现，并集成进其持续集成流水线。以在 CCF 上的应用经验、证明耗时和发现的实现缺陷作为依据。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在开源框架 CCF 上落地并接入 CI，发现 7 个早先验证未发现的实现缺陷，给出证明生成与修复耗时；仅一个系统，摘要未给对照实验。",
+ "novelty": 4,
+ "novelty_note": "把 agent 构造的 Lean 机器检查证明与轨迹验证一起放进 CI，使规约、证明与生产代码持续保持一致。",
+ "scope": "结论来自 CCF 这一个开源分布式框架及其协议，采用 Lean 规约、AI agent 证明与 CI 中的轨迹验证。",
+ "limitations": "摘要未讨论局限；仅报告在 CCF 一个系统上的应用经验。",
+ "artifact": "未提及"
+}

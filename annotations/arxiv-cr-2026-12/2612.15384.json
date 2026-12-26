@@ -1,0 +1,22 @@
+{
+ "id": "2612.15384",
+ "title_cn": "部分伪造检测器有多可信？面向说话人识别的跨域运行审计",
+ "abstract_cn": "部分伪造检测比整句伪造检测更难，因为信号中只有一小部分被篡改。同时，其余部分仍为真实语音（bonafide），因此检测器既要判定一段语音是否被篡改，又要判定篡改发生在何处。现有系统在 PartialSpoof 上表现良好，但较新的数据集使用了更逼真的攻击（LLM 引导的词语替换、现代多语言 TTS、神经语音编辑），因此尚不清楚从旧攻击中学到的线索是否仍能迁移，也不清楚不同架构是否以不同方式失效。我们在 PartialSpoof、LlamaPartialSpoof、PartialEdit 以及 HQ-MPSD 的英语子集上审计了三个有代表性的定位检测器 MRM、BAM 和 CFPRF，阈值在域内校准，应用时不在目标域重新校准。在 PartialSpoof 上表现良好的检测器，一旦攻击分布改变就急剧退化。BAM 和 MRM 在 PartialSpoof 上的语句级 EER 低于 1 %，但在 LlamaPartialSpoof 上，语句级 EER 达到 12.26 - 27.65 %，片段级 EER 达到 24.52 - 43.82 %，而 PartialEdit 将片段级 EER 推高至 32.71 - 45.15 %。多数投票融合无法恢复性能，因为各检测器在相同的语句上失败，而逐语句 IoU 表明，检测器可以标记出一段语句，却仍然漏掉被篡改的区域。因此，在 PartialSpoof 上训练得到的线索迁移并不均衡，本文采用的审计协议为在部署前测试检测器的泛化能力提供了一种实用方法。",
+ "summary_cn": "跨四个数据集审计 MRM、BAM、CFPRF 三个部分伪造语音定位检测器：BAM 与 MRM 在 PartialSpoof 上语句级 EER 低于 1%，而在 LlamaPartialSpoof 上语句级 EER 达到 12.26–27.65%，多数投票融合也未能恢复性能。",
+ "topic": "AI for Security",
+ "tags": [
+  "部分伪造语音检测",
+  "跨域泛化",
+  "说话人识别",
+  "语音深伪"
+ ],
+ "objective_summary": "论文审计三个有代表性的部分伪造定位检测器在攻击分布变化后的表现，阈值在域内校准、不做目标域重校准。验证使用 PartialSpoof、LlamaPartialSpoof、PartialEdit 与 HQ-MPSD 英文子集，报告语句级与片段级 EER 及逐语句 IoU。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "三个检测器在四个数据集上统一阈值协议对比，报告语句级、片段级 EER 与 IoU，并测试多数投票融合；摘要未给样本量与统计检验。",
+ "novelty": 3,
+ "novelty_note": "在已有检测器与数据集上做跨域审计，新在不重校准的部署前审计协议，以及对检测器共同失败语句的分析。",
+ "scope": "适用于 MRM、BAM、CFPRF 三个检测器，在 PartialSpoof 域内校准阈值后迁移到所测的较新数据集。",
+ "limitations": "摘要未讨论局限；仅评估三个检测器，HQ-MPSD 只用了英文子集。",
+ "artifact": "未提及"
+}

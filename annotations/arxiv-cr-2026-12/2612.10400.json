@@ -1,0 +1,22 @@
+{
+ "id": "2612.10400",
+ "title_cn": "PQC 迁移：QUIC 中量子密码算法的端到端性能剖析",
+ "abstract_cn": "后量子签名使 TLS 1.3 握手增至原来的数倍大，而 QUIC 将服务器可向未经验证的客户端发送的数据量限制为其已接收字节数的三倍。我们测量了这一限制与 ClientHello 以及证书之间如何相互作用。我们在 aioquic 中基于最终版 FIPS 203 和 FIPS 204 算法实现了三种 ClientHello 密钥份额策略、IETF 后量子 TLS 指南中列出的四种证书大小缩减方法（缓存信息、压缩、精简证书和 Trust Anchor IDs），以及地标相对型和独立型 Merkle Tree Certificates，并配有签发日志、两个联署方和信任锚协商。在 672 种配置、四种仿真网络和 119 万次经验证的握手中，每个实验单元的往返次数都由发送批量相对于预算的大小决定，而密钥份额决定了预算。三证书的 ML-DSA-44 链需要两次往返（在 LTE 上为 126 ms，而 ECDSA 为 65 ms）；精简证书和 Trust Anchor IDs 使发送批量减半，但仍然超出预算。地标相对型 Merkle Tree Certificate 可恢复为一次往返（65 ms），但仅限于使用后量子 ClientHello 时，其第二个数据报使预算翻倍；在 X25519 ClientHello 之后，同一证书则会停滞。独立型 Merkle Tree Certificate 即使使用 ECDSA 密钥也会停滞，而 HelloRetryRequest 在我们的测量中只会增加一次往返，从未节省过往返。",
+ "summary_cn": "在 aioquic 中测量后量子证书与 QUIC 三倍放大限制的相互作用，覆盖 672 种配置、119 万次已验证握手；LTE 上三证书 ML-DSA-44 链需两次往返（126 ms），ECDSA 为 65 ms。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "后量子密码",
+  "QUIC",
+  "TLS 1.3",
+  "Merkle 树证书"
+ ],
+ "objective_summary": "论文在 aioquic 中实现 3 种 ClientHello 密钥份额策略、4 种证书缩减方案和两类 Merkle 树证书，测量 QUIC 对未验证客户端的发送上限如何影响握手往返次数。实验覆盖 672 种配置、4 种仿真网络和 119 万次已验证握手。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "672 种配置、4 种仿真网络、119 万次已验证握手，并有 ECDSA 对照；网络为仿真，摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "把密钥份额策略、证书缩减方案与 Merkle 树证书放在同一 QUIC 放大预算下联合测量。",
+ "scope": "适用于 aioquic 实现、FIPS 203 与 FIPS 204 算法、所测 672 种配置和 4 种仿真网络。",
+ "limitations": "摘要未讨论局限；仅在 aioquic 实现和 4 种仿真网络上测量。",
+ "artifact": "未提及"
+}

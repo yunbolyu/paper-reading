@@ -1,0 +1,23 @@
+{
+ "id": "2612.02992",
+ "title_cn": "连接 UVM 与 Tessent：面向 MBIST 设计的自动化协同验证框架",
+ "abstract_cn": "存储器内建自测试（Memory Built-In Self-Test，MBIST）是现代 SoC 中面向嵌入式存储器的一种被广泛采用的可测试性设计方案，Tessent MemoryBIST 等工具可自动完成其插入和初始验证。插入之后，得到的已插入 MBIST 的设计（MBIST IP）在移交给子系统和 SoC 团队之前，通常使用由 Tessent MemoryBIST 生成的测试平台（Tessent 生成的测试平台）进行验证。然而，这一默认流程主要依赖测试结束时的通过/失败结果，并不能提供清晰的证据表明所有目标存储器、算法和配置场景都已按预期得到运行。因此，问题可能一直隐藏到后续集成阶段，而那时的调试工作量和返工成本要高得多。为弥补这一缺口，本文提出一个自动化协同验证框架，将 Tessent 生成的测试平台与一个可复用的 UVM 环境连接起来，从而在可测试性设计（DFT）插入之后立即在 MBIST IP 层面实现验证左移。该框架采用双顶层架构：一个顶层复用 Tessent 生成的激励，另一个顶层则承载一个被动的 UVM 环境，用于独立的周期精确检查和功能覆盖率收集。此外，配置驱动的层次结构进一步使其能够在不同规模和结构复杂度的 MBIST IP 上高效扩展。",
+ "summary_cn": "提出把 Tessent 生成的测试平台与可复用 UVM 环境衔接的自动化协同验证框架，采用双顶层架构，在 DFT 插入后对 MBIST IP 做周期精确检查与功能覆盖率收集；摘要未给实验结果。（DVCon Europe 2026）",
+ "topic": "Software Testing",
+ "tags": [
+  "MBIST",
+  "UVM",
+  "硬件验证",
+  "功能覆盖率"
+ ],
+ "objective_summary": "提出一个双顶层的协同验证框架：一个顶层复用 Tessent 生成的激励，另一个承载被动 UVM 环境做独立的周期精确检查与功能覆盖率收集，并用配置驱动的层次结构适配不同规模与结构复杂度的 MBIST IP。摘要未说明用哪些设计或数据做了验证。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只描述框架架构与设计动机，未报告任何实验、案例或量化结果。",
+ "novelty": 3,
+ "novelty_note": "在已有的 Tessent 流程与 UVM 环境之间搭桥，复用生成的激励并补上独立检查与覆盖率收集。",
+ "scope": "面向 Tessent MemoryBIST 插入后的 MBIST IP 级验证，适用的设计数量与规模摘要未给。",
+ "limitations": "摘要未讨论局限，也未给出在具体 MBIST 设计上的评估结果。",
+ "artifact": "未提及",
+ "venue": "DVCon Europe 2026"
+}

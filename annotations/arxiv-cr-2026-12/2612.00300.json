@@ -1,0 +1,23 @@
+{
+ "id": "2612.00300",
+ "title_cn": "非平稳环境下的网络威胁分类：一种自适应上下文学习（Adapt-ICL）方法",
+ "abstract_cn": "预训练大语言模型（LLM）已在网络安全分析中展现出巨大潜力；然而，不断演变的威胁行为和漂移的数据分布可能在部署之后削弱其可靠性。大多数现有的适应方法需要持续更新参数，而基于检索的上下文学习通常假设历史示例随时间推移仍具代表性。为克服这些挑战，本文提出 Adapt-ICL，这是一个推理时适应框架，它将时间全局记忆演化（Temporal Global Memory Evolution）与记忆条件化混合检索（Memory-Conditioned Hybrid Retrieval）相结合，同时保持预训练 LLM 主干冻结。Adapt-ICL 在 EMBER2024 恶意软件基准上使用六个通用及网络安全专用 LLM 进行评估。实验结果表明，Adapt-ICL 在全部六个 LLM 上的 Accuracy 以及六个中五个的 Macro-F1 上超过了现有的基于 ICL 的方法，缩小了与持续微调之间的性能差距，并在连续的时间区间上保持稳定性能。这些结果凸显了记忆引导的推理时适应在非平稳运行环境中实现稳健网络威胁分类的有效性。",
+ "summary_cn": "提出推理时自适应框架 Adapt-ICL，冻结 LLM 主干，以时序记忆演化加混合检索应对威胁漂移；在 EMBER2024 上六个 LLM 的准确率均超过现有 ICL 方法，Macro-F1 在其中五个上更高（INFORMS Workshop on Data Science 2026）",
+ "topic": "AI for Security",
+ "tags": [
+  "恶意软件分类",
+  "上下文学习",
+  "概念漂移",
+  "LLM"
+ ],
+ "objective_summary": "把时序全局记忆演化与记忆条件混合检索结合，在不更新模型参数的情况下适应变化的威胁分布。在 EMBER2024 恶意软件基准上用六个通用与网络安全专用 LLM 评估，并与现有 ICL 方法和持续微调比较。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "在 EMBER2024 一个基准上测六个 LLM，对照现有 ICL 方法与持续微调并考察连续时间区间；摘要未给具体数值与统计检验",
+ "novelty": 3,
+ "novelty_note": "在检索式上下文学习上加入随时间演化的记忆，放宽历史示例始终具有代表性的假设，属已有方向上的改进",
+ "scope": "结论限于 EMBER2024 恶意软件基准与所测的六个通用及网络安全专用 LLM，主干参数保持冻结",
+ "limitations": "摘要未讨论局限；仅在 EMBER2024 上评估，与持续微调相比是缩小差距，Macro-F1 有一个模型未超过现有 ICL 方法",
+ "artifact": "未提及",
+ "venue": "INFORMS Workshop on Data Science 2026"
+}

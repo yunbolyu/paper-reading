@@ -1,0 +1,22 @@
+{
+ "id": "2612.37241",
+ "title_cn": "TAU：仅使用通用 MPC 相关性的快速安全 Transformer 推理",
+ "abstract_cn": "Transformer 是现代 AI 的核心，但在私有输入和专有模型上进行安全推理仍然代价高昂。在算术 MPC 中，非线性层是主要瓶颈。现有方法要么使用函数秘密共享（FSS），借助特定于函数的分发者密钥获得较低的在线时延；要么使用普通秘密共享，它依赖通用 MPC 相关性，但非线性开销更高。在本工作中，我们提出 TAU，一个基于普通秘密共享的安全 Transformer 推理框架。其核心是 IntervalSelect，它通过复用一组仅用与输入无关的通用 MPC 相关性构建的小型逐位查找表，将一个秘密值与 n 个公开阈值进行比较。基于 IntervalSelect，我们构造了一个 GeLU 协议，其通信量仅为普通秘密共享中最先进方法（SHAFT，NDSS 2025）的 1/17.98。它的速度还达到后者的 6.05-6.50 倍，轮数为 7 轮而非 19 轮。第二项核心贡献是 RadixSoftmax，它改进了同一基线的常数轮安全 Softmax 协议。在长度为 128 时，它的轮数减少 51%，通信量仅为 1/16.43，同时随着 logit 范围扩大仍保持明显更高的准确率。TAU 在完整 Transformer 的安全推理上达到了最先进的性能。在 GPT-2 和 BERT 上，它直接对未经修改的预训练模型做安全计算，同时保持其任务准确率。与 SHAFT 相比，TAU 在 LAN 上将总时延降至原来的 1/2.90-1/4.02，在 WAN 上降至 1/2.51-1/3.58，通信量降至 1/2.31-1/4.33。在模型权重固定时，每次查询的这一缩减倍数增至 8.77-10.53 倍。与 Sigma（PoPETs 2024）相比，TAU 的速度达到其 4.45-9.88 倍，通信量仅为其 1/5.60-1/14.35。在 Gemma 4 E4B 上，固定权重时长度 64 的一次下一 token 查询在 LAN 上耗时 31.59 s，每一方发送最多 3.01 GiB。",
+ "summary_cn": "提出只用通用 MPC 相关随机性的安全 Transformer 推理框架 TAU，在 GPT-2 和 BERT 上保持任务精度，总延迟在 LAN 下降至 SHAFT 的 1/2.90-1/4.02、WAN 下降至 1/2.51-1/3.58，通信量降至 1/2.31-1/4.33。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "安全多方计算",
+  "安全推理",
+  "Transformer",
+  "秘密共享"
+ ],
+ "objective_summary": "论文提出普通秘密共享下的安全推理框架 TAU，以 IntervalSelect 构造 GeLU 协议，并给出 RadixSoftmax 协议；在 GPT-2、BERT 上与 SHAFT 比较延迟和通信量，另与 Sigma 比较，并报告 Gemma 4 E4B 的单次查询开销。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 GPT-2、BERT 等完整模型上测 LAN 与 WAN 延迟和通信量，与 SHAFT、Sigma 两个基线对比，并检查任务精度。",
+ "novelty": 4,
+ "novelty_note": "用一组小型逐数位查找表完成一个秘密值与 n 个公开阈值的比较，只需与输入无关的通用相关随机性，不依赖函数专用密钥。",
+ "scope": "适用于普通秘密共享下的安全 Transformer 推理，实测模型为 GPT-2、BERT 和 Gemma 4 E4B，网络为 LAN 与 WAN。",
+ "limitations": "摘要未讨论局限；Gemma 4 E4B 只给出长度 64、固定权重、LAN 下的单次下一 token 查询开销。",
+ "artifact": "未提及"
+}

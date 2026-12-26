@@ -1,0 +1,22 @@
+{
+ "id": "2612.13109",
+ "title_cn": "迈向后量子区块链迁移：在 Polkadot Substrate 中对 ML-DSA、FN-DSA 和 SLH-DSA 进行基准测试",
+ "abstract_cn": "后量子密码学的进步以及 NIST 批准的后量子数字签名算法的发布，正在为后量子迁移提供支撑。区块链技术目前依赖经典签名算法进行交易签名和验证，这使区块链技术易受后量子攻击。在本研究中，ML-DSA、FN-DSA 和 SLH-DSA 等 NIST 批准算法的所有变体被集成到 Polkadot Substrate 区块链中，并考察其适用性。这些变体被集成到 Polkadot-SDK 以及 Solochain 模板中。Subxt 库也经过修改，纳入了基于所有变体的签名器。使用定制的 Subxt 客户端向运行中的修改版 Solochain 突发提交了 1000 笔交易。在即时出块（instant seal）和标准共识机制两种模式下，记录了运行中 Solochain 节点的多项性能参数。结果分析表明，FN-DSA-512 在 NIST 安全类别 1 的变体中表现最佳，ML-DSA-65 在 NIST 安全类别 3 的变体中表现最佳，FN-DSA-1024 在 NIST 安全类别 5 的变体中表现最佳。",
+ "summary_cn": "把 ML-DSA、FN-DSA 与 SLH-DSA 的全部变体集成进 Polkadot Substrate 区块链，以 1000 笔突发交易测试性能；在 NIST 安全类别 1、3、5 的变体中，表现最好的分别是 FN-DSA-512、ML-DSA-65 与 FN-DSA-1024",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "后量子签名",
+  "区块链迁移",
+  "Polkadot Substrate",
+  "性能基准"
+ ],
+ "objective_summary": "把三类后量子签名算法的全部变体集成进 Polkadot-SDK 与 Solochain 模板，并修改 Subxt 库加入相应签名器。通过向运行中的 Solochain 提交 1000 笔突发交易，在即时封块和标准共识两种模式下记录性能参数。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "三类算法全部变体、即时封块与标准共识两种模式、1000 笔突发交易；摘要未给具体性能数值、重复次数和统计检验",
+ "novelty": 2,
+ "novelty_note": "把已有后量子签名算法集成到特定区块链框架并做性能比较，未提出新的签名构造",
+ "scope": "适用于修改后的 Polkadot Substrate Solochain，1000 笔突发交易，即时封块与标准共识两种模式",
+ "limitations": "摘要未讨论局限；仅在 Polkadot Substrate 的 Solochain 上用 1000 笔突发交易评估",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.14408",
+ "title_cn": "Transformal：迈向真实场景中语义忠实的形式化仓库翻译",
+ "abstract_cn": "大型的经验证开发成果分散在具有不同逻辑的多个证明系统中，例如 Coq、Isabelle 和 Lean。形式化仓库翻译使它们能够跨系统复用，但检查翻译忠实性（即翻译是否保留了源内容的含义）十分困难。现有的大多数忠实性度量是在单一逻辑内对照参考答案或非形式化描述来检查一个陈述，因此不能直接应用于翻译。为弥补这一空白，我们提出基于反例的忠实性（counterexample-based faithfulness，CEF），这是一种无需参考的度量，将忠实性检查归约为寻找反例。一个反例由源输入和目标输入组成，它们在语义上表示同一对象，却导致不相容的观测结果。为使反例搜索更可靠、更高效，我们构建了 Transformal，这是一个由四个阶段的程序分析工具支持的 LLM agent。这些阶段从编译器中提取依赖项和经繁饰（elaborated）的签名，从分支条件推导候选输入，并在两个证明系统中重放每个候选输入。为评估 Transformal，我们构建了 TF-judge，这是一个包含 297 个专家标注声明对的基准，这些声明对来自 18 个被翻译到 Lean 的真实 Coq 和 Isabelle 仓库。使用 GPT-5.6 Sol 时，Transformal 达到 94.92% 的准确率和 93.30% 的平衡准确率，而同一模型直接判断时分别为 80.54% 和 78.33%。Transformal 的反例还通过展示翻译在何处出现偏离，为翻译提供精确的反馈。在我们的翻译基准 TF-translation 上，使用 Transformal judge 作为反馈将 GPT-5.6 Sol 的通过率从 80.25% 提高到 92.48%，是编译器反馈所带来增益的四倍。因此，反例使翻译忠实性既可度量又可修复，并且 Transformal 比基线更可靠、更高效地找到反例。",
+ "summary_cn": "提出基于反例的忠实性度量 CEF 与 LLM agent Transformal，判断形式化仓库跨证明系统翻译是否保持语义；在 297 对专家标注声明上配合 GPT-5.6 Sol 准确率 94.92%，同一模型直接判断为 80.54%。",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式化翻译",
+  "忠实性检查",
+  "反例搜索",
+  "Lean"
+ ],
+ "objective_summary": "论文把翻译忠实性检查归约为寻找反例，并构建由四阶段程序分析工具支撑的 LLM agent Transformal。在自建的 TF-judge 与 TF-translation 基准上，分别与同一模型直接判断和编译器反馈比较。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "TF-judge 含来自 18 个真实仓库的 297 对专家标注声明，有直接判断与编译器反馈作对照；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "提出无需参考译文的 CEF 度量，用源端与目标端不相容的观察作反例，适用于跨逻辑的翻译。",
+ "scope": "将真实 Coq 与 Isabelle 仓库翻译到 Lean 的场景，摘要中的数值结果基于 GPT-5.6 Sol。",
+ "limitations": "摘要未讨论局限；TF-judge 的目标语言仅为 Lean，给出的数值结果仅涉及 GPT-5.6 Sol。",
+ "artifact": "未提及"
+}

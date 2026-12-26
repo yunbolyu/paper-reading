@@ -1,0 +1,22 @@
+{
+ "id": "2611.40368",
+ "title_cn": "一切皆 Commit：git-harness，一个 Git 原生的编码 Agent Harness",
+ "abstract_cn": "生产环境中的编码 agent harness 经常重复发明版本控制的五个子集：会话树、文件快照、上下文压缩、subagent worktree 和记忆文件夹。由于这些子系统存在于各自独立的日志和可变目录中，回退文件会使对话历史失去同步，改写前缀会使 KV-cache 失效。我们提出 git-harness，一个开源、零依赖、直接构建在 Git 的对象模型和底层命令之上的编码 agent harness。每个轮次、工作区快照、卸载的工具输出和 subagent 分支都成为隔离命名空间中的不可变 Git 对象，因此宿主仓库保持不受影响。这一单一存储提供了对话与代码的原子回退、仅追加的提示前缀、对已压缩历史的精确召回，以及单文件 Git bundle 可复现性。在包含 89 个任务的 Terminal-Bench v2.1 全量测试中，git-harness 与 Pi 持平（79/89 对 76/89，p = 0.549），中位时长为 68.5 s 对 72.9 s，平均 API 成本降低 16%（$0.238 对 $0.282；中位数 $0.150 对 $0.141）。它仅增加 0.55% 的中位 Git 开销，并在全部 89 次运行上导出有效的取证 bundle。在涵盖四个前沿模型的 240 次跨 harness 试验中，git-harness 保持有竞争力（使用更新后的运行时在 Opus 5.5 上最高达 14/15），Anthropic 超时次数为零，并展示了各 harness 设计在成本、延迟和失败模式上的差异之处。代码见 https://github.com/HJSang/git-harness。",
+ "summary_cn": "提出开源的 git-harness，把每轮对话、工作区快照、工具输出与子 agent 分支都存成 Git 对象；在 89 个任务的 Terminal-Bench v2.1 上与 Pi 持平（79/89 对 76/89，p=0.549），平均 API 成本低 16%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "Git 对象模型",
+  "上下文管理",
+  "Terminal-Bench"
+ ],
+ "objective_summary": "实现直接构建在 Git 对象模型与底层命令之上的零依赖编码 agent harness，用单一存储提供对话与代码的原子回退、只追加的提示前缀、压缩历史的精确召回和单文件 Git bundle 复现。在 Terminal-Bench v2.1 的 89 个任务上与 Pi 对比，并在四个前沿模型上做了 240 次跨 harness 试验。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "89 个任务上与 Pi 对比并给出 p=0.549，另有四个前沿模型上 240 次跨 harness 试验；报告成本、时长与 Git 开销。",
+ "novelty": 4,
+ "novelty_note": "把会话树、文件快照、上下文压缩、子 agent 工作树与记忆统一进 Git 对象存储，而非分散的日志与目录。",
+ "scope": "结论限于 Terminal-Bench v2.1 的 89 个任务、与 Pi 的对比，以及四个前沿模型上的 240 次试验。",
+ "limitations": "摘要未讨论局限；与 Pi 的通过数差异 p=0.549，中位成本 0.150 美元高于 Pi 的 0.141 美元。",
+ "artifact": "公开"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.00363",
+ "title_cn": "STAPIN 与 PinSight：为 Intel Pin 扩展源码级语义以支持 AI 辅助程序分析",
+ "abstract_cn": "Intel Pin 是一个广泛使用的动态二进制插桩（DBI）框架，但其运行时数据并不直接与源码级的变量、类型或表达式相关联。STAPIN（Symbol Table API for Pin）将调试器推导出的源码语义与 Pin 的实时执行状态相集成，使 Pintool 在执行期间能够访问源码变量、类型、位置、作用域和表达式。在 22 个 SPEC CPU2017 基准用例上，近 20,000 次首次使用的符号查询成功完成，相对于仅使用 Pin 的插桩，几何平均开销为 1.21x。查询完成并不能确立系统性的语义值正确性，并且该开销包括上下文传输和插桩生命周期成本。优化代码和多线程实验在 24,984 项记录的检查中展示了源码感知分析和请求线程关联。我们通过 PinSight 演示 STAPIN，这是一个使 LLM 客户端能够构建并执行任务特定动态分析的 MCP 服务器。固定的和 agent 生成的分析展示了选择性观察、编译聚合，以及一项记录了 3390 万个关联事件的多线程跨例程调查。这些结果证明了 agent 辅助的源码感知插桩的可行性；与 GDB 的比较则受限于不同的观察策略和计时边界。",
+ "summary_cn": "STAPIN 把调试器得到的源码语义与 Intel Pin 的实时执行状态结合，22 个 SPEC CPU2017 基准用例上近 20,000 次首次使用符号查询成功完成，相对仅 Pin 插桩的几何平均开销为 1.21x；并以 MCP 服务器 PinSight 演示。",
+ "topic": "Code Analysis",
+ "tags": [
+  "动态二进制插桩",
+  "Intel Pin",
+  "源码级语义",
+  "MCP"
+ ],
+ "objective_summary": "实现 STAPIN，让 Pintool 在执行期间访问源码变量、类型、位置、作用域与表达式，并通过 MCP 服务器 PinSight 让 LLM 客户端构造并执行针对具体任务的动态分析；用 22 个 SPEC CPU2017 基准用例、优化代码与多线程实验以及固定的和 agent 生成的分析做验证。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "22 个 SPEC CPU2017 用例、近 20,000 次查询、24,984 次记录检查，开销以仅 Pin 插桩为基准；语义值正确性未系统验证。",
+ "novelty": 3,
+ "novelty_note": "为 Pin 补上源码级变量、类型与表达式的访问，并经 MCP 服务器供 LLM 客户端构造动态分析。",
+ "scope": "Intel Pin 上的 22 个 SPEC CPU2017 基准用例及优化代码、多线程实验；agent 辅助部分为可行性演示。",
+ "limitations": "作者自陈查询完成不代表语义值正确性得到系统验证，与 GDB 的比较受观测策略和计时边界不同所限。",
+ "artifact": "公开"
+}

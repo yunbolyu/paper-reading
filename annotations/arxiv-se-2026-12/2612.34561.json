@@ -1,0 +1,23 @@
+{
+ "id": "2612.34561",
+ "title_cn": "谁的能力，谁的问责？：理解 ADHD 软件开发者在 vibe coding 中的优势、负担与稳定性",
+ "abstract_cn": "ADHD 软件开发者的特质在传统编程中常常表现为困难，因为在传统编程中，推进工作需要对实现的每一步持续投入注意力。vibe coding 将实现委托给 AI agent，使编程从编写代码转向设定方向和编排 agent 的工作。编程工作的这种重组引出了一个问题：vibe coding 与 ADHD 特质如何相互作用。通过对 19 名 ADHD 软件开发者进行的 3 天日记研究和访谈，我们发现 vibe coding 与他们原有的工作方式相契合，使他们能够把发散的想法变成原型、编排并行任务，并通过兴趣驱动的专注完成项目。然而这种相互作用也给 ADHD 软件开发者带来了负担，因为扩大的上下文消耗了兴趣，而且会话缺少停止点。为了能跨多天持续工作，参与者看重稳定性：在专注力低时仍能取得进展，并在精疲力竭之前停下来。我们提出了 vibe coding 工具的设计启示，以保留非线性探索、使 agent 的工作与注意力相协调，并分担停止的责任。",
+ "summary_cn": "用 3 天日记与访谈研究 19 名 ADHD 软件开发者的 vibe coding 经历：它契合其原有工作方式，但上下文变宽会消耗兴趣、会话缺少停止点，参与者看重「稳定」（CHI 2027）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "vibe coding",
+  "ADHD 开发者",
+  "神经多样性",
+  "人与 agent 协作"
+ ],
+ "objective_summary": "通过 3 天日记与访谈，考察 19 名 ADHD 软件开发者在 vibe coding 中的优势、负担与维持工作的方式，并据此提出 vibe coding 工具的设计启示。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "19 名 ADHD 软件开发者，结合 3 天日记与访谈两种定性数据；摘要未提及对照组或统计检验",
+ "novelty": 4,
+ "novelty_note": "考察 vibe coding 对编程工作的重组如何与 ADHD 特质相互作用，同时给出契合之处与负担",
+ "scope": "基于 19 名 ADHD 软件开发者在 3 天日记与访谈中的自述，针对使用 AI agent 的 vibe coding 场景",
+ "limitations": "摘要未讨论局限；数据仅来自 19 名参与者，日记周期为 3 天",
+ "artifact": "未提及",
+ "venue": "CHI 2027"
+}

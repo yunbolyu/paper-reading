@@ -1,0 +1,23 @@
+{
+ "id": "2612.19494",
+ "title_cn": "评估漏洞检测器对开源软件中 AI 归属代码的泛化能力",
+ "abstract_cn": "AI 编码助手对开源软件的贡献日益增多，这引发了一个问题：现有漏洞检测器识别 AI 辅助代码中漏洞的可靠性如何。尽管基于学习的检测器在已有基准上报告了很强的结果，但它们对与 AI 归属 commit 相关的代码的泛化能力仍知之甚少。我们研究两个基于 transformer 的漏洞检测器 LineVul 和 VulBERTa 的跨数据集泛化能力，在 LLMVul（18,751 个函数）上评估预训练模型，该数据集取自 AI 归属的开源 commit。我们还在来自 PrimeVul 的人工编写代码（24,788 个函数）上评估它们，并以 BigVul 和 Devign 作为原始领域基准。在 LLMVul 上，相对于原始领域的结果，LineVul 的 F1 分数从 91.42% 降至 10.49%，VulBERTa 的则从 56.99% 降至 14.26%。在 LLMVul 上的 ROC-AUC 分数分别为 0.597 和 0.553。与 PrimeVul 的比较有助于将这些结果与在独立收集的人工编写代码上的性能进行对照理解。我们进一步调查漏洞流行率、数据集标注、预处理和训练数据重叠，包括匹配队列比较，以评估这些发现的稳健性。我们的发现揭示了大幅的跨数据集性能下降，凸显了在独立收集的代码（包括 AI 归属代码）上评估漏洞检测器的重要性，而不是仅仅依赖已有基准上的性能。",
+ "summary_cn": "评估 LineVul 与 VulBERTa 在 AI 归属代码上的泛化：在含 18,751 个函数的 LLMVul 上，F1 相对原始域分别从 91.42% 降至 10.49%、从 56.99% 降至 14.26%（AAAI-AICS 2027）。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "漏洞检测",
+  "AI 生成代码",
+  "跨数据集泛化",
+  "Transformer"
+ ],
+ "objective_summary": "在来自 AI 归属 commit 的 LLMVul 和人写代码 PrimeVul 上评估两个预训练漏洞检测器，以 BigVul 与 Devign 为原始域基准，并考察漏洞占比、标注、预处理与训练数据重叠的影响。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "LLMVul 18,751 个与 PrimeVul 24,788 个函数，有原始域基准和匹配队列比较；仅两个检测器，摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "把漏洞检测器的跨数据集泛化评估延伸到 AI 归属 commit 的代码，并以人写代码的数据集作参照。",
+ "scope": "限于 LineVul 与 VulBERTa 两个基于 Transformer 的检测器，以及 LLMVul、PrimeVul、BigVul、Devign 数据集。",
+ "limitations": "摘要未讨论局限；仅评估两个基于 Transformer 的预训练检测器，AI 归属代码只来自 LLMVul 一个数据集。",
+ "artifact": "未提及",
+ "venue": "AAAI-AICS 2027"
+}

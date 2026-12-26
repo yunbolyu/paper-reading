@@ -1,0 +1,22 @@
+{
+ "id": "2612.22031",
+ "title_cn": "LLM 代码生成中的结构感知不确定性：从错误预测到 agent 路由",
+ "abstract_cn": "大语言模型（LLM）生成代码并为编码 agent 提供动力，然而当测试缺失或运行代价高昂时，生成的代码可能语法上有效却仍隐藏逻辑缺陷。下一个 token 的概率分布在生成过程中提供了一种天然的风险信号，但现有估计器采用统一的 token 截断，或在不考虑代码结构的情况下对 token 做池化，因此高不确定性的注释和语法 token 会稀释可执行逻辑上的信号。我们提出 Structure-Aware Uncertainty，一种无需测试的表示，它沿三个抽象语法树（AST）维度（语句类型、嵌套深度和反向深度）将 token 的 Shannon 熵汇总为上分位数行级指标。在七个开放权重 LLM 和三个 Python 基准（16,735 个程序）上，全部六种核心可执行语句类型在 21 个组合中的至少 16 个上能区分失败代码与通过代码，其中以条件语句居首（为注释的 2.73 倍），而注释和 import 没有显示出显著差异。在 Leave-One-Benchmark-Out 评估下，用我们的 29 个特征训练的逐模型 Logistic Regression 和 Random Forest 分类器达到 0.7065 的平均 ROC-AUC，优于 Global-only 分类器（+0.0288）、Global Max（+0.0736）和 Top-5 token 熵（总体 +0.0492，在推理型 LLM 上 +0.0711）。通过在少量无标签案例上做无监督百分位对齐，我们在没有步骤级标签的情况下将这些冻结的预测器迁移到编码 agent。在 SWE-bench Verified 上，将风险最高的 10%-25% 编辑路由到云端 LLM，在 Ornith 1.5 上以高达 93.8% 的精确率、在 Qwen 3.8 上以高达 77.8% 的精确率标记出失败的运行（在 25% 时以 5.44% 的纯云端调用量实现 8.9% 的 Gap Recovery）。在长时程 SlopCodeBench 任务上，路由仅使用纯云端调用量的 11.50%-13.15% 和纯云端输入 token 的 5.74%-6.61%，便恢复了 Core 通过率差距的 53.19%-56.60% 和 Strict Pass Rate 差距的 56.46%-65.86%。",
+ "summary_cn": "提出免测试的结构感知不确定性表示，按语句类型、嵌套深度和反向深度汇总 token 熵；在七个开放权重 LLM、三个 Python 基准上做留一基准评估，分类器平均 ROC-AUC 为 0.7065，并用于编码 agent 的云端路由。",
+ "topic": "LLM4SE",
+ "tags": [
+  "不确定性估计",
+  "代码生成",
+  "抽象语法树",
+  "模型路由"
+ ],
+ "objective_summary": "提出把 token 香农熵按三个抽象语法树维度汇总为行级高分位指标的不确定性表示，用于预测生成代码是否出错。在 16,735 个程序上做留一基准评估，并迁移到 SWE-bench Verified 与 SlopCodeBench 上的编码 agent 路由。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "覆盖七个 LLM、三个基准共 16,735 个程序，留一基准评估并与全局特征、Top-5 token 熵等对照，另在两个 agent 基准上验证路由",
+ "novelty": 4,
+ "novelty_note": "现有估计器用统一截断或不分结构地汇总 token，本文按语法树维度区分可执行逻辑与注释等，并迁移到 agent 路由",
+ "scope": "错误预测限于七个开放权重 LLM 与三个 Python 基准；路由在 SWE-bench Verified 和 SlopCodeBench 上评估",
+ "limitations": "摘要未讨论局限；错误预测只在三个 Python 基准上评估，平均 ROC-AUC 为 0.7065",
+ "artifact": "未提及"
+}

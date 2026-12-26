@@ -1,0 +1,22 @@
+{
+ "id": "2612.12460",
+ "title_cn": "超越单一正例：对代码检索中解集适配的实证审计",
+ "abstract_cn": "竞赛编程问题为每个任务提供了多个通过的解答和被拒绝的提交。我们审计这种解集监督是否能在单正例适配和冻结的预训练编码器之外进一步改进代码检索。我们评估 MPR-Hybrid，它使用多正例池化对比（Multi-Positive Pooled Contrastive）损失以及根据提交判定结果和嵌入相似度选取的负例，训练语言特定的 LoRA 适配器。在用 CodeContests 训练的六个骨干模型上，我们在留出的 CodeContests、零样本 CodeSearchNet 迁移、BM25 选取的候选池以及 CodeXGLUE AdvTest 上，将 MPR-Hybrid 与单正例 InfoNCE 基线进行比较。冻结编码器在 CodeContests 和 CodeSearchNet 上提供参照。结果因骨干模型和评测协议而异。在留出的 CodeContests 上，没有任何 MPR-Hybrid 增益满足我们的确认规则，该规则要求两个检索指标的置信区间均为正。在 CodeSearchNet Java 上，MPR-Hybrid 在六个骨干模型中的三个上优于单正例基线，但没有一个超过其冻结编码器。每一个显示出已确认增益的 Python 评测协议，其候选文档中都含有逐字的查询文本。从 CodeSearchNet Python 候选项中移除文档和注释会消除或逆转若干增益，只剩下两项相对于单正例基线的已确认改进。这些发现表明，表面上的收益可能反映的是基线退化或对文档的依赖，不过部分相对增益仍然存在。由于各系统在损失、候选采样和 LoRA 放置位置上均有差异，本审计并未分离出各个组件的单独效应。",
+ "summary_cn": "审计用多个正确解与被拒提交做监督能否改进代码检索；六个骨干模型上，MPR-Hybrid 在留出的 CodeContests 上没有一项提升满足确认规则，表面收益可能反映的是基线退化或对文档的依赖",
+ "topic": "LLM4SE",
+ "tags": [
+  "代码检索",
+  "对比学习",
+  "LoRA",
+  "负面结果"
+ ],
+ "objective_summary": "考察解集监督相对单正例适配与冻结编码器能否改进代码检索，评估对象为 MPR-Hybrid。六个骨干模型在 CodeContests 上训练，并在留出集、CodeSearchNet 零样本迁移、BM25 候选池和 CodeXGLUE AdvTest 上对比。",
+ "contribution_type": "复现/负面结果",
+ "evidence_strength": 4,
+ "evidence_note": "六个骨干模型、多种评测协议，对照单正例 InfoNCE 与冻结编码器，按置信区间设确认规则，并做了去除文档与注释的检查",
+ "novelty": 3,
+ "novelty_note": "在已有的对比学习代码检索方向上，用确认规则与去文档检查审计多正例监督的收益来源",
+ "scope": "六个在 CodeContests 上训练的骨干模型，在 CodeContests、CodeSearchNet 与 AdvTest 协议下成立",
+ "limitations": "作者指出各系统在损失、候选采样和 LoRA 位置上均不同，审计无法分离单个组件的作用",
+ "artifact": "未提及"
+}

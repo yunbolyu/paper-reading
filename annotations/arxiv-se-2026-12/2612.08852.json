@@ -1,0 +1,22 @@
+{
+ "id": "2612.08852",
+ "title_cn": "做减法实现专门化：面向特定部署的编码 agent 配置",
+ "abstract_cn": "编码 agent 接收的工具定义和指令中，有些对应某个部署可能很少使用的能力。我们提出做减法实现专门化（specialization by subtraction），这是一种部署级方法，根据工作负载需求、工具使用证据和依赖关系选择更小的工具集。我们保留所留工具的定义，并在完整任务运行中测量对成本和完成情况的影响。在 50 个 Terminal-Bench 任务上，专门化使记录的 Claude Code 费用降低 24.2%，两种配置的完成率均为 78.0%。在 24 个留出的 SWE-bench Verified 任务上，它使 Codex 费用降低 23.2%，完成率为 56.3%，原始配置为 54.2%。在 20 个新的 SWE-bench Pro 任务上，一个根据终端任务记录生成、并在开发验证后固定下来的 Claude Code 配置，记录的费用低 15.0%，完成了 95.0% 的运行，原始配置为 97.5%。成本的 95% 区间同时包含增加和降低。这些结果表明了面向特定部署的工具选择如何能够降低成本，以及为什么应在目标工作负载上评估所选配置。",
+ "summary_cn": "提出「减法式专门化」：按工作负载需求、工具使用证据与依赖为部署挑选更小的工具集。50 个 Terminal-Bench 任务上 Claude Code 记录费用降 24.2%，两种配置完成率均为 78.0%；24 个留出 SWE-bench Verified 任务上 Codex 费用降 23.2%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "工具集裁剪",
+  "coding agent 配置",
+  "成本",
+  "Terminal-Bench"
+ ],
+ "objective_summary": "提出部署级的工具集选择方法，保留被留下工具的原始定义，在完整任务运行上测量对费用与完成率的影响；评估覆盖 50 个 Terminal-Bench 任务（Claude Code）、24 个留出的 SWE-bench Verified 任务（Codex）和 20 个新的 SWE-bench Pro 任务（Claude Code）。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "三组任务分别为 50、24、20 个，均与原始配置对照，覆盖 Claude Code 与 Codex；SWE-bench Pro 实验中成本的 95% 区间同时包含上升与下降。",
+ "novelty": 3,
+ "novelty_note": "在 coding agent 配置这一已有方向上，按部署的工作负载做工具集的删减，并用完整任务运行衡量费用与完成率。",
+ "scope": "限于 Terminal-Bench 50 个任务、SWE-bench Verified 留出的 24 个任务、SWE-bench Pro 20 个新任务，以及 Claude Code 与 Codex。",
+ "limitations": "SWE-bench Pro 上成本的 95% 区间同时包含上升与下降，完成率为 95.0%，原配置为 97.5%；作者指出所选配置应在目标工作负载上评估。",
+ "artifact": "未提及"
+}

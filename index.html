@@ -82,8 +82,8 @@ h2{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:
   </a>
   <a class="card" href="collections/ai-venues/">
     <h3>AI Venue Ledger · ICLR / ICML / NeurIPS</h3>
-    <p>九届主会 36,237 篇，按 16 个领域 / 84 个子领域组织；带 oral·spotlight 荣誉、
-    T1–T5 分级与 A1–A12 论文原型，以及对软件工程的相关度标注。</p>
+    <p>ICLR、ICML、NeurIPS 三大会主会自 NeurIPS 2023 起的<strong>全部录用论文</strong>，按 16 个领域 / 84 个子领域组织；带 oral·spotlight 荣誉、
+    T1–T5 分级与 A1–A13 论文原型，以及对软件工程的相关度标注。</p>
     <div class="meta" id="aiMeta"><span>载入中…</span></div>
   </a>
 
@@ -132,14 +132,15 @@ fetch("collections/sec-venues/data/meta.json").then(function(r){ return r.json()
     '<span>杰出论文 ' + (m.awards||0) + '</span>';
 }).catch(function(){ document.getElementById("secVenueMeta").innerHTML = '<span>数据未载入</span>'; });
 fetch("collections/ai-venues/data/meta.json").then(function(r){ return r.json(); }).then(function(m){
+  var latest = m.venues[m.venues.length - 1];   // 新届次总是追加在末尾
   document.getElementById("aiMeta").innerHTML =
     '<span><b>' + m.count.toLocaleString() + '</b>篇</span>' +
-    '<span><b>' + m.venues.length + '</b>届主会</span>' +
+    '<span><b>' + m.venues.length + '</b>届主会，最新 ' + latest + ((m.provisional||{})[latest] ? '（暂定）' : '') + '</span>' +
     '<span>已分级 ' + m.graded.toLocaleString() + '</span>' +
     '<span>已中译 ' + m.translated.toLocaleString() + '</span>';
 }).catch(function(){ document.getElementById("aiMeta").innerHTML = '<span>数据未载入</span>'; });
 // arXiv 日榜每月一个合集；新月份加在最前面（README「换月」）
-var ARXIV_MONTHS = ["2026-10", "2026-09"];
+var ARXIV_MONTHS = ["2026-12", "2026-10", "2026-09"];
 // 没收齐的月份：卡片上标「不完整」并说明原因。2026-10 只收到月初两个公告日，之后一个月没更新，
 // recent 窗口早已滚过去，决定不回头补（README「只跟 recent」）。
 var ARXIV_NOTES = { "2026-10": "只收到 10-01、10-02 两个公告日，其余未收录" };

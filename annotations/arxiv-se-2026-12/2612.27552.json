@@ -1,0 +1,22 @@
+{
+ "id": "2612.27552",
+ "title_cn": "acumen：优化特定软件包的 agentic 技能",
+ "abstract_cn": "通用编码 agent 可以利用书面指令（agent 技能）获取特定软件包的知识，而无需修改模型参数。目前尚不清楚大多数现有技能是否能提升 agent 在相关任务上的表现，甚至不清楚 agent 是否会决定加载它们。在此，我们引入 acumen，一个通过跨 agent 模型的迭代式定量评估来开发和优化特定软件包技能的框架。acumen 在精心整理的任务上测量任务成功率、技能加载情况和执行成本，并利用来自 agent 失败的反馈迭代改进指令，还可选用 wiki 风格的长期记忆作为支持。性能最好的版本通过验证任务选出，在留出的测试实例上评估，并可随软件包一起分发。我们将 acumen 应用于 decoupler，一个用于组学数据富集分析的 Python 软件包。我们分别使用 Claude Fable 5.1 和 GPT-6 Astra 独立生成并优化技能，并在来自 Anthropic 和 OpenAI 的七个 agent 模型上进行评估。仅用单条提示从代码库生成、未经进一步优化的技能，相对于无技能基线没有带来显著提升。相比之下，使用 Claude Fable 5.1 优化的技能将各模型的平均留出任务成功率从无技能时的 54% 提高到 93%，并将平均技能加载率从未优化技能的 45% 提高到 85%。优化提升了全部七个模型和两家提供商的性能，且没有增加每次 agent 运行的平均成本。结果在很大程度上取决于优化模型，使用 GPT-6 Astra 优化的技能仅取得 62% 的平均留出任务成功率和 56% 的平均技能加载率。这些发现确立了 acumen 作为一个用于生成、实证验证和分发特定软件包 agent 技能的框架，这些技能可提高 agent 在使用专业科学软件时的可靠性。",
+ "summary_cn": "提出 acumen 框架，用量化评估迭代优化特定软件包的 agent 技能；在 decoupler 包上，经 Claude Fable 5.1 优化的技能使七个模型的平均留出任务成功率从无技能时的 54% 升至 93%，用 GPT-6 Astra 优化的仅 62%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent 技能",
+  "技能优化",
+  "科学软件",
+  "编码 agent"
+ ],
+ "objective_summary": "提出 acumen，依据任务成功率、技能加载率和执行成本迭代改进特定软件包的 agent 技能，并用验证任务选出最佳版本。以 Python 包 decoupler 为对象，在 Anthropic 和 OpenAI 的七个 agent 模型上用留出任务评估。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "七个 agent 模型、留出测试任务，与无技能和未优化技能对照；仅一个软件包，摘要未给任务数量。",
+ "novelty": 3,
+ "novelty_note": "把技能加载率与任务成功率、执行成本一起作为度量，并依据 agent 失败反馈迭代优化软件包专用技能。",
+ "scope": "结论来自组学富集分析 Python 包 decoupler、两个优化模型和七个 Anthropic 与 OpenAI 的 agent 模型。",
+ "limitations": "结果强烈依赖用于优化的模型；仅应用于 decoupler 一个软件包。",
+ "artifact": "未提及"
+}

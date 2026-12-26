@@ -1,0 +1,23 @@
+{
+ "id": "2612.03557",
+ "title_cn": "Living-off-the-Agent：强制实施 MCP 到内核的能力边界",
+ "abstract_cn": "通过 Model Context Protocol（MCP）连接的自主编码智能体经常派生 shell、运行测试套件、编辑配置文件并打开网络套接字，使得正常的软件工程活动在端点检测与响应（EDR）工具看来像是后渗透活动。我们对 Living-off-the-Agent（LotA）入侵进行形式化，并在 Class-I 跨边界攻击（无依据的秘密读取、持久化写入、异步子进程或 IPC 逃逸，以及可在操作系统和协议层观察到的休眠规则触发器）与 Class-II 包络内语义攻击（已授权文件中的逻辑缺陷，以及经由已批准端点的数据夹带）之间确立清晰的边界。我们提出 LotAGuard，一个面向 Linux eBPF 和 Windows Sysmon/ETW 的亚毫秒级跨层运行时监控器，它围绕三种机制构建：(1) 对进程化身安全且内存有界的因果归因，在响应后逃逸、PID 快速回收、延迟的服务器任务和数周运行时间下仍能将 MCP 工具调用关联到操作系统进程树，并配以稀有度加权的契约和三级处置；(2) 按 hunk-blame 进行的差分谱系追踪，用于跟踪持久化规则文件（CLAUDE.md、.cursorrules）而不发生污点爆炸；以及 (3) 避免配对操作系统伪重复的任务级评估。在原样使用的 AgentDojo 和 InjecAgent 基准上，LotAGuard 以零误报检测出全部 Class-I 攻击（16/16），而按设计将 Class-II 语义编辑（0/4）留在其操作系统包络之外。在 100 个 SWE-bench Verified 工程任务上，LotAGuard 产生零次阻断性误报和 1% 的升级确认提示，在 14 天的浸泡测试中将常驻状态保持在 15 KB 以下，并在真实的开源仓库上大幅优于基于特征签名的 EDR、全图溯源和仅检查参数的防护，同时划定了在哪些情况下需要跨会话流门控和代码差异审查来应对自适应语义规避。",
+ "summary_cn": "形式化借编码智能体实施的 LotA 入侵，提出把 MCP 工具调用关联到操作系统进程树的运行时监控器 LotAGuard；在 AgentDojo 与 InjecAgent 上检出全部 16 个第一类跨边界攻击且零误报，4 个第二类语义攻击按设计不在覆盖范围内。",
+ "topic": "Security of AI",
+ "tags": [
+  "编码智能体",
+  "MCP",
+  "运行时监控",
+  "eBPF"
+ ],
+ "objective_summary": "划分跨边界攻击与授权范围内的语义攻击，并提出面向 Linux eBPF 和 Windows Sysmon/ETW 的跨层监控器 LotAGuard。在 AgentDojo、InjecAgent、100 个 SWE-bench Verified 任务、真实开源仓库和 14 天持续运行测试中评估，并与特征签名 EDR、全图溯源和仅检查参数的防护比较。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "覆盖两个攻击基准、100 个 SWE-bench Verified 任务和 14 天持续运行，并对比三类防护；攻击用例仅 16 个第一类和 4 个第二类。",
+ "novelty": 4,
+ "novelty_note": "把 MCP 工具调用与操作系统进程树做因果归因，并用 hunk-blame 差分谱系追踪持久规则文件。",
+ "scope": "适用于 Linux eBPF 与 Windows Sysmon/ETW 上可在系统层和协议层观测到的第一类跨边界攻击。",
+ "limitations": "按设计不覆盖第二类语义攻击；应对自适应语义规避需要跨会话流控制门和代码差异审查。",
+ "artifact": "公开",
+ "venue": "USENIX Security 2027（投稿）"
+}

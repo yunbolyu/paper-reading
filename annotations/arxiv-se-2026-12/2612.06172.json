@@ -1,0 +1,23 @@
+{
+ "id": "2612.06172",
+ "title_cn": "风格还是签名？AI 编码 agent 在 PR 中的表情符号指纹",
+ "abstract_cn": "AI 编码 agent 如今在 GitHub 上发起数以百万计的 PR，其描述中常常包含表情符号。如果每个 agent 都以自己的方式使用表情符号，那么表情符号就可能充当一种指纹，揭示是哪个 agent 写了某个 PR。然而，这些表情符号中有许多来自模板：页脚、标题前缀以及工具或其配置添加到许多 PR 中的其他文本，而非 agent 为该 PR 撰写的文本。基于模板构建的指纹反映的是工具的签名，而不是 agent 的风格。我们在 AIDev（一个包含来自六个 AI 编码 agent 的 7.69M 个 PR 的语料库）上考察这一区别，使用一个针对 Unicode 表情符号和 GitHub shortcode 的严格检测器（排除 ASCII 颜文字），以及一个基于频率、将模板文本与撰写文本分开的过滤器。在所有 PR 中，41% 含有表情符号，但去除模板后只有 8.4% 仍然含有：在带表情符号的 PR 中，约五分之四只包含模板表情符号。标题模板对 Google 的 Jules 影响最大，其标题常以固定的表情符号人设前缀开头。agent 实际撰写的表情符号在密度、位置和种类范围上仍因 agent 而异，并且仅凭它们就能在训练中未见过的仓库上以远高于随机的水平识别出 agent（macro-F1 为 0.62，随机为 0.17）。因此，AI 编码 agent 的表情符号指纹大部分是签名，但仍保留了 agent 特有的风格。使用 PR 文本来描述或识别 agent 的研究应先去除模板，因为模板会夸大 agent 之间的差异。",
+ "summary_cn": "在 AIDev（六个 AI coding agent 的 7.69M 个 PR）上区分模板与自撰文本：41% 的 PR 含 emoji，去掉模板后只剩 8.4%；自撰 emoji 在未见仓库上识别 agent 的 macro-F1 为 0.62（随机 0.17）。（AAAI 2027 Workshop）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "PR 描述",
+  "emoji 指纹",
+  "agent 识别",
+  "模板过滤"
+ ],
+ "objective_summary": "在 AIDev 语料上用严格的 Unicode emoji 与 GitHub shortcode 检测器（不含 ASCII 表情符号）和基于频率的过滤器，把模板文本与 agent 自撰文本分开，统计两类 emoji 的占比，并检验仅凭自撰 emoji 能否在训练时未见过的仓库上识别出 agent。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "7.69M 个 PR、六个 agent，识别实验在未见仓库上评估并与随机水平（0.17）对比；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "把 PR 中的 emoji 拆成工具模板与 agent 自撰两部分，指出 emoji 指纹大部分来自模板。",
+ "scope": "结论限于 AIDev 语料中六个 AI coding agent 的 PR 描述与标题，emoji 定义不含 ASCII 表情符号。",
+ "limitations": "摘要未讨论局限；只在 AIDev 一个语料上评估，模板判定依赖基于频率的过滤器。",
+ "artifact": "未提及",
+ "venue": "AAAI 2027 Workshop"
+}

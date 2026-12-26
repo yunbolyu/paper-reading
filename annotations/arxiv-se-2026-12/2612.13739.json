@@ -1,0 +1,23 @@
+{
+ "id": "2612.13739",
+ "title_cn": "DBCooker：面向数据库内核的专用编码 agent harness",
+ "abstract_cn": "数据库内核不断纳入新的内置函数以支持多样化的应用。合成这些原生函数非常复杂，因为这需要识别多个内部单元、将它们放入正确的源文件，并复用特定的内部引用。尽管基于 LLM 的编码 agent 框架（harness）的最新进展展现出卓越的能力，但它们通常是通用型的，难以应对庞大且高度耦合的数据库内核仓库。为解决这一问题，我们演示 DBCooker，一个面向数据库内核的专用编码 agent harness。DBCooker 提供三项核心功能：（1）内核依赖检查器（Kernel Dependency Inspector），使用户能够通过混合声明收集、特征单元识别和跨单元引用分析来检查内部单元和跨文件引用；（2）交互式合成规划器（Interactive Synthesis Planner），通过渐进式代码合成和三阶段代码验证构建高层实现计划，使开发者能够在执行前验证并完善计划；（3）渐进式调试工作区（Progressive Debugging Workspace），与数据库专用流水线集成，借助操作即工具（operation-as-tool）抽象和记忆增强编排等技术提供高效反馈和自适应修复。会议参会者将体验 DBCooker 如何将高层 SQL 函数请求无缝转化为经过验证、可直接用于内核的代码，面向主流数据库（如 SQLite、PostgreSQL、DuckDB）。源代码见：https://github.com/OpenDataBox/OpenCook",
+ "summary_cn": "演示面向数据库内核的编码 agent harness DBCooker，由内核依赖检查、交互式合成规划与渐进调试三部分组成，把 SQL 函数需求转为经过验证的内核代码，面向 SQLite、PostgreSQL、DuckDB 等。（VLDB 2026）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "数据库内核",
+  "agent harness",
+  "代码合成",
+  "工具演示"
+ ],
+ "objective_summary": "展示一个专用于数据库内核原生函数合成的编码 agent harness，提供依赖检查、计划合成与验证、调试修复三项功能。以会议演示形式呈现，摘要未给定量评估。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 1,
+ "evidence_note": "工具演示论文，摘要只描述功能与演示场景，未给实验规模、对照或定量结果。",
+ "novelty": 3,
+ "novelty_note": "针对通用编码 agent harness 难以应对庞大且高耦合的内核仓库，加入内核依赖分析、分阶段验证与数据库专用调试流程。",
+ "scope": "面向数据库内核内置函数的合成，摘要举例的数据库为 SQLite、PostgreSQL 与 DuckDB。",
+ "limitations": "摘要未讨论局限，也未给出定量评估结果；目标任务限于数据库内核原生函数的合成。",
+ "artifact": "公开",
+ "venue": "VLDB 2026"
+}

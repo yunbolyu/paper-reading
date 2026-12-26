@@ -1,0 +1,23 @@
+{
+ "id": "2612.04613",
+ "title_cn": "别过度工程化：AI 编码 agent 写了太多代码，一段简短提示即可减少",
+ "abstract_cn": "AI 编码 agent 经常产出包含远超必要代码量的正确解法，添加超出任务要求的、未被请求的测试、文档、重构和错误处理。我们将这一现象形式化为过度工程化，并引入 Over-Engineering Score（OES），这是一族将 agent 补丁的规模和位置与参考解法进行比较的指标。通过分析 SWE-bench Verified 上来自 14 个公开 agent 的 6,790 个 agent-任务对，我们发现过度工程化普遍存在（OES 中位数为参考规模的 0.67 至 8.20 倍，取决于 agent），并且参考规模 1 至 1.5 倍的「Goldilocks 区间」具有最高的解决率（59.6%，而超过 10 倍的补丁为 34.8%），这一关联在控制难度后依然存在。一段简短的系统提示约束，要求 agent 做最小改动，且除非被要求否则不添加测试、文档、类型注解、错误处理或重构，使来自 7 家提供商的 14 个模型的平均 OES 降低 40%（14 个模型中的 13 个；每个模型降幅的中位数为 43%），这主要是通过阻止对参考修复未触及文件的编辑实现的。它去除的内容中有很大一部分是未被请求的测试代码：排除测试文件后，降幅为 14%。它还使 14 个模型中的 13 个每个任务的输入 token 减少，最多减少 42%，并且在 SWE-bench Multilingual 和 Pro 上每个模型的平均 OES 也都下降。在任何基准上，总体解决率都没有显著变化，各模型的效应有正有负。",
+ "summary_cn": "定义过度工程分数 OES 并分析 SWE-bench Verified 上 6,790 个 agent-任务对；一条要求最小改动的简短系统提示使 14 个模型的平均 OES 下降 40%，解决率总体无显著变化。（AAAI'27 Workshop）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "过度工程",
+  "SWE-bench",
+  "系统提示",
+  "补丁规模"
+ ],
+ "objective_summary": "把 agent 补丁相对参考解多写的代码形式化为过度工程，提出比较补丁大小与位置的 OES 指标族，分析 SWE-bench Verified 上 14 个公开 agent 的 6,790 个 agent-任务对；再在 7 家提供商的 14 个模型上测试一条要求最小改动的系统提示，并在 SWE-bench Multilingual 与 Pro 上重复。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 5,
+ "evidence_note": "6,790 个 agent-任务对、14 个 agent；提示干预覆盖 7 家提供商 14 个模型与三个基准，有难度控制与显著性判断。",
+ "novelty": 4,
+ "novelty_note": "把过度工程形式化为可度量的 OES，并测得一条简短系统提示可降低它而解决率总体无显著变化。",
+ "scope": "SWE-bench Verified 上 14 个公开 agent 的补丁分析；系统提示约束在 7 家提供商的 14 个模型上测试，并涉及 SWE-bench Multilingual 与 Pro；OES 以参考解为比较基准。",
+ "limitations": "补丁大小与解决率之间只是关联；各模型的解决率效应方向不一，排除测试文件后 OES 降幅为 14%。",
+ "artifact": "未提及",
+ "venue": "AAAI 2027 Workshop"
+}

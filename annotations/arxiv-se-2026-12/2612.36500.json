@@ -1,0 +1,23 @@
+{
+ "id": "2612.36500",
+ "title_cn": "VERA：面向基于 RAG 的漏洞检测的经验证证据检索与对齐",
+ "abstract_cn": "大语言模型（LLM）在自动化漏洞检测方面展现出潜力，但检索增强生成（RAG）检测器在面向部署的场景中仍不可靠。瓶颈往往在于证据不匹配而非上下文数量：现有流水线按词汇重叠或通用代码相似度检索整个函数或粗粒度代码块，将决定漏洞与否的语句与无关逻辑混在一起。这样的上下文可能与查询相似，却无助于决策。我们提出 VERA（Verified Evidence Retrieval and Alignment），一个用于漏洞检测的证据对齐 RAG 框架。VERA (1) 从漏洞代码、修复补丁和程序结构中构建经路径验证的漏洞证据切片知识库，(2) 用以分类器为条件的软有用性标签训练检索器，使检索针对决策效用而非通用代码相似度进行优化，(3) 通过不相交的数据角色和全新的分类器重建，将检索器学习与分类器适配分离，以减少确认偏误和协同适应。在 PrimeVul 和外部数据集 SVEN 上，VERA 在主对比中取得最佳 F1，分别达到 0.8048 和 0.6946，比最强的非 VERA 基线分别高出 5.24 和 4.68 个百分点。在 DiverseVul 留出集上，VERA 使用 Qwen-7B 达到 0.7059 的 F1，比不带检索的适配高 8.34 个百分点。在零样本 RAG 中，与 Vul-RAG 相比，VERA-Retriever 将 PrimeVul 上的精确率提高 25.75 个百分点，并将 F1 从 0.4226 提升至 0.6590。消融研究表明，经验证的证据构建、与有用性对齐的检索以及全新的分类器重建带来互补的增益。我们的结果表明，面向漏洞的 RAG 应优先采用可验证、与决策相关的历史证据，而非更大但针对性更弱的上下文。",
+ "summary_cn": "提出 VERA，用经路径验证的漏洞证据切片构建知识库，并按对分类决策的有用性训练检索器；在 PrimeVul 和 SVEN 上 F1 达 0.8048 和 0.6946，比最强的非 VERA baseline 分别高 5.24 和 4.68 个百分点（ICSE 2027）。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "漏洞检测",
+  "RAG",
+  "证据检索",
+  "大语言模型"
+ ],
+ "objective_summary": "提出证据对齐的 RAG 漏洞检测框架，包括证据切片知识库、以有用性软标签训练的检索器，以及检索器学习与分类器适配的分离。在 PrimeVul、SVEN 和 DiverseVul 上评估，并做零样本 RAG 比较与消融实验。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 PrimeVul、SVEN、DiverseVul 三个数据集上评估，有非 VERA baseline、Vul-RAG 对照和消融实验；统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "在 RAG 漏洞检测方向上，把检索目标从代码相似度改为决策有用性，并使用经路径验证的证据切片。",
+ "scope": "适用于 PrimeVul、SVEN 和 DiverseVul 上的漏洞检测，其中 DiverseVul 结果基于 Qwen-7B。",
+ "limitations": "摘要未讨论局限；仅在 PrimeVul、SVEN 和 DiverseVul 上评估。",
+ "artifact": "未提及",
+ "venue": "ICSE 2027"
+}

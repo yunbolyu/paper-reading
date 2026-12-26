@@ -1,0 +1,22 @@
+{
+ "id": "2612.23213",
+ "title_cn": "Few-Shot 设计很重要：理解其对 LLM 性能与成本的影响——以 GitHub issue 分类为例",
+ "abstract_cn": "大语言模型（LLM）在支持各类软件工程（SE）任务方面日益受到关注。few-shot 提示通过利用上下文内示例来引导模型行为，已成为微调的一种有效替代方案。然而，其有效性取决于示例的数量、选择和排序，这些因素可能大幅影响预测质量和推理成本。本文开展了一项实证研究，考察 few-shot 提示设计对 GitHub issue 分类的影响；这是一项关键的 SE 任务，支撑着开源软件（OSS）开发中的 issue 分诊、功能优先级排序和协作。我们系统分析了三个维度：（1）示例数量，（2）示例选择，以及（3）示例在提示中的排序。我们使用四个开源 LLM（Gemma、Llama、Mistral 和 Qwen），在五个 OSS 仓库上评估了多种提示配置。对每种配置，我们测量分类性能和提示 token 用量，以评估效果与推理成本之间的权衡。我们的结果显示，few-shot 提示对示例的选择和排序高度敏感。我们观察到超过 8 到 12 个示例后收益递减，增加更多示例带来的性能提升有限。在各仓库上，不同的示例选择导致 57% 的性能波动，而相同示例的不同排序则导致高达 99% 的性能波动和高达 62% 的成本差异。我们的发现凸显了系统化、可复现且具有成本意识的 few-shot 提示构建对于提高基于 LLM 的 SE 应用的可靠性和效率的重要性。",
+ "summary_cn": "实证考察 few-shot 示例的数量、选择和排序对 GitHub issue 分类的影响，覆盖五个开源仓库、四个开源 LLM；示例超过 8 至 12 个后收益递减，仅改变排序就可带来最高 99% 的性能波动和最高 62% 的成本差异",
+ "topic": "LLM4SE",
+ "tags": [
+  "few-shot 提示",
+  "issue 分类",
+  "推理成本",
+  "提示设计"
+ ],
+ "objective_summary": "系统分析 few-shot 提示中示例数量、选择与排序三个维度对 GitHub issue 分类效果和提示 token 用量的影响。在五个开源仓库上用 Gemma、Llama、Mistral、Qwen 四个开源 LLM 评估多种提示配置。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "五个开源仓库、四个开源 LLM、三个维度的多种提示配置，同时测分类性能与 token 用量；摘要未给 issue 数量与统计检验",
+ "novelty": 3,
+ "novelty_note": "在 issue 分类任务上把示例数量、选择、排序与推理成本放在一起分析，属已有 few-shot 研究方向的细化",
+ "scope": "五个开源软件仓库的 GitHub issue 分类任务，模型为 Gemma、Llama、Mistral 与 Qwen",
+ "limitations": "摘要未讨论局限；仅在 GitHub issue 分类一个任务、五个仓库和四个开源 LLM 上评估",
+ "artifact": "未提及"
+}

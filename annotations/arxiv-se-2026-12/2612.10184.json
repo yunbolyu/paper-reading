@@ -1,0 +1,22 @@
+{
+ "id": "2612.10184",
+ "title_cn": "GraphToolBench：面向工具学习中顺序性图结构理解与冲突识别的 LLM 基准评测",
+ "abstract_cn": "大语言模型（LLM）发展迅速，但仍存在知识过时、推理不可靠以及与现实世界交互有限的问题。工具学习通过让模型在四个阶段调用外部工具来弥补这些缺口：任务规划、工具选择、工具调用和回复生成。现有基准主要关注最终答案的准确率，不评估中间能力，例如顺序性图结构理解（sequential graph comprehension），或工具输出与模型知识之间的定量冲突检测；它们还忽视了一次性生成对 LLM 的重要性。我们提出 GraphToolBench，这是一个覆盖全部四个工具学习阶段的综合基准，它通过提供一个由在线工具衍生的可执行 Python 函数组成的离线 Model Context Protocol (MCP) Function 库来减少实际限制。我们开发了一种名为 Conflict Potential Random Sampling (CPRS) 的采样程序，用于生成工具结果与模型知识之间分歧程度可控的工具集。基于这些工具集，我们将先进的 LLM 与人类专业知识相结合，生成符合工具学习四个阶段特点的数据。我们进一步提出 GraphToolEval，这是一个衡量顺序性图结构理解和冲突识别的多维评测套件。实证结果展示出比以往基准更深入、更细粒度的洞见。",
+ "summary_cn": "提出 GraphToolBench，覆盖任务规划、工具选择、工具调用与回复生成四个阶段，提供离线 MCP 函数库，并用 CPRS 采样控制工具结果与模型知识的分歧程度；摘要未给具体数值",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "工具调用",
+  "MCP",
+  "评测基准",
+  "知识冲突"
+ ],
+ "objective_summary": "构建覆盖工具学习四个阶段的基准 GraphToolBench 与评测套件 GraphToolEval，衡量顺序性图结构理解与冲突识别，数据由 LLM 结合人类专业知识生成。摘要称做了实证评测，未给所测模型与数值。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 2,
+ "evidence_note": "摘要只称实证结果比已有基准给出更深入、更细粒度的洞察，未给数据规模、所测模型数量与具体数值",
+ "novelty": 3,
+ "novelty_note": "在最终答案准确率之外评测顺序性图结构理解与冲突识别，并用 CPRS 采样产生分歧程度可控的工具集",
+ "scope": "针对 LLM 工具学习的四个阶段，工具来自由在线工具衍生的离线可执行 Python 函数库",
+ "limitations": "摘要未讨论局限；工具环境为离线 MCP 函数库，摘要未给所测模型范围",
+ "artifact": "未提及"
+}

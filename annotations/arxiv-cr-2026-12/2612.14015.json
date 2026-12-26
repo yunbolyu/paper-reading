@@ -1,0 +1,23 @@
+{
+ "id": "2612.14015",
+ "title_cn": "跨两代硬件与软件的主存获取方法历史评估",
+ "abstract_cn": "在数字取证和威胁狩猎中，获取桌面或服务器系统的易失性主存是一项标准流程。2016 年，Gruhn 和 Freiling 在 2010 年前后进入市场的硬件（DDR3 RAM）和软件（Windows 7）上，就原子性和完整性这两项质量标准评估了常用的获取方法（冷启动、虚拟化、DMA、内核级获取软件）。我们复现了这项原始研究，并将结果与在五年后推出的一代硬件（DDR4 RAM）和软件（Windows 10）上开展的实验进行比较。我们聚焦于内核级获取软件，结果表明硬件的改进似乎对这些标准有正面影响，而较新版本的 Windows 似乎有负面作用。我们还表明，一些内核级工具能够大幅改善其指标，而另一些的结果则明显变差。我们讨论了这些变化的可能原因，以及它们对 Windows 11 内存获取的意义，Windows 11 默认使用基于虚拟化的安全机制。",
+ "summary_cn": "复现 2016 年 Gruhn 与 Freiling 的内存获取评估，对比 DDR3/Windows 7 与 DDR4/Windows 10 两代环境：硬件改进似乎有正面影响，新版 Windows 似乎有负面影响（大幅修订版被 Digital Forensics Conference Europe 2027 录用）",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "数字取证",
+  "内存获取",
+  "Windows",
+  "复现研究"
+ ],
+ "objective_summary": "复现 2016 年关于主存获取方法原子性与完整性的评估，并在晚五年推出的 DDR4 与 Windows 10 环境上做实验，与原结果对比，重点考察内核级获取软件。",
+ "contribution_type": "复现/负面结果",
+ "evidence_strength": 3,
+ "evidence_note": "在两代软硬件间按原子性与完整性两项指标对比，以 2016 年原研究为对照；摘要未给工具数量、重复次数与统计检验",
+ "novelty": 2,
+ "novelty_note": "沿用 2016 年研究的方法与质量标准，新增内容是 DDR4 与 Windows 10 上的结果及各工具指标的变化",
+ "scope": "适用于 DDR3/Windows 7 与 DDR4/Windows 10 两代环境，重点是内核级内存获取软件",
+ "limitations": "实验针对到 Windows 10 为止的环境，对默认启用基于虚拟化的安全机制的 Windows 11，摘要只提到讨论上述变化对其内存获取的意义",
+ "artifact": "未提及",
+ "venue": "Digital Forensics Conference Europe 2027"
+}

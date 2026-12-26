@@ -1,0 +1,22 @@
+{
+ "id": "2612.19207",
+ "title_cn": "安全的调用，被破坏的契约：检测 Rust 库中对 unsafe 调用的不健全封装",
+ "abstract_cn": "Rust 开发者经常使用库 crate 构建应用程序，因此应用的内存安全依赖于这些 crate 如何实现其安全 API。当一个安全 API 调用 unsafe 函数时，该 crate 必须在安全 Rust 所允许的对其 API 的每一种使用下维护被调用函数的安全契约。不健全的封装可能使 Rust 应用面临内存错误，即使这些应用完全用安全 Rust 编写。本文提出 ruKLEE，一个用于检测 Rust crate 中对 unsafe 调用的不健全封装的全自动工具。ruKLEE 使用大语言模型（LLM）从 unsafe 函数的文档注释中提取安全契约，并将其转换为领域特定语言（DSL）。ruKLEE 在每个调用点将每条 DSL 规约中的实体映射到程序值，并生成刻画契约违反的符号约束。随后 ruKLEE 使用字段依赖引导的组合式符号执行，寻找一个安全的客户端操作序列，使其在满足该约束的状态下到达该调用。我们在 30 个 Rust crate 上评估 ruKLEE。它检测出 179 处对 unsafe 标准库函数安全契约的违反，且未报告任何误报，证明了其有效性。迄今为止，crate 维护者已修复了所检测违规中的 57 处，并确认了另外 57 处。RustSec 已在九份安全公告下接受了 33 处违规。",
+ "summary_cn": "提出全自动工具 ruKLEE，用 LLM 从文档注释提取 unsafe 函数的安全契约并译为 DSL，再以组合式符号执行检测 Rust 库对 unsafe 调用的不健全封装；在 30 个 crate 上检出 179 处违约且无误报，57 处已修复、另有 57 处已确认。",
+ "topic": "Vulnerability & Exploitation",
+ "tags": [
+  "Rust",
+  "内存安全",
+  "符号执行",
+  "安全契约"
+ ],
+ "objective_summary": "论文提出结合 LLM 契约提取与字段依赖引导的组合式符号执行的检测工具，寻找能以违约状态到达 unsafe 调用的安全客户端操作序列；在 30 个 Rust crate 上评估，并向维护者与 RustSec 报告结果。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在 30 个 crate 上检出 179 处违约且报告无误报，57 处已修复、另 57 处获确认，RustSec 以 9 份公告收录 33 处；摘要未提与其他工具的对比。",
+ "novelty": 4,
+ "novelty_note": "把文档注释中的自然语言安全契约转成 DSL 与符号约束，并用字段依赖引导的组合式符号执行生成触发违约的安全调用序列。",
+ "scope": "针对 Rust 库 crate 中对标准库 unsafe 函数的调用，结果来自所评估的 30 个 crate。",
+ "limitations": "摘要未讨论局限；契约取自 unsafe 函数的文档注释，检出结果限于标准库 unsafe 函数的契约。",
+ "artifact": "未提及"
+}

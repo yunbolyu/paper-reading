@@ -1,0 +1,22 @@
+{
+ "id": "2612.03431",
+ "title_cn": "svlang-sdk：面向模块化 VLSI 前端验证与 EDA 的零依赖多领域编译器 SDK",
+ "abstract_cn": "VLSI 前端流程在 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 和 SystemC 之间对同一颗芯片解析五次。彼此割裂的工具各自维护独立的细化（elaboration）图，缓存过时状态，并暴露不稳定的 C++ ABI 或文本转储，迫使人们编写脆弱的胶水脚本，而 IDE 和 AI agent 则卡在全芯片重新细化和兆字节级的 JSON 载荷上。我们提出 svlang-sdk，这是一个 73,892 行、零依赖的 C++23（-fno-exceptions -fno-rtti）硬件编译器主干和冻结的 C11 SDK（libsvlang_sdk_c）。五个无环分层分别为：(0) 一个 Salsa 风格的增量查询宿主（AnalysisHost/AnalysisSnapshot），具有持久性分级、提前截断、协作式取消和按 epoch 划分作用域的 arena；(1) 五个可插拔前端（SV、UPF 3.1、SystemC 3.0、SDC、RDL/IP-XACT），绑定到同一个稠密的 EntityId 图上，带有 OpenUSD 风格的叠加层和 ExplainValueSource 溯源信息；(2) 一个字级 SSA RTL 网表、不可变的 .svdb 快照、Hydra 风格的合并视图，以及感知宏的 AtomicChange 重构；(3) 一个双平面 ABI，将 39 个 C11 符号（不泄漏任何 C++ _Z* 符号）与仅头文件的 Apache Arrow C Data Interface 以及 C++23、Python、Rust 和 TypeScript 绑定配对；以及 (4) LSP 3.17、MCP 2026-07-28、DAP v1.71 和 Surfer WCP 服务器。链接 svlang-sdk 后，我们从 88,254 行的 sv++ 仿真器中删除了 16,351 行重复的前端代码，它驱动了 svlang-lint 中的 436 条 lint 规则，并在我们 159,225 行的 Rust 形式化验证器 InFormal 中隔离出一个 42,472 行的整合接缝。在 arm64 macOS 上，全部 14 个 C++23 测试套件在 Debug、ASan+UBSan、TSan 和 Release 下均通过；注释编辑在 10 us 内命中提前截断，且在 1,000 个 epoch 中 RSS 保持平稳；Arrow 在 0.9 ms 内导出 53,005 个实体（速度为 JSON 的 37.3 倍）；四个多语言小工具验证各自都控制在 150 行以内。",
+ "summary_cn": "svlang-sdk 是 73,892 行零依赖 C++23 硬件编译器 SDK，把 SV、UPF、SystemC、SDC、RDL/IP-XACT 五个前端绑定到同一实体图；接入后从 88,254 行的 sv++ 仿真器删去 16,351 行重复前端代码。",
+ "topic": "Code Analysis",
+ "tags": [
+  "硬件编译器",
+  "SystemVerilog",
+  "增量查询",
+  "EDA"
+ ],
+ "objective_summary": "给出五层无环架构：增量查询宿主、五个可插拔前端、字级 SSA RTL 网表与不可变快照、39 个 C11 符号加 Arrow C Data Interface 的双平面 ABI，以及 LSP、MCP、DAP、Surfer WCP 服务器。以接入作者自己的 sv++、svlang-lint、InFormal 和 arm64 macOS 上的测试与计时数据作验证。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "arm64 macOS 上 14 个 C++23 测试套件在四种构建下通过，另有三个自家工具的接入数据与计时；性能对照只有 JSON 导出。",
+ "novelty": 3,
+ "novelty_note": "把五种 VLSI 前端语言统一到一个增量查询宿主与同一实体图上，并提供冻结的 C11 SDK 与多语言绑定。",
+ "scope": "测试与计时在 arm64 macOS 上完成，接入对象为作者自己的 sv++、svlang-lint 与 InFormal。",
+ "limitations": "摘要未讨论局限；测试与性能数据只在 arm64 macOS 上报告，接入案例均为作者自己的工具。",
+ "artifact": "未提及"
+}

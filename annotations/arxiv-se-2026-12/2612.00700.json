@@ -1,0 +1,22 @@
+{
+ "id": "2612.00700",
+ "title_cn": "QPUTwin：面向离子阱与超导量子处理器的校准保真、面向服务的数字孪生",
+ "abstract_cn": "量子处理器以共享云服务的形式提供，因此编译、调度、排队和设备拓扑会影响用户获得的结果和响应时间。iQuantum 和 QFaaS 等资源管理框架仅用抽象属性描述处理器，而高性能模拟器不对设备、队列或服务建模。本文提出 QPUTwin，它通过一个面向开放量子汇编语言（OpenQASM）的容错且可水平扩展的服务，为七个商用量子处理单元（QPUs）提供校准保真的数字孪生。四个孪生（Quantinuum Helios、IonQ Forte、Rigetti Ankaa-3 和 IQM Emerald）使用公开发布的设备中位数，另外三个（IBM Heron r3、IBM Nighthawk 和 Google Willow）使用 IBM 和 Google 在其软件开发工具包（SDKs）中发布的逐量子比特和逐耦合器校准快照。每个孪生将电路精确编译为供应商的原生门，在设备拓扑上进行路由，应用一个复现每个已发布门保真度的噪声模型并记录每个参数是已发布的还是假设的，并在时间上调度这些门。我们将 QPUTwin 与 Qiskit Aer、qsim、Qulacs、Cirq 和 Amazon Braket 模拟器进行了比较。理想输出分布的一致性达到 1.2×10^(-14)，并且从大约十个量子比特起，QPUTwin 是最快的含噪密度矩阵引擎（单线程下速度为 Qiskit Aer 的 3.2-15 倍）。在 108 个案例中的 107 个中，QPUTwin 作业快于 IBM 和 Google 的仿真工作流（速度比的几何平均为 4.8-10.2 倍），IBM 和 Google 的孪生与供应商噪声模型的一致程度达到中位保真度差异至多 0.0014。该服务在三个编排器下每秒处理 917 个作业，并在一项十分钟测试中完成了全部 96,082 个作业，测试期间宿主机的每个虚拟 CPU（vCPU）均处于繁忙状态。",
+ "summary_cn": "QPUTwin 以容错、可水平扩展的 OpenQASM 服务提供七款商用量子处理器的校准保真数字孪生；约十量子比特起是所比较中最快的含噪密度矩阵引擎，单线程速度为 Qiskit Aer 的 3.2-15 倍。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "量子处理器",
+  "数字孪生",
+  "量子模拟器",
+  "OpenQASM"
+ ],
+ "objective_summary": "为七款商用 QPU 构建数字孪生：编译到厂商原生门、按设备拓扑路由、施加复现已公布门保真度的噪声模型并做时间调度；与 Qiskit Aer、qsim、Qulacs、Cirq 及 Amazon Braket 模拟器比较输出一致性与速度，并测试服务吞吐。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "与 Qiskit Aer 等五种模拟器对比，108 个情形中 107 个快于 IBM 与 Google 的仿真流程，十分钟测试完成 96,082 个作业；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "把设备校准数据、原生门编译、拓扑路由与调度做成服务化孪生，针对已有框架只用抽象属性描述处理器的不足。",
+ "scope": "七款商用 QPU：四款用已公布的设备中位数，三款用 IBM 与 Google 在 SDK 中发布的校准快照。",
+ "limitations": "摘要未讨论局限；四款孪生只基于已公布的设备中位数，噪声参数分为已公布与假设两类。",
+ "artifact": "公开"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.18118",
+ "title_cn": "PQ-DNS over QUIC：一项实证分析",
+ "abstract_cn": "一旦采用 NIST 新近选定的后量子数字签名算法，DNS 的安全扩展 DNSSEC 将面临「最大消息长度问题」。当使用带 TCP 回退的标准 DNS 协议时，这可能减慢解析速度，并显著提高走 TCP 的查询比例。此外，与传统 DNS 不同，互联网社区正日益倾向于加密 DNS，尤其是在解析器与权威服务器之间。鉴于这两个问题，我们研究将 DNS over QUIC（DoQ）作为后量子时代的一种解决方案。为此，我们构建了一个支持 QUIC 且确保量子安全状态的定制测试平台。随后，我们将测试平台部署在 AWS 的不同地理位置上，模拟真实世界的 DNS 基础设施，并在不同设置和模式下进行了全面的数据收集与分析。我们的研究表明，带 0-RTT 的 DoQ 相比带 TCP 回退的标准 DNS 具有优势，当 DNSSEC 中使用混合签名时，解析速度快 43-57%。类似地，使用 UDP-DoQ 时，采用混合签名的解析时间与经典签名或原始 DNS（即不带 DNSSEC）下观测到的结果相差保持在 4 - 5 ms 以内。这表明就解析时间而言，DoQ 在后量子时代是有效的。然而，这一优势伴随着 CPU 开销，其部分原因可能是经由 QUIC 的解析更快。还需要进一步研究以查明确切原因，并设计适当的补救措施来优化 CPU 使用。",
+ "summary_cn": "在 AWS 多地部署支持 QUIC 的量子安全测试床，实测后量子 DNSSEC 下的 DoQ：采用混合签名时，0-RTT 的 DoQ 比带 TCP 回退的标准 DNS 解析快 43-57%，但带来 CPU 开销。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "后量子迁移",
+  "DNSSEC",
+  "DNS over QUIC",
+  "性能测量"
+ ],
+ "objective_summary": "论文研究用 DNS over QUIC 应对后量子签名给 DNSSEC 带来的消息尺寸问题。作者搭建支持 QUIC 的定制测试床并部署到 AWS 的不同地理位置，在多种设置与模式下采集并分析数据。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "在 AWS 不同地理位置部署测试床，以带 TCP 回退的标准 DNS、经典签名和无 DNSSEC 的 DNS 为对照；查询规模与统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "把 DoQ 作为后量子 DNSSEC 消息尺寸问题与加密 DNS 需求的共同解法做实测，属已有协议的组合评估。",
+ "scope": "结论来自部署在 AWS 上模拟真实 DNS 基础设施的定制测试床，主要数字对应 DNSSEC 使用混合签名的情形。",
+ "limitations": "作者指出解析时间优势伴随 CPU 开销，确切原因尚未查明，需进一步研究并设计优化办法。",
+ "artifact": "未提及"
+}

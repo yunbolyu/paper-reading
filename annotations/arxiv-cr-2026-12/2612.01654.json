@@ -1,0 +1,22 @@
+{
+ "id": "2612.01654",
+ "title_cn": "DNSSEC 安全孤岛是否是一个实际问题？用于信任恢复的传输层回退机制",
+ "abstract_cn": "在 DNSSEC 中，断裂的信任链会造成「安全孤岛」。在这种情况下，由于委派签名者（DS）记录缺失或无效，名称服务器能够认证自己的数据，却无法与 DNS 层次结构中的上级或下级建立信任。这凸显了在启用 DNSSEC 的查询解析中需要有效的回退机制。本文首先实现了 DNS-over-TLS (DoT) 回退，它使解析器在缺少有效 DS 记录时能够安全地连接到权威名称服务器，并验证与 IP 绑定的证书。然后，我们提出并实现了一种 DNS-over-QUIC 回退，它使用 QUIC 传输协议实现更快、更高效、更安全的传输。对于这两种机制，我们详细说明了信令、握手和验证过程，然后在多种场景下测量延迟和网络负载，以比较它们的开销。我们的实现表明，与基于 TLS 的回退相比，基于 QUIC 的回退显著降低了解析延迟。",
+ "summary_cn": "针对 DNSSEC 信任链断裂形成的「安全孤岛」，实现 DNS-over-TLS 回退，并提出和实现 DNS-over-QUIC 回退；测量显示基于 QUIC 的回退解析延迟低于基于 TLS 的回退",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "DNSSEC",
+  "DNS-over-QUIC",
+  "DNS-over-TLS",
+  "信任链"
+ ],
+ "objective_summary": "在 DS 记录缺失或无效时，让解析器经 TLS 或 QUIC 连接权威域名服务器以恢复信任，并说明信令、握手与验证流程；在多个场景下测量两种回退的延迟与网络负载。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "实现了 TLS 与 QUIC 两种回退，并在多个场景下对比延迟与网络负载；摘要未给测试规模与具体数值",
+ "novelty": 3,
+ "novelty_note": "在 DNS-over-TLS 回退之外提出并实现基于 QUIC 的回退，用于 DNSSEC 信任链断裂时恢复信任",
+ "scope": "适用于 DS 记录缺失或无效、且解析器可经 TLS 或 QUIC 连接权威域名服务器的 DNSSEC 解析",
+ "limitations": "摘要未讨论局限；延迟对比只在基于 TLS 与基于 QUIC 的两种回退之间进行",
+ "artifact": "未提及"
+}

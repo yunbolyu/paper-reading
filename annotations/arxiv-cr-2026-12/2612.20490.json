@@ -1,0 +1,23 @@
+{
+ "id": "2612.20490",
+ "title_cn": "S-SURE：从带噪机器遗忘中恢复多个被遗忘样本",
+ "abstract_cn": "机器遗忘通过按请求从已部署模型中移除敏感训练数据的影响，来支持被遗忘权。然而，攻击者可以利用遗忘产生的痕迹来重建被遗忘的数据，这些痕迹包括近似遗忘中的检查点更新，以及精确预言机设定下由梯度导出的聚合信号。现有的遗忘反演攻击难以应对批量删除，因为每个样本的贡献被聚合在一起，而近似误差和表示漂移又进一步降低了恢复效果。我们提出 S-SURE，这是一种遗忘反演攻击，它把多样本恢复表述为带噪盲源分离问题。S-SURE 应用 ICA 来分离每个样本的特征贡献，并在有效解混算子上使用 Frobenius 正则项，从经验上稳定优化，这体现在所评估的近似检查点和精确预言机两种情形下下游重建更一致。在 CIFAR10、CIFAR100 和 STL10 基准数据集上，使用 FC、ConvNet 和 ResNet18 架构，S-SURE 能对最多 32 的删除批大小实现逐源恢复，不过 ConvNet 和 ResNet18 的像素保真度有限。在精确预言机情形下，相对最强基线，它在 FC、ConvNet 和 ResNet18 上的平均相对 PSNR 提升分别为 77.6%、33.3% 和 14.7%；在近似遗忘下分别为 75.3%、23.5% 和 10.0%。在我们的实验中，Frobenius 正则化带来最高 6.72 dB 的绝对 PSNR 增益。",
+ "summary_cn": "提出 S-SURE，将批量遗忘后的多样本恢复建模为带噪盲源分离，用 ICA 分离每样本贡献并加 Frobenius 正则；可在删除批大小至多 32 时逐源恢复，精确 oracle 下 FC 平均相对 PSNR 比最强基线高 77.6%（AAAI'27）。",
+ "topic": "Privacy",
+ "tags": [
+  "机器遗忘",
+  "数据重建攻击",
+  "盲源分离",
+  "被遗忘权"
+ ],
+ "objective_summary": "利用近似遗忘的检查点更新与精确 oracle 设定下的聚合梯度信号，用 ICA 加 Frobenius 正则重建被删除样本；在 CIFAR10、CIFAR100、STL10 与 FC、ConvNet、ResNet18 上与最强基线比较 PSNR。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "三个数据集、三种架构、两种遗忘设定，与最强基线比较 PSNR，并报告 Frobenius 正则带来的绝对 PSNR 增益（最高 6.72 dB）；统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "把批量遗忘反演表述为带噪盲源分离问题，以处理多样本贡献被聚合的情形。",
+ "scope": "CIFAR10、CIFAR100、STL10 上的 FC、ConvNet、ResNet18，删除批大小至多 32，近似与精确 oracle 两种设定。",
+ "limitations": "作者指出 ConvNet 与 ResNet18 上像素保真度有限；正则的稳定作用是经验性的。",
+ "artifact": "未提及",
+ "venue": "AAAI 2027"
+}

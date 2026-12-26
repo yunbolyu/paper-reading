@@ -1,0 +1,22 @@
+{
+ "id": "2612.36579",
+ "title_cn": "FINALE：以终点锚定重放为端到端 Web agent 重建局部监督",
+ "abstract_cn": "端到端 Web 开发需要实现并集成相互依赖的功能。完整的教师轨迹既展示了局部实现，也展示了整体开发过程。我们研究来自现有教师演示的更显式局部监督，能否在仅用完整轨迹训练的基础上进一步提升端到端性能。识别这些局部任务很困难，因为对文件的反复修订留下了多个候选终点，而局部目标和动作边界仍未被标注。我们提出 FINALE，它以保留下来的文件状态和成功的构建作为可观测的终点锚点来重建这些任务。它包含两个重建工作流：ArtifactReplay 将对交付项目中所保留的共享功能有贡献的文件历史归为一组，而 BuildReplay 则提取以成功构建结束的编辑阶段。对每个单元，FINALE 恢复仓库的先前状态，根据记录的目标证据合成局部查询，并将有终点支持的教师动作用作模型的监督。我们将这些单元与完整轨迹混合用于训练。在 ArtifactsBench 和 Cookie-Bench 的 Web 与 Game 子集上，FINALE 将 Qwen3.5-35B-A3B-Base 提升到 47.29 的平均分，超过其官方后训练版本 17.2%。应用于 Qwen3.6-27B 时，它将分数从 40.73 提高到 62.22，与 DeepSeek-V4-Pro 相当。在相同的教师轨迹上训练时，FINALE 在两个骨干模型上分别比完整轨迹训练高出 3.79 分和 3.29 分，同时超过中间重放和同目标重加权。",
+ "summary_cn": "提出 FINALE，以保留的文件状态和成功构建为锚点，从教师轨迹中重建局部监督用于训练端到端 Web 开发 agent，在 ArtifactsBench 与 Cookie-Bench 的 Web 与 Game 子集上使 Qwen3.6-27B 得分从 40.73 升至 62.22，并优于只用完整轨迹训练",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "Web 开发 agent",
+  "轨迹重放",
+  "局部监督",
+  "模型微调"
+ ],
+ "objective_summary": "FINALE 包含 ArtifactReplay 与 BuildReplay 两个重建流程，为每个单元恢复仓库前置状态、合成局部查询，并与完整轨迹混合训练。在 ArtifactsBench 和 Cookie-Bench 的 Web 与 Game 子集上用两个 Qwen 骨干模型评估，对照完整轨迹训练、中间重放和同目标重加权。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "两个骨干模型、两个基准，对照完整轨迹训练、中间重放与同目标重加权；摘要未给训练数据规模与统计检验",
+ "novelty": 4,
+ "novelty_note": "以最终保留的文件状态和成功构建作为可观测终点锚，从未标注边界的教师轨迹中重建局部任务",
+ "scope": "适用于端到端 Web 开发，骨干为 Qwen3.5-35B-A3B-Base 与 Qwen3.6-27B，基准为 ArtifactsBench 与 Cookie-Bench",
+ "limitations": "摘要未讨论局限；仅在两个 Qwen 骨干模型以及 ArtifactsBench 与 Cookie-Bench 上评估",
+ "artifact": "未提及"
+}

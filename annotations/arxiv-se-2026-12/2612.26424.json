@@ -1,0 +1,22 @@
+{
+ "id": "2612.26424",
+ "title_cn": "在机器码层面形式化验证 Signal 的安全性",
+ "abstract_cn": "形式化验证是一种保证软件正确性的方法，即用数学方式证明程序满足逻辑规约。虽然该方法提供严格的保证，但历来难以扩展到真实世界的软件。本文表明，基于 AI 的数学推理进展有助于克服这一障碍。我们引入 AlphaProof Code，在这一框架中，人类与 AI agent 协作在 Lean 证明助手中编写数学规约，自主 agent 编写经机器检查的证明。我们使用 AlphaProof Code 验证了 libsignal（Signal 消息协议的参考实现）编译后机器码的关键安全属性。这些证明包含约 400 万行 Lean 代码，依托约 15,000 行经人工审查的 Signal 专用规约，以及一个可复用的 15,000 行 Arm 机器码语义形式化。这是针对一个广泛部署的密码学实现未经修改的编译代码的首批安全证明，并表明当代 AI agent 能够将真实世界软件一直验证到机器码层面。",
+ "summary_cn": "提出人与 AI agent 协作写 Lean 规约、由 agent 自主写机器检查证明的框架 AlphaProof Code，验证了 libsignal 编译后机器码的关键安全性质，证明约 400 万行 Lean，依托约 1.5 万行经人工审查的规约。",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式化验证",
+  "Lean",
+  "机器码验证",
+  "Signal 协议"
+ ],
+ "objective_summary": "提出人机协作编写规约、agent 自主编写证明的验证框架，并应用于 Signal 协议参考实现 libsignal 的编译后机器码；结果由 Lean 机器检查，另含 1.5 万行可复用的 Arm 机器码语义形式化。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "约 400 万行经机器检查的 Lean 证明，针对真实部署的 libsignal 机器码；只有一个验证对象，对照基线摘要未给。",
+ "novelty": 5,
+ "novelty_note": "作者称这是对广泛部署的密码实现未经修改的编译后代码给出的首批安全证明。",
+ "scope": "针对 libsignal 编译后机器码的关键安全性质，依托人工审查的规约与 Arm 机器码语义形式化。",
+ "limitations": "摘要未讨论局限；仅报告 libsignal 一个对象，且证明依托约 1.5 万行经人工审查的规约。",
+ "artifact": "公开"
+}

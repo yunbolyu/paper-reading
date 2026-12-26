@@ -1,0 +1,23 @@
+{
+ "id": "2612.06816",
+ "title_cn": "相同的运行，不同的赢家：步数限制排行榜可能选错编码 agent",
+ "abstract_cn": "编码 agent 排行榜在步数限制下比较模型，其图表通过从一次较长的运行中读取较短限制下的结果，来估计每个模型在更少步数下的得分。SWE-bench 排行榜的图表仅当 agent 在该步数内提交了通过的答案时，才将任务计为在该限制下已解决（仅按完成计分）。但步数用尽的 agent 仍会留下代码，而这些代码往往已经通过了隐藏测试。我们改为对它进行评分（停止状态得分）。在一项预注册的测试中，我们在 150 个留出的 SWE-bench Verified 任务上、在两种 agent harness 下，让 GPT-5.4-mini 和 MiniMax-M3 在真实的 30 步限制处停止，并对相同的运行用两种方式计分。两种分数指向相反的赢家：仅按完成计分使 GPT-5.4-mini 领先 22 和 32 个百分点，而按运行留下的代码计分则使 MiniMax-M3 领先 13 和 20 个百分点。全部四个 95% 区间都不包含零，且预注册的关于两种分数不同的检验在两种 harness 上都得到证实。事后分析显示，在剔除 MiniMax-M3 读取了代码的外部副本的 93 个任务后，这一翻转依然存在。在五个模型的长时运行中，仅按完成计分在 10 步时低估了每一个模型，在 terminus-2 上低估 16-52 个百分点，并且如预注册所述，步数限制本身会改变这对模型的排序。我们的测量系统 CURVE（Cap-Unaware Replay for Validated Evaluation，面向经验证评估的上限无感知重放）在每一步之后对仓库做快照或重放日志，从而一次长时运行即可给出每个更小限制下的停止状态得分；它在四个模型-harness 单元格中的三个与真实的 30 步运行一致，代价是 agent 的容器时间额外增加三分之一。建立在仅按完成计分之上的排名可能为给定预算选错模型；在运行停止处评分则给出预算受限的部署实际得到的排名。",
+ "summary_cn": "预注册实验在 150 个 SWE-bench Verified 留出任务上把 GPT-5.4-mini 与 MiniMax-M3 停在 30 步：在两个 harness 上，只计完成的评分让前者领先 22 和 32 个百分点，按停止时遗留代码评分则后者领先 13 和 20 个百分点。（AAAI 2027 Workshop）",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent 评测",
+  "步数上限",
+  "SWE-bench",
+  "排行榜效度"
+ ],
+ "objective_summary": "提出按运行停止时遗留代码判分的 stopped-state 评分，与 SWE-bench 排行榜图表所用的 completion-only 评分对比：在预注册实验中，对 150 个 SWE-bench Verified 留出任务、两个 agent harness 下真实 30 步上限的同一批运行按两种方式评分；另给出在每步后快照仓库或重放日志的测量系统 CURVE，并分析五个模型的长运行。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "预注册检验，150 个留出任务、两个模型、两个 harness，四个 95% 区间均不含零；另有五个模型的长运行分析。",
+ "novelty": 4,
+ "novelty_note": "指出步数上限下只计完成的评分与按停止状态评分可能给出相反的胜者，并用一次长运行得到各更小上限下的得分。",
+ "scope": "主结论在 SWE-bench Verified 的 150 个留出任务、30 步上限、两个模型与两个 harness 下成立。",
+ "limitations": "CURVE 在四个模型-harness 组合中有三个与真实 30 步运行吻合；剔除 93 个任务后的稳健性检查属事后分析。",
+ "artifact": "未提及",
+ "venue": "AAAI 2027 Workshop"
+}

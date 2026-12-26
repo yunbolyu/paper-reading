@@ -1,0 +1,22 @@
+{
+ "id": "2612.04403",
+ "title_cn": "用 harness 还是微调？面向 Qiskit 到 CUDA-Q 移植的经执行验证的 agent",
+ "abstract_cn": "先前一项研究发现，为 Qiskit 到 CUDA-Q 翻译而微调的小型开放模型与 4-shot 提示打平，且没有模型能翻译 27 个真实 QED-C 内核中的任何一个。我们考察 agent harness（即让模型运行代码并检查结果的循环）是否是微调的一种替代方案、哪些部分起作用、每种选择的代价如何，以及何时应两者并用。在使用相同的基于执行的验证器（仅当内核与 Qiskit 参考态匹配时才算正确）时，一个激活参数为 3B 的混合专家模型（Nemotron Cascade 2 30B-A3B）配合完整 harness 在 60 个任务上达到 97% [89-99]，在全部 640 个任务上达到 93.8%，而单次尝试则为 0%。起作用的是 API 知识和循环内验证；仅做运行检查的弱验证器保留了大部分增益。未经工具使用后训练的模型无法从该循环中获益（稠密的 4B/7B；Llama 4 Scout，激活参数 17B）。一个微调过的 7B 代码模型在该样本上以五分之一的计算量与 harness 持平，但在未见过的风格（80% 对 90.5%）和真实 QED-C 内核（harness 在其上达到 63-100%）上下降。由验证器把关的级联（先用微调的 7B，仅在被拒绝时才用 harness）在全部 640 个任务上达到 98.9%，比任一系统单独使用高 5 个百分点，而计算量为 harness 的三分之一。将所有提示从葡萄牙语译为英语，在 60 个任务上未使任何结果发生显著变化。如何选择取决于基座模型能否利用该循环，以及输入偏离训练数据的程度。",
+ "summary_cn": "比较 agent harness 与微调在 Qiskit 到 CUDA-Q 移植上的效果：3B 激活参数的 Nemotron Cascade 2 配完整 harness 在全部 640 个任务上达 93.8%（单次尝试为 0%），验证器把关的级联达 98.9%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "量子代码迁移",
+  "微调对比",
+  "执行验证"
+ ],
+ "objective_summary": "用同一个基于执行的验证器（核与 Qiskit 参考态一致才算正确），在 60 个任务样本、全部 640 个任务和真实 QED-C 核上比较 agent harness、微调的 7B 代码模型以及「先微调模型、被拒才走 harness」的级联，并考察 harness 各部分的作用、计算成本以及未经工具使用后训练的模型的表现。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "60 个任务样本（97%，区间 89-99）与全部 640 个任务，多个模型与 harness 组成对照，含未见风格与真实 QED-C 核；任务限于一种移植方向。",
+ "novelty": 3,
+ "novelty_note": "是此前微调研究的后续，在同一任务上把执行验证的 agent harness 与微调对照，并给出验证器把关的级联方案。",
+ "scope": "Qiskit 到 CUDA-Q 的翻译，640 个任务与 QED-C 核；Nemotron Cascade 2 30B-A3B、微调 7B 代码模型、稠密 4B/7B 与 Llama 4 Scout。",
+ "limitations": "摘要未讨论局限；仅在 Qiskit 到 CUDA-Q 移植上评估，部分比较只基于 60 个任务的样本。",
+ "artifact": "公开"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.09296",
+ "title_cn": "超越二分法：异构计算时代 CISC 与 RISC 架构的批判性综述及一个决策框架提案",
+ "abstract_cn": "CISC/RISC 之分仍是计算机体系结构教学与应用的关键部分，但二者准确预测高性能应用中性能、能效和安全性的能力如今正受到挑战。本综述汇集证据，以判断在 ISA、微体系结构、软件生态和系统层面是否存在有意义的 CISC-RISC 差异，以及它在何时与架构选型决策相关。本批判性/叙述性（非 PRISMA）综述检索了 IEEE Xplore、ACM Digital Library、Scopus、Web of Science、ScienceDirect、SpringerLink 和 USENIX（截至 2026 年 10 月 29 日），并补充了制造商手册和引文追踪。筛选由一名评审者完成，边界案例由小组裁定，检索与筛选数量根据日志重建而未经 PRISMA 审计，纳入的来源按证据质量评分标准进行评价。各种 CISC 和 RISC 设计的微体系结构非常相似：x86 将复杂指令解码为更简单的指令，然后乱序执行，而 ARM 和 RISC-V 同样采用激进的乱序推测执行设计。虽然性能和能耗的差异大部分来自微体系结构层面的考量而非 ISA，但 ISA 层面的差异仍在代码密度、安全漏洞和软件生态成熟度上表现出可测量的、依赖于上下文的差别。",
+ "summary_cn": "对 CISC 与 RISC 架构做批判性叙述式（非 PRISMA）综述并提出决策框架：性能与能耗的差异多数来自微架构而非 ISA，但 ISA 层差异在代码密度、安全漏洞与软件生态成熟度上仍有可测、依赖情境的影响。",
+ "topic": "Other",
+ "tags": [
+  "CISC 与 RISC",
+  "计算机体系结构",
+  "叙述式综述",
+  "决策框架"
+ ],
+ "objective_summary": "在 IEEE Xplore、ACM Digital Library、Scopus、Web of Science、ScienceDirect、SpringerLink 与 USENIX 上检索（截至 2026 年 10 月 29 日），辅以厂商手册与引文追溯，从 ISA、微架构、软件生态与系统四个层面汇总 CISC 与 RISC 是否存在有意义差异的证据，并用证据质量量表评估纳入的文献。",
+ "contribution_type": "综述/系统性文献回顾",
+ "evidence_strength": 2,
+ "evidence_note": "叙述式非 PRISMA 综述，筛选由一名评审完成、边界案例由小组裁定；纳入文献的数量摘要未给。",
+ "novelty": 2,
+ "novelty_note": "属对已有文献证据的整理与归纳；标题所称的决策框架，摘要未展开其内容。",
+ "scope": "结论基于截至 2026 年 10 月 29 日检索到的文献与厂商手册，涉及 x86、ARM 与 RISC-V。",
+ "limitations": "作者自陈为非 PRISMA 综述，筛选由一名评审完成，检索与筛选数量由日志重建、未经 PRISMA 审计。",
+ "artifact": "未提及"
+}

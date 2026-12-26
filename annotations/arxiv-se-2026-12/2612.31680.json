@@ -1,0 +1,22 @@
+{
+ "id": "2612.31680",
+ "title_cn": "NVIDIA Alpamayo2-Edge-Robotics 能取代 Nav2 吗？测试用于室内导航的视觉-语言-动作模型的经验教训",
+ "abstract_cn": "视觉-语言-动作（VLA）模型旨在直接根据 RGB 观测和自然语言指令引导自主机器人，而无需预先构建的地图。NVIDIA 最近推出了 Alpamayo 2 Edge for Robotics，并报告了在室内路线跟随和目标物体导航基准上的出色结果。然而，在贴近实际的机器人设置中将基础 VLA 导航与传统模块化技术栈进行比较的独立闭环评估仍然有限。为此，本文对零样本 Alpamayo、外加反应式 LiDAR 安全防护层的 Alpamayo（Alpamayo + shield）以及模块化的 ROS 2 Nav2 基线进行了实证比较，涵盖两种足式机器人（Unitree G1 人形机器人和 Unitree Go2 四足机器人）、两个仿真器（MuJoCo 和 NVIDIA IsaacSim）、两栋重建建筑、六条路线和五种未建图的障碍场景，共 540 次闭环仿真，其中包括 360 次默认相机运行和 180 次 G1 相机配置运行。在默认相机和 0.60m 无碰撞判据下，Nav2 取得 76.7% 的成功率且零摔倒，而 Alpamayo 仅达到 6.7%，并在 70.8% 的运行中发生碰撞。加上 Nav2 的反应式 LiDAR 防护层后结果变得更差，成功率降至 4.2%，同时碰撞和摔倒增加。将 G1 相机调整为与 Alpamayo 基准设置一致后，成功率从 8.3% 提高到 43.3%，仍低于 Nav2（70.0%），将到达半径放宽至最大 5.0m 也得出相同结论。这些结果表明，在所评估的已建图室内路线上模块化导航更占优，也展示了总体成功率如何掩盖性能倒退、物理碰撞以及对部署配置的敏感性。",
+ "summary_cn": "在 540 次闭环仿真中比较零样本 Alpamayo、加 LiDAR 安全护盾的 Alpamayo 与 ROS 2 Nav2 的室内导航：默认相机、0.60 m 无碰撞标准下，Nav2 成功率 76.7%，Alpamayo 为 6.7%，加护盾后降至 4.2%。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "机器人导航",
+  "VLA 模型",
+  "ROS 2 Nav2",
+  "闭环仿真"
+ ],
+ "objective_summary": "对零样本 Alpamayo、Alpamayo 加反应式 LiDAR 护盾和模块化 Nav2 基线做实证比较，覆盖两种足式机器人、两个仿真器、两栋重建建筑、六条路线和五个未建图障碍场景，共 540 次闭环仿真，其中 180 次为 G1 相机配置实验。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "540 次闭环仿真，跨两种机器人、两个仿真器、两栋建筑和六条路线，有 Nav2 基线并检验相机配置与到达半径；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在较贴近实际的机器人设置中，对基础 VLA 导航与传统模块化栈做独立闭环对比，作者称此类评估仍有限。",
+ "scope": "限于 Unitree G1 与 Go2、MuJoCo 与 IsaacSim 仿真、两栋重建建筑中所评估的已建图室内路线。",
+ "limitations": "结论只针对所评估的已建图室内路线，且全部为仿真；Alpamayo 只以零样本方式使用。",
+ "artifact": "未提及"
+}

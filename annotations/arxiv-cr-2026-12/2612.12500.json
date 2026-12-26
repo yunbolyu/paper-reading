@@ -1,0 +1,22 @@
+{
+ "id": "2612.12500",
+ "title_cn": "Rosetta：基于差分执行的二进制反编译强化学习",
+ "abstract_cn": "LLM 反编译精化器将带噪声的静态反编译器伪代码改写为更整洁的 C 代码，然而用监督交叉熵或稀疏单元测试训练的模型常常无法在经验证器测试的行为上达成一致、会幻觉出符号，并悄无声息地抹除内存安全漏洞（崩溃缺失，Crash Absence）。我们提出 Rosetta，这是一个基于 Inkling-2-Mini 的 3.4B 激活参数、rank-32 LoRA 模型家族（Rosetta、零思考的 Rosetta-Fast，以及使用相同权重的可选盲修复循环 Rosetta-Repair），它以免费的 Ghidra 12.2 输出为输入，经由四阶段强化学习（GSPO、特权教师 Decomp-SDPO 和 KL 锚定 GSPO）在 5,908 个任务上训练，我们的审计未在其中检测到重复或近似重复的行。每条 rollout 都在 bubblewrap 沙箱内由一个四关验证器评分，该验证器结合了差分模糊测试、AddressSanitizer/UBSan、显式的崩溃一致性（Crash Parity）、以行为为门控的可读性，以及基于 AST 的反臆造检查。在 HumanEval-Decompile Track B 上，Rosetta 的输出在剥离符号的二进制文件上通过重执行测试的比例为 85.37%，而同一骨干模型在后训练之前使用相同提示和推理投入设置时为 76.83%，同时生成的词元减少 62%。在更高的投入设置下，它在 Track B 上达到 86.59% 的重执行率，在八个基准（N = 1,481）的差分模糊测试上达到 81.09% 的精确一致率。在涵盖 169 个函数的 454 个分布外构建上，它达到 91.41%，比基础模型提高 3.74 个百分点（配对、按函数聚类的 95% CI：0.66-6.77 个百分点），并在独立的 Qwen3.8-27B 安全审计器下产出 78/108 个经 ASan 验证的可实际触发的 PoC（为原始 Ghidra 的 3.39x）。在利用来自二进制文件的反馈进行最多两轮修复后，同一模型在全部八个基准上达到 90.48%，在分布外构建上达到 95.59%，且无需访问真实函数签名。",
+ "summary_cn": "Rosetta 以差分执行等四道关卡的验证器做强化学习，训练 LLM 改写 Ghidra 伪代码；在 HumanEval-Decompile Track B 的去符号二进制上重执行通过率为 85.37%，后训练之前的同一骨干为 76.83%，生成词元少 62%",
+ "topic": "AI for Security",
+ "tags": [
+  "二进制反编译",
+  "强化学习",
+  "差分模糊测试",
+  "LLM"
+ ],
+ "objective_summary": "在 Inkling-2-Mini 上训练 LoRA 系列模型 Rosetta，用四阶段强化学习和沙箱内的四关卡验证器改进 Ghidra 伪代码的改写。在 HumanEval-Decompile Track B、八个基准（N=1,481）和 454 个分布外构建上评估。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "八个基准共 1,481 例，另有 454 个分布外构建（169 个函数）；在 Track B 与分布外构建上与后训练之前的骨干对照，其中分布外构建的提升给出按函数聚类的配对 95% 置信区间",
+ "novelty": 3,
+ "novelty_note": "把差分模糊测试、消毒器、崩溃一致性与反臆造检查合成强化学习奖励，用于反编译结果改写",
+ "scope": "以 Ghidra 12.2 输出为输入、改写为 C 代码，基于 Inkling-2-Mini 骨干，在八个基准与 454 个分布外构建上评估",
+ "limitations": "摘要未讨论局限；训练输入限于 Ghidra 12.2 的输出，训练骨干只有 Inkling-2-Mini",
+ "artifact": "公开"
+}

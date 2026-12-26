@@ -1,0 +1,23 @@
+{
+ "id": "2612.01482",
+ "title_cn": "SpecBridge：为形式化规约合成任务学习自然语言形式化计划",
+ "abstract_cn": "LLM 如今能生成大量可用代码，但形式化验证只能对照规约来认证它，而在实践中，预期的规约通常只以非形式化的自然语言注释形式存在。我们研究形式化规约合成：给定一条自然语言需求和一个固定的形式化签名，合成关于预期输入输出关系的 Lean 规约。LLM 直接翻译会在一步之中隐式地做出形式化选择，例如关系形状、守卫作用域和集合语义，往往产生看似合理但约束不足的规约。我们提出 SpecBridge，它在生成 Lean 之前引入一种学习得到的中间表示，即自然语言形式化计划（NLFP）。固定的 NLFP 语法为每个形式化选择提供一个显式槽位（例如可靠性、覆盖性和重数义务）；所学习的是编写和读取 NLFP 的提示词中可复用的形式化指令。学习这些指令在两个方面缺乏监督。由于不存在计划标注，计划通过重建来监督：参考规约被编码为 NLFP，再由一个共享解码器解码回来，因此只有当能够从计划重建出参考规约时，该计划才算充分。规约之间的等价性很少可证明，因此 SpecBridge 在从规范程序导出的测试用例上近似衡量与参考规约的语义相似度：确认（validation）反馈将规约作为可执行的前置/后置条件检查来运行，验证（verification）反馈则使用 Lean 证明来检查它接受正确输出并拒绝被破坏的输出。在 CLEVER 上，SpecBridge 在 LLM 评判的规约对齐度以及确认通过率和验证通过率上分别比 few-shot + CoT 提高了 6.1、15.2 和 28.4 个百分点，且其学到的提示词可迁移到不同的 LLM 后端以及 VERINA。",
+ "summary_cn": "SpecBridge 在生成 Lean 规约前引入学习得到的中间表示 NLFP（自然语言形式化计划）；在 CLEVER 上相对 few-shot + CoT，LLM 判定的规约对齐、validation 与 verification 通过率分别提高 6.1、15.2、28.4 个百分点。（NeurIPS 2026）",
+ "topic": "Code Analysis",
+ "tags": [
+  "形式化规约合成",
+  "Lean",
+  "autoformalization",
+  "提示学习"
+ ],
+ "objective_summary": "任务是给定自然语言需求和固定的形式签名合成 Lean 规约；方法用固定语法的 NLFP 给每个形式化选择一个显式槽位，学习的是写入和读取 NLFP 的提示里可复用的形式化指令，监督来自重建（参考规约编码成 NLFP 再解码回去）以及在规范程序导出的测试用例上的 validation 与 verification 反馈。在 CLEVER 上与 few-shot + CoT 比较，并测试学到的提示跨 LLM 后端以及到 VERINA 的迁移。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 CLEVER 上与 few-shot + CoT 对比三项指标，并报告跨 LLM 后端及到 VERINA 的迁移；样本规模与统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "在自然语言与 Lean 规约之间加入固定语法的中间计划，并在没有计划标注的情况下以重建作为监督来学习提示指令。",
+ "scope": "结论限于 CLEVER 与 VERINA、给定固定形式签名的 Lean 规约合成，以及所测的 LLM 后端。",
+ "limitations": "摘要未讨论局限；规约对齐由 LLM 判定，语义相似度靠测试用例近似而非等价性证明。",
+ "artifact": "未提及",
+ "venue": "NeurIPS 2026"
+}

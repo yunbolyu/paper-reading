@@ -1,0 +1,23 @@
+{
+ "id": "2612.29125",
+ "title_cn": "CuVerFlo：用于生成经形式化验证的 Rust CUDA 内核的 agentic harness",
+ "abstract_cn": "Rust 正越来越多地用于开发 CUDA 内核。实现这些内核需要大量工程投入，这促使人们使用大语言模型 (LLM) 编码 agents。然而，agent 生成的内核中的缺陷可能悄无声息地破坏数值结果，这在模型训练中是一个严重风险。因此，我们致力于形式化验证 agent 生成的 Rust CUDA 内核满足其规约。Verus 是完成这一任务的自然选择，但验证这些内核需要对其单精度算术和并行执行进行建模。此外，agents 可能绕过证明义务，编译后的内核也可能偏离所建模的行为。为应对这些挑战，我们提出了 CuVerFlo，一个 agentic harness，它将 kfloat（一个由受信任浮点公理构成的库）与一个受信任的 GPU 执行模型相结合。该 harness 利用 Verus 的反馈引导 agent 改进内核及其证明，拒绝对规约的更改和未经授权的假设，扫描编译后的并行线程执行 (PTX) 代码中的不兼容指令，并在 GPU 上运行经过验证的内核，将其输出与经过验证的预言进行比较。我们在涵盖五个操作组的 30 个 Rust CUDA 内核任务上，用前沿 agents 对 CuVerFlo 进行了评估。在每个任务的验证器调用预算固定的情况下，最佳 agent 解决了全部任务，生成的内核经过形式化验证，并通过了旨在捕捉奖励投机 (reward hacking) 的强化测试。",
+ "summary_cn": "提出 CuVerFlo，一个让 agent 生成经形式化验证的 Rust CUDA 内核的 harness，结合浮点公理库 kfloat 与可信 GPU 执行模型；在 30 个内核任务上，固定验证器调用预算下最好的 agent 解出全部任务（LLM4Code 2027）。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "agent harness",
+  "形式化验证",
+  "Rust CUDA",
+  "Verus"
+ ],
+ "objective_summary": "构建 agentic harness，用 Verus 反馈引导 agent 改进内核及其证明，拒绝规约改动与未授权假设，扫描编译后的 PTX 代码，并在 GPU 上将输出与经过验证的预言比对。用前沿 agent 在涵盖五类操作的 30 个 Rust CUDA 内核任务上评估。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在五类操作的 30 个内核任务上评估前沿 agent，并用旨在发现奖励作弊的强化测试检查；摘要未给 baseline 对照与统计检验。",
+ "novelty": 4,
+ "novelty_note": "将可信浮点公理库、GPU 执行模型、防绕过证明义务的检查与 PTX 扫描合为一体，面向 agent 生成的 Rust CUDA 内核。",
+ "scope": "五类操作共 30 个 Rust CUDA 内核任务，使用 Verus 验证与前沿 agent，每个任务的验证器调用预算固定。",
+ "limitations": "摘要未讨论局限；仅在 30 个内核任务上评估，验证依赖可信的浮点公理与 GPU 执行模型。",
+ "artifact": "未提及",
+ "venue": "LLM4Code 2027"
+}

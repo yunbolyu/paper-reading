@@ -1,0 +1,22 @@
+{
+ "id": "2612.07731",
+ "title_cn": "先生成，再一起修：开源的一种未来？来自挖掘 ArtCraft agentic 开发过程的洞见",
+ "abstract_cn": "ArtCraft 是一个开源项目，其中一个小型核心团队使用编码 agent 构建了广泛使用的商业应用的复刻版。在论坛和科技媒体报道之后，数百名外部贡献者加入，其中许多人自己也在使用 agent。我们挖掘了前 13 个应用的 GitHub 仓库，将贡献分为内部或外部、agentic 或非 agentic，识别缺陷修复，并将这些应用与 AI 时代之前的流行项目进行比较。在六周内，第一波的七个应用平均达到约五十万行代码和 300 名 commit 作者，而对照项目要大约三年后才达到这一作者数量。初始代码库几乎完全由 agent 生成，之后外部贡献者接手了大部分工作。所有 commit 和 PR 中约三分之一是缺陷修复，大约是对照项目中占比的两倍。这提示了一种启动开源项目的新方式：agent 先生成代码，然后社区一起修复和扩展它。",
+ "summary_cn": "挖掘开源项目 ArtCraft 前 13 个应用的 GitHub 仓库：第一批 7 个应用六周内平均达到约 50 万行代码、300 名提交作者；约三分之一的 commit 与 PR 是 bug 修复，约为对照项目占比的两倍。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "编码 agent",
+  "开源社区",
+  "仓库挖掘",
+  "bug 修复"
+ ],
+ "objective_summary": "对 ArtCraft 前 13 个应用的 GitHub 仓库做挖掘，把贡献按内部或外部、是否 agentic 分类并识别 bug 修复，再与 AI 时代之前的热门项目对比。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "单一项目的 13 个应用，有与 AI 时代之前热门项目的对照；对照项目数量与统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "以一个由 agent 生成初始代码、随后外部贡献者接手的开源项目为对象，刻画「先生成、后共同修复」的起步方式。",
+ "scope": "仅 ArtCraft 一个项目的前 13 个应用；规模数字只针对第一批 7 个应用的前六周。",
+ "limitations": "摘要未讨论局限；所研究的 agentic 开发只涉及 ArtCraft 一个项目，关于新起步方式的说法原文用的是「suggests」。",
+ "artifact": "未提及"
+}

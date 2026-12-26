@@ -1,0 +1,22 @@
+{
+ "id": "2612.11328",
+ "title_cn": "Chameleon：在 HE 中计算、经 MPC 重编码，实现隐私保护的 Transformer 推理",
+ "abstract_cn": "隐私保护的 Transformer 推理旨在同时保护用户输入和专有模型参数，且仅揭示规定的输出。现有混合系统通常用同态加密（HE）计算线性算子，用安全多方计算（MPC）计算非线性算子，但交互式的非线性求值使推理对网络延迟高度敏感。我们提出 Chameleon，一个低交互的混合框架，它在 HE 中计算所有 Transformer 算子，同时将 MPC 限定于选定 HE 块边界处的安全重编码与刷新，从而用稀疏的块级交互取代频繁的算子级交互。然而，高效实现这一设计颇具挑战，因为不同算子适合不同的 HE 表示，而矩阵乘法的放置和模数链的配置又对同态计算代价有关键影响。Chameleon 通过 HE 计算、MPC 重编码（HCMR）应对这一挑战，其专用执行规则能够高效组合异构的 HE 表示，同时避免全模型范围的自举。为加速矩阵运算密集的块，Chameleon 进一步引入面向归约为 BLAS 的矩阵乘法的子环自适应 SinC 打包，将独立的块乘积任务打包进原本未使用的 SinC 容量中，且不修改底层矩阵乘法内核。在配置对齐的 CPU 实验中，Chameleon 相对 BLB 和 BumbleBee 分别取得最高 4.0 倍和 3.5 倍的加速。在 BERT-base 上，其使用的交互轮数分别为 BLB 和 BOLT 的 1/22.8 和 1/32.6。在 400 Mbps 下，将 RTT 从 0.5 ms 提高到 120 ms 仅增加 16 秒，而 BLB 和 BumbleBee 分别增加 4.9 分钟和 10.9 分钟。",
+ "summary_cn": "提出 Transformer 隐私推理框架 Chameleon：全部算子在同态加密下计算，MPC 只在选定的块边界做重编码与刷新；在匹配的 CPU 实验中相对 BLB 和 BumbleBee 最高加速 4.0 倍和 3.5 倍。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "同态加密",
+  "MPC",
+  "隐私推理",
+  "Transformer"
+ ],
+ "objective_summary": "提出以同态加密计算全部算子、以 MPC 在稀疏块边界重编码的混合推理框架，并引入子环自适应的 SinC 打包加速矩阵乘法。在匹配的 CPU 实验中与 BLB、BumbleBee 比较速度，在 BERT-base 上与 BLB、BOLT 比较交互轮数，并考察 RTT 变化的影响。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "匹配 CPU 实验对比 BLB、BumbleBee，在 BERT-base 上对比 BLB、BOLT 的交互轮数，并测 0.5 至 120 ms 的 RTT；摘要未给重复次数与统计检验。",
+ "novelty": 3,
+ "novelty_note": "在 HE 与 MPC 混合推理方向上，把频繁的算子级交互改为稀疏的块级交互，并配套异构 HE 表示的组合规则与打包方法。",
+ "scope": "适用于 HE 与 MPC 混合的 Transformer 隐私推理；摘要点名的模型为 BERT-base，延迟结果在 400 Mbps 带宽下取得。",
+ "limitations": "摘要未讨论局限；速度结果来自 CPU 实验，摘要点名的模型只有 BERT-base。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.33732",
+ "title_cn": "执行反馈、经验证的保真度与保留的经验教训：用 ATOM-Translate 评估将 GEOS 动力核心例程从 Fortran 到 JAX 的 agentic 翻译",
+ "abstract_cn": "地球系统模式软件的现代化需要数值验证、经测量的性能提升以及可复用的知识。我们呈现对 ATOM-Translate 的多部分研究的第一部分，ATOM-Translate 是 NASA 的 Agentic Translation and Orchestration of Models (ATOM) 项目中的一个框架。(1) 在五个 GEOS FV3 动力核心任务的 28 次试验中，一个使用数值修复的单一 agent 以 9 次而非 32 次推理调用达到了专职 agent 团队七项中七项通过验收的成绩，这促使人们根据任务来选择 agent 的职责分工。(2) 在一个由性能剖析引导的案例中，性能 agent 和加速 agent 利用实测的性能剖析来识别优化点，并为分段抛物线方法例程 xppm 和 yppm 生成修订后的 JAX 翻译。该实现通过了 1368 项与编译后 Fortran 的留出比对，在所测试的较大 CPU 分块上加速比至少为 1.526 倍，而在较小的诊断分块上仍然更慢。(3) 一条由 agent 生成的环境配置经验使执行另一个例程的推理调用减半，在三次有引导的运行中每次都从两次降为一次；中性提醒未带来任何减少，数值验收结果保持不变。由于翻译后的代码是固定的，这一收益可单独归因于执行环境配置。另外，一条经验审查与资格认定通道记录下了一项精度建议，供将来评估。独立执行得到的证据和来源追溯将实现、评估和所提出的经验联系起来。这些发现为 agentic 科学软件现代化奠定了初步基础，将翻译修复、经测量的优化和可复用的指导与建立信任所需的验证和可追溯性结合起来。",
+ "summary_cn": "评估 ATOM-Translate 把 GEOS 动力核心例程从 Fortran 译为 JAX：五个任务 28 次试验中，带数值修复的单 agent 用 9 次推理调用达到与专职 agent 团队 32 次调用相同的七项全部验收；另在 xppm、yppm 两个例程上，优化后的实现通过与编译后 Fortran 的 1,368 项留出比较",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "代码迁移",
+  "Fortran 转 JAX",
+  "科学计算软件",
+  "多 agent"
+ ],
+ "objective_summary": "介绍 NASA ATOM 项目中的 ATOM-Translate 框架，考察 agent 分工、基于性能剖析的优化和经验复用三个方面。验证方式包括五个 GEOS FV3 任务的 28 次试验、与编译后 Fortran 的留出数值比较，以及经验提示与中性提醒的执行对照。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "五个任务 28 次试验并对比单 agent 与专职 agent 团队，1,368 项留出数值比较；经验复用仅三次引导运行，摘要未给统计检验",
+ "novelty": 3,
+ "novelty_note": "把翻译修复、基于剖析的优化与可追溯的经验复用结合到地球系统模型代码的 agent 迁移中",
+ "scope": "GEOS FV3 动力核心的五个任务与 xppm、yppm 例程，加速结论限于所测的较大 CPU tile",
+ "limitations": "优化后的实现在较小的诊断 tile 上仍更慢；经验提示的收益只限于执行设置，数值验收结果不变",
+ "artifact": "未提及"
+}

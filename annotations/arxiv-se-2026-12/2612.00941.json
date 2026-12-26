@@ -1,0 +1,23 @@
+{
+ "id": "2612.00941",
+ "title_cn": "从企业流水线到 agent 上下文：为模式血缘蒸馏紧凑模型",
+ "abstract_cn": "企业数据流水线将运营知识编码在多种语言的脚本中，然而 coding agent 和数据 agent 难以还原解释派生列所需的长程依赖、转换和聚合。我们提出一个紧凑模型框架，将生产流水线代码转换为面向下游 agent 的、针对特定目标的模式血缘（schema lineage）。GPT-4.1 将专家标注转换为推理轨迹和结构化答案。最终答案在 Schema Lineage Composite Evaluation（SLiCE）下得分高于 0.95 的轨迹被用于对 Qwen2.5-Coder-7B 做监督微调，随后使用 Graded SLiCE 进行组相对策略优化，这一奖励保留硬性有效性约束，同时给予组件级的部分分数。由此得到的 7B 模型在同一评估器下达到了 GPT-4o 水平的流水线宏平均 SLiCE（0.5843 对 0.5764）。将其生成的血缘提供给一个 text-to-SQL agent，使其在依赖血缘的问题上的执行准确率从有匹配元数据但无血缘时的 27.4% 提高到 75.0%。这些结果表明，一个紧凑、可本地部署、针对任务专门化的模型能够从企业代码中还原结构化知识，并使其对下游 agent 有用。该项目发布于 https://github.com/YIWEI-CHEN/lineage-lm。",
+ "summary_cn": "用 GPT-4.1 生成的推理轨迹对 Qwen2.5-Coder-7B 做监督微调再做策略优化，从生产数据流水线代码抽取 schema lineage；7B 模型的 pipeline-macro SLiCE 为 0.5843（GPT-4o 为 0.5764）。（NeurIPS 2026 Workshop）",
+ "topic": "LLM4SE",
+ "tags": [
+  "schema lineage",
+  "模型蒸馏",
+  "数据流水线",
+  "Text-to-SQL"
+ ],
+ "objective_summary": "GPT-4.1 把专家标注转成推理轨迹与结构化答案，SLiCE 得分高于 0.95 的轨迹用于监督微调 Qwen2.5-Coder-7B，再用 Graded SLiCE 奖励做 group relative policy optimization。在同一评估器下与 GPT-4o 对比，并把所得 lineage 提供给一个 text-to-SQL agent 测执行准确率。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "同一评估器下与 GPT-4o 对比，下游 text-to-SQL 有元数据相同但无 lineage 的对照；数据规模与统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "把蒸馏加策略优化微调用于 schema lineage 抽取，奖励 Graded SLiCE 保留硬性有效性约束并给分项部分得分。",
+ "scope": "企业生产数据流水线代码上的 schema lineage 抽取，Qwen2.5-Coder-7B；下游结果限于依赖 lineage 的问题。",
+ "limitations": "摘要未讨论局限；数据规模未给，下游提升只在依赖 lineage 的 text-to-SQL 问题上报告。",
+ "artifact": "公开",
+ "venue": "NeurIPS 2026 Workshop"
+}

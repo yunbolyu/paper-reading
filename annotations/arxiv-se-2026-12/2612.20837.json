@@ -1,0 +1,22 @@
+{
+ "id": "2612.20837",
+ "title_cn": "EcoCodes：面向机器学习工作负载的阶段感知、逐进程能耗与碳排放测量",
+ "abstract_cn": "训练和部署服务机器学习模型会消耗大量能源，但开发者很少知道自己的作业用了其中多少，也不知道能量消耗在了哪里。大多数测量工具只报告整台机器的单一数值，这个数值把该工作负载与主机上运行的其他一切混在一起，也完全无法说明是训练或推理的哪个阶段造成了消耗。我们提出 EcoCodes，这是一个开源工具，测量一个程序及其子进程的能耗，并将每次测量与程序所处的阶段关联起来。EcoCodes 读取 Linux、macOS、Windows 和 NVIDIA GPU 上可用的硬件能量计数器，并给出被监控进程在 CPU、内存和 GPU 能耗中所占的份额。一个轻量级的 Python SDK 为包括 HuggingFace Transformers、PyTorch Lightning 和 vLLM 在内的七个框架提供现成的回调，用前向传播、优化器步骤、prefill 或 decode 等阶段标记测量结果。结果可以写入本地文件、由 Prometheus 抓取，或在同时报告碳排放和成本的 Web 仪表盘上实时跟踪。",
+ "summary_cn": "提出开源工具 EcoCodes，测量单个程序及其子进程的 CPU、内存与 GPU 能耗，并把测量值对应到前向传播、优化器步骤、prefill、decode 等阶段；附带 Python SDK 和七个框架的现成回调，可在网页仪表盘查看碳排放与成本。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "能耗测量",
+  "碳排放",
+  "机器学习负载",
+  "开源工具"
+ ],
+ "objective_summary": "论文介绍 EcoCodes 的设计：读取 Linux、macOS、Windows 与 NVIDIA GPU 上的硬件能耗计数器，把能耗分摊到被监测进程，并通过 Python SDK 标注所处阶段。摘要未给出验证实验。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 1,
+ "evidence_note": "摘要只描述工具的功能与支持的平台、框架，未给出测量准确性、开销或与其他工具对比的实验结果。",
+ "novelty": 3,
+ "novelty_note": "相对多数只报告整机单一数值的测量工具，把能耗细分到单个程序及其子进程，并对应到训练或推理阶段。",
+ "scope": "适用于在 Linux、macOS、Windows 及 NVIDIA GPU 上可读取硬件能耗计数器的机器学习训练与推理负载。",
+ "limitations": "摘要未讨论局限，也未给出测量准确性或开销数据；GPU 能耗计数器仅提到 NVIDIA GPU。",
+ "artifact": "公开"
+}

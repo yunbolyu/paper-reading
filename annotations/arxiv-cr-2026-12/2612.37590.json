@@ -1,0 +1,22 @@
+{
+ "id": "2612.37590",
+ "title_cn": "一种面向 IoT 的安全监控与分析架构",
+ "abstract_cn": "本工作提出一种用于物联网（IoT）系统网络安全监控与分析的软件架构。在架构设计的同时，我们开发了一个 Python 参考实现，以验证所提出的模型。该实现被命名为 Moniots，它通过促进漏洞检测，使人们对 IoT 网络中的安全状况拥有更强的可见性和控制力。该架构对告警来源进行聚合；在本实现中，我们使用了 NVD、ExploitDB、ZAP 以及两个自建来源，以检测不安全的服务和弱凭据使用。该程序的开发以 OWASP IoT Top 10 2018 为指导。",
+ "summary_cn": "提出面向物联网的网络安全监测与分析软件架构，并给出 Python 参考实现 Moniots，汇聚 NVD、ExploitDB、ZAP 与两个自建告警源，用于检测不安全服务与弱凭据，开发以 OWASP IoT Top 10 2018 为指导。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "物联网安全",
+  "安全监测",
+  "漏洞检测",
+  "软件架构"
+ ],
+ "objective_summary": "提出一个聚合多种告警源的物联网安全监测与分析架构，并开发 Python 参考实现 Moniots 来验证该模型。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "以一个 Python 参考实现验证架构，接入 NVD、ExploitDB、ZAP 与两个自建源；摘要未给测试规模、对照或量化结果。",
+ "novelty": 2,
+ "novelty_note": "主要是把已有漏洞库、扫描器与两个自建检测源聚合到同一架构中，属于已有组件的集成。",
+ "scope": "适用于物联网系统与网络的安全监测，实现所用告警源为 NVD、ExploitDB、ZAP 与两个自建源，以 OWASP IoT Top 10 2018 为指导。",
+ "limitations": "摘要未讨论局限；仅以一个参考实现验证，未给出检测效果的量化结果。",
+ "artifact": "未提及"
+}

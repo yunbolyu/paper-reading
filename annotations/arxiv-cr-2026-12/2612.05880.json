@@ -1,0 +1,23 @@
+{
+ "id": "2612.05880",
+ "title_cn": "面向云连续体安全的基于 XBOM 的跨层上下文发现",
+ "abstract_cn": "云连续体中的安全编排需要一个当前的、可机器处理的资源及其依赖关系视图。Open Command and Control（OpenC2）对发送给网络防御功能的命令进行了标准化，但它没有定义一种通用机制，用于发现这些功能运行所处的异构上下文。本文提出 XBOM-OpenC2，一个执行器配置文件（actuator profile），它将一个网络的扩展物料清单（XBOM）作为完全兼容的 CycloneDX 文档返回。其实现将特定于环境的采集器与格式无关的编排以及 CycloneDX 序列化相分离。我们以 120 个通过的单元测试评估了我们的实现，并在多种（仿真和虚拟化的）场景上验证了其效率，包括 IoT 设备、Linux 主机、5G、Kubernetes 和 OpenStack 网络。结果证明了基于标准的跨层上下文发现的可行性，同时指出可扩展性、跨域身份对账、新鲜度和多格式保真度是需要进一步研究的领域。",
+ "summary_cn": "提出 OpenC2 执行器配置文件 XBOM-OpenC2，以兼容 CycloneDX 的扩展物料清单返回网络的跨层上下文；实现通过 120 个单元测试，并在仿真和虚拟化的 IoT、Linux 主机、5G、Kubernetes 和 OpenStack 等场景中验证（CloudCom 2026）。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "XBOM",
+  "OpenC2",
+  "云连续体",
+  "资产发现"
+ ],
+ "objective_summary": "设计并实现返回 CycloneDX 格式扩展物料清单的 OpenC2 执行器配置文件，将环境专用采集器与编排、序列化分离。用 120 个单元测试以及多种仿真和虚拟化场景进行验证。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 2,
+ "evidence_note": "120 个单元测试通过，并在 IoT、5G、Kubernetes、OpenStack 等仿真和虚拟化场景中验证；摘要未给效率数值与对比基线。",
+ "novelty": 3,
+ "novelty_note": "针对 OpenC2 未定义通用上下文发现机制的空缺，用扩展物料清单以 CycloneDX 文档统一表达跨层资源与依赖。",
+ "scope": "适用于云连续体中基于 OpenC2 的安全编排，在仿真和虚拟化的 IoT、Linux 主机、5G、Kubernetes、OpenStack 网络上验证。",
+ "limitations": "作者指出可扩展性、跨域身份对账、信息新鲜度和多格式保真度仍需进一步研究。",
+ "artifact": "未提及",
+ "venue": "CloudCom 2026"
+}

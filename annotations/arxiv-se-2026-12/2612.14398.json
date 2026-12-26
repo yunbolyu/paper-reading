@@ -1,0 +1,22 @@
+{
+ "id": "2612.14398",
+ "title_cn": "跨数据平台授权编译的四边界保证",
+ "abstract_cn": "当编译器将授权策略翻译到新的数据平台时，或当已部署的权限发生漂移时，授权策略的含义可能改变。我们提出授权编译的四边界保证（Four-Boundary Assurance for Authorization Compilation，4BAC）。对于一个有限的请求集合，它对照 Cedar 语义、一个可执行的目标模型和一个运行中的求值器来检查预期决策。它还随时间将已安装的授权状态与经过检查的部署计划进行比较。我们的实现 authz-verify 使用经 Lean 验证的验证器来进行结构性策略翻译和基于授予的执行，并带有针对类型化行策略的扩展。证明从已准入的 Cedar 抽象语法树开始，并信任文本解析器。Apache Ranger 在全部 122,880 个生成的请求上与预期决策一致。版本固定的 PostgreSQL 和开源 Unity Catalog 测试环境分别在八个和四个决策上一致。Snowflake 和托管版 Databricks 的结果属于开发阶段证据，因为它们的求值器无法固定版本。故障研究拒绝了全部 157 个已登记的损坏制品，包括后来被归类为改变决策的 93 个。将已安装状态与计划进行比较还检测出一处所有权变更，该变更使每个被测决策保持不变，而协调过程修复了它。无条件的表授予片段未能准入 226 个 CedarBench 场景中的任何一个，这限制了这些结果的适用范围。",
+ "summary_cn": "提出四边界保证方法 4BAC 与实现 authz-verify，检查授权策略跨数据平台编译后语义是否改变及部署权限是否漂移；Apache Ranger 在全部 122,880 个生成请求上与预期一致，157 个登记的损坏制品全部被拒绝。",
+ "topic": "Security & Vulnerability",
+ "tags": [
+  "授权策略",
+  "Cedar",
+  "Lean 验证",
+  "权限漂移"
+ ],
+ "objective_summary": "论文提出 4BAC，对有限请求集在 Cedar 语义、可执行目标模型与运行中的求值器之间核对授权决策，并随时间比对已安装的授权状态与部署计划。验证包括 Lean 验证的校验器、多平台决策比对和故障研究。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "Ranger 上 122,880 个生成请求全部一致，故障研究含 157 个损坏制品；PostgreSQL 与 Unity Catalog 仅八个和四个决策。",
+ "novelty": 4,
+ "novelty_note": "把策略语义、目标模型、运行求值器与已安装状态四处边界的核对结合起来，并用 Lean 验证校验器。",
+ "scope": "有限请求集下的结构性策略翻译与基于授权（grant）的执行，另有类型化行策略扩展；证明从已接纳的 Cedar 抽象语法树开始。",
+ "limitations": "作者指出无条件表授权片段未接纳 226 个 CedarBench 场景中的任何一个；文本解析器属于受信任部分，Snowflake 与托管 Databricks 结果仅为开发证据。",
+ "artifact": "未提及"
+}

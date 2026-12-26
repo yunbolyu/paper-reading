@@ -137,6 +137,20 @@ def fetch_catchup_day(category: str, day: str) -> list[str]:
     return list(dict.fromkeys(ids))
 
 
+def split_authors(line: str) -> list[str]:
+    """abs 页的作者行 → 名单。名字后面括号里的是机构（可嵌套、可带逗号），去掉；夹在名字中间的是昵称（Jui-Pin (Kyle) Chu），留着。"""
+    line = re.sub(r"[{}]", "", line)
+
+    def paren(m: re.Match) -> str:
+        before, after = m.string[:m.start()], m.string[m.end():]
+        nickname = before.count("(") == before.count(")") and re.match(r"\s*\w", after)
+        return f"\ue000{m.group(1)}\ue001 " if nickname else " "
+    while re.search(r"\([^()]*\)", line):
+        line = re.sub(r"\(([^()]*)\)", paren, line)
+    names = (re.sub(r"\s+", " ", a).strip() for a in line.split(","))
+    return [a.replace("\ue000", "(").replace("\ue001", ")") for a in names if a]
+
+
 def fetch_abs(aid: str) -> dict:
     html = http_get(f"{WWW}/abs/{aid}")
     g = lambda pat: (re.search(pat, html, re.S) or [None, ""])[1].strip()
@@ -149,11 +163,11 @@ def fetch_abs(aid: str) -> dict:
     if not authors:  # 无链接的作者行
         m = re.search(r'<div class="authors">(?:<span[^>]*>[^<]*</span>)?\s*(.*?)</div>', html)
         if m:
-            authors = [a.strip() for a in re.sub(r"<[^>]+>", "", m.group(1))
-                       .replace("Authors:", "").split(",")]
+            authors = split_authors(re.sub(r"<[^>]+>", "", m.group(1)).replace("Authors:", ""))
     subj = g(r'<td class="tablecell subjects">(.*?)</td>')
-    cats = re.findall(r"\(([a-z.-]+\.[A-Z]{2})\)", subj)
-    prim = re.search(r'<span class="primary-subject">[^<]*\(([a-z.-]+\.[A-Z]{2})\)', subj)
+    cat = r"\(([a-z][a-z-]*(?:\.[A-Za-z][A-Za-z-]*)?)\)"   # cs.SE，也有 quant-ph、physics.comp-ph 这种写法
+    cats = re.findall(cat, subj)
+    prim = re.search(r'<span class="primary-subject">[^<]*' + cat, subj)
     comment = g(r'<td class="tablecell comments[^"]*">(.*?)</td>')
     # v1 提交日期（与 cs.SE 合集同为 date-only；提交行如 “Fri, 18 Sep 2026 17:41:39 UTC”）
     published = ""
@@ -254,17 +268,20 @@ def fetch_via_listing(category: str, month: str, slug: str, known: dict[str, dic
             print(f"  … {i}/{len(todo)}", file=sys.stderr)
             if save:
                 save(list(papers.values()), days)  # 中途断了，已抓的不用重来
-    for day, ids in days.items():
+    first: dict[str, str] = {}
+    for day, ids in sorted(days.items()):
         # 有一篇没抓到，这一天就先不标：日榜只放完整的一天。名单已落盘，下次按 id 补
         missing = [a for a in ids if a not in papers]
         if missing:
             print(f"  ⚠ {day} 还缺 {len(missing)} 篇，先不标公告日，重跑会补", file=sys.stderr)
             continue
         for aid in ids:
-            p = papers[aid]
-            if p.get("day") and p["day"] != day:
-                print(f"  ⚠ {aid} 原公告日 {p['day']}，名单给 {day}", file=sys.stderr)
-            p["day"] = day
+            first.setdefault(aid, day)      # 偶尔有论文被列两天，归最早那天，重跑不会换榜
+    for aid, day in first.items():
+        p = papers[aid]
+        if p.get("day") and p["day"] != day:
+            print(f"  ⚠ {aid} 原公告日 {p['day']}，名单给 {day}", file=sys.stderr)
+        p["day"] = day
     if other_month_gaps:
         print(f"  ⚠ recent 窗口里还有别的月份的公告日 {other_month_gaps} 没进对应月的名单——"
               f"这次只收 {month}，那几天要用对应的 --month 再跑一次，滚出窗口就只能靠 --catchup 了",

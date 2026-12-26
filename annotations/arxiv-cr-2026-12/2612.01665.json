@@ -1,0 +1,22 @@
+{
+ "id": "2612.01665",
+ "title_cn": "重新审视隐私保护 DNS 解析的性能：对 ODoQ 的评估",
+ "abstract_cn": "不经意（Oblivious）DNS 协议通过代理转发加密查询，向递归解析器隐藏客户端的 IP 地址。Oblivious DNS-over-QUIC（ODoQ）被提出作为 Oblivious DNS-over-HTTPS（ODoH）的更快替代方案。我们实现了 ODoQ，在同一个受控测试床上将其与基于 HTTP/3 和 HTTP/2 的 ODoH 进行比较，并在模拟的时延和丢包条件下，针对复用连接、完整握手和 0-RTT 会话恢复，测量了 144,000 次查询。我们的结果表明，不经意方式相对于 DoQ 增加的计算开销不到 1.5 ms。在每种连接类型下，ODoQ 的解析时间中位数与基于 HTTP/3 的 ODoH 相差都在 1 ms 以内，因此 ODoQ 相对于基于 HTTP/2 的 ODoH 的优势来自 QUIC：在 50 和 100 ms RTT 下，基于 HTTP/2 的 ODoH 每建立一个新连接都需要多一次往返，并且在 5% 丢包率下其第 95 百分位时延最高达到 ODoQ 的 2.3 倍。我们还发现，ODoQ 代理必须与解析器保持持久连接，并且 RSA-OAEP 密钥传输使 ODoQ 查询在链路上的大小约为 ODoH 查询的两倍（406 字节对 216 字节）。",
+ "summary_cn": "实现 ODoQ 并在同一受控测试床上与 ODoH 对比，测量 144,000 次查询：ODoQ 的解析时间中位数与基于 HTTP/3 的 ODoH 相差不到 1 ms，相对 HTTP/2 版 ODoH 的优势来自 QUIC。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "加密 DNS",
+  "ODoQ",
+  "QUIC",
+  "性能评测"
+ ],
+ "objective_summary": "实现 Oblivious DNS-over-QUIC，并与基于 HTTP/3 和 HTTP/2 的 ODoH 比较解析性能。在一个受控测试床上，于模拟时延与丢包下测量连接复用、完整握手和 0-RTT 会话恢复三种情形，共 144,000 次查询。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "144,000 次查询，同一测试床上对比 HTTP/3 与 HTTP/2 两种 ODoH，覆盖三种连接类型及模拟时延、丢包；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "ODoQ 是已有提案；论文实现它并同时与 HTTP/3、HTTP/2 两版 ODoH 对照，将其相对 HTTP/2 版的性能优势归因于 QUIC。",
+ "scope": "结论在单一受控测试床、模拟时延与丢包条件下成立；与 HTTP/2 版 ODoH 的往返差异结论对应 50 和 100 ms RTT。",
+ "limitations": "摘要未讨论局限；测量只在一个受控测试床上进行，时延与丢包均为模拟。",
+ "artifact": "未提及"
+}

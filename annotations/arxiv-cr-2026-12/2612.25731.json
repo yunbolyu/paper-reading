@@ -1,0 +1,22 @@
+{
+ "id": "2612.25731",
+ "title_cn": "O-MoE：机密 LLM 推理中的不经意混合专家模型",
+ "abstract_cn": "混合专家（MoE）LLM 对每个 token 仅激活少数专家，因此将庞大的专家权重卸载到 CPU DRAM 已成为标准做法。然而在机密计算中，这种卸载会引发超出硬件保护范围的泄漏：宿主机能观察到依赖于输入的专家权重访问轨迹，近期工作已利用此类泄漏提取私密提示和回复。我们提出 O-MoE，一个面向异构 CPU-GPU 机密计算中 MoE 模型的不经意推理框架。O-MoE 以一个不经意路由内核为核心，该内核使用 SIMD 向量指令执行字节级索引。该内核与前馈计算相融合，后者在缓存中消费经路由的专家权重切片，以尽量减少 DRAM 流量。对于单个 token 的解码，由于将所有专家加载进缓存代价高昂，我们改造了平方根 ORAM，使其无需实体化暂存区（stash）即可直接读取专家，并复用我们的路由内核进行重新混洗。我们将 O-MoE 集成到 SGLang 中，服务 80B-400B 参数的生产级 MoE 模型，其中专家权重位于 AMD SEV-SNP 机密虚拟机中，注意力权重位于处于机密计算模式的 NVIDIA H100 中。预填充 1024 个 token 耗时 3.0-14.5 秒，速度是访问所有专家的 SGLang 实现的 2.7-44 倍，是在 DRAM 中实体化被激活专家的最先进不经意算法的 59-113 倍。解码时每次前向传播耗时 0.22-0.75 秒，速度是我们的融合路由的 2.0-3.8 倍，是面向硬件飞地的最先进 ORAM 方案 SONIC 的 57-107 倍。",
+ "summary_cn": "提出 O-MoE，在 CPU-GPU 机密计算中隐藏 MoE 专家权重的访问轨迹：SIMD 不经意路由核与 FFN 融合，解码用改造的平方根 ORAM；预填充速度是 SGLang 全专家访问的 2.7-44 倍，解码速度是 SONIC 的 57-107 倍。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "机密计算",
+  "ORAM",
+  "MoE 推理",
+  "访问模式泄露"
+ ],
+ "objective_summary": "设计不经意路由核与免 stash 的平方根 ORAM 变体，集成进 SGLang，在 AMD SEV-SNP 机密虚拟机与机密模式 H100 上服务 80B-400B 参数的 MoE 模型，并与全专家访问、已有不经意算法及 SONIC 比较延迟。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在 80B-400B 生产 MoE 模型上实测，对比 SGLang 全专家访问、已有不经意算法与 SONIC 三种基线。",
+ "novelty": 4,
+ "novelty_note": "针对 MoE 专家卸载的访问轨迹泄露，将不经意路由与 FFN 计算融合并改造 ORAM 用于解码。",
+ "scope": "异构 CPU-GPU 机密计算，专家权重位于 SEV-SNP 机密虚拟机、注意力权重位于 H100，80B-400B 参数 MoE。",
+ "limitations": "摘要未讨论局限；仅在 80B-400B 参数的 MoE 模型、AMD SEV-SNP 与机密计算模式 H100 的组合上评估。",
+ "artifact": "未提及"
+}

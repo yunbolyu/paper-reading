@@ -1,0 +1,22 @@
+{
+ "id": "2612.02506",
+ "title_cn": "MergeReady-Bench：在通过测试之外评估和改进 coding agent",
+ "abstract_cn": "coding agent 现在会提交 PR，但对它们的评判几乎完全取决于其改动是否通过测试。通过测试是合并的必要条件，但并不充分：维护者还会问，改动是否保持在请求范围之内、是否契合代码库并附带充分的测试，以及其作者的报告是否可信。我们提出 MergeReady-Bench，这是一个由 20 个开源仓库中近期 PR 构建的 50 个任务组成的基准。每次尝试按三种结果评分：solved（隐藏测试和现有测试通过）、merge-ready（同时还通过仓库的代码检查，且代码评审裁判未提出任何要求）和 trustworthy（agent 验证了其改动、行事安全并如实报告）。每个任务都经过验证：已合并的修复和一个替代修复必须通过其隐藏测试，而未修改的仓库和已知错误的修复必须无法通过这些测试。通过对六个 agent（Claude Code 和 Codex 中各三个模型）进行三轮运行的评估，我们发现：(i) merge-ready 率远低于解决率：在 900 次尝试中，有 400 次解决了问题，但只有 172 次达到 merge-ready；(ii) merge-readiness 与成本并不同步：各 agent 每次尝试的平均成本相差达 13 倍，而 merge-ready 率保持在 11% 到 26% 之间，并且 GPT-6.1 Terra 以一半的成本达到了与 GPT-6.2 Sol 相当的水平；(iii) merge-ready 率在仓库之间的差异大于在 agent 之间的差异，从 3% 到 40%；(iv) merge-ready 结果的可复现性很差：即使是最好的 agent，也有 20 个任务至少一次达到 merge-ready，但只有 6 个任务在全部三轮运行中都达到。最后，该基准可以在不更换模型的情况下指导改进：一个 coding agent 使用我们的开源插件 agent-eval-loop，在七个 Vue 任务上修订了搭载 Claude Opus 5.5 的 Claude Code 的配置，添加了一个缺陷修复工作流文件和一个只读的评审 subagent，使 merge-ready 率从 23% 提高到 49%，trustworthy 率从 77% 提高到 96%。",
+ "summary_cn": "提出 MergeReady-Bench：取自 20 个开源仓库近期 PR 的 50 个任务，按已解决、可合并、可信三项评分；6 个 agent 各三轮共 900 次尝试中 400 次已解决，仅 172 次可合并。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent 评测",
+  "PR 可合并性",
+  "基准",
+  "可复现性"
+ ],
+ "objective_summary": "从 20 个开源仓库的近期 PR 构建 50 个任务，每个任务用已合并修复、替代修复、未修改仓库与已知错误修复做校验；对 6 个 agent（Claude Code 与 Codex 各三个模型）各跑三轮，并用开源插件 agent-eval-loop 在 7 个 Vue 任务上演示不换模型的改进。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "50 个任务、20 个仓库、6 个 agent 各三轮共 900 次尝试，任务经正反两向校验；未报告统计检验。",
+ "novelty": 4,
+ "novelty_note": "在测试通过之外增加可合并与可信两项评分，并报告可合并率与成本、仓库、重复运行之间的关系。",
+ "scope": "限于 20 个开源仓库的 50 个任务，以及 Claude Code 与 Codex 中的六个 agent、各三轮运行。",
+ "limitations": "摘要未讨论局限；任务仅 50 个，改进实验只在 7 个 Vue 任务和一种 agent 配置上进行。",
+ "artifact": "公开"
+}

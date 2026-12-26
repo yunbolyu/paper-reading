@@ -1,0 +1,22 @@
+{
+ "id": "2612.13150",
+ "title_cn": "Agentic-Grep：面向软件 issue 定位、以 grep 为中心并采用反馈训练重排序的上下文管理",
+ "abstract_cn": "软件 issue 定位是缺陷修复的关键环节，编码 agent 越来越有能力通过迭代的仓库搜索和代码检查来完成它。传统的代码检索增强生成（RAG）必须为每个仓库构建索引，并随代码变化进行更新，这带来了可观的开销。相比之下，agentic 代码检索通常直接在当前工作树上运行 grep，因此搜索结果能反映编辑改动，而无需维护索引。然而，grep 返回未排序的结果，可能引入大量无关上下文并增加 token 消耗。我们提出 Agentic-Grep，一个以 grep 为中心的检索框架，具备轨迹感知的上下文管理和反馈训练的重排序。它用 grep 生成候选项，然后利用当前轨迹上下文对匹配项进行优先级排序、可选地扩展证据，并考虑此前轮次中已经展示过的代码。为了优先呈现能在当前步骤帮助 agent 的结果，而不是只依赖查询与代码的相关性，我们利用后续查看、编辑、测试和补丁中的反馈来训练重排序器。在 LocBench 上，Agentic-Grep 将估计成本降至纯 grep 的 40.3%，模型调用次数减少 42.2%，同时在受评 agent 中取得最高的 NDCG；在 SWE-bench Verified 上，它解决的 issue 最多，且使用的 token 比纯 grep 少 10%。这些结果表明，轨迹感知排序通过减少无关和重复的上下文，使 grep 更有效、更经济。",
+ "summary_cn": "提出以 grep 为核心的检索框架 Agentic-Grep，按轨迹上下文管理并重排结果；在 LocBench 上估计成本降至普通 grep 的 40.3%，模型调用减少 42.2%，NDCG 为所评 agent 中最高。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "issue 定位",
+  "上下文管理",
+  "重排序",
+  "代码检索"
+ ],
+ "objective_summary": "提出用 grep 生成候选、结合轨迹上下文排序与扩展证据的检索框架，并用后续查看、编辑、测试和补丁的反馈训练重排器。在 LocBench 与 SWE-bench Verified 上与普通 grep 等对比评估。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 LocBench 与 SWE-bench Verified 两个基准上评估，有普通 grep 及其他 agent 作对照；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "在 agent 用 grep 检索的已有做法上，加入轨迹感知的上下文管理和以后续行为反馈训练的重排器。",
+ "scope": "结论基于 LocBench 的 issue 定位与 SWE-bench Verified 的 issue 解决任务，摘要未给所用模型。",
+ "limitations": "摘要未讨论局限；仅报告了 LocBench 与 SWE-bench Verified 上的结果。",
+ "artifact": "未提及"
+}

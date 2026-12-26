@@ -1,0 +1,22 @@
+{
+ "id": "2612.32043",
+ "title_cn": "隐私有记忆：混合精度差分隐私训练中的跨步数值状态泄漏",
+ "abstract_cn": "差分隐私随机梯度下降（DP-SGD）通过把逐样本梯度裁剪到 l_2 范数阈值 C 并加入高斯噪声，来限制单条记录的影响。面向 FP8、Blackwell NVFP4 和 FP16 的低精度方案可能把未裁剪、未加噪的统计量留在隐私核算的记录（transcript）之外，例如延迟绝对最大值（amax）环形缓冲区和动态损失缩放因子，或者让整个小批量共享同一个逐张量缩放因子。第 0 步的单条记录会在此后最多 H_buf 步内改变良性批次上的缩放，从而绕过裁剪，并使逐步泊松子采样放大失效。我们证明了冻结记录下的精确高斯隐私曲线（privacy profile）和一个构造性的 Ω(sqrt(H_buf)) 下界，分析了共享触发器子采样，并给出了充分的隔离条件。在 NVIDIA RTX PRO 5000 Blackwell GPU 上，线性层见证（witness）得到的隐藏分离度 R_hidden/C = 2.773 ± 0.135（FP8 延迟，H_buf=128；1024 时为 7.842 ± 0.598）和 6.416 ± 0.313（NVFP4 延迟，128；256 时为 9.138 ± 0.439，使 q=0.01 下的子采样 ε 增至原来的 602.5 倍）。在 28 层的 Qwen2.5-7B-Instruct 上，替换一条普通的 WikiText-2 记录，就在 H_buf=32 下直到 96=3H_buf 步内突破了 2C 界（FP8 为 5.837，NVFP4 为 12.700；在 MedMCQA 上分别为 6.128 和 13.619）。在名义替换一条（replace-one）ε=3.0 的自适应 DP-SGD 下，白盒 LLR 审计的 ROC-AUC 达到 0.744（FP8）和 0.820（NVFP4），在共享 θ_1 时达到 0.922（p=4.28×10^(-11)），而零假设对照为 0.477。无状态的逐行 FP8（RowWise）在所有审计中测得的泄漏均为 0.000，同时在 MedMCQA 困惑度（名义 ε=8 时为 10.150 对 10.230）和吞吐量（3,179.0 对 3,120.7 tok/s）上持平或优于延迟 FP8。",
+ "summary_cn": "指出低精度 DP-SGD 中未裁剪、未加噪的缩放状态会跨步泄漏单条记录信息，并给出理论下界；名义 ε=3.0 下白盒审计 ROC-AUC 达 0.744（FP8）与 0.820（NVFP4），逐行无状态 FP8 测得泄漏为 0.000。",
+ "topic": "Privacy",
+ "tags": [
+  "差分隐私",
+  "DP-SGD",
+  "混合精度训练",
+  "隐私审计"
+ ],
+ "objective_summary": "分析 FP8、NVFP4、FP16 低精度训练中 amax 环形缓冲、动态损失缩放等状态绕过 DP-SGD 裁剪与加噪的泄漏，证明冻结记录（transcript）下的精确高斯隐私曲线与构造性下界，并给出充分隔离条件。在一块 Blackwell GPU 上用线性层构造和 Qwen2.5-7B-Instruct 做了测量与白盒审计。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 4,
+ "evidence_note": "有理论证明；在线性层与 28 层 Qwen2.5-7B-Instruct、两个数据集上测量，审计含空对照（AUC 0.477）与 p 值",
+ "novelty": 4,
+ "novelty_note": "把低精度训练的跨步数值状态识别为隐私核算之外的泄漏通道，并给出随缓冲长度增长的下界",
+ "scope": "FP8、NVFP4 等低精度 DP-SGD；实测为单款 Blackwell GPU、线性层与 Qwen2.5-7B-Instruct，审计为白盒",
+ "limitations": "摘要未讨论局限；大模型实测只涉及 Qwen2.5-7B-Instruct 与 WikiText-2、MedMCQA",
+ "artifact": "未提及"
+}

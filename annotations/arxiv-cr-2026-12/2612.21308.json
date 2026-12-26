@@ -1,0 +1,22 @@
+{
+ "id": "2612.21308",
+ "title_cn": "LatentJoin：面向自主网络智能体系统中 fork-join KV 复用的子空间 RoPE 相位修复与谱异常治理",
+ "abstract_cn": "自主网络与分布式系统运维越来越依赖 fork-join 多智能体大语言模型（LLM）工作流：并行的工作智能体从同一个共享的事件提示出发，分别检查各自的遥测或配置文件，并在验证节点处合并它们的发现。从原始 token 重新读取合并后的上下文会浪费算力，然而在 Multi-Head Latent Attention（MLA）模型上复用预计算的键值（KV）缓存会引出架构、验证和治理三方面的挑战。在旋转位置编码（RoPE）空间中平移一个工作分支，会破坏它先前对共享提示的注意力，并遗漏兄弟分支注意力。CacheBlend 等现有修复方法把 MLA 的 512 维缓存向量展开为逐头张量，使内存和网络流量增至原来的 8.89 倍（在 16 头的 DeepSeek-V2-Lite 上实测），在 128 头的 DeepSeek-V3 上经解析推算最高可达 71.11 倍。接受远程 KV 缓存还会使验证节点暴露于 HijackKV 投毒，即尽管可见文本是干净的，隐藏的上游指令仍在操控决策。我们提出 LatentJoin，一种 fork-join MLA 架构，它直接在压缩的 512 维空间中修复缓存，并通过 Spectral Latent-Cone Guard 实施加载前治理。在 DeepSeek-V2-Lite-Chat 上的 50 个多智能体分诊与取证任务中，LatentJoin 将单节点合并的首 token 时间（Time-to-First-Token）加速至原来的 4.05 倍（系统分诊上为 4.28 倍），同时在困惑度、KL 散度和事实召回上与 CacheBlend 持平或更优，而 KV 内存仅为其 8.89 分之一。在一条真实的两节点 TCP 链路上，LatentJoin 在 2K token 时的速度是 CacheBlend 的 6.38 倍，在 4K token 时是其 10.41 倍。面对标准、隐蔽和标量衰减自适应的 HijackKV 攻击，其 Layer-3 Spectral Guard 以 1.40 ms 的耗时将攻击成功率从 90%-95% 降至 0.0%，误报率为 0.0%。",
+ "summary_cn": "提出 LatentJoin，在 MLA 的 512 维压缩空间内直接修复分叉-汇合多智能体工作流的 KV 缓存，并在加载前做谱异常检查：50 个任务上单节点汇合的首 token 时间加速至原来的 4.05 倍，HijackKV 攻击成功率从 90%-95% 降到 0.0%。",
+ "topic": "Other",
+ "tags": [
+  "KV 缓存复用",
+  "多智能体系统",
+  "LLM 推理优化",
+  "缓存投毒防御"
+ ],
+ "objective_summary": "提出面向 MLA 模型的分叉-汇合 KV 复用架构，在压缩空间修复缓存，并以 Spectral Latent-Cone Guard 在加载前检查投毒。在 DeepSeek-V2-Lite-Chat 的 50 个多智能体分诊与取证任务上与 CacheBlend 比较，另测双节点 TCP 链路和三类 HijackKV 攻击。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 3,
+ "evidence_note": "50 个多智能体任务，以 CacheBlend 为 baseline，含双节点 TCP 实测和标准、隐蔽、自适应三类 HijackKV 攻击；实测仅一个模型系列。",
+ "novelty": 3,
+ "novelty_note": "针对已有缓存修复方法需把 MLA 缓存展开成逐头张量的开销，改为在压缩空间内修复，并加上加载前的谱检查。",
+ "scope": "采用 MLA 的模型与分叉-汇合多智能体工作流，实测为 DeepSeek-V2-Lite-Chat、50 个分诊与取证任务及双节点 TCP 链路。",
+ "limitations": "摘要未讨论局限；实测限于 DeepSeek-V2-Lite，128 头 DeepSeek-V3 上的 71.11 倍开销是分析推算而非实测。",
+ "artifact": "公开"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.15912",
+ "title_cn": "FerroLens：检测 Rust-for-Linux 中有缺陷的安全注释及由此产生的健全性缺陷",
+ "abstract_cn": "Rust 语言的类型系统和所有权模型保证内存安全，在编译时消除了许多类别的缺陷。因此，Rust 正在关键系统软件中被采用，包括 Linux 内核，内核现在支持以 Rust 编写内核模块和驱动，称为 Rust-for-Linux（R4L）。不幸的是，上述保证仅适用于安全的 Rust 代码。然而，安全 Rust 限制了某些在内核中必需的操作，例如管理裸指针以及与 C 代码交互。因此，在 Linux 内核中，unsafe Rust 代码被大量用于这些操作。由于编译器无法保证此类代码的健全性，开发者需要以安全注释的形式写下他们关于代码为何健全的推理。不幸的是，正如我们将展示的，开发者会在推理中犯错，导致有缺陷的安全注释，进而可能导致健全性缺陷。在本文中，我们引入一个名为 FerroLens 的工具，它在 R4L 的代码库中搜索有缺陷的安全注释以及可能由此产生的健全性缺陷。FerroLens 已经发现了 391 条有缺陷的注释。此外，它还帮助我们在内核中检测出 26 个健全性缺陷。",
+ "summary_cn": "提出 FerroLens，在 Rust-for-Linux 代码库中查找有缺陷的安全注释（safety comment）及其可能导致的健全性（soundness）缺陷；已发现 391 条有缺陷的注释，并帮助检出内核中 26 个 soundness 缺陷。",
+ "topic": "Bug & Defect",
+ "tags": [
+  "Rust-for-Linux",
+  "unsafe Rust",
+  "安全注释",
+  "内核缺陷"
+ ],
+ "objective_summary": "针对 Linux 内核中 unsafe Rust 代码的安全注释，构建工具 FerroLens 搜索有缺陷的注释及由此可能产生的 soundness 缺陷，并在 Rust-for-Linux 代码库上报告检出数量。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在真实的 Rust-for-Linux 代码库上发现 391 条有缺陷注释和 26 个 soundness 缺陷；摘要未给误报率、对照工具与开发者确认情况。",
+ "novelty": 4,
+ "novelty_note": "以开发者写下的安全注释为检查对象，从其中的推理错误入手寻找 soundness 缺陷。",
+ "scope": "适用于 Linux 内核的 Rust-for-Linux 代码库中带安全注释的 unsafe Rust 代码。",
+ "limitations": "摘要未讨论局限；只报告了在 Rust-for-Linux 代码库上的结果。",
+ "artifact": "未提及"
+}

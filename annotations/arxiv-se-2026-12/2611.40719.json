@@ -1,0 +1,23 @@
+{
+ "id": "2611.40719",
+ "title_cn": "当一致掩盖分歧：我们是否在公平地评估 LLM 评判器？",
+ "abstract_cn": "软件工程（SE）研究常常通过衡量与单一汇总人工标签的一致性来评估大语言模型（LLM）评判器。当人工评分者意见不一时，解读该分数需要知道一个人类与评审组其余成员的一致程度会有多高。NLP 领域的先前工作观察到，在人类争议最大的条目上，评判器可能看起来胜过人类。我们考察在可比的人类基线下，这种表面优势还能保留多少。我们引入共识敏感的评判器评估（Consensus-Sensitive Judge Evaluation，CSJE），它按人类一致程度对条目分组，并在每组内将评判器与一名留出的人类评分者进行比较。在涵盖代码摘要、commit message 生成和代码可读性的三个基准上，原研究报告的最佳评判器总体得分低于匹配的人类基线。在有争议的 commit message 上，与基线匹配会缩小 GPT-4 在评判一条消息对变更解释得有多好方面的表面优势。在有争议的代码摘要上，一个仅含人类的对照复现了 GPT-4-turbo 在评判内容充分性上的表面优势。这些结果展示了汇总人类评分和按分歧挑选条目会如何影响关于评判器性能的结论。三个前沿模型（Claude Opus 4.8、Gemini 3.1 Pro 和 GPT-5.5）和两种多 agent 方法（CodeVisionary 和 SE-Jury）相对于已发布的评判器没有带来一致的提升。对于需要单一分数的比较，我们引入人类上限一致性（Human-Ceiling Agreement，HCA），它概括了相对于随机参照和人类参照而言与各个评分的接近程度。我们建议在报告该汇总指标的同时，一并报告每个共识分层中的性能和匹配的人类一致性。",
+ "summary_cn": "提出 CSJE，按人类一致程度分组并与留出的人类评分者比较来评估 LLM judge；在代码摘要、commit message 生成、代码可读性三个基准上，原研究报告的最佳 judge 总体低于匹配的人类基线。（ICSE 2027）",
+ "topic": "LLM4SE",
+ "tags": [
+  "LLM judge",
+  "人类一致性",
+  "评测方法",
+  "代码摘要"
+ ],
+ "objective_summary": "提出 Consensus-Sensitive Judge Evaluation（CSJE）与单一分数指标 Human-Ceiling Agreement（HCA）。在覆盖代码摘要、commit message 生成和代码可读性的三个基准上，重新评估原研究报告的最佳 judge，并测试三个前沿模型与两种多 agent 方法。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "三个基准，含留出人类基线与仅人类对照，另测三个前沿模型和两种多 agent 方法；摘要未给具体数值与统计检验。",
+ "novelty": 4,
+ "novelty_note": "按人类共识分层并以留出的人类为匹配基线，检验 judge 在争议项上的表观优势还剩多少。",
+ "scope": "限于代码摘要、commit message 生成、代码可读性三个基准及所测的 judge 与模型。",
+ "limitations": "摘要未讨论局限；结论基于三个 SE 基准，具体数值摘要未给。",
+ "artifact": "未提及",
+ "venue": "ICSE 2027"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2611.39890",
+ "title_cn": "反驳隐私学习的 Log-Star 猜想",
+ "abstract_cn": "多位研究者曾猜想，在差分隐私下对类 H 进行 PAC 学习的样本复杂度至多为 poly(VC(H), log^*(Ldim(H)))，其中 Ldim 是 Littlestone 维。我们通过证明即使 VC 维为常数，隐私样本复杂度也可以在 Littlestone 维上超线性增长，从而反驳了这一猜想。这甚至排除了形如 poly(VC(H), log(Ldim(H))) 的一般性上界。利用同样的技术，我们还证明 VC 维至多为二的类 H 的隐私样本复杂度可以大至 Ω(log log log|H|)。",
+ "summary_cn": "推翻差分隐私 PAC 学习的 log-star 猜想：证明即使 VC 维为常数，隐私样本复杂度也可随 Littlestone 维超线性增长，并给出 VC 维至多为 2 的类，其隐私样本复杂度可达 Ω(log log log|H|)。",
+ "topic": "Privacy",
+ "tags": [
+  "差分隐私",
+  "PAC 学习",
+  "样本复杂度",
+  "Littlestone 维"
+ ],
+ "objective_summary": "论文研究差分隐私下 PAC 学习的样本复杂度，通过下界结果反驳以 VC 维和 Littlestone 维的 log-star 给出多项式上界的猜想，并用同一技术得到关于 |H| 的下界；以理论证明为依据。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 3,
+ "evidence_note": "纯理论工作，摘要陈述了关于 Littlestone 维和 |H| 的两个下界，未给证明细节，也没有实验。",
+ "novelty": 4,
+ "novelty_note": "反驳多位研究者提出的猜想，并排除以 VC 维和 Littlestone 维对数的多项式作为一般上界的可能。",
+ "scope": "针对差分隐私下的 PAC 学习，结论为存在性下界：存在 VC 维为常数的类使样本复杂度达到所述增长。",
+ "limitations": "摘要未讨论局限；结果为特定概念类上的下界，摘要未给与之匹配的上界。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.01019",
+ "title_cn": "FineCR：评估 LLM 提出代码评审意见及其解决能力的细粒度基准",
+ "abstract_cn": "大语言模型（LLM）被用于代码评审中，撰写评审评论并据此修改代码。然而，现有基准只覆盖其中一项任务，且没有人工将每条参考评论追溯到其解决 commit。我们提出 FineCR，一个使用相同评审评论在两项任务上评估 LLM 的细粒度基准。FineCR 包含来自 SWE-bench 的 10 个 Python 仓库中 240 个真实 PR 的 500 条可操作评审评论，归并为 349 个实例。每条评论都经过人工核实，标注为取自业界评审指南的 14 个细粒度标准之一，并追溯到其解决 commit。我们使用问题级的 LLM-as-a-Judge 评估评审评论生成，使用 Review-Requirement Satisfaction Judge（RRSJ）评估评审评论解决。我们对 GPT-5.6 Luna、Qwen3-Coder-30B-A3B 和 Qwen3.5-9B 的评估表明，这三个模型在提出评审者的问题方面的表现都远差于解决这些问题。这些模型分别在 45.8%、25.8% 和 26.4% 的实例中提出了评审者的全部问题，而它们的候选补丁分别在 86.0%、57.3% 和 46.4% 的情况下被判定为正确。在各细粒度标准中，模型最常提出增加测试的要求，但很少注意到现有测试并未验证预期行为。",
+ "summary_cn": "构建代码评审基准 FineCR：取自 SWE-bench 中 10 个 Python 仓库 240 个真实 PR 的 500 条评审意见，同时评测意见生成与意见解决；三个模型提出全部评审问题的实例占 45.8%、25.8%、26.4%，补丁判为正确的占 86.0%、57.3%、46.4%。",
+ "topic": "LLM4SE",
+ "tags": [
+  "代码评审",
+  "评审意见生成",
+  "评审意见解决",
+  "LLM 裁判"
+ ],
+ "objective_summary": "500 条可操作的评审意见分成 349 个实例，每条经人工核验、标注 14 个细粒度准则之一并追溯到解决它的 commit。用问题级 LLM-as-a-Judge 评意见生成，用 Review-Requirement Satisfaction Judge（RRSJ）评意见解决，评测了 GPT-5.6 Luna、Qwen3-Coder-30B-A3B 与 Qwen3.5-9B。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "500 条人工核验的评审意见、349 个实例、三个模型；意见生成由 LLM-as-a-Judge 评分，意见解决由 RRSJ 评分，统计检验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "用同一批评审意见同时评测意见生成与意见解决，并人工把每条参考意见追溯到解决它的 commit。",
+ "scope": "SWE-bench 中 10 个 Python 仓库的 240 个 PR，三个被测模型，评分使用 LLM-as-a-Judge 与 RRSJ。",
+ "limitations": "摘要未讨论局限；只覆盖 10 个 Python 仓库，只评测了三个模型。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.27544",
+ "title_cn": "Arma：面向 Chaguar 的高性能 BFT 排序服务",
+ "abstract_cn": "Chaguar（原名 Fabric-X）是对 Hyperledger Fabric 的一次根本性架构重构，面向用于数字资产交易的高性能、大交易量金融系统。Chaguar 引入了一种基于 Arma 的新排序服务，Arma 是一种可扩展的高性能拜占庭容错排序协议。Arma 通过将交易的验证和分发与共识分离、把共识限制为仅对紧凑的元数据排序，实现了其可扩展性和性能。它还通过将处理过程分为四个阶段做流水线化，并将批处理操作分片到独立硬件上，进一步提升性能。该架构使交易处理所需的计算和存储资源能够分布到多台机器上，并避免了共识阶段的带宽瓶颈。此外，它改进了 Hyperledger Fabric 协议，消除了每笔交易必须包含多个证书所带来的低效，大幅降低了网络和存储的带宽需求。我们实现了 Chaguar 排序服务及其底层的 Arma 排序协议，并作为 Linux Foundation Decentralized Trust 的一部分以开源形式发布（https://github.com/Chaguar/orderer）。我们在现实的部署环境和源自基于 UTXO 的 CBDC 应用的工作负载上评估了该排序服务。结果表明，新的排序服务实现了每秒数十万笔交易的吞吐量，比此前的 Hyperledger Fabric 部署高出最多两个数量级。例如，一个包含七个参与方（组织）和两个分片的系统实现了超过 250K TPS；将分片数增加到四个可获得接近 400K TPS。",
+ "summary_cn": "为 Chaguar（原 Fabric-X）实现基于 Arma 协议的拜占庭容错排序服务，把交易校验与分发同共识分离，七个参与方、两个分片时吞吐超过 250K TPS，四个分片时接近 400K TPS。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "拜占庭容错",
+  "排序服务",
+  "Hyperledger Fabric",
+  "分片"
+ ],
+ "objective_summary": "提出并实现 Arma 排序协议及 Chaguar 排序服务，共识只对紧凑元数据排序，并采用四阶段流水线与批处理分片。在贴近实际的部署和源自 UTXO 型 CBDC 应用的负载上评测吞吐。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "有完整实现，在贴近实际的部署与 CBDC 负载上评测，给出不同分片数的吞吐，并与以往 Fabric 部署对比；统计检验摘要未给",
+ "novelty": 3,
+ "novelty_note": "在 Fabric 排序服务上重构，把校验与分发从共识中分离，并对批处理分片，属已有方向上的实质改进",
+ "scope": "适用于 Chaguar 排序服务，结果来自源自 UTXO 型 CBDC 应用的负载，举例配置为七个参与方、两个或四个分片",
+ "limitations": "摘要未讨论局限；所述负载均源自一个 UTXO 型 CBDC 应用",
+ "artifact": "公开"
+}

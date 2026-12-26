@@ -1,0 +1,22 @@
+{
+ "id": "2611.41383",
+ "title_cn": "PhoneBench：手机 agent 在现有基准上表现出色，却在日常任务上失败",
+ "abstract_cn": "手机使用类 agent 如今在 AndroidWorld 上达到 98%，在 MobileWorld 的 GUI 任务上达到 82%，然而我们测试的最佳模型只能解决 10.5% 的日常多应用任务。我们提出 PhoneBench，这是一个在 Android 模拟器中、涵盖十三个应用上日常手机请求的基准，其中包括 Slack、X、Reddit、Instagram、Spotify 和 Google Drive 的自托管开源替代品。其排行榜划分 PhoneBench-Hard（178 个任务）要求 agent 在一个应用中查找电话号码、时间或姓名并在另一个应用中使用它，而附近存在过时的或外观相似的版本，或者在请求有歧义时询问用户。每个任务都由代码评分，代码会检查所要求的更改并拒绝任何其他更改，并且每个检查器都针对实际执行得到的接近正确但错误的终态进行了测试。在 PhoneBench-Hard 上，最佳模型的 10.5% 是三次尝试的均值，而三次尝试全部解决的任务占比，没有任何模型超过 2.8%；最佳模型能完成多应用请求中多达 89% 的普通步骤，但对于携带某个值的步骤最多只能完成 18%。用来自我们任务生成器的约 3.3K 条代码评分轨迹对 Qwen3.5-9B 进行微调，使其在 AndroidWorld 上从 36.3% 提升到 64.1%，在 MobileWorld 上从 8.0% 提升到 44.0%，在 VenusBench-Mobile 上从 4.7% 提升到 22.2%，在 PhoneBench-Hard 上从 0% 提升到 7.9%。我们的检查器测试还发现，32% 的 MobileWorld GUI 任务和 14% 的经审计的 AndroidWorld 任务会接受错误的终态。",
+ "summary_cn": "提出日常手机任务基准 PhoneBench（13 个应用），排行榜子集 PhoneBench-Hard 含 178 个任务；最佳模型三次尝试的均值为 10.5%；检查器测试还发现 32% 的 MobileWorld GUI 任务会接受错误终态",
+ "topic": "ML/AI Security & Quality",
+ "tags": [
+  "手机 agent",
+  "GUI agent 基准",
+  "基准效度",
+  "多应用任务"
+ ],
+ "objective_summary": "在 Android 模拟器的 13 个应用（含 Slack、X、Reddit、Instagram、Spotify、Google Drive 的自托管开源替代品）上构建日常手机请求基准，每个任务由代码检查所请求的变更并拒绝其他变更，检查器用执行得到的近似错误终态做测试；评测多个模型，并用任务生成器产出的约 3.3K 条轨迹微调 Qwen3.5-9B，在四个基准上比较微调前后。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "PhoneBench-Hard 有 178 个任务、每个模型三次尝试，微调前后在四个基准上对比；被测模型数量与统计检验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "PhoneBench-Hard 的任务要求跨应用查找并使用某个值、旁边放有过期或相似的干扰项，或在请求含糊时询问用户；并用检查器测试审计了已有基准的判分。",
+ "scope": "结论限于 Android 模拟器中 13 个应用上的任务、所测模型，以及被审计的 MobileWorld 与 AndroidWorld 任务。",
+ "limitations": "摘要未讨论局限；部分应用是自托管的开源替代品，AndroidWorld 的 14% 只针对被审计的任务。",
+ "artifact": "未提及"
+}

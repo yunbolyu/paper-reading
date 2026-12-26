@@ -1,0 +1,22 @@
+{
+ "id": "2612.38524",
+ "title_cn": "超越线性探索：面向自动程序修复的树引导代码检索",
+ "abstract_cn": "有效的代码检索（即识别与给定 issue 相关的代码位置）是自动程序修复的前提。当前的 LLM agent 通过自由的多轮工具调用来探索仓库，其观测结果以一条线性轨迹的形式累积在上下文中；检索状态（已经探索了什么、还剩什么、哪些假设尚未定论）仅由 LLM 隐式持有。我们观察到这种线性探索的两类反复出现的失败：方向漂移，即 LLM 反复探索已经覆盖过的区域；以及过早终止，即检索在验证关键假设之前就停止了。我们提出 TreeRA，一个树引导的检索 agent，它使检索状态显式且持久：这是一棵搜索树，其前沿和边的生命周期由外部调度器控制，而由 LLM 决定接下来探索什么。检索到的代码被标注为带有修改优先级的证据，并综合成一份摘要，其中的文件和行锚点会对照仓库内容进行解析。在 SWE-bench Verified 上，TreeRA 达到 76.8% 的解决率，比不带它的同一修复 agent 高 2.8 个百分点，并且取得了比使用同一 LLM 重新运行的 Agentless 和 LocAgent 更高的定位精确率（在相同实例上为 0.732 对 0.645）。我们进一步在 SWE-bench Pro 上进行评估，包含组件消融、无树的 agent 式基线和替代调度策略，并在轨迹上分析成本和这两种失败模式。",
+ "summary_cn": "提出树引导的代码检索 agent TreeRA，用外部调度器控制的搜索树显式维护检索状态；在 SWE-bench Verified 上解决率 76.8%，比不带它的同一修复 agent 高 2.8 个百分点",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "代码检索",
+  "程序修复",
+  "搜索树",
+  "SWE-bench"
+ ],
+ "objective_summary": "提出把检索状态显式保存为搜索树、由外部调度器管理前沿与边生命周期而由 LLM 决定探索方向的检索 agent，在 SWE-bench Verified 与 SWE-bench Pro 上评估，并做组件消融、无树 agent 基线与不同调度策略的对比。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 SWE-bench Verified 与 Pro 上评估，对照不带 TreeRA 的同一 agent、Agentless 与 LocAgent，并有消融；摘要未给统计检验",
+ "novelty": 3,
+ "novelty_note": "针对线性探索的方向漂移与过早终止，把隐含在上下文里的检索状态改为由外部调度器控制的显式搜索树",
+ "scope": "SWE-bench Verified 与 SWE-bench Pro 上的仓库级 issue 修复；定位精确率对比在同一 LLM、相同实例上进行",
+ "limitations": "摘要未讨论局限；仅在 SWE-bench Verified 与 SWE-bench Pro 上评估，摘要未给 Pro 上的具体数值",
+ "artifact": "未提及"
+}

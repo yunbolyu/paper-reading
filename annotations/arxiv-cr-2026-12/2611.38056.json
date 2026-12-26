@@ -1,0 +1,22 @@
+{
+ "id": "2611.38056",
+ "title_cn": "结合后量子密码与量子密钥分发的混合方案实现：以 ETSI 规范为例",
+ "abstract_cn": "随着量子计算和量子通信技术日趋成熟，量子密钥分发（QKD）已逐渐成为通信双方建立共享秘密密钥的一种重要途径。欧洲电信标准化协会（ETSI）QKD 工作组已针对 QKD 技术制定了一系列组规范（GS）。例如，ETSI GS QKD 014 规定了安全应用实体（SAE）与密钥管理实体（KME）之间的通信接口，为工业界实现 QKD 相关通信接口及其互操作性奠定了基础。然而，尽管 ETSI GS QKD 014 定义了相关通信接口，整体解决方案尚未完全达到量子安全的安全级别。因此，本研究提出一种量子安全的 QKD 网络架构，以在 SAE 与 KME 之间建立量子安全通信。此外，本研究提出了一种基于 QKD 的传输层安全（TLS）方案，以及一种整合椭圆曲线密码（ECC）、后量子密码（PQC）和 QKD 的混合 TLS 方案。这些方法旨在为应用提供更安全的通信基础。实验评估从安全性和消息大小等多个角度，将所提方法与最先进（SOTA）方法进行比较。结果对所提方法相较现有解决方案的安全特性和通信开销作出了评估。",
+ "summary_cn": "针对 ETSI GS QKD 014 接口规范整体尚未完全达到量子安全的问题，提出保护 SAE 与 KME 通信的量子安全 QKD 网络架构，以及基于 QKD 的 TLS 方案和融合 ECC、PQC 与 QKD 的混合 TLS 方案，并与已有方法比较安全性和消息大小",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "量子密钥分发",
+  "后量子密码",
+  "混合 TLS",
+  "ETSI 规范"
+ ],
+ "objective_summary": "以 ETSI 规范为案例，提出 SAE 与 KME 之间的量子安全 QKD 网络架构、基于 QKD 的 TLS 方案以及 ECC、PQC、QKD 混合 TLS 方案。通过实验评估，从安全性、消息大小等角度与 SOTA 方法比较。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "从安全性、消息大小等角度与 SOTA 方法做了实验比较；摘要未给具体数值、对比对象名称与实验规模",
+ "novelty": 3,
+ "novelty_note": "在 ETSI GS QKD 014 接口之上补充 SAE 与 KME 间的量子安全通信，并将 ECC、PQC、QKD 融入 TLS",
+ "scope": "适用于遵循 ETSI GS QKD 014 接口的 QKD 网络中 SAE 与 KME 间通信，以及应用侧的 TLS",
+ "limitations": "摘要未讨论局限；仅以 ETSI 规范为案例，摘要未给具体的开销数值",
+ "artifact": "未提及"
+}

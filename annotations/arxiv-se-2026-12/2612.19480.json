@@ -1,0 +1,22 @@
+{
+ "id": "2612.19480",
+ "title_cn": "BorrowSanitizer",
+ "abstract_cn": "Rust 编程语言因其静态安全保证而日益流行，这些保证依赖于严格的别名规则。然而，现实世界的 Rust 代码经常使用「unsafe」块和 C/C++ 外部函数接口（FFI），它们可能违反这些规则并导致未定义行为。虽然 Miri 等解释器能够检测此类违规，但其高开销和有限的 FFI 兼容性阻碍了在多语言遗留系统中进行测试，而 Rust 正在这类系统中被迅速采用。我们提出 BorrowSanitizer（BorSan），这是一个基于 LLVM 的 sanitizer，通过原生插桩检测 Tree Borrows 违规。BorSan 将最少量的 Rust 类型信息下译（lower）到 LLVM IR 中，插入插桩代码以跟踪指针来源（provenance），并使用混合延迟引用计数在运行时裁剪分配元数据。在将 BorSan 与 Miri、MiriLLI 和 CapsLock 进行比较的评估中，按墙钟时间计，BorSan 的速度是 Miri 的 5.6 倍，内存占用少 74%——复现了原始 Tree Borrows 违规中的 96%——并且速度是 CapsLock 的 2.1 倍以上，内存占用少 42%，复现了 CapsLock 和 MiriLLI 发现的每一个 Tree Borrows 违规。在现实世界代码上，BorSan 发现了 124 个此前未被报告的未定义行为实例，包括 Hurl、CXX、Bun 以及 AWS 的 LibCrypto 绑定中新的跨语言 Tree Borrows 违规——这表明原生插桩能够将丰富的、分配级别的别名模型扩展到生产系统。",
+ "summary_cn": "提出基于 LLVM 的 sanitizer BorrowSanitizer，以原生插桩检测 Rust 的 Tree Borrows 违规：速度为 Miri 的 5.6 倍、内存少 74%，复现 96% 的原有违规，并在真实代码中发现 124 处此前未报告的未定义行为。",
+ "topic": "Code Analysis",
+ "tags": [
+  "Rust",
+  "未定义行为",
+  "Sanitizer",
+  "跨语言 FFI"
+ ],
+ "objective_summary": "实现一个 LLVM 插桩工具，跟踪指针来源并用混合延迟引用计数在运行时清理分配元数据，以检测 Tree Borrows 违规；与 Miri、MiriLLI、CapsLock 对比，并在真实代码上检测未定义行为。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "与 Miri、MiriLLI、CapsLock 三个工具比较速度、内存或违规复现情况，并在真实代码中发现 124 处未定义行为；摘要未给测试集规模。",
+ "novelty": 4,
+ "novelty_note": "把 Tree Borrows 别名模型的检测从解释执行转为 LLVM 原生插桩，可覆盖 Rust 与 C/C++ 的跨语言场景。",
+ "scope": "适用于经 LLVM 编译的 Rust 及其与 C/C++ 的 FFI 代码，检测对象为 Tree Borrows 违规等未定义行为。",
+ "limitations": "摘要未讨论局限；与 Miri 对比时复现了 96% 的原有 Tree Borrows 违规，并非全部。",
+ "artifact": "未提及"
+}

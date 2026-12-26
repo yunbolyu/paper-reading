@@ -1,0 +1,22 @@
+{
+ "id": "2612.20917",
+ "title_cn": "裸指针，精化之：unsafe Rust 的 agentic 验证",
+ "abstract_cn": "Rust 表明，几乎无需牺牲内存安全就能构建速度极快的系统软件是可能的。之所以说「几乎」，是因为现实中的 Rust 构建在一些基础 crate 之上，这些 crate 使用不在 Rust 编译器管辖范围内的 unsafe 裸指针操作。内生验证（endogenous verification）是一种经典的补救办法，它从刻画底层原语安全用法的契约出发，检查构建于这些原语之上的代码是否满足契约，但历来难以规模化，因为它需要人类专家费力地用详细的契约和不变式对代码进行标注。我们提出 Centrifuge，它使用 AI agent 来扭转这一成本收益权衡。首先，我们为 Rust 的 core 和 alloc 库开发了精化类型契约，用于追踪裸指针的空间来源（spatial provenance），捕捉诸如越界指针运算、零大小访问和溢出等微妙之处。其次，我们展示 Centrifuge 如何将标注工作委派给一个 agent，由它将 crate 中类型和 trait 的不变式形式化，然后沿调用图向上提升契约，直到 Flux 验证通过代码。第三，我们描述实践中出现的挑战，例如位打包、模运算和并发，以及我们为绕过这些挑战而引入的新验证构造。最后，我们在 17 个底层 crate 上评估 Centrifuge，它验证了 4,891 个函数中的 91.6%，并精确定位了十二个缺陷，表明 agentic 内生验证是在编译时防止若干类内存安全错误的一种实用途径。",
+ "summary_cn": "提出 Centrifuge，为 Rust 的 core 与 alloc 库建立追踪裸指针空间来源的精化类型契约，并由 AI agent 标注不变式、沿调用图上推契约，直到 Flux 验证通过；在 17 个底层 crate 的 4,891 个函数中验证了 91.6%，定位 12 个 bug。",
+ "topic": "Code Analysis",
+ "tags": [
+  "Rust",
+  "形式化验证",
+  "精化类型",
+  "AI agent"
+ ],
+ "objective_summary": "提出由 AI agent 承担标注工作的 unsafe Rust 内生式验证系统，包含裸指针的精化类型契约与新的验证构造。在 17 个底层 crate 上评估函数验证比例与发现的 bug。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在 17 个底层 crate 共 4,891 个函数上评估，验证 91.6% 并定位 12 个 bug；摘要未给与其他验证工具的对照。",
+ "novelty": 4,
+ "novelty_note": "将追踪裸指针空间来源的精化类型契约与 agent 自动标注结合，针对内生式验证依赖专家手工标注、难以扩展的问题。",
+ "scope": "使用 unsafe 裸指针操作的底层 Rust crate，以 Flux 为验证器；结论来自所评估的 17 个 crate。",
+ "limitations": "摘要未专门讨论局限；所评估的 4,891 个函数中验证了 91.6%，其余函数未验证的原因摘要未给。",
+ "artifact": "未提及"
+}

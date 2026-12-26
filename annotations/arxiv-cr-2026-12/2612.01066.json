@@ -1,0 +1,22 @@
+{
+ "id": "2612.01066",
+ "title_cn": "关于 x^(2^t-1) 在 F_(2^n) 上的 APN 性质",
+ "abstract_cn": "设 n≥3 为奇整数，t 为满足 2≤t<n 的正整数。设 F_(2^n) 为含 2^n 个元素的有限域。在本文中，我们证明幂函数 x^(2^t-1) 在 F_(2^n) 上是几乎完全非线性的，当且仅当 t∈{2,(n+1)/2,n-1}。结合 Göloğlu 的偶数次扩张结果，这解决了 Blondeau、Canteaut 和 Charpin 于 2010 年提出的一个猜想。",
+ "summary_cn": "证明当 n 为不小于 3 的奇数、2≤t<n 时，幂函数 x^(2^t-1) 在 2^n 元有限域上是 APN 函数，当且仅当 t 取 2、(n+1)/2 或 n-1；结合 Göloğlu 的偶数次结果，解决了 2010 年提出的一个猜想。",
+ "topic": "Crypto & Protocols",
+ "tags": [
+  "APN 函数",
+  "有限域",
+  "幂函数",
+  "猜想证明"
+ ],
+ "objective_summary": "论文研究奇数次扩域上幂函数 x^(2^t-1) 的几乎完全非线性性质，以数学证明给出 t 取值的充要条件，并与 Göloğlu 的偶数次结果合起来解决 Blondeau、Canteaut 与 Charpin 的猜想。",
+ "contribution_type": "理论/形式化",
+ "evidence_strength": 4,
+ "evidence_note": "纯理论论文，全文 35 页，给出奇数 n 情形下的充要条件证明；摘要未描述证明思路，也未提及计算验证。",
+ "novelty": 4,
+ "novelty_note": "补上奇数 n 的情形，与已有偶数次结果合起来解决了 2010 年提出的猜想。",
+ "scope": "结论针对 n 为不小于 3 的奇数、2≤t<n 时 2^n 元有限域上的幂函数 x^(2^t-1)。",
+ "limitations": "摘要未讨论局限；本文只证明 n 为奇数的情形，偶数情形依赖 Göloğlu 的已有结果。",
+ "artifact": "未提及"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2612.08893",
+ "title_cn": "QGram：基于文法的量子电路静态分析",
+ "abstract_cn": "量子电路可能包含涉及测量、重置和依赖关系的细微错误，这些错误在执行前难以识别。我们提出 QGram，一个针对由不同框架生成的受支持 OpenQASM 电路的静态分析器。QGram 使用文法构建事件轨迹，跟踪跨操作的量子比特状态、经典存储和依赖关系，使规则能够报告带有支持证据的警告。据我们所知，它是首个对以下情况报告警告的 OpenQASM 静态分析器：依赖伙伴在之后被使用的测量，以及带有活跃依赖伙伴的重置。我们在 29 个 Ground Truth 程序、3,077 个 MQT Bench 电路和 691 个 LintQ 导出电路上评估 QGram。在对 94 个 MQT 电路和 87 个 LintQ 导出电路的评审样本上，原生规则在警告条件上取得了 1.0 的 F1。在所评估的导出电路上，对于 LintQ 评为高精确率的四条可比规则，每条警告在两个工具间都有对应。对于三条中等精确率的规则，对未匹配警告的人工评审识别出 31 个仅由 QGram 报告的真阳性和 19 个仅由 LintQ 报告的假阳性。QGram 的原生警告揭示了一个半加器覆盖了自身的输出，并引导我们识别出一个隐形传态电路中控制位被互换。这些例子表明，QGram 的规则可以直接暴露缺陷，或帮助开发者定位缺陷。QGram 通常在一秒内生成轨迹并评估其规则，MQT 电路的总时间中位数为 0.90 s，LintQ 导出电路为 0.14 s。",
+ "summary_cn": "QGram 用文法为 OpenQASM 电路构建事件轨迹并按规则报告带证据的警告；在 94 个 MQT 电路与 87 个 LintQ 导出的复核样本上，原生规则对警告条件的 F1 为 1.0，三条中等精度规则上人工复核出 31 个仅 QGram 报告的真阳性。",
+ "topic": "Code Analysis",
+ "tags": [
+  "量子电路",
+  "静态分析",
+  "OpenQASM",
+  "LintQ 对比"
+ ],
+ "objective_summary": "提出面向受支持 OpenQASM 电路的静态分析器，用文法构建事件轨迹来跟踪量子比特状态、经典存储与操作间依赖，并由规则报告警告；在 29 个 Ground Truth 程序、3,077 个 MQT Bench 电路和 691 个 LintQ 导出上评估，并在可比规则上与 LintQ 对照、人工复核未匹配的警告。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "29 个 Ground Truth 程序、3,077 个 MQT Bench 电路、691 个 LintQ 导出，在七条可比规则上与 LintQ 对照；F1 来自 94 个 MQT 电路与 87 个 LintQ 导出的复核样本，摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "作者称据其所知，这是首个对「依赖伙伴之后被使用的测量」和「依赖伙伴仍存活的重置」报告警告的 OpenQASM 静态分析器。",
+ "scope": "限于受支持的 OpenQASM 电路；评估数据为 Ground Truth 程序、MQT Bench 电路与 LintQ 导出，对照工具为 LintQ。",
+ "limitations": "摘要未讨论局限；F1 为 1.0 的结论来自 94 个 MQT 电路和 87 个 LintQ 导出的复核样本，只分析受支持的 OpenQASM 电路。",
+ "artifact": "未提及"
+}

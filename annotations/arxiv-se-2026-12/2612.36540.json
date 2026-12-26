@@ -1,0 +1,22 @@
+{
+ "id": "2612.36540",
+ "title_cn": "Agent skill 如何授权许可？普遍性、一致性、演化与冲突",
+ "abstract_cn": "大语言模型 agent 通过 agent skill 获得新能力，agent skill 是在运行时加载的由指令、脚本和参考文件组成的目录。公共市场目前分发着超过一百万个 skill。软件包生态系统通过经验证的元数据、打包的许可证文件和兼容性检查来支持许可授权，但 skill 不具备其中任何一项，而且据我们所知，此前没有工作测量过 skill 是如何授权许可的。我们给出首个关于 skill 许可授权的大规模测量研究。我们在九个月内从 ClawHub 注册表、SkillsMP 聚合站和 23 家厂商收集了 118 万个唯一的 skill，并分析了其中约 942,000 个。我们构建了 LicLocator 来读取 skill 可以声明其许可证的六个位置，它在 2,000 个人工标注的 skill 上以 99.75% 的准确率检测出带许可证的 skill。我们发现，85.7% 的 skill 未声明任何许可证，22% 的带许可证 skill 仅在安装程序所读取的字段之外声明许可证。ClawHub 依据平台政策施加 MIT-0 标签，在声明了许可证的作者中，这与其中 87.7% 的声明相矛盾。SkillsMP 上五分之二的无许可证 skill 本应从其仓库继承许可证。在有多个版本的 skill 中，每 17 个就有 1 个改变了其许可授权。在安装量最高的 1,000 个带许可证 skill 中，有 7.3% 的配对无法在闭源商业服务中一起使用。我们为作者、市场、agent 运行时和规范维护者提供了建议。在我们报告之后，SkillsMP 修改了其索引流水线，在 skill 未声明许可证时显示仓库许可证。",
+ "summary_cn": "对 agent skills 许可证做大规模测量，收集 118 万个去重 skill 并分析其中约 94.2 万个，发现 85.7% 未声明许可证，在声明了许可证的作者中，ClawHub 的 MIT-0 标签与其中 87.7% 的声明相矛盾",
+ "topic": "MSR & Empirical",
+ "tags": [
+  "agent skills",
+  "开源许可证",
+  "许可证冲突",
+  "生态测量"
+ ],
+ "objective_summary": "九个月内从 ClawHub、SkillsMP 和 23 家厂商收集 skill，用自建工具 LicLocator 读取六处可声明许可证的位置，测量许可证的普及度、一致性、演化与冲突。LicLocator 在 2,000 个人工标注的 skill 上检测有许可证 skill 的准确率为 99.75%。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "分析约 94.2 万个 skill，来源含 ClawHub、SkillsMP 与 23 家厂商，检测工具经 2,000 个人工标注样本验证；摘要未给统计检验",
+ "novelty": 4,
+ "novelty_note": "作者称这是对 skill 许可证的首次大规模测量，据其所知此前没有工作测量过 skill 如何授权",
+ "scope": "结论限于九个月内从 ClawHub、SkillsMP 与 23 家厂商收集的 skill；冲突分析针对安装量最高的 1,000 个有许可证 skill",
+ "limitations": "摘要未讨论局限；收集的 118 万个 skill 中分析了约 94.2 万个，冲突比例只针对闭源商业服务场景",
+ "artifact": "未提及"
+}

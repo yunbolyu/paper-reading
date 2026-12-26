@@ -1,0 +1,22 @@
+{
+ "id": "2612.21036",
+ "title_cn": "Dragstrip：在通过率趋近饱和时衡量编码 agent 的 GPU 优化能力",
+ "abstract_cn": "高通过率可能掩盖生成的 GPU 程序在速度上的巨大差异。我们引入 Dragstrip，一个要求编码 agent 将 258 个 OpenMP C++ 程序移植到 CUDA 的基准。其公开评分器在隐藏输入上检查输出，并在 NVIDIA H100 上将每个提交与直接的 CUDA 移植版本进行计时对比。计时覆盖整个程序，包括主机端计算和数据传输。我们评估了十五种模型-agent 配置。通过率是 agent 解出的任务比例，加速覆盖率是 agent 不仅解出、而且还超过目标加速比的任务比例。每个任务都有一个通过的提交，但只有 169 个任务有加速比高于 10× 的提交。通过率最高的四种配置解出了 95-97% 的任务，但它们的十倍覆盖率从 29% 到 59% 不等。Astra 6.2 比 Sol 6.1 少通过一个任务，但在 153 个任务上超过 10×，而 Sol 为 74 个。在两者都解出的 246 个任务中，Astra 还在 232 个任务上取得了更高的加速比。即使通过率几乎相同，agent 的选择也能使达到性能目标的程序数量相差一倍以上。",
+ "summary_cn": "提出基准 Dragstrip，要求 coding agent 将 258 个 OpenMP C++ 程序移植到 CUDA，并在 H100 上与直接 CUDA 移植比较速度；通过率最高的四种配置解出 95-97% 的任务，但加速超过 10 倍的任务占比为 29% 到 59%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "GPU 优化",
+  "CUDA 移植",
+  "评测基准",
+  "性能评估"
+ ],
+ "objective_summary": "构建同时衡量正确性与加速比的 GPU 移植基准，用隐藏输入检查输出，并以直接 CUDA 移植为计时参照。在 NVIDIA H100 上评估了 15 种模型与 agent 的配置。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 4,
+ "evidence_note": "258 个移植任务、15 种模型与 agent 配置，以直接 CUDA 移植为计时参照，在 H100 上做全程序计时；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "在通过率之外引入加速覆盖率，显示通过率接近的 agent 在达到性能目标的程序数上可相差一倍以上。",
+ "scope": "OpenMP C++ 到 CUDA 的移植任务，在 NVIDIA H100 上计时，限于所测的 15 种模型与 agent 配置。",
+ "limitations": "摘要未讨论局限；仅在 OpenMP C++ 到 CUDA 的移植任务和 NVIDIA H100 上评估。",
+ "artifact": "公开"
+}

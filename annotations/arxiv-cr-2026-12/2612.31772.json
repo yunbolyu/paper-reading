@@ -1,0 +1,22 @@
+{
+ "id": "2612.31772",
+ "title_cn": "PICLAlign：面向参数化上下文学习的安全对齐",
+ "abstract_cn": "参数化上下文学习（PICL）利用训练好的超网络将文档上下文转换为可复用的 LoRA 适配器，从而降低上下文学习（ICL）的推理开销。尽管其结果令人鼓舞，但在三个集成 PICL 的 LLM 系统上，我们发现通过 PICL 内化良性文档会显著削弱安全对齐，而通过 ICL 提供相同文档则几乎不造成或完全不造成退化。现有对齐方法无法解决该问题，因为 PICL 引入了一种独特的安全侵蚀模式（例如，安全侵蚀出现在比典型微调 LoRA 更靠前的层），并且还要求在由多样化文档（包括未见过的文档）生成的各个 LoRA 上都实现安全。对此，我们提出 PICLAlign，一个在对齐过程中模拟 PICL 的统一框架，以更好地考虑 PICL 生成的 LoRA 对安全性的损害效应。该框架同时支持生成后干预和生成阶段干预：PICLAlign-L 训练一个安全 LoRA，使其与每个生成的 LoRA 组合，而 PICLAlign-H 则调整超网络，使其生成的 LoRA 在构造上就能增强安全性。我们进一步引入 Doc-DRO，通过优化文档分布邻域上一个有理论依据的最坏情况损失，改进对由未见文档引发的未见侵蚀模式的泛化。在集成了两个主流 PICL 框架 D2L 和 SHINE 的系统上进行的实验表明，PICLAlign 在保持效用的同时实现了最先进的安全对齐，在 D2L 设置下将 ASR 从 35% 降至 0%，在 SHINE 设置下从 56% 降至 0.4%。我们的工作揭示了 PICL 中尚未被探索的风险，并推动该方向的未来研究。",
+ "summary_cn": "发现参数化上下文学习（PICL）内化良性文档会削弱 LLM 的安全对齐，提出在对齐中模拟 PICL 的框架 PICLAlign，将 ASR 在 D2L 设置下从 35% 降到 0%，在 SHINE 设置下从 56% 降到 0.4%",
+ "topic": "Security of AI",
+ "tags": [
+  "LLM 安全",
+  "安全对齐",
+  "参数化上下文学习",
+  "LoRA"
+ ],
+ "objective_summary": "在三个集成 PICL 的 LLM 系统上考察内化良性文档对安全对齐的影响，并提出含安全 LoRA 与超网络微调两种干预方式的 PICLAlign，以及面向未见文档的 Doc-DRO。在集成 D2L 与 SHINE 两种 PICL 框架的系统上评估 ASR 与效用。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在三个集成 PICL 的系统上观察到安全退化并与 ICL 对照，在 D2L 与 SHINE 两种框架上报告 ASR 降幅；统计检验摘要未给",
+ "novelty": 4,
+ "novelty_note": "揭示 PICL 生成的 LoRA 有不同于常规微调 LoRA 的安全侵蚀模式，并据此设计在对齐中模拟 PICL 的方法",
+ "scope": "结论针对集成 PICL 的 LLM 系统，对齐方法在 D2L 与 SHINE 两种框架上验证",
+ "limitations": "摘要未讨论局限；对齐方法仅在集成 D2L 与 SHINE 两种 PICL 框架的系统上评估",
+ "artifact": "未提及"
+}

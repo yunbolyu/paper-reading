@@ -1,0 +1,22 @@
+{
+ "id": "2612.35695",
+ "title_cn": "CoPack-Agents：面向同机部署 AI agent 的零交换内存回收与阶段感知 KV 调度",
+ "abstract_cn": "在单台内存紧张的 Linux 主机上，让数十个或数百个有状态 AI agent 与一个本地开放权重 LLM 一起运行，会暴露出原版 Linux 和原版 vLLM 0.35.0 中的三个具体瓶颈。第一，Linux swap 让空闲的 microVM 作为主机进程继续存活；在严格的 5.0 GiB cgroup v2 上限内，即使有 32 GiB 的 NVMe swap，在 N=905 个经校准的 VM 时仍会 OOM。第二，vLLM 的 LRU 卸载策略忽略 agent 的生命周期状态。第三，vLLM 的静态优先级队列从不对等待中的请求重新计算老化，使得连续不断的短轮次请求流可能让长上下文的 Turn-0 agent 饿死。我们提出 CoPack-Agents（v0.0.1），这是一个开源的 Linux 原型，协调零交换沙箱回收、分层 KV 驱逐、请求调度和共享 NVMe I/O。在内存压力下，CoPack-Agents 只将脏的 4 KiB 客户机页面合并到一个稀疏的 NVMe 增量文件中，并让空闲的 VM 进程完全退出。一种量化的 ETA 驱逐策略（auto_belady）使用观测到的排队等待时间和工具时长的 EWMA，而虚拟完成时间（VFT）截止期限则限制新到达请求的插队。由于 GCP L4 实例缺少嵌套的 /dev/kvm，我们在不同的 GCP 主机上分别评估 Firecracker KVM 密度和真实 NVIDIA L4 GPU 上的同机部署。CoPack-Agents 在 5.0 GiB 内存中装下了 1,024/1,024 个经校准的 C microVM 和 512/512 个 Python 3.14 microVM，零 OOM 且零交换。在真实运行的 vLLM 0.35.0 上，与相同优先级的 ARC+Pri 相比，auto_belady+Pri 将总完工时间减少 5.9%，将 TTFT 中位数减少 17.1%。在 N=48 的随机化混合编码 agent 集群上，组合后的 CoPack-Agents 调度器相对 LRU+FCFS 将总完工时间改善 13.2%、NVMe 读取改善 28.3%，代价是冷启动的 Complex Turn-0 更慢（67.1 对 33.1 s），换来热轮次更快（9.19 对 11.5 s）。在 N=96 时，VFT 完成了 96/96 个 agent 且零超时，同时也揭示了一个结构性限制：由于原版 vLLM 在启动时静态固定其 3.0 GiB 的 CPU KV 缓冲区，一旦活跃 KV 达到约 15 GiB，KV 命中率就降至 28.7%。",
+ "summary_cn": "提出 CoPack-Agents，协调零 swap 沙箱回收、分层 KV 逐出、请求调度与共享 NVMe I/O，在 5.0 GiB 内存中容纳 1,024 个校准 C microVM 且零 OOM；N=48 混合编码负载下 makespan 比 LRU+FCFS 改善 13.2%。",
+ "topic": "Systems & Performance",
+ "tags": [
+  "agent 混部",
+  "KV 缓存调度",
+  "microVM",
+  "内存回收"
+ ],
+ "objective_summary": "实现一个开源 Linux 原型，把空闲 microVM 的脏页写入 NVMe 差量文件后退出进程，并按 agent 阶段做 KV 逐出与请求调度。Firecracker 密度与 NVIDIA L4 上的 vLLM 0.35.0 混部分别在不同 GCP 主机上评估。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "测了 1,024 个 C 与 512 个 Python microVM 的密度，并在真实 vLLM 上与 ARC+Pri、LRU+FCFS 对照；摘要未给统计检验。",
+ "novelty": 4,
+ "novelty_note": "把沙箱内存回收、基于排队等待与工具耗时估计的 KV 逐出和虚拟完成时间调度放进同一原型协调。",
+ "scope": "单台内存紧张的 Linux 主机，5.0 GiB cgroup 上限、Firecracker microVM、vLLM 0.35.0 与 NVIDIA L4，调度实验的 agent 规模至 N=96。",
+ "limitations": "KVM 密度与 GPU 混部在不同主机上分别评估；N=96 时因 vLLM 静态固定 3.0 GiB CPU KV 缓冲，活跃 KV 达到约 15 GiB 后 KV 命中降至 28.7%。",
+ "artifact": "公开"
+}

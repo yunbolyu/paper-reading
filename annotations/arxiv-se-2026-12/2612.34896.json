@@ -1,0 +1,22 @@
+{
+ "id": "2612.34896",
+ "title_cn": "他们在做什么？！一项关于 GitHub 上超高活跃度 AI 增强开发者的 commit 级研究",
+ "abstract_cn": "AI 编码 agent 催生了一类新的开发者，他们提交代码的数量比历史常态高出一个数量级。我们对 GitHub 上九名这样的超高活跃度 AI 增强开发者进行了一项纵向的 commit 级研究：从 2025 年 9 月到 2026 年 4 月，443 个仓库中的 146,587 个 commit。我们研究了时间和空间上的工作模式、编码 agent harness 的使用情况、commit 特征以及所产出代码库的质量。我们发现：(1) 该群体在夜间和周末提交 commit，不同于 agent 出现之前开发者朝九晚五的作息，中位开发者每个活跃日涉及 2.42 个仓库，而 agent 出现之前为 1.44 个项目；(2) 对中位开发者而言，60.1% 的 commit 不带任何可检测到的 harness 信号，而 Claude Code（唯一默认披露自身的 harness）是九名开发者中七名最常见的信号；(3) 中位开发者的中位 commit 改动 63 行，是 agent 出现之前中位数的三到四倍，且中位开发者每个活跃日改动 12,283 行，是 agent 出现之前每周最大值的 3.5 倍；(4) 中位项目每 33 天代码量翻一番，而 agent 出现之前的成熟系统为每 42 个月翻一番，且我们未检测到任何质量指标的恶化。对于处于这一极端的开发者，三种基于 commit 的人类工作度量失效了：commit 时间戳不能度量工作时间，commit trailer 度量的是披露情况而非 agent 使用情况，代码变动量（churn）不能度量编程工作量。数据集和分析脚本可在 https://doi.org/10.5281/zenodo.25485974 获取。",
+ "summary_cn": "对 GitHub 上九名 commit 量极高的 AI 增强开发者做 commit 级纵向研究，覆盖 443 个仓库的 146,587 个 commit：中位开发者 60.1% 的 commit 没有可检测的 harness 信号，中位项目代码量每 33 天翻一倍，未检出质量指标恶化。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "AI 辅助开发",
+  "commit 挖掘",
+  "Claude Code",
+  "代码质量"
+ ],
+ "objective_summary": "对九名 commit 量极高的 AI 增强开发者在 2025 年 9 月至 2026 年 4 月间的 commit 做纵向分析，考察时间与空间工作模式、编码 agent harness 使用、commit 特征和代码库质量。结果与 agent 出现之前的开发者及成熟系统的数值相对照。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 3,
+ "evidence_note": "commit 量大（146,587 个、443 个仓库），但开发者仅九名；与 agent 出现前的数值相比较，摘要未给统计检验，也未提及同期对照组。",
+ "novelty": 4,
+ "novelty_note": "聚焦 commit 量比历史常态高一个数量级的开发者，并指出三种基于 commit 的人类工作度量在这一极端下失效。",
+ "scope": "结论针对 GitHub 上九名处于极端 commit 量的 AI 增强开发者，时间为 2025 年 9 月至 2026 年 4 月。",
+ "limitations": "样本仅九名极端高产开发者；作者指出 commit trailer 衡量的是披露而非 agent 的实际使用。",
+ "artifact": "公开"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2611.40493",
+ "title_cn": "ABLE：用于重建 DRAM 地址映射的基于锚点的线性等价方法",
+ "abstract_cn": "理解物理地址如何映射到 DRAM bank 坐标是 Rowhammer 利用和内存安全分析的基础，然而现代 CPU 并未公开其 XOR bank 函数。现有的逆向工程工具在三个方面力有不逮：固定的成对比特翻转探测会遗漏单比特函数和跨函数的比特共享；全局线性方程组求解器在残余的时序假阳性下会失效；暴力掩码搜索则带来指数级开销和巨大的内存占用。我们提出 ABLE（Anchor-Based Linear Equivalence），这一框架通过 F_2 线性等价重新表述 bank 映射重建问题。基于任何保持划分的基在功能上都与硬件 bank 索引等同这一观察，ABLE 以一个约化基为目标，其中每个独立函数都持有一个唯一的、不共享的锚点比特。在过滤掉非 bank 比特并对对称比特分组之后，ABLE 选取一个锚点基，并通过受控的联合比特翻转分配其余比特，该过程借助在相互独立的冲突地址对上进行多数投票来保持稳定。在 12 种 Intel 和 AMD 的 DDR4/DDR5 配置上，ABLE 在不使用大页的情况下于 2-15 s 内达到 99% 的平均成功率（94-100%），运行速度是 DARE 的 12-27 倍。",
+ "summary_cn": "提出 ABLE，用二元域上的线性等价与锚点位重建未公开的 DRAM bank 地址映射；在 12 套 Intel 与 AMD 的 DDR4/DDR5 配置上平均成功率 99%，耗时 2-15 秒且无需大页，运行速度是 DARE 的 12-27 倍。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "DRAM 地址映射",
+  "Rowhammer",
+  "逆向工程",
+  "内存安全"
+ ],
+ "objective_summary": "提出 ABLE 框架，把 DRAM bank 映射重建转化为求一组各含独有锚点位的约简基，并以受控的联合位翻转和多数表决确定其余位的归属。在 12 套 Intel 与 AMD 的 DDR4/DDR5 配置上评估成功率与耗时，并与 DARE 比较速度。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 4,
+ "evidence_note": "在 12 套 Intel 与 AMD 的 DDR4/DDR5 配置上测试，成功率 94-100%，并与 DARE 对比耗时；摘要未给统计检验。",
+ "novelty": 3,
+ "novelty_note": "利用保持划分的任意基在功能上等同于硬件 bank 编号这一观察，改为求锚点约简基，避开暴力掩码搜索。",
+ "scope": "适用于以 XOR 函数计算 bank 的 CPU，在 12 套 Intel 与 AMD 的 DDR4/DDR5 配置上验证。",
+ "limitations": "摘要未讨论局限；仅在 12 套 Intel 与 AMD 的 DDR4/DDR5 配置上评估。",
+ "artifact": "未提及"
+}

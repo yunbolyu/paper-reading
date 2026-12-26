@@ -1,0 +1,22 @@
+{
+ "id": "2612.06013",
+ "title_cn": "谁来检查模型检查器：对 TLA+ 工具的强化测试",
+ "abstract_cn": "2026 年，前沿 AI 工具除 Lean 4 外，也已采用 TLA+ 三件套（TLC、Apalache 和 TLAPS）进行协议验证。由于 LLM 依赖模型检查器和证明助手的判定来指导规约编写与验证，这些形式化验证工具本身必须尽可能没有缺陷。直到最近，这些工具中的可靠性和完备性问题大多由人类专家发现。验证工具中的缺陷有两种后果：(1) 假阴性可能误导 AI 驱动的证明搜索，更重要的是，(2) 假阳性可能使设计者对某个协议产生虚假信心，而攻击者的 AI 工具可以利用这一点。我们提出 FuzzTLA——一个对两个 TLA+ 模型检查器 TLC 和 Apalache 进行系统性强化测试的框架。遵循差分测试方法，我们在生成的输入上运行两个检查器并交叉核对其结果；对于 Apalache 不支持的特性，我们将单 worker 的 TLC 与多 worker 的 TLC 进行比较。测试生成结合了基于性质的测试、变异测试、蜕变测试以及随机图生成。在 2026 年 8 月至 12 月间边构建边运行该框架，我们发现了 110 个问题，包括 SANY 中的 4 个解析缺陷（其中一个是回归缺陷）、TLC 中 4 个导致错误判定的缺陷（其中一个是竞态条件）、Apalache 中的 17 个、Manyan 中的 21 个问题（其中一个导致错误判定）、TLA+ Community Modules 的 Java 覆写实现中的 2 个问题，以及 9 个性能问题。如果没有前沿 AI 工具，单个研究者在几个月内无法完成这项工作。我们报告了如何使用 Anthropic Claude Code、OpenAI Codex 和 Moonshot Kimi 来开发该框架并对发现进行分诊。",
+ "summary_cn": "提出 FuzzTLA，对 TLA+ 模型检查器 TLC 与 Apalache 做差分测试，结合基于性质、变异、蜕变测试与随机图生成；2026 年 8 至 12 月发现 110 个问题，含 TLC 中 4 个导致错误判定的缺陷、Apalache 中 17 个",
+ "topic": "Software Testing",
+ "tags": [
+  "TLA+",
+  "模型检查器测试",
+  "差分测试",
+  "蜕变测试"
+ ],
+ "objective_summary": "提出 FuzzTLA 框架：在生成的输入上同时运行 TLC 与 Apalache 并交叉比对结果，对 Apalache 不支持的特性改为比较单 worker 与多 worker 的 TLC；以 2026 年 8 月至 12 月构建框架期间发现的 110 个问题说明效果，并报告如何用 Claude Code、Codex 与 Kimi 开发框架和分诊发现。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "2026 年 8 至 12 月发现 110 个问题并按组件列出；与其他测试方法的对照、问题是否获确认摘要未给。",
+ "novelty": 3,
+ "novelty_note": "沿用差分测试让 TLC 与 Apalache 互检，并组合基于性质、变异、蜕变测试与随机图生成。",
+ "scope": "针对 TLA+ 的两个模型检查器 TLC 与 Apalache，发现的问题还涉及 SANY、Manyan 与 Community Modules。",
+ "limitations": "摘要未讨论局限；框架针对的是 TLC 与 Apalache 两个 TLA+ 模型检查器，Apalache 不支持的特性改用单 worker 与多 worker 的 TLC 互比。",
+ "artifact": "未提及"
+}

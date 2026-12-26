@@ -1,0 +1,23 @@
+{
+ "id": "2612.09368",
+ "title_cn": "实际环境中的生成式编码：探索 GitHub 上 GenAI 的多样性",
+ "abstract_cn": "生成式人工智能（GenAI），尤其是大语言模型（LLM）的快速发展，导致 GitHub 上 AI 相关项目急剧增加。然而，社区对于正在构建哪些 GenAI 项目以及它们的文档质量如何，仍缺乏基于证据的认识。我们分析了从 PromptSet 数据集中选取的 293 个 GitHub 仓库，以构建 GenAI 项目的分类体系，并刻画其 README 文档的内容。我们识别出四个项目类别，并发现 README 通常描述项目及其用法，而关于贡献者、参考资料和贡献指南等面向协作的章节则很少见。",
+ "summary_cn": "分析从 PromptSet 数据集选出的 293 个 GitHub 仓库，归纳出四类 GenAI 项目；README 普遍描述项目与用法，而贡献者、参考文献、贡献指南等面向协作的章节少见。（APSEC 2026 Poster）",
+ "topic": "MSR & Empirical",
+ "tags": [
+  "GenAI 项目",
+  "GitHub 仓库",
+  "README 文档",
+  "分类体系"
+ ],
+ "objective_summary": "从 PromptSet 数据集中选取 293 个 GitHub 仓库，建立 GenAI 项目的分类体系，并刻画这些项目 README 文档的内容构成。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 2,
+ "evidence_note": "293 个仓库的描述性分析，篇幅为 2 页海报；分类方法、标注一致性、对照与统计检验摘要均未给。",
+ "novelty": 3,
+ "novelty_note": "对 GitHub 上的 GenAI 项目给出分类体系并刻画 README 内容；摘要称社区此前缺少这类基于证据的图景。",
+ "scope": "限于从 PromptSet 数据集选出的 293 个 GitHub 仓库及其 README 文档。",
+ "limitations": "摘要未讨论局限；样本为 293 个仓库且全部选自 PromptSet 数据集。",
+ "artifact": "未提及",
+ "venue": "APSEC 2026 Poster"
+}

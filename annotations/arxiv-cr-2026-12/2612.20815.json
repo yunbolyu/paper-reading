@@ -1,0 +1,22 @@
+{
+ "id": "2612.20815",
+ "title_cn": "PATRONUS：通过安全域资源管理将 RISC-V 机密虚拟机与虚拟机监控器解耦",
+ "abstract_cn": "机密虚拟机（CVM）提供了一种隔离框架，使云租户即使在虚拟机监控器不可信或可能已被攻陷时也能安全地访问云服务。然而，由于运行时资源仍处于虚拟机监控器的控制之下，它可能引入攻击原语，例如中断注入或滥用地址空间标识符（ASID）。本文提出 PATRONUS，一个通过软硬件协同设计将运行时资源管理迁移到 CVM 域内的 RISC-V CVM 框架。具体而言，每个 CVM 被封装在一个资源隔离的安全域中，并配有一个专用的 domain-visor，由它管理该 CVM 的资源并处理 vmexit 事件。这种方法实现了完全独立的运行时资源管理，消除了对虚拟机监控器的依赖。我们还设计了一个 CVM 感知的中断控制器，以确保中断被隔离并定向到相应的 CVM，防止任何跨域干扰。为支持安全域管理，我们引入了域切换表（Domain Switch Table），将隔离层与运行时层分离，以防御对安全监视器的恶意利用。我们在一个开源 RISC-V 处理器上实现了 PATRONUS 原型，评估显示其相比 KVM 仅有约 8% 的开销，同时缓解了十种已知攻击原语。",
+ "summary_cn": "提出 RISC-V 机密虚拟机框架 PATRONUS，用软硬件协同设计把运行时资源管理从 hypervisor 移入 CVM 所在的安全域；原型相对 KVM 的开销约 8%，并缓解十种已知攻击原语",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "机密虚拟机",
+  "RISC-V",
+  "TEE",
+  "软硬件协同"
+ ],
+ "objective_summary": "提出 PATRONUS，为每个 CVM 配备专用的 domain-visor 管理资源并处理 vmexit，另设计 CVM 感知的中断控制器和域切换表。在开源 RISC-V 处理器上实现原型，与 KVM 对比开销，并考察十种已知攻击原语。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "在开源 RISC-V 处理器上实现原型，与 KVM 对比开销约 8%，覆盖十种已知攻击原语；测试负载与其他 CVM 方案对照摘要未给。",
+ "novelty": 4,
+ "novelty_note": "把运行时资源管理整体移入 CVM 安全域，并用域切换表把隔离层与运行时层分开，不再依赖 hypervisor。",
+ "scope": "适用于 RISC-V 平台上 hypervisor 不可信或可能被攻陷的 CVM，需要软硬件协同修改。",
+ "limitations": "摘要未讨论局限；原型只在一款开源 RISC-V 处理器上实现，安全性针对十种已知攻击原语。",
+ "artifact": "未提及"
+}

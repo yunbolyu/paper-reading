@@ -1,0 +1,23 @@
+{
+ "id": "2612.17652",
+ "title_cn": "ANDROVEIL：一个可复现的混淆 Android 恶意软件数据集",
+ "abstract_cn": "Android 恶意软件中混淆技术的快速演进对现有检测机制构成了重大挑战。该领域的研究还进一步受阻于缺乏近期的、标注良好且可复现并明确记录混淆相关元数据的数据集。为填补这一空白，本文提出 ANDROVEIL，这是一个可复现且带时间戳的数据集，包含跨越 2021 年至 2025 年的 9,891 个 Android 恶意软件样本。ANDROVEIL 通过双流水线方法构建：一条受控的混淆生成流水线，对原本未混淆的恶意软件样本施加 Obfuscapk 变换；以及一条混淆验证流水线，利用从 Mobile Security Framework（MobSF）、APKiD 和 VirusTotal 报告中提取的基于规则的证据来分析原本已混淆的样本。此外，所有保留下来的 APK 都使用 Android Monkey 工具进行自动化功能验证，以确保它们可安装、可执行。此外，数据集中的所有应用都通过 Android Monkey 工具进行自动化功能验证，以确保它们能够成功安装和执行。这项工作为研究社区提供了一个近期的、可复现的数据集和元数据生成流水线，用于研究抗混淆的 Android 恶意软件检测。",
+ "summary_cn": "构建 ANDROVEIL，一个含 9,891 个 2021 至 2025 年 Android 恶意软件样本的可复现混淆数据集，由受控混淆生成与混淆验证两条流水线构成，保留的 APK 均经 Monkey 自动功能验证（PST 2026）。",
+ "topic": "Malware & Attacks",
+ "tags": [
+  "Android 恶意软件",
+  "代码混淆",
+  "数据集",
+  "功能验证"
+ ],
+ "objective_summary": "用 Obfuscapk 对未混淆恶意样本施加变换，并依据 MobSF、APKiD 与 VirusTotal 报告的规则证据核验原本已混淆的样本，构建带时间戳的数据集；用 Android Monkey 验证样本可安装、可执行。",
+ "contribution_type": "基准/数据集",
+ "evidence_strength": 3,
+ "evidence_note": "收录 9,891 个跨 2021 至 2025 年的样本，混淆证据来自三种工具报告并做自动功能验证；检测基线实验摘要未给。",
+ "novelty": 3,
+ "novelty_note": "针对缺少近期、标注良好且含混淆元数据的数据集这一问题，结合受控混淆生成与基于规则证据的混淆核验两条流水线。",
+ "scope": "覆盖 2021 至 2025 年的 9,891 个 Android 恶意软件样本，受控混淆限于 Obfuscapk 变换。",
+ "limitations": "摘要未讨论局限；受控混淆仅用 Obfuscapk，功能验证仅检查样本能否安装和执行。",
+ "artifact": "未提及",
+ "venue": "PST 2026"
+}

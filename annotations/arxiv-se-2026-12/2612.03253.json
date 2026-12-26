@@ -1,0 +1,22 @@
+{
+ "id": "2612.03253",
+ "title_cn": "WeaveLayer：为由 coding agent 构建而设计的通用推理框架",
+ "abstract_cn": "传统推理框架让人类评审者审查每一处改动；现有的纯 agent 驱动系统则一次只为一个部署构建一套服务栈。WeaveLayer 走的是两者之间的道路：它是一个通用推理框架，由一名工程师通过指挥 coding agent 来开发。它不限于某一类模型：它支持 LLM、视觉语言、语音和视频模型等。没有人类例行地逐行评审其改动，但这名工程师仍深度参与，掌控方向、架构和代码品味，并评审自己关心的模块；agent 负责编写、独立评审、调试并持续重构代码。它的开发规则顺应而非违背人性：代码先扩张再收缩，用户得到的保证更少，被要求做的更多。此外，测试作为新的瓶颈得到了优化，推理方面的专门知识被提炼为经盲重放测试的技能。框架设计服务于这一方法：AI 充当编译器，代码就是 IR；Op 是自包含的，运行时与模型无关，一个模型只是由层（Op）编织而成，因此针对某个模型的大部分工作都留在它自己的代码中。在 GB300 上以 InferenceX AgentX 运行 DeepSeek-V4.1-Flash 时，即该模型发布两个月后，WeaveLayer 在相同交互性下领先官方 vLLM 和 SGLang 的结果：就单 GPU 吞吐量而言，领先幅度的中位数在聚合式服务中分别为 144% 和 70%，在分离式服务中分别为 15% 和 21%。凭借其自有的聚合式配置，在该基准规则下精度匹配时，WeaveLayer 进一步把最高吞吐量扩展到超出最佳聚合式 vLLM 或 SGLang 结果 80%，把最高交互性扩展到超出 21%。",
+ "summary_cn": "介绍 WeaveLayer，一个由一名工程师指挥 coding agent 开发的通用推理框架；GB300 上 DeepSeek-V4.1-Flash 的聚合式服务中，同等交互性下每 GPU 吞吐领先官方 vLLM、SGLang 结果的幅度中位数分别为 144% 和 70%。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding agent",
+  "推理框架",
+  "LLM 推理服务",
+  "人机协作开发"
+ ],
+ "objective_summary": "描述 WeaveLayer 的开发方式（agent 编写、独立评审、调试并持续重构代码，工程师负责方向、架构与代码品味）与框架设计（Op 自包含、运行时与模型无关）。在 InferenceX AgentX 基准、GB300 上以 DeepSeek-V4.1-Flash 与官方 vLLM、SGLang 结果对比，覆盖聚合式与分离式两种服务。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "性能只在一个模型、GB300、一个基准上与官方 vLLM、SGLang 结果对比；开发方法的对照实验摘要未给。",
+ "novelty": 4,
+ "novelty_note": "介于每次变更都经人工评审与一次只做一个部署的纯 agent 系统之间：单人指挥 agent 开发通用框架。",
+ "scope": "性能结论限于 InferenceX AgentX 基准、GB300 上的 DeepSeek-V4.1-Flash，按基准规则在相同精度下比较。",
+ "limitations": "摘要未讨论局限；性能数字只来自一个模型和一种硬件，对比对象为官方发布的结果。",
+ "artifact": "未提及"
+}

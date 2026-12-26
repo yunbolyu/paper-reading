@@ -1,0 +1,22 @@
+{
+ "id": "2612.13614",
+ "title_cn": "Heimdal：性能超过 OpenAI Privacy Filter 与 GLiNER2 的 PII 掩码模型",
+ "abstract_cn": "我们提出 Bineric Heimdal，这是一个在文本到达任何 LLM 之前对其中的个人数据（PII）进行掩码、并在回答中把真实值放回去的模型，支持 25 种欧洲语言。在第三方基准 REDACT 上，就其中的 13 种欧洲语言而言，Heimdal 使 7.9% 的个人数据字符保持可见，而 GLiNER2 为 12.9%，OpenAI privacy-filter 为 16.0%，并且在全部 13 种语言的每一种上，它都是我们测试的全部六个模型中该数值最低的。在我们使用的每一个基准上，它的泄漏都少于 GLiNER2，且至多为 OpenAI privacy-filter 的一半，其中包括在 Gretel 多语言数据集以及一个新的挪威语基准 nor-check 上。它并非在所有地方都是最好的：bardsai v3 在 Gretel 英语数据集（即其自身的训练分布）上胜出，而且所有基准都是合成的。我们描述了一套公平的评估协议，报告了配对置信区间，并展示了 Heimdal 仍在哪些地方落败。",
+ "summary_cn": "提出 PII 遮蔽模型 Heimdal，支持 25 种欧洲语言；在 REDACT 的 13 种欧洲语言上残留 7.9% 的个人数据字符，低于 GLiNER2 的 12.9% 与 OpenAI privacy-filter 的 16.0%。",
+ "topic": "Privacy",
+ "tags": [
+  "PII 遮蔽",
+  "多语言",
+  "LLM 隐私",
+  "基准评测"
+ ],
+ "objective_summary": "提出在文本进入 LLM 前遮蔽个人数据、并在回答中还原真实值的模型 Heimdal。在 REDACT、Gretel 多语言与英语、挪威语基准 nor-check 等基准上与其他模型比较泄漏率，并报告配对置信区间。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 4,
+ "evidence_note": "在第三方基准 REDACT 的 13 种语言上共测六个模型，另用 Gretel、nor-check 等基准，报告配对置信区间；基准均为合成数据。",
+ "novelty": 3,
+ "novelty_note": "属于已有的 PII 遮蔽模型方向，支持 25 种欧洲语言并能在回答中回填真实值，另给出评测协议与新的挪威语基准。",
+ "scope": "结论限于所用的合成基准；REDACT 上的对比覆盖其中 13 种欧洲语言，而模型面向 25 种欧洲语言。",
+ "limitations": "作者自陈所有基准均为合成数据，且并非处处最优：在 Gretel 英语上不及 bardsai v3（该基准是后者的训练分布）。",
+ "artifact": "公开"
+}

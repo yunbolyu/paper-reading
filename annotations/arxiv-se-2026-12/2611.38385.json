@@ -1,0 +1,22 @@
+{
+ "id": "2611.38385",
+ "title_cn": "紧凑 MoE 模型揭示了编码 harness 的什么特点",
+ "abstract_cn": "为什么同一个紧凑模型能在一个编码 harness 中解决某个仓库 issue，却在另一个中失败？对于同一个编码模型，相近的分数可能掩盖了所解决 issue 的不同。我们通过评估四个紧凑的开放权重混合专家（mixture-of-experts）模型（Qwen3-Coder-30B-A3B、Nemotron-Nano-3-30B、gpt-oss-20b 和 Gemma-4-26B-A4B）来研究模型与 harness 的协作，评估在 413 个 SWE-bench-Live MultiLang issue 上进行，使用 Codex CLI、OpenCode、mini-SWE-agent、SWE-agent 和 DeepSeek harness。我们按实际运行情况描述所有配置，并在三个模型和四个 harness 上做了共同队列检查。每个模型和每个 harness 都贡献了独有的成功案例，在所有配置下结果均合格且没有评分器超时的子集上也是如此。在 411 个联合合格的 issue 上，Qwen 在 DeepSeek harness 中解决了 100 个，在 SWE-agent 中解决了 101 个，其中 63 个是两者共同成功的。在结果不同的 75 个 issue 中，有 59 个的两条轨迹都记录了编辑尝试。mini-SWE-agent 与 SWE-agent 的比较把这一模式扩展到了 Nemotron 和 Gemma，而当 gpt-oss 仅在一个 harness 下成功时，两条轨迹很少都记录到编辑。在两个 harness 中，Gemma 对每个匹配的 issue 都采取了行动，在 mini-SWE-agent 下保留的补丁和成功数明显更多。在完整网格上，规划占比在不同 harness 之间差异最大，而编辑和阅读占比在特定的模型与 harness 组合之间差异最大。配对轨迹显示出 agent 在编辑哪些文件、保留哪些改动，以及在工具拒绝或编辑失败后如何继续等方面的差异。我们发布了 8,260 条保留结果和 8,256 条捕获的轨迹。",
+ "summary_cn": "在 413 个 SWE-bench-Live MultiLang issue 上用五个编码 harness 评测四个紧凑型开放权重 MoE 模型：每个模型与每个 harness 都有独占成功；在 411 个共同合格的 issue 上，Qwen 在 DeepSeek harness 与 SWE-agent 中分别解出 100 与 101 个，其中 63 个重合。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "coding harness",
+  "MoE 模型",
+  "SWE-bench-Live",
+  "轨迹分析"
+ ],
+ "objective_summary": "用 Codex CLI、OpenCode、mini-SWE-agent、SWE-agent 与 DeepSeek harness 在 413 个 SWE-bench-Live MultiLang issue 上评测四个紧凑型开放权重 MoE 模型，按实际运行的配置报告，并对三个模型、四个 harness 做共同队列检查。通过成对轨迹比较 agent 编辑的文件、保留的改动以及工具拒绝或编辑失败后的后续行为。",
+ "contribution_type": "实证研究",
+ "evidence_strength": 4,
+ "evidence_note": "四个模型、五个 harness、413 个 issue，有共同队列检查，公布 8,260 条结果与 8,256 条轨迹；摘要未报告统计检验。",
+ "novelty": 4,
+ "novelty_note": "把同一模型在不同 harness 下解出的 issue 不同这一现象作为研究对象，用成对轨迹比较行为差异。",
+ "scope": "限于四个紧凑型开放权重 MoE 模型、所测的五个 harness 与 SWE-bench-Live MultiLang 的 413 个 issue。",
+ "limitations": "摘要未讨论局限；配置按实际运行情况描述，共同队列检查只覆盖三个模型与四个 harness。",
+ "artifact": "公开"
+}

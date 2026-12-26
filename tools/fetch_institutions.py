@@ -7,7 +7,8 @@ arXiv 元数据没有机构字段，OpenAlex / Semantic Scholar 继承的也是�
 再由模型（默认 opus）定位**第一作者**那一条。正则做不了：同一作者挂系/大学/邮编三个并列条目、
 上标 34 是 3 和 4、「N Corresponding author.」长得和编号机构一样、邮箱域名会指向别的作者。
 
-只标有公告日（日榜上）且还没有记录的论文；--all 连没有公告日的也标。
+只标有公告日（日榜上）的论文：还没有记录的，加上只问过一次、HTML 版里没找到机构或置信度低的（改看 PDF 首页再问；
+PDF 里置信度低的也重问一次），每篇最多两次；--all 连没有公告日的也标。
 首页文本缓存在 .cache/institutions/<slug>/（gitignore），重跑不重抓。
 build_site.py / build_collection.py 只发 high / medium，低置信度留空——机构挂错比空着严重。
 
@@ -32,6 +33,8 @@ PACE = 3.5          # arXiv 要求 >= 3 秒一个请求
 BATCH, WORKERS = 8, 4
 EVIDENCE = {"explicit_affiliation", "superscript_mapping", "footnote_or_thanks", "absent"}
 CONF = {"high", "medium", "low"}
+# 标注文件随站点公开：邮箱只留域名（判断依据），不留用户名。几个人共用一个 @ 的也要遮全：{a,b}@x.edu、a, b, c@x.edu、LaTeXML 转坏的 {\{a, b}\}@x.edu
+MAIL = re.compile(r"(?:[{$\\]*\{[^{}]*\}[}$\\]*|(?:(?<![\w.+@-])[a-z0-9][a-z0-9_.+-]*\s*[,;/|]\s*)*[\w.+-]+)@(?=[\w-]+\.)")
 
 try:  # macOS 自带 Python 没有根证书，每个请求都会 CERTIFICATE_VERIFY_FAILED
     import certifi
@@ -121,6 +124,8 @@ def prompt(batch: list[dict]) -> str:
 - 同一作者可能挂多个并列条目（实验室 / 系 / 大学 / 邮编地址），机构取**最上层的组织**（大学、公司、研究院），
   如「State Key Laboratory for Novel Software Technology, Nanjing University」→「Nanjing University」。
 - 一作有多个不同机构时取第一个列出的，raw_affiliation 里保留全部。
+- HTML 版有时会丢掉作者后面的编号：文本里不止一个机构，第一作者名下却没有自己的机构（名字后面直接是下一位作者），也没有编号或脚注说明对应哪个时，
+  不要按顺序猜，按找不到处理（institution 留空，evidence 填 absent）。
 - 「Corresponding author」「Equal contribution」这类脚注不是机构。
 - 邮箱域名可能属于别的作者，不能单凭邮箱定机构；只能靠邮箱推断时 confidence 给 low。
 - 缩写只在文本里能确定全称时展开（如 FDU 与 Fudan 同时出现）。
@@ -177,9 +182,9 @@ def main() -> None:
         return json.loads(cf.read_text(encoding="utf-8")).get("src") if cf.exists() else None
 
     def need_pdf(pid: str) -> bool:
-        """HTML 版作者块里没找到机构（LaTeXML 常丢 \\affiliation 或脚注）：再用 PDF 首页问一次。"""
+        """HTML 版作者块里没找到机构（LaTeXML 常丢 \\affiliation 或脚注），或只能低置信度地猜（如只有邮箱）：再用 PDF 首页问一次。"""
         r = have.get(pid) or {}
-        return r.get("evidence") == "absent" and src_of(pid) == "html"
+        return (r.get("evidence") == "absent" or r.get("confidence") == "low") and src_of(pid) == "html"
 
     def needs(pid: str) -> bool:
         r = have.get(pid)
@@ -232,7 +237,7 @@ def main() -> None:
             rec = {"first_author": str(x.get("first_author") or "").strip(),
                    "institution": str(x.get("institution") or "").strip(),
                    "country": str(x.get("country") or "").strip(),
-                   "raw_affiliation": str(x.get("raw_affiliation") or "").strip(),
+                   "raw_affiliation": MAIL.sub("…@", str(x.get("raw_affiliation") or "").strip()),
                    "evidence": x.get("evidence") if x.get("evidence") in EVIDENCE else "absent",
                    "confidence": x.get("confidence") if x.get("confidence") in CONF else "low",
                    "source": by_id[pid]["_src"]}
@@ -273,6 +278,8 @@ def main() -> None:
                 results.update(got)
                 commit(got)
 
+    if ready and not results:
+        sys.exit(f"{a.slug}：{len(ready)} 篇有首页文本，但一条机构都没抽出来，多半是没有 claude 命令行（没有的机器怎么做见 CLAUDE.md「一作机构」）")
     pub = sum(1 for pid in results if have[pid]["institution"] and have[pid]["confidence"] in ("high", "medium"))
     miss = [p["id"] for p in todo if p["id"] not in results]
     print(f"✅ {a.slug}：本次 {len(results)} 条（可发布 {pub}，无机构或低置信 {len(results) - pub}）→ "

@@ -1,0 +1,22 @@
+{
+ "id": "2612.01084",
+ "title_cn": "VeriPower：面向 agent 式芯片设计与验证的螺旋式方法",
+ "abstract_cn": "我们引入 VeriPower，一种面向 coding agent 的芯片前端开发方法，实现为通用 agent harness 的插件。基于对芯片前端开发的形式化模型和分析，VeriPower 采用螺旋式方法，其中设计与检查在共享需求之下跨迭代共同演进。领域专用技能指导设计、验证以及 PPA（功耗、性能和面积）评估中的技术工作。它们通过以原始需求为依据的早期检查反馈支持设计细化，并通过诊断和变更影响评估来指导修订。工作流引擎通过制品依赖关系协调受影响的工作，并维护检查结论与当前制品之间的对应关系，支持后续迭代以及对当前交付物的完成度评估。我们在三个任务上评估 VeriPower：Transformer 推理核心 gateGPT、FlashAttention 核心 FSA，以及 Coral-NPU 处理器子系统。coding agent 使用 VeriPower 时在两个任务上通过了完整验收，而单独运行时一个也没有通过。在 Coral-NPU 上，两种配置都未通过完整验收，但该 agent 使用 VeriPower 时通过了 19 项独立功能检查中的 12 项，单独运行时为 6 项。代码见 https://github.com/chipweaver/veripower。",
+ "summary_cn": "提出面向 coding agent 的芯片前端开发方法 VeriPower，以通用 agent harness 插件实现，设计与检查在迭代中共同演进；三个任务中 agent 配 VeriPower 有两个通过完整验收，单独运行时为零。",
+ "topic": "AI Coding Agent",
+ "tags": [
+  "芯片前端开发",
+  "agent 插件",
+  "领域技能",
+  "设计验证"
+ ],
+ "objective_summary": "VeriPower 基于对芯片前端开发的形式化模型与分析，采用螺旋式流程，包含设计、验证与 PPA 评估的领域技能，以及按产物依赖协调工作的工作流引擎。在 gateGPT、FSA 与 Coral-NPU 三个任务上对比 coding agent 使用与不使用 VeriPower 的结果。",
+ "contribution_type": "新方法/新技术",
+ "evidence_strength": 2,
+ "evidence_note": "仅三个任务，对照为 agent 单独运行；Coral-NPU 上通过 19 项独立功能检查中的 12 项（单独运行为 6 项）；重复次数摘要未给。",
+ "novelty": 3,
+ "novelty_note": "把设计与检查在共同需求下迭代演进的螺旋式流程做成 agent 插件，并按产物依赖维护检查结论与当前产物的对应。",
+ "scope": "芯片前端开发的三个任务：Transformer 推理核 gateGPT、FlashAttention 核 FSA 与 Coral-NPU 处理器子系统。",
+ "limitations": "摘要未讨论局限；只评估了三个任务，Coral-NPU 上两种配置都未通过完整验收。",
+ "artifact": "公开"
+}

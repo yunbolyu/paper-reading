@@ -1,0 +1,23 @@
+{
+ "id": "2612.05843",
+ "title_cn": "内核级网络程序的统一远程生命周期管理",
+ "abstract_cn": "Extended Berkeley Packet Filter（eBPF）程序越来越多地用于云系统中的网络、可观测性和安全，但其部署通常通过特定工具的接口来控制。本文提出一个 Open Command and Control（OpenC2）执行器配置文件（actuator profile）和一个原型消费端，用于远程管理 eBPF 网络程序的生命周期。该配置文件支持能力发现、制品传输、挂载、检查和程序卸载。该实现支持 Linux Traffic Control（TC）挂钩点，持久化所有权和挂载元数据，使用 clsact 排队规则准备接口，并通过令牌验证、列入白名单的命令面和不经 shell 的进程调用来约束特权命令执行。我们通过对完整 eBPF 生命周期的有记录的端到端执行来验证该原型，所有被评估的操作均成功完成。平均端到端延迟从查询操作的 17.7 ms 到制品传输的 135.4 ms 不等。对于创建、查询和删除操作，相对于原生 tc，OpenC2 引入了额外的 15-42 ms。这些测量结果为所提抽象的管理平面成本提供了一个受控的本地基线。",
+ "summary_cn": "提出用于远程管理 eBPF 网络程序生命周期的 OpenC2 执行器配置文件与原型，支持 Linux TC 钩子；所测操作全部成功，平均端到端延迟从查询的 17.7 ms 到制品传输的 135.4 ms（CloudCom 2026）。",
+ "topic": "Systems & Network Security",
+ "tags": [
+  "eBPF",
+  "OpenC2",
+  "远程管理",
+  "Linux TC"
+ ],
+ "objective_summary": "定义支持能力发现、制品传输、挂载、检查和卸载的 OpenC2 执行器配置文件，并实现原型消费端。通过记录完整 eBPF 生命周期的端到端执行来验证，并与原生 tc 比较延迟。",
+ "contribution_type": "新工具/系统",
+ "evidence_strength": 3,
+ "evidence_note": "端到端执行覆盖完整 eBPF 生命周期并报告平均延迟，创建、查询、删除操作与原生 tc 对比，额外开销 15-42 ms；摘要未给重复次数与安全性测试。",
+ "novelty": 2,
+ "novelty_note": "把已有的 OpenC2 命令标准用于 eBPF 程序生命周期管理，以统一接口替代各工具专用接口，属于工程性整合。",
+ "scope": "原型支持 Linux TC 钩子上的 eBPF 网络程序，延迟数据来自受控的本地环境。",
+ "limitations": "测量只提供受控本地环境下的管理面开销基线，实现支持的钩子在摘要中只提到 Linux TC。",
+ "artifact": "未提及",
+ "venue": "CloudCom 2026"
+}
