@@ -209,12 +209,9 @@ a{color:var(--se);text-underline-offset:2px}
 .list{display:flex;flex-direction:column;gap:0}
 .row{border-bottom:1px solid var(--line-soft);background:transparent}
 .row-btn{
-  width:100%;background:none;border:0;cursor:pointer;text-align:left;
+  width:100%;
   display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;padding:13px 4px;
 }
-.row-btn:hover .ti{color:var(--se)}
-.row-btn{-webkit-user-select:text;user-select:text}
-.ti,.ti-zh,.tldr,.au{cursor:text}
 .row-toggle{
   grid-column:2;justify-self:start;margin-top:6px;
   font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;
@@ -222,6 +219,7 @@ a{color:var(--se);text-underline-offset:2px}
   padding:2px 8px;border-radius:2px;cursor:pointer;
 }
 .row-toggle:hover{border-color:var(--se);color:var(--se)}
+@media (pointer:coarse){.row-toggle{padding-block:9px}}   /* 只有它能展开，触屏上要够大 */
 .row[data-open="1"] .row-toggle{border-color:var(--se);color:var(--se)}
 .meta{
   grid-column:1;grid-row:1/span 4;display:flex;flex-direction:column;gap:5px;align-items:flex-start;
@@ -238,7 +236,7 @@ a{color:var(--se);text-underline-offset:2px}
 .award{font-family:var(--mono);font-size:9.5px;color:var(--gold);letter-spacing:.03em;line-height:1.3}
 .ti{
   grid-column:2;font-family:var(--serif);font-size:16.5px;font-weight:500;line-height:1.32;
-  letter-spacing:-.005em;text-wrap:pretty;transition:color .12s;
+  letter-spacing:-.005em;text-wrap:pretty;
 }
 .ti-zh{grid-column:2;font-family:var(--cjk);font-size:13px;color:var(--ink-2);line-height:1.45}
 .tldr{grid-column:2;font-family:var(--cjk);font-size:12px;color:var(--muted);line-height:1.5;padding-top:2px}
@@ -470,7 +468,7 @@ function paperRow(p){
     p.alt&&topicOf[p.alt]?`<span class="cat-alt">次选：${esc(topicOf[p.alt].zh)}</span>`:""}${
     state.order==="list"&&sessOf[p.id]?`<span class="cat-alt">官网场次：${esc(sessOf[p.id].name)}</span>`:""}</span>`;
   return `<article class="row" data-pid="${p.id}">
-    <button class="row-btn" type="button" aria-expanded="false">
+    <div class="row-btn">
       <span class="meta">
         ${no}<span class="ven se">${esc(p.v)}</span>
         <span class="kind">${esc(p.k)}</span>
@@ -481,11 +479,11 @@ function paperRow(p){
       ${p.tz?`<span class="ti-zh">${hl(p.tz)}</span>`:""}${cats}
       ${p.tl?`<span class="tldr">▸ ${hl(p.tl)}</span>`:""}
       <span class="rowtags">
-        <span class="row-toggle" data-toggle>展开摘要 · 中英对照</span>
+        <button class="row-toggle" type="button" data-toggle aria-expanded="false">展开摘要 · 中英对照</button>
         <span class="au">${esc(p.au.length>4 ? p.au[0] + " … " + p.au[p.au.length-1] : p.au.join(", "))}${p.au.length>4?` · ${p.au.length} 人`:""}</span>
         ${topicTag}${tags}
       </span>
-    </button>
+    </div>
   </article>`;
 }
 
@@ -630,18 +628,13 @@ document.addEventListener("click", e => {
   if (e.target.closest("#resetBtn")){ state.topic=null; state.theme=null; state.limit=60; render(); return; }
   if (e.target.closest("#moreBtn")){ state.limit+=60; renderMain(); return; }
 
-  const rb = e.target.closest(".row-btn");
-  if (rb){
-    const sel = window.getSelection && window.getSelection().toString();
-    if (sel && sel.length > 1 && !e.target.closest("[data-toggle]")) return;  // user was selecting text
-    const row = rb.closest(".row");
-    const open = rb.getAttribute("aria-expanded")==="true";
-    rb.setAttribute("aria-expanded", String(!open));
-    const ex = row.querySelector(".panel");
+  const tg = e.target.closest("[data-toggle]");   // 只有点「展开摘要」才展开，点标题、作者、空白处都不动
+  if (tg){
+    const row = tg.closest(".row"), open = tg.getAttribute("aria-expanded")==="true";
+    tg.setAttribute("aria-expanded", String(!open));
+    tg.textContent = open ? "展开摘要 · 中英对照" : "收起摘要";
     row.dataset.open = open ? "0" : "1";
-    const tg = row.querySelector("[data-toggle]");
-    if (tg) tg.textContent = open ? "展开摘要 · 中英对照" : "收起摘要";
-    if (open){ ex && ex.remove(); }
+    if (open) row.querySelector(".panel").remove();
     else { const p = P.find(x=>x.id===row.dataset.pid); row.insertAdjacentHTML("beforeend", panelHTML(p)); }
   }
 });
